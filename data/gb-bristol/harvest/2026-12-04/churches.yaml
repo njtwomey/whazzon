@@ -1,0 +1,2581 @@
+schema: "whazzon.harvest/1"
+locationId: "gb-bristol"
+date: "2026-12-04"
+category: "churches"
+harvestedAt: "2026-12-04T17:53:16Z"
+prompt:
+  name: "stage2-harvest"
+  version: "5"
+model: "claude-opus-5-5"
+observations:
+  - sourceId: "churches/bristol-cathedral"
+    fetch:
+      ok: true
+      url: "https://bristol-cathedral.co.uk/wp-json/tribe/events/v1/events?categories=music,special-services,community,family-activities,guided-tours,talks-workshops,exhibitions&per_page=50&start_date=2026-12-04&end_date=2027-12-31"
+      status: 200
+    events:
+      - id: "churches/bristol-cathedral#6c784f582b"
+        sourceId: "churches/bristol-cathedral"
+        title: "Christmas at the Movies"
+        subcategory: "Music"
+        occurrence:
+          kind: "single"
+          date: "2026-12-04"
+          startTime: "19:30"
+          endTime: "21:30"
+        status: "scheduled"
+        url: "https://bristol-cathedral.co.uk/event/christmas-at-the-movies/"
+        image: "https://bristol-cathedral.co.uk/wp-content/uploads/2026/08/Xmas-at-the-Movies-640-x-360px.png"
+        tags:
+          - "christmas"
+          - "classical"
+          - "live-music"
+        raw: "**Christmas at the Movies** — Fri 4 Dec 2026 | 19:30–21:30 | Bristol Cathedral
+
+
+          Get ready to unwrap the ultimate holiday treat with London Concertante’s*Christmas at the Movies* — a journey through the heartwarming worlds of beloved festive films."
+        summary: "London Concertante play Christmas film music — Home Alone, The Polar Express, Elf, Love Actually — alongside White Christmas and other seasonal standards."
+        description: "Get ready to unwrap the ultimate holiday treat with London Concertante’s*Christmas at the Movies* — a journey through the heartwarming worlds of beloved festive films.
+
+
+          This festive celebration boasts a programme of music spanning the golden age of Hollywood to modern cinematic classics. The programme features music including John Williams’ magical score for *Home Alone*, the sweeping orchestral warmth of Alan Silvestri’s *The Polar Express*, John Debney’s playful score for *Elf*, and Craig Armstrong’s heartfelt music for *Love Actually*.
+
+
+          Alongside these modern classics, the programme also celebrates the timeless stories and songs at the heart of Christmas. Irving Berlin’s *White Christma*s — the best-selling single of all time — evokes a golden age of nostalgic holiday glamour, while Dimitri Tiomkin’s score for *It’s a Wonderful Life*captures the warmth and soul at the heart of the season.
+
+
+          *Christmas at the Movies* is a concert full of festive sparkle, nostalgia and cinematic magic — the perfect soundtrack to the season.
+
+
+          PROGRAMME
+
+
+          Programme to include a selection of the most beloved music from the big screen, featuring highlights from *The Muppet Christmas Carol, Home Alone*, and *The Polar Express*, alongside festive favourites from *Elf, Love Actually,**The Snowman*, and many more.
+
+
+          **Tickets are available through the event organiser.**
+
+
+          *Please note: this event is presented by London Concertante and hosted at Bristol Cathedral.*"
+        confidence: "high"
+      - id: "churches/bristol-cathedral#b8a02c0c99"
+        sourceId: "churches/bristol-cathedral"
+        title: "Advent Quiet Day"
+        subcategory: "Special Services, Talks & Workshops"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+          startTime: "09:30"
+          endTime: "12:30"
+        status: "scheduled"
+        timesText: "09:30–12:30 (per the 3 Dec newsletter; the event page lists it as all-day with details to follow)"
+        url: "https://bristol-cathedral.co.uk/event/advent-quiet-day/"
+        image: "https://bristol-cathedral.co.uk/wp-content/uploads/2026/08/20251213-Cathedral-Carols-@JonCraig_Photos-20.jpg"
+        tags:
+          - "seasonal"
+          - "wellbeing"
+          - "talk"
+        raw: "**Advent Quiet Day** — Sat 5 Dec 2026 | all day
+
+
+          Save the date for our Advent Quiet Day.
+
+
+          As Advent begins, join us for a day of prayer, reflection and stillness as we prepare for the journey to Christmas."
+        summary: "A morning of prayer and reflection for the start of Advent in the Chapter House, led by Canon Dr Simon Taylor (times and leader from the cathedral's newsletter)."
+        description: "**Save the date for our Advent Quiet Day.**
+
+
+          As Advent begins, join us for a day of prayer, reflection and stillness as we prepare for the journey to Christmas.
+
+
+          We’re currently finalising the programme and guest leader, with full details to be announced soon. For now, we invite you to reserve the date in your diary and look forward to a day that will offer space to pause, reflect and engage more deeply with the themes of Advent: hope, expectation, waiting and renewal.
+
+
+          Whether you are exploring Advent for the first time or it is a cherished part of your year, you will find a warm welcome at Bristol Cathedral.
+
+
+          **Further details and booking information will be published shortly.**"
+        confidence: "medium"
+      - id: "churches/bristol-cathedral#b31db226eb"
+        sourceId: "churches/bristol-cathedral"
+        title: "Candlelight: Christmas Classics"
+        subcategory: "Music"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+          startTime: "19:00"
+          endTime: "20:00"
+        status: "scheduled"
+        url: "https://bristol-cathedral.co.uk/event/candlelight-christmas-classics/"
+        image: "https://bristol-cathedral.co.uk/wp-content/uploads/2026/01/e2f77b32-1395-11f0-baa7-66dc5d784391.jpg"
+        tags:
+          - "christmas"
+          - "classical"
+          - "live-music"
+        raw: "**Candlelight: Christmas Classics** — Sat 5 Dec 2026 | 19:00–20:00 | Bristol Cathedral
+
+
+          Christmas classics, beautifully reimagined"
+        summary: "A Fever-promoted Candlelight concert of Christmas favourites, from the Sugar Plum Fairy and Carol of the Bells to O Holy Night, played among candles."
+        description: "Christmas classics, beautifully reimagined
+
+
+          Enjoy a selection of cherished holiday melodies, from traditional favourites to seasonal songs that capture the spirit of Christmas!
+
+
+          Celebrate the most wonderful time of the year with a collection of beloved Christmas songs. From timeless carols to festive favourites, experience holiday classics with the people you love in a cosy, candlelit concert.
+
+
+          **The music that awaits you**
+
+
+          - Dance of the Sugar Plum Fairy–Pyotr Ilyich Tchaikovsky
+
+
+          - Greensleeves (What Child Is This)–William Chatterton Dix
+
+
+          - Carol of the Bells–Mykola Leontovych
+
+
+          - O Holy Night–Adolphe Adam
+
+
+          - O Christmas Tree–Ernst Anschütz
+
+
+          - We Wish you a Merry Christmas–Arthur Warrell
+
+
+          - Let It Snow–Jule Styne
+
+
+          - Feliz Navidad–José Feliciano
+
+
+          - Jingle Bells–James L. Pierpont
+
+
+          - Rocking Around the Christmas Tree–Brenda Lee
+
+
+          - Love Is All Around–Wet Wet Wet
+
+
+          - Let It Go from Frozen–Kristen Anderson-Lopez
+
+
+          - Once upon a December–Liz Callaway
+
+
+          - Maestro from The Holiday–Hans Zimmer
+
+
+          - It’s Beginning to Look a Lot Like Christmas–Michael Bublé
+
+
+          - Last Christmas–Wham!
+
+
+          - All I Want for Christmas Is You–Mariah Carey
+
+
+          This concert experience is a tribute. It is not associated with, endorsed by or sponsored by the artist, their heirs or their official representatives."
+        confidence: "high"
+      - id: "churches/bristol-cathedral#77c6cc58e8"
+        sourceId: "churches/bristol-cathedral"
+        title: "Candlelight: Queen vs. ABBA"
+        subcategory: "Music"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+          startTime: "21:00"
+          endTime: "22:00"
+        status: "scheduled"
+        url: "https://bristol-cathedral.co.uk/event/candlelight-queen-vs-abba/2026-12-05/"
+        image: "https://bristol-cathedral.co.uk/wp-content/uploads/2025/11/571766-Candlelight_MEDIAKIT_GENERIC_2023_05_19_Masonic-Memorial-Centre-Freemasons-Queensland_BRISBANE_AU_09-d5cd22-original-1737470750.jpg"
+        tags:
+          - "tribute-act"
+          - "live-music"
+          - "classical"
+        raw: "**Candlelight: Queen vs. ABBA** — Sat 5 Dec 2026 | 21:00–22:00 | Bristol Cathedral
+
+
+          Get ready for a celebration of two of the most iconic acts in music history! Experience Queen’s legendary rock anthems and ABBA’s irresistible pop classics, including “Bohemian Rhapsody”, “Dancing Queen” and more, in a unique Candlelight concert."
+        summary: "Candlelight tribute concert pitting Queen anthems against ABBA hits, arranged for strings — an external promoter's show hosted in the cathedral."
+        description: "Get ready for a celebration of two of the most iconic acts in music history! Experience Queen’s legendary rock anthems and ABBA’s irresistible pop classics, including “Bohemian Rhapsody”, “Dancing Queen” and more, in a unique Candlelight concert.
+
+
+          This concert experience is a tribute. It is not associated with, endorsed by or sponsored by the artist, their heirs or their official representatives.
+
+
+          Programme: Bohemian Rhapsody, I Want to Break Free, Don’t Stop Me Now, We Will Rock You and We Are the Champions (Queen); Dancing Queen, SOS, Money, Money, Money, Waterloo, Super Trouper and Mamma Mia (ABBA).
+
+
+          *Please note: this event is presented by an external promoter and hosted at Bristol Cathedral.*"
+        confidence: "high"
+      - id: "churches/bristol-cathedral#1cf4f99574"
+        sourceId: "churches/bristol-cathedral"
+        title: "Celebration Evensong for Mark Lee"
+        subcategory: "Services, Special Services"
+        occurrence:
+          kind: "single"
+          date: "2026-12-06"
+          startTime: "15:30"
+          endTime: "16:30"
+        status: "scheduled"
+        url: "https://bristol-cathedral.co.uk/event/mark-lee-evensong/"
+        image: "https://bristol-cathedral.co.uk/wp-content/uploads/2023/10/Choir-Carousel-image-3.jpg"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "classical"
+          - "free-entry"
+          - "one-night"
+        raw: "**Celebration Evensong for Mark Lee** — Sun 6 Dec 2026 | 15:30–16:30 | Bristol Cathedral | Free
+
+
+          Join us as we give thanks for 28 years of dedicated service from Mark Lee, Master of the Choristers and Organist at Bristol Cathedral."
+        summary: "Choral Evensong of thanksgiving for Mark Lee as he nears the end of 28 years as Master of the Choristers and Organist, with the full choir and the restored Harris organ."
+        description: "Join us for a special Celebration Evensong as we give thanks for the remarkable ministry and musical leadership of **Mark Lee**, who is approaching the end of his 28 years as Master of the Choristers and Organist at Bristol Cathedral.
+
+
+          This service of thanksgiving will feature Bristol Cathedral’s full choir and the newly refurbished Harris organ, celebrating Mark’s lasting contribution to the Cathedral’s musical life. Following the service, refreshments will be served.
+
+
+          Throughout his time at Bristol Cathedral, Mark has shaped and strengthened a rich musical tradition, including establishing the Girl Choristers, founding the Consort, supporting the re-establishment of the Choir School as an Academy, helping to create the Songbirds programme, and overseeing the recent refurbishment of the Cathedral’s magnificent organ.
+
+
+          Former choristers, chorister families, friends, and all who have been part of Bristol Cathedral’s musical community are especially encouraged to join us as we celebrate Mark’s achievements and give thanks for his dedication, vision, and service."
+        confidence: "high"
+      - id: "churches/bristol-cathedral#1879802659"
+        sourceId: "churches/bristol-cathedral"
+        title: "The Best of Bublé"
+        subcategory: "Music"
+        occurrence:
+          kind: "single"
+          date: "2026-12-10"
+          startTime: "19:30"
+          endTime: "21:45"
+        status: "scheduled"
+        url: "https://bristol-cathedral.co.uk/event/the-best-of-buble/"
+        image: "https://bristol-cathedral.co.uk/wp-content/uploads/2026/08/rsw-1280h-670.webp"
+        tags:
+          - "christmas"
+          - "tribute-act"
+          - "live-music"
+        raw: "**The Best of Bublé** — Thu 10 Dec 2026 | 19:30–21:45 | Bristol Cathedral
+
+
+          Enjoy an evening of live music celebrating the timeless songs of Michael Bublé in the magnificent surroundings of Bristol Cathedral."
+        summary: "Josh Hindle and live band sing Michael Bublé's hits, plus a festive set of his Christmas songs, under the cathedral's vaulting."
+        description: "Enjoy an evening of live music celebrating the timeless songs of Michael Bublé in the magnificent surroundings of Bristol Cathedral.
+
+
+          Featuring acclaimed vocalist **Josh Hindle** and his live band, *The Best of Bublé: The Cathedral Experience* brings together some of Bublé’s best-loved hits, including *Home*, *Feeling Good*, *Haven’t Met You Yet*, *Everything*, *It’s a Beautiful Day*, *Cry Me a River* and *Sway*.
+
+
+          For performances during the festive season, the concert also includes a selection of Michael Bublé’s popular Christmas songs, adding an extra touch of seasonal sparkle to the evening.
+
+
+          Set against the backdrop of Bristol Cathedral’s soaring architecture and acoustics, this live concert offers audiences the chance to experience the music of one of the world’s most celebrated contemporary crooners in a distinctive and atmospheric setting.
+
+
+          Whether you’re a long-time fan or simply looking for a memorable night of live music, this promises to be an enjoyable evening in the heart of Bristol.
+
+
+          **Tickets are available through the event organiser.**
+
+
+          *Please note: this event is presented by an external promoter and hosted at Bristol Cathedral.*"
+        confidence: "high"
+      - id: "churches/bristol-cathedral#07f511c7fd"
+        sourceId: "churches/bristol-cathedral"
+        title: "Carols by Candlelight"
+        subcategory: "Music"
+        occurrence:
+          kind: "single"
+          date: "2026-12-11"
+          startTime: "19:30"
+          endTime: "21:15"
+        status: "scheduled"
+        url: "https://bristol-cathedral.co.uk/event/carols-by-candlelight-friday/2026-12-11/"
+        image: "https://bristol-cathedral.co.uk/wp-content/uploads/2026/09/20251213-Cathedral-Carols-@JonCraig_Photos-71.jpg"
+        price:
+          free: false
+          text: "£10.26 - £38.76 (incl. booking fee)"
+          min: 10.26
+          max: 38.76
+          currency: "GBP"
+        tags:
+          - "christmas"
+          - "classical"
+          - "booking-required"
+        raw: "**Carols by Candlelight** — Fri 11 Dec 2026 | 19:30–21:15 | Bristol Cathedral
+
+
+          **Step into the glow of candlelight and share in one of Bristol Cathedral’s most cherished Christmas traditions.**"
+        summary: "The Cathedral Choir's candlelit carol concert — choral music, readings and carols to join in with; one of the city's best-loved Christmas fixtures."
+        description: "**Step into the glow of candlelight and share in one of Bristol Cathedral’s most cherished Christmas traditions.**
+
+
+          **Carols by Candlelight** brings together beautiful choral music, festive readings and favourite Christmas carols in the heart of Bristol. Performed by the Cathedral Choir, the concerts offer plenty of opportunities to join in with familiar carols and enjoy music old and new.
+
+
+          Gather with friends, family and loved ones, join in with familiar carols and take time to celebrate the joy of Christmas together. Whether you’re returning to a favourite tradition or visiting for the first time, you’ll find a warm welcome waiting for you."
+        confidence: "high"
+      - id: "churches/bristol-cathedral#8c6c26fbd5"
+        sourceId: "churches/bristol-cathedral"
+        title: "Festive Wreath Workshop"
+        subcategory: "Talks & Workshops"
+        occurrence:
+          kind: "single"
+          date: "2026-12-12"
+          startTime: "11:00"
+        status: "scheduled"
+        timesText: "11:00–13:00 and 15:00–17:00"
+        url: "https://bristol-cathedral.co.uk/event/festive-wreath-workshop/2026-12-12/1/"
+        image: "https://bristol-cathedral.co.uk/wp-content/uploads/2026/10/Wreath.jpg"
+        price:
+          free: false
+          text: "£55 per person (newsletter of 4 Dec); the 3 Dec News & Notes says now at a discounted ticket price"
+          min: 55
+          max: 55
+          currency: "GBP"
+        tags:
+          - "christmas"
+          - "workshop"
+          - "crafts"
+          - "booking-required"
+        raw: "**Festive Wreath Workshop** — Sat 12 Dec 2026 | 11:00–13:00 and 15:00–17:00 | Bristol Cathedral
+
+
+          **Create your own Christmas wreath and start the season in style in the stunning surroundings of our Norman Chapter House.**"
+        summary: "Make a Christmas wreath with Ivory Flowers in the Norman Chapter House; materials and refreshments included. Two sessions."
+        description: "**Create your own Christmas wreath and start the season in style in the stunning surroundings of our Norman Chapter House.**
+
+
+          Led by **Ivory Flowers**, founded by a former Bristol Cathedral Choir School pupil, this festive workshop will guide you through creating a beautiful seasonal wreath to take pride of place on your door throughout Advent and Christmas.
+
+
+          With all materials provided and refreshments included, it’s an opportunity to slow down, get creative and enjoy a festive afternoon in good company. You’ll leave with a handmade wreath and a little extra Christmas cheer."
+        confidence: "high"
+      - id: "churches/bristol-cathedral#c4e73ab993"
+        sourceId: "churches/bristol-cathedral"
+        title: "Carols by Candlelight"
+        subcategory: "Music"
+        occurrence:
+          kind: "single"
+          date: "2026-12-12"
+          startTime: "19:30"
+          endTime: "21:15"
+        status: "scheduled"
+        url: "https://bristol-cathedral.co.uk/event/carols-by-candlelight-friday/2026-12-12/"
+        image: "https://bristol-cathedral.co.uk/wp-content/uploads/2026/09/20251213-Cathedral-Carols-@JonCraig_Photos-71.jpg"
+        price:
+          free: false
+          text: "£10.26 - £38.76 (incl. booking fee)"
+          min: 10.26
+          max: 38.76
+          currency: "GBP"
+        tags:
+          - "christmas"
+          - "classical"
+          - "booking-required"
+        raw: "**Carols by Candlelight** — Sat 12 Dec 2026 | 19:30–21:15 | Bristol Cathedral
+
+
+          **Step into the glow of candlelight and share in one of Bristol Cathedral’s most cherished Christmas traditions.**"
+        summary: "Second night of the Cathedral Choir's candlelit carol concert — choral music, readings and carols for everyone."
+        description: "**Step into the glow of candlelight and share in one of Bristol Cathedral’s most cherished Christmas traditions.**
+
+
+          **Carols by Candlelight** brings together beautiful choral music, festive readings and favourite Christmas carols in the heart of Bristol. Performed by the Cathedral Choir, the concerts offer plenty of opportunities to join in with familiar carols and enjoy music old and new.
+
+
+          Gather with friends, family and loved ones, join in with familiar carols and take time to celebrate the joy of Christmas together. Whether you’re returning to a favourite tradition or visiting for the first time, you’ll find a warm welcome waiting for you."
+        confidence: "high"
+      - id: "churches/bristol-cathedral#3f9fec4034"
+        sourceId: "churches/bristol-cathedral"
+        title: "Music for the Christmas Season with Bristol Chamber Choir"
+        subcategory: "Music"
+        occurrence:
+          kind: "single"
+          date: "2026-12-13"
+          startTime: "15:00"
+          endTime: "16:30"
+        status: "scheduled"
+        venue:
+          sourceId: "churches/lord-mayors-chapel"
+        url: "https://bristol-cathedral.co.uk/event/music-for-the-christmas-season-with-bristol-chamber-choir/"
+        image: "https://bristol-cathedral.co.uk/wp-content/uploads/2026/11/bristol-chamber-choir-e1795618764623.jpg"
+        tags:
+          - "christmas"
+          - "classical"
+          - "live-music"
+        raw: "**Music for the Christmas Season with Bristol Chamber Choir** — Sun 13 Dec 2026 | 15:00–16:30 | The Lord Mayor’s Chapel
+
+
+          Bristol Chamber Choir return to the beautiful Lord Mayor’s Chapel in the heart of Bristol – join us for some festive favourites!"
+        summary: "Bristol Chamber Choir's afternoon of Christmas choral music — Rutter, Vaughan Williams, Howells, Pearsall — in the candlelit Lord Mayor's Chapel."
+        description: "Bristol Chamber Choir return to the beautiful Lord Mayor’s Chapel in the heart of Bristol – join us for some festive favourites!
+
+
+          Bristol Chamber Choir return to the beautiful **Lord Mayor’s Chapel** in the heart of Bristol for a magical afternoon of Christmas music.
+
+
+          Join us for an afternoon of festive choral music in this historic setting, featuring works by John Rutter, Ralph Vaughan Williams, Herbert Howells and Robert Pearsall, alongside other seasonal favourites.
+
+
+          Set within the candlelit splendour of The Lord Mayor’s Chapel, this is the perfect way to embrace the season, unwind from the bustle of December, and enjoy one of Bristol’s most uplifting Christmas choral events."
+        confidence: "high"
+      - id: "churches/bristol-cathedral#f79eed0e16"
+        sourceId: "churches/bristol-cathedral"
+        title: "Pride Carol Service"
+        subcategory: "Music, Special Services"
+        occurrence:
+          kind: "single"
+          date: "2026-12-14"
+          startTime: "17:30"
+          endTime: "18:30"
+        status: "scheduled"
+        venue:
+          sourceId: "churches/lord-mayors-chapel"
+        url: "https://bristol-cathedral.co.uk/event/pride-carol-service/"
+        image: "https://bristol-cathedral.co.uk/wp-content/uploads/2025/10/Pride.jpg"
+        price:
+          free: true
+          text: "No booking required"
+        tags:
+          - "christmas"
+          - "lgbtq"
+          - "community"
+          - "free-entry"
+        raw: "**Pride Carol Service** — Mon 14 Dec 2026 | 17:30–18:30 | The Lord Mayor’s Chapel
+
+
+          **Join us for Pride Carols at the historic Lord Mayor’s Chapel.**"
+        summary: "An inclusive carol service with Christians at Bristol Pride, for the LGBTQ+ community, friends and allies, at the Lord Mayor's Chapel."
+        description: "**Join us for Pride Carols at the historic Lord Mayor’s Chapel.**
+
+
+          Gather with members of Bristol’s LGBTQ+ community, alongside family, friends and allies, for an evening of carols, music and celebration.
+
+
+          Hosted in partnership with Christians at Bristol Pride, this joyful service offers space to celebrate Christmas together, share in the hope at the heart of the season and enjoy a sense of welcome and belonging.
+
+
+          **Come as you are. Everyone is welcome.**"
+        confidence: "high"
+      - id: "churches/bristol-cathedral#5ddd08e1ea"
+        sourceId: "churches/bristol-cathedral"
+        title: "La Nativité"
+        subcategory: "Music"
+        occurrence:
+          kind: "single"
+          date: "2026-12-14"
+          startTime: "19:00"
+          endTime: "20:30"
+        status: "scheduled"
+        url: "https://bristol-cathedral.co.uk/event/la-nativite/"
+        image: "https://bristol-cathedral.co.uk/wp-content/uploads/2025/10/Nativite-.jpg"
+        tags:
+          - "christmas"
+          - "classical"
+          - "one-night"
+        raw: "**La Nativité** — Mon 14 Dec 2026 | 19:00–20:30 | Bristol Cathedral
+
+
+          Candlelight, incense and the glorious sound of a newly restored organ come together in an unforgettable sensory recital of Messiaen’s La Nativité du Seigneur by Paul Walton at Bristol Cathedral."
+        summary: "Paul Walton plays Messiaen's La Nativité du Seigneur on the newly restored organ, by candlelight and with incense. No booking required."
+        description: "Experience an unforgettable evening of music, light and atmosphere as Paul Walton performs Messiaen’s La Nativité du Seigneur.
+
+
+          Performed by candlelight and accompanied by the gentle fragrance of incense, this recital offers a full sensory experience that draws you into the mystery and wonder of the Nativity.
+
+
+          Following an 18 month restoration, the cathedral organ will once again fill the space with its resplendent sound. Messiaen’s 1935 masterpiece, rich in colour and spiritual depth, will be brought to life through Walton’s expressive performance."
+        confidence: "high"
+      - id: "churches/bristol-cathedral#47eab8b10b"
+        sourceId: "churches/bristol-cathedral"
+        title: "Luke Bond"
+        subcategory: "Music"
+        occurrence:
+          kind: "single"
+          date: "2026-12-15"
+          startTime: "13:15"
+          endTime: "14:00"
+        status: "scheduled"
+        url: "https://bristol-cathedral.co.uk/event/luke-bond/"
+        image: "https://bristol-cathedral.co.uk/wp-content/uploads/2026/02/Organ-13.jpg"
+        tags:
+          - "classical"
+          - "free-entry"
+        raw: "**Luke Bond** — Tue 15 Dec 2026 | 13:15–14:00 | Bristol Cathedral
+
+
+          Take a break in the middle of your week and enjoy an inspiring hour of live music in the magnificent surroundings of Bristol Cathedral’s 19th-century Nave. Our popular Tuesday Lunchtime Recital series showcases a diverse programme of performances from world-class musicians, rising stars, and acclaimed ensembles, offering something to delight every musical taste."
+        summary: "Tuesday lunchtime organ recital by Luke Bond, part of the year-long Grand Organ Festival marking the organ's restoration."
+        description: "Take a break in the middle of your week and enjoy an inspiring hour of live music in the magnificent surroundings of Bristol Cathedral’s 19th-century Nave. Our popular Tuesday Lunchtime Recital series showcases a diverse programme of performances from world-class musicians, rising stars, and acclaimed ensembles, offering something to delight every musical taste.
+
+
+          This year’s series has a special significance as we celebrate the return of Bristol Cathedral’s historic organ following 18 months of meticulous restoration. Throughout 2026, our **Grand Organ Festival** is marking this remarkable achievement with a year-long programme of music, craftsmanship, and discovery. Many of this year’s lunchtime recitals form part of the festival, giving audiences the opportunity to experience the newly restored instrument in all its splendour.
+
+
+          For organ recitals, a live video feed from the console will be projected onto a screen, allowing audiences a unique view of the performer’s artistry and technique as they bring the Cathedral organ to life.
+
+
+          Whether you are a regular concertgoer, a curious visitor, or simply looking for a peaceful and uplifting lunchtime experience, we invite you to join us on this musical journey.
+
+
+          This Week’s Recital
+
+
+          **Luke Bond – Organist**"
+        confidence: "high"
+      - id: "churches/bristol-cathedral#151692f77c"
+        sourceId: "churches/bristol-cathedral"
+        title: "Shoppers’ Carols"
+        subcategory: "Music, Special Services"
+        occurrence:
+          kind: "single"
+          date: "2026-12-15"
+          startTime: "17:15"
+          endTime: "17:45"
+        status: "scheduled"
+        url: "https://bristol-cathedral.co.uk/event/shoppers-carols/"
+        image: "https://bristol-cathedral.co.uk/wp-content/uploads/2026/09/20251213-Cathedral-Carols-@JonCraig_Photos-65.jpg"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "christmas"
+          - "free-entry"
+          - "drop-in"
+        raw: "**Shoppers’ Carols** — Tue 15 Dec 2026 | 17:15–17:45 | Bristol Cathedral | Free
+
+
+          Experience a moment of calm amongst the busyness of the season with a short carol service in your Cathedral."
+        summary: "A short after-work carol service for anyone in town doing their Christmas shopping. Free, no booking."
+        description: "**Take a break from the Christmas rush and join us for Shoppers’ Carols at Bristol Cathedral.**
+
+
+          Surrounded by the beauty and tranquillity of the Cathedral, this short and joyful service brings together favourite Christmas carols, seasonal readings and Christmas cheer in the heart of Bristol.
+
+
+          Whether you’re shopping, meeting friends or passing by, step inside for a little Christmas cheer."
+        confidence: "high"
+      - id: "churches/bristol-cathedral#0577c3ab91"
+        sourceId: "churches/bristol-cathedral"
+        title: "Blue Christmas"
+        subcategory: "Special Services"
+        occurrence:
+          kind: "single"
+          date: "2026-12-15"
+          startTime: "19:00"
+          endTime: "20:30"
+        status: "scheduled"
+        venue:
+          sourceId: "churches/lord-mayors-chapel"
+        url: "https://bristol-cathedral.co.uk/event/blue-christmas/"
+        image: "https://bristol-cathedral.co.uk/wp-content/uploads/2024/11/Bluey-Christmas.jpg"
+        tags:
+          - "christmas"
+          - "wellbeing"
+        raw: "**Blue Christmas** — Tue 15 Dec 2026 | 19:00–20:30 | The Lord Mayor’s Chapel
+
+
+          **Christmas can be a joyful season, but it can also be a difficult one.**"
+        summary: "A gentle, candlelit service of music and readings for anyone finding Christmas hard — grief, loneliness or loss — at the Lord Mayor's Chapel."
+        description: "**Christmas can be a joyful season, but it can also be a difficult one.**
+
+
+          Blue Christmas is a gentle and reflective service for anyone experiencing grief, loneliness, loss or other challenges at this time of year. Through music, readings, prayer and candlelight, there is space to acknowledge difficult experiences, remember loved ones and find comfort in the company of others.
+
+
+          In a season that can sometimes feel full of expectations, Blue Christmas offers a place where people can come as they are. Whether facing a recent bereavement, marking Christmas without someone special, or simply finding the season difficult, all are welcome."
+        confidence: "high"
+      - id: "churches/bristol-cathedral#f8ce740f00"
+        sourceId: "churches/bristol-cathedral"
+        title: "Toddlers’ Carols"
+        subcategory: "Family Activities, Special Services"
+        occurrence:
+          kind: "single"
+          date: "2026-12-16"
+          startTime: "09:30"
+        status: "scheduled"
+        timesText: "09:30, 11:00 and 14:00 (the 4 Dec newsletter says 2.30pm for the last; the event page says 2.00pm)"
+        url: "https://bristol-cathedral.co.uk/event/toddlers-carols-2/2026-12-16/1/"
+        image: "https://bristol-cathedral.co.uk/wp-content/uploads/2026/08/Toddlers-Header-1.jpg"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "christmas"
+          - "kids"
+          - "family"
+          - "free-entry"
+        raw: "**Toddlers’ Carols** — Wed 16 Dec 2026 | 09:30–10:00 and 11:00–11:30 and 14:00–14:30 | Bristol Cathedral | Free
+
+
+          Come along to this informal 45 minute-long carol service for babies, toddlers, and pre-school children."
+        summary: "A 45-minute carol service for babies, toddlers and pre-schoolers, with dressing up as angels, shepherds and sheep. Three sittings, free."
+        description: "**Bring your little ones along for a joyful Christmas adventure at Bristol Cathedral.**
+
+
+          Designed especially for babies, toddlers and pre-school children, Toddlers’ Carols invites families to explore the Christmas story through favourite carols, festive fun and interactive storytelling. With the Cathedral dressed for Christmas and plenty of opportunities to join in, it’s a wonderful way to celebrate the season together.
+
+
+          Relaxed, welcoming and designed with young children in mind, everyone is encouraged to take part.
+
+
+          **Toddlers’ Carols takes place at 9.30am, 11.00am and 2.00pm.**"
+        confidence: "high"
+      - id: "churches/bristol-cathedral#409326f479"
+        sourceId: "churches/bristol-cathedral"
+        title: "Into the Stillness – A Midwinter Sound Bath"
+        subcategory: "Talks & Workshops"
+        occurrence:
+          kind: "single"
+          date: "2026-12-16"
+          startTime: "19:00"
+          endTime: "20:30"
+        status: "scheduled"
+        url: "https://bristol-cathedral.co.uk/event/into-the-stillness-a-midwinter-sound-bath/"
+        image: "https://bristol-cathedral.co.uk/wp-content/uploads/2026/11/LPP-Chapter-House-Low-Res-3-1.jpg"
+        tags:
+          - "wellbeing"
+          - "seasonal"
+        raw: "**Into the Stillness – A Midwinter Sound Bath** — Wed 16 Dec 2026 | 19:00–20:30 | Bristol Cathedral
+
+
+          Ten minutes of gentle breathwork to settle the body. Then lie down, get cosy, and let sound wash over you — ambient soundscapes recorded by Jules Fyson, woven with live instruments played all around you. A deep reset for the nervous system as the year draws in, with Sarah & Jules Fyson."
+        summary: "Breathwork then a lying-down sound bath of bowls, chimes, shruti box and drum with Sarah and Jules Fyson in the Chapter House."
+        description: "Ten minutes of gentle breathwork to settle the body. Then lie down, get cosy, and let sound wash over you — ambient soundscapes recorded by Jules Fyson, woven with live instruments played all around you. A deep reset for the nervous system as the year draws in, with Sarah & Jules Fyson.
+
+
+          CRYSTAL & HIMALAYAN BOWLS · CHIMES · SHRUTI BOX · VOICE · DRUM"
+        confidence: "high"
+      - id: "churches/bristol-cathedral#d04b0a5c8b"
+        sourceId: "churches/bristol-cathedral"
+        title: "Beer & Carols"
+        subcategory: "Music"
+        occurrence:
+          kind: "single"
+          date: "2026-12-17"
+          startTime: "18:00"
+          endTime: "21:00"
+        status: "scheduled"
+        url: "https://bristol-cathedral.co.uk/event/beer-carols/"
+        image: "https://bristol-cathedral.co.uk/wp-content/uploads/2024/11/PHAT7748-1-e1765208187806.jpg"
+        tags:
+          - "christmas"
+          - "outdoor"
+          - "beer"
+          - "community"
+        raw: "**Beer & Carols** — Thu 17 Dec 2026 | 18:00–21:00 | Bristol Cathedral
+
+
+          Event update – Beer & Carols
+
+
+          Beer & Carols is going ahead outdoors as planned. Please bring an umbrella and wear sensible footwear. The forecast is improving, and the stage will be repositioned so there’s no need to stand on grass."
+        summary: "Outdoor carol singalong on College Green with St Nicholas Church — carols, festive pop and warm drinks. Going ahead whatever the weather."
+        description: "**Gather on College Green for an evening of music, community and festive celebration.**
+
+
+          Beer & Carols brings together Bristol Cathedral and St Nicholas Church for a joyful outdoor Christmas singalong. With favourite carols, modern festive classics, warming drinks and plenty of opportunities to join in, it’s a chance to celebrate the season alongside others from across the city.
+
+
+          Bring friends, family or colleagues, raise a glass and enjoy one of Bristol’s most welcoming Christmas traditions."
+        confidence: "high"
+      - id: "churches/bristol-cathedral#c29bb6e994"
+        sourceId: "churches/bristol-cathedral"
+        title: "Christmas Classics"
+        subcategory: "Music"
+        occurrence:
+          kind: "single"
+          date: "2026-12-18"
+          startTime: "19:00"
+        status: "scheduled"
+        timesText: "19:00 and 21:00"
+        url: "https://bristol-cathedral.co.uk/event/christmas-classics/2026-12-18/1/"
+        image: "https://bristol-cathedral.co.uk/wp-content/uploads/2025/01/571770-Candlelight_MEDIAKIT_GENERIC_2024_01_28_Sala-Fernando-De-Rojas-del-Circulo-de-Bellas-Artes_MADRID_SP_43-e7b075-original-1737470763.jpg"
+        tags:
+          - "christmas"
+          - "classical"
+          - "live-music"
+        raw: "**Christmas Classics** — Fri 18 Dec 2026 | 19:00–20:00 and 21:00–22:00 | Bristol Cathedral
+
+
+          Celebrate the sounds of the season with a festive candlelit concert at Bristol Cathedral."
+        summary: "A Candlelight-series string quartet plays Christmas classics and pop — Sugar Plum Fairy, Carol of the Bells, Last Christmas — two sittings."
+        description: "Celebrate the sounds of the season with a festive candlelit concert at Bristol Cathedral.
+
+
+          Part of the popular Candlelight series, this special Christmas programme brings together classical favourites, traditional carols and modern festive hits, performed live by a string quartet in the glow of candlelight. Audiences can enjoy music ranging from Tchaikovsky’s *Dance of the Sugar Plum Fairy* and *Carol of the Bells* to festive favourites including *Let It Snow!*, *Last Christmas* and *All I Want for Christmas Is You*.
+
+
+          Set within the beautiful surroundings of Bristol Cathedral, this concert offers a relaxed and atmospheric way to enjoy the music of Christmas with family and friends.
+
+
+          Whether you’re beginning your festive celebrations or looking for a seasonal night out in the heart of Bristol, this candlelit performance promises an evening filled with familiar melodies and Christmas cheer.
+
+
+          Tickets are available through the event organiser.
+
+
+          *Please note: this event is presented by the Candlelight concert series and hosted at Bristol Cathedral. This is a tribute concert experience and is not affiliated with, endorsed by, or sponsored by any featured artists or rights holders.*"
+        confidence: "high"
+      - id: "churches/bristol-cathedral#150d6782c0"
+        sourceId: "churches/bristol-cathedral"
+        title: "Christmas – The Illuminated Cathedral Concert"
+        subcategory: "Music"
+        occurrence:
+          kind: "single"
+          date: "2026-12-19"
+          startTime: "19:30"
+          endTime: "21:40"
+        status: "scheduled"
+        url: "https://bristol-cathedral.co.uk/event/christmas-the-illuminated-cathedral-concert/"
+        image: "https://bristol-cathedral.co.uk/wp-content/uploads/2026/09/TAILOR-CHRISTMAS-ILLUMINATED.jpg"
+        tags:
+          - "christmas"
+          - "live-music"
+          - "pop"
+        raw: "**Christmas – The Illuminated Cathedral Concert** — Sat 19 Dec 2026 | 19:30–21:40 | Bristol Cathedral
+
+
+          ✨ **Experience the Magic of ‘Christmas – The Illuminated Cathedral Concert** ✨"
+        summary: "Xperience Live's singers and band perform Christmas classics in the illuminated cathedral."
+        description: "✨ **Experience the Magic of ‘Christmas – The Illuminated Cathedral Concert** ✨
+
+
+          A Sophisticated Festive Celebration by Xperience Live.
+
+
+          Step into a world of festive elegance and timeless charm as Xperience Live proudly presents ‘Christmas – The Illuminated Cathedral Concert’ — an evening where music, atmosphere and holiday wonder come together in perfect harmony.
+
+
+          Set within a breathtaking illuminated cathedral setting, this enchanting concert promises to warm your heart and stir your soul. Be transported by the stunning vocals of our exceptional singers and the rich live sounds of our talented band as they breathe new life into the Christmas classics you know and love.
+
+
+          From the very first notes of *It’s Beginning to Look a Lot Like Christmas*, you’ll be swept into a yuletide celebration filled with nostalgia and joy. This unforgettable evening will feature a carefully curated selection of festive favourites, including *White Christmas*, *Santa Baby*, *Winter Wonderland* and many more — all performed live with elegance and flair.
+
+
+          Whether you’re enjoying the company of loved ones or simply soaking in the magic of the season, *Christmas – The Illuminated Cathedral Concert* is the perfect way to celebrate in style. This heartwarming event invites families, friends and festive romantics alike to revel in the spirit of a truly Holly Jolly Christmas.
+
+
+          Surrounded by a warm and glowing ambience, guests will enjoy an immersive festive experience filled with unforgettable music, joyful energy and holiday sophistication. It’s more than just a concert — it’s a Christmas memory in the making."
+        confidence: "high"
+      - id: "churches/bristol-cathedral#0a912a81c5"
+        sourceId: "churches/bristol-cathedral"
+        title: "Family Carols"
+        subcategory: "Family Activities, Special Services"
+        occurrence:
+          kind: "single"
+          date: "2026-12-20"
+          startTime: "15:30"
+          endTime: "16:30"
+        status: "scheduled"
+        url: "https://bristol-cathedral.co.uk/event/family-carol-service/"
+        image: "https://bristol-cathedral.co.uk/wp-content/uploads/2023/11/014-December-23-2022-Christmas-Service-2022-web-res-DSC_5874-PULLEN.jpg"
+        price:
+          free: true
+          text: "No charge but booking is required."
+        tags:
+          - "christmas"
+          - "family"
+          - "kids"
+          - "booking-required"
+        raw: "**Family Carols** — Sun 20 Dec 2026 | 15:30–16:30 | Bristol Cathedral
+
+
+          **Bring the whole family and step into the Christmas story.**"
+        summary: "Family carol service with Nativity dressing-up and a real donkey from Kelly's Donkeys. Free, but booking recommended for priority entry."
+        description: "**Bring the whole family and step into the Christmas story.**
+
+
+          Children and adults alike are invited to come dressed as shepherds, angels, wise men, sheep or any other Nativity character and take part in this joyful Christmas celebration.
+
+
+          With favourite carols, storytelling and plenty of opportunities to join in, Family Carols is a chance to experience the wonder of the Christmas story together. A real donkey from Kelly’s Donkeys will also be joining the service.
+
+
+          Whether you’re continuing a family tradition or visiting for the first time, everyone is welcome.
+
+
+          **Family Carols is always very popular. Booking is recommended to help manage numbers and provide priority entry. Families and groups wishing to sit together are encouraged to arrive together and allow plenty of time before the service begins.**"
+        confidence: "high"
+      - id: "churches/bristol-cathedral#518a34de3d"
+        sourceId: "churches/bristol-cathedral"
+        title: "The Festival of Nine Lessons and Carols at the Lord Mayor’s Chapel"
+        subcategory: "Music, Special Services"
+        occurrence:
+          kind: "single"
+          date: "2026-12-20"
+          startTime: "16:00"
+          endTime: "17:30"
+        status: "scheduled"
+        venue:
+          sourceId: "churches/lord-mayors-chapel"
+        url: "https://bristol-cathedral.co.uk/event/nine-lessons-and-carols/"
+        image: "https://bristol-cathedral.co.uk/wp-content/uploads/2023/11/20231203-Bristol-Cathedral-@JonCraig_Photos-31-scaled.jpg"
+        tags:
+          - "christmas"
+          - "classical"
+        raw: "**The Festival of Nine Lessons and Carols at the Lord Mayor’s Chapel** — Sun 20 Dec 2026 | 16:00–17:30 | The Lord Mayor’s Chapel
+
+
+          Join us at the Lord Mayor’s Chapel for the Festival of Nine Lessons and Carols, one of the most cherished traditions of the Christmas season. Through a sequence of readings and seasonal music, the timeless story of Christmas is brought to life by the Chapel Choir in the beautiful and atmospheric surroundings of this historic place of worship."
+        summary: "The Chapel Choir sing the Festival of Nine Lessons and Carols in the Lord Mayor's Chapel."
+        description: "Join us at the Lord Mayor’s Chapel for the Festival of Nine Lessons and Carols, one of the most cherished traditions of the Christmas season. Through a sequence of readings and seasonal music, the timeless story of Christmas is brought to life by the Chapel Choir in the beautiful and atmospheric surroundings of this historic place of worship.
+
+
+          Filled with candlelight, uplifting music and moments for reflection, the service offers a chance to step away from the busyness of Christmas and reconnect with the wonder of the season.
+
+
+          Whether you’re a regular visitor, a lover of choral music, or attending for the first time, you’ll find a warm welcome at this much-loved Christmas celebration."
+        confidence: "high"
+      - id: "churches/bristol-cathedral#91a69662d5"
+        sourceId: "churches/bristol-cathedral"
+        title: "Viennese Christmas"
+        subcategory: "Music"
+        occurrence:
+          kind: "single"
+          date: "2026-12-22"
+          startTime: "19:30"
+          endTime: "21:00"
+        status: "scheduled"
+        url: "https://bristol-cathedral.co.uk/event/viennese-christmas/"
+        image: "https://bristol-cathedral.co.uk/wp-content/uploads/2025/01/London-Concertante-at-Bristol-Cathedral.jpg"
+        tags:
+          - "christmas"
+          - "classical"
+          - "live-music"
+        raw: "**Viennese Christmas** — Tue 22 Dec 2026 | 19:30–21:00 | Bristol Cathedral
+
+
+          Celebrate the festive season with an evening of live classical music in the candlelit surroundings of Bristol Cathedral."
+        summary: "London Concertante's candlelit programme of Viennese favourites — The Blue Danube, Nutcracker selections, Brahms and Schubert."
+        description: "Celebrate the festive season with an evening of live classical music in the candlelit surroundings of Bristol Cathedral.
+
+
+          Performed by **London Concertante**, this seasonal concert features a programme inspired by the music of Vienna, bringing together some of the most beloved works by Strauss, Tchaikovsky, Brahms and Schubert. Audiences can enjoy favourites including *The Blue Danube Waltz*, selections from Tchaikovsky’s *Nutcracker Suite*, *Hungarian Dance No. 5* and *Tales from the Vienna Woods*.
+
+
+          Filled with waltzes, dances and festive masterpieces, the programme offers a joyful musical journey through some of classical music’s most enduring favourites. Whether you’re a regular concert-goer or discovering classical music for the first time, this promises to be an atmospheric evening in one of Bristol’s most remarkable settings.
+
+
+          Tickets are available through the event organiser.
+
+
+          *Please note: this event is presented by London Concertante and hosted at Bristol Cathedral.*"
+        confidence: "high"
+      - id: "churches/bristol-cathedral#e6033ca2f9"
+        sourceId: "churches/bristol-cathedral"
+        title: "The Festival of Nine Lessons and Carols"
+        subcategory: "Special Services"
+        occurrence:
+          kind: "single"
+          date: "2026-12-23"
+          startTime: "18:00"
+          endTime: "19:30"
+        status: "scheduled"
+        url: "https://bristol-cathedral.co.uk/event/the-festival-of-nine-lessons-and-carols-2/2026-12-23/"
+        image: "https://bristol-cathedral.co.uk/wp-content/uploads/2023/11/Nine-Lessons-image.jpg"
+        price:
+          free: true
+          text: "No booking required."
+        tags:
+          - "christmas"
+          - "classical"
+          - "free-entry"
+        raw: "**The Festival of Nine Lessons and Carols** — Wed 23 Dec 2026 | 18:00–19:30 | Bristol Cathedral
+
+
+          One of the Cathedral’s most popular and much-loved Christmas services, the Nine Lessons & Carols is a beautiful and moving celebration of the Christmas story."
+        summary: "The Cathedral Choir's Nine Lessons and Carols, the service many treat as the musical heart of Christmas. No booking."
+        description: "One of the Cathedral’s most popular and much-loved Christmas services, the Nine Lessons & Carols is a beautiful and moving celebration of the Christmas story.
+
+
+          Through a sequence of nine readings (or \"lessons\") interwoven with much-loved carols and choral music, the service traces the unfolding story the birth of Jesus. The readings are shared by members of the Cathedral community, while the Cathedral Choir leads the congregation in song and performs some of the finest music of the season.
+
+
+          For many people, this service represents the musical and spiritual heart of Christmas. Whether you’re a regular worshipper or simply looking for a moment of peace and reflection amidst the festive bustle, Nine Lessons & Carols offers a chance to pause, listen, and be drawn into the wonder of the Christmas story."
+        confidence: "high"
+      - id: "churches/bristol-cathedral#6b073a873a"
+        sourceId: "churches/bristol-cathedral"
+        title: "The Festival of Nine Lessons and Carols"
+        subcategory: "Special Services"
+        occurrence:
+          kind: "single"
+          date: "2026-12-24"
+          startTime: "15:30"
+          endTime: "17:00"
+        status: "scheduled"
+        url: "https://bristol-cathedral.co.uk/event/the-festival-of-nine-lessons-and-carols-2/2026-12-24/"
+        image: "https://bristol-cathedral.co.uk/wp-content/uploads/2023/11/Nine-Lessons-image.jpg"
+        price:
+          free: true
+          text: "No booking required."
+        tags:
+          - "christmas"
+          - "classical"
+          - "free-entry"
+        raw: "**The Festival of Nine Lessons and Carols** — Thu 24 Dec 2026 | 15:30–17:00 | Bristol Cathedral
+
+
+          One of the Cathedral’s most popular and much-loved Christmas services, the Nine Lessons & Carols is a beautiful and moving celebration of the Christmas story."
+        summary: "Christmas Eve afternoon Nine Lessons and Carols with the Cathedral Choir. No booking."
+        description: "One of the Cathedral’s most popular and much-loved Christmas services, the Nine Lessons & Carols is a beautiful and moving celebration of the Christmas story.
+
+
+          Through a sequence of nine readings (or \"lessons\") interwoven with much-loved carols and choral music, the service traces the unfolding story the birth of Jesus. The readings are shared by members of the Cathedral community, while the Cathedral Choir leads the congregation in song and performs some of the finest music of the season.
+
+
+          For many people, this service represents the musical and spiritual heart of Christmas. Whether you’re a regular worshipper or simply looking for a moment of peace and reflection amidst the festive bustle, Nine Lessons & Carols offers a chance to pause, listen, and be drawn into the wonder of the Christmas story."
+        confidence: "high"
+      - id: "churches/bristol-cathedral#7c0472398c"
+        sourceId: "churches/bristol-cathedral"
+        title: "Midnight Mass"
+        subcategory: "Special Services"
+        occurrence:
+          kind: "single"
+          date: "2026-12-24"
+          startTime: "23:00"
+        status: "scheduled"
+        url: "https://bristol-cathedral.co.uk/event/midnight-mass/"
+        image: "https://bristol-cathedral.co.uk/wp-content/uploads/2023/11/Midnight-Mass-Image.jpg"
+        price:
+          free: true
+          text: "No booking required."
+        tags:
+          - "christmas"
+          - "late-night"
+          - "free-entry"
+        raw: "**Midnight Mass** — Thu 24 Dec 2026 | 23:00–00:00 | Bristol Cathedral
+
+
+          Celebrate the Nativity of Our Lord with the first Eucharist of Christmas."
+        summary: "Candlelit Midnight Mass, the first Eucharist of Christmas, from 11pm on Christmas Eve."
+        description: "Celebrate the Nativity of Our Lord with the first Eucharist of Christmas."
+        confidence: "high"
+      - id: "churches/bristol-cathedral#4478c51544"
+        sourceId: "churches/bristol-cathedral"
+        title: "Festival Eucharist on Christmas Day"
+        subcategory: "Special Services"
+        occurrence:
+          kind: "single"
+          date: "2026-12-25"
+          startTime: "10:00"
+          endTime: "11:30"
+        status: "scheduled"
+        url: "https://bristol-cathedral.co.uk/event/festival-eucharist-on-christmas-day/"
+        image: "https://bristol-cathedral.co.uk/wp-content/uploads/2023/11/027-December-23-2022-Christmas-Service-2022-web-res-DSC_5934-PULLEN.jpg"
+        price:
+          free: true
+          text: "No booking required."
+        tags:
+          - "christmas"
+          - "classical"
+          - "free-entry"
+        raw: "**Festival Eucharist on Christmas Day** — Fri 25 Dec 2026 | 10:00–11:30 | Bristol Cathedral
+
+
+          Join us on Christmas morning as we celebrate the birth of Christ. With music sung by the Cathedral Choir."
+        summary: "Christmas morning Festival Eucharist with music from the Cathedral Choir."
+        description: "Celebrate Christmas morning at Bristol Cathedral’s Festival Eucharist and join us in marking the birth of Christ in the heart of the city.
+
+
+          Experience readings, prayers and beautiful music from the Cathedral Choir in a warm and festive atmosphere. The Cathedral will be filled with the Christmas spirit, offering a joyful start to the day for all ages.
+
+
+          Whether you are attending with family, visiting friends, or seeking a peaceful moment to reflect on the season, this service is a wonderful way to begin Christmas morning.
+
+
+          All are warmly welcome to join in the music, the joy and the festive celebration."
+        confidence: "high"
+      - id: "churches/bristol-cathedral#6ea24082f3"
+        sourceId: "churches/bristol-cathedral"
+        title: "Out of Your Head – Silent Disco Yoga & Visualisation"
+        subcategory: "Music, Talks & Workshops"
+        occurrence:
+          kind: "single"
+          date: "2027-01-20"
+          startTime: "19:00"
+          endTime: "20:40"
+        status: "scheduled"
+        url: "https://bristol-cathedral.co.uk/event/out-of-your-head-silent-disco-yoga-visualisation/2027-01-20/"
+        image: "https://bristol-cathedral.co.uk/wp-content/uploads/2025/03/LPP-Chapter-House-Low-Res-1.jpg"
+        tags:
+          - "wellbeing"
+          - "dance"
+          - "immersive"
+        raw: "**Out of Your Head – Silent Disco Yoga & Visualisation** — Wed 20 Jan 2027 | 19:00–20:40 | Bristol Cathedral
+
+
+          Ignite your senses, feel energised, renewed and connect to your inner world in this beautiful experience celebrating autumn."
+        summary: "Silent-disco yoga: move to a headphone soundtrack in the 12th-century Chapter House, ending in a guided visualisation. Over-12s with an adult."
+        description: "Ignite your senses, feel energised, renewed and connect to your inner world in this beautiful experience celebrating autumn.
+
+
+          With an uplifting carefully curated soundtrack, played through headphones for a completely immersive experience, dream into your desires as we move, breath and dance together ending with a relaxing visualisation.
+
+
+          Simple cues will come to you through your headphones. All you need to do is relax and enjoy. Children over the age of 12 are welcome accompanied with an adult and this event is suitable for all abilities.
+
+
+          The Chapter House dates from around 1165. Come and bask in this beautiful sanctuary, one of the oldest parts of Bristol Cathedral.
+
+
+          With every beat, find an intimate connection with the music and a sense of joy and freedom. Everything you need is already within….."
+        confidence: "high"
+      - id: "churches/bristol-cathedral#f7cc50d6d4"
+        sourceId: "churches/bristol-cathedral"
+        title: "Candlelight: Queen vs. ABBA"
+        subcategory: "Music"
+        occurrence:
+          kind: "single"
+          date: "2027-01-23"
+          startTime: "19:00"
+          endTime: "20:00"
+        status: "scheduled"
+        url: "https://bristol-cathedral.co.uk/event/candlelight-queen-vs-abba/2027-01-23/"
+        image: "https://bristol-cathedral.co.uk/wp-content/uploads/2025/11/571766-Candlelight_MEDIAKIT_GENERIC_2023_05_19_Masonic-Memorial-Centre-Freemasons-Queensland_BRISBANE_AU_09-d5cd22-original-1737470750.jpg"
+        tags:
+          - "tribute-act"
+          - "live-music"
+          - "classical"
+        raw: "**Candlelight: Queen vs. ABBA** — Sat 23 Jan 2027 | 19:00–20:00 | Bristol Cathedral
+
+
+          Get ready for a celebration of two of the most iconic acts in music history! Experience Queen’s legendary rock anthems and ABBA’s irresistible pop classics, including “Bohemian Rhapsody”, “Dancing Queen” and more, in a unique Candlelight concert."
+        summary: "Candlelight tribute concert of Queen and ABBA hits arranged for strings, back for a January date."
+        description: "Get ready for a celebration of two of the most iconic acts in music history! Experience Queen’s legendary rock anthems and ABBA’s irresistible pop classics, including “Bohemian Rhapsody”, “Dancing Queen” and more, in a unique Candlelight concert.
+
+
+          This concert experience is a tribute. It is not associated with, endorsed by or sponsored by the artist, their heirs or their official representatives.
+
+
+          Programme: Bohemian Rhapsody, I Want to Break Free, Don’t Stop Me Now, We Will Rock You and We Are the Champions (Queen); Dancing Queen, SOS, Money, Money, Money, Waterloo, Super Trouper and Mamma Mia (ABBA).
+
+
+          *Please note: this event is presented by an external promoter and hosted at Bristol Cathedral.*"
+        confidence: "high"
+      - id: "churches/bristol-cathedral#8973fb743b"
+        sourceId: "churches/bristol-cathedral"
+        title: "Candlelight: Ed Sheeran & Coldplay"
+        subcategory: "Music"
+        occurrence:
+          kind: "single"
+          date: "2027-01-23"
+          startTime: "21:00"
+          endTime: "22:00"
+        status: "scheduled"
+        url: "https://bristol-cathedral.co.uk/event/candlelight-ed-sheeran-coldplay-2/"
+        image: "https://bristol-cathedral.co.uk/wp-content/uploads/2026/01/e2f77b32-1395-11f0-baa7-66dc5d784391.jpg"
+        tags:
+          - "tribute-act"
+          - "live-music"
+          - "classical"
+        raw: "**Candlelight: Ed Sheeran & Coldplay** — Sat 23 Jan 2027 | 21:00–22:00 | Bristol Cathedral
+
+
+          Experience the heartfelt songs of Coldplay and Ed Sheeran reimagined in an intimate Candlelight setting. From Yellow and Perfect to Photograph and more, rediscover the melodies that have become the soundtrack to unforgettable moments."
+        summary: "Candlelight tribute: Coldplay and Ed Sheeran songs — Fix You, Perfect, Viva La Vida — arranged for strings."
+        description: "Experience the heartfelt songs of Coldplay and Ed Sheeran reimagined in an intimate Candlelight setting. From Yellow and Perfect to Photograph and more, rediscover the melodies that have become the soundtrack to unforgettable moments.
+
+
+          The music that awaits you
+
+
+          - Clocks–Coldplay
+
+
+          - Something Just Like This–The Chainsmokers, Coldplay
+
+
+          - Bad Habits–Ed Sheeran
+
+
+          - Adventure of a Lifetime–Coldplay
+
+
+          - Fix You–Coldplay
+
+
+          - Photograph–Ed Sheeran
+
+
+          - The Scientist–Coldplay
+
+
+          - Feelslikeimfallinginlove–Coldplay
+
+
+          - Shivers–Ed Sheeran
+
+
+          - Perfect–Ed Sheeran
+
+
+          - Viva La Vida–Coldplay
+
+
+          - A Sky Full Of Stars–Coldplay
+
+
+          - Shape Of You–Ed Sheeran
+
+
+          This concert experience is a tribute. It is not associated with, endorsed by or sponsored by the artist, their heirs or their official representatives."
+        confidence: "high"
+      - id: "churches/bristol-cathedral#df2277c664"
+        sourceId: "churches/bristol-cathedral"
+        title: "Tenebrae – The Journey"
+        subcategory: "Music"
+        occurrence:
+          kind: "single"
+          date: "2027-01-29"
+          startTime: "19:00"
+          endTime: "21:00"
+        status: "scheduled"
+        url: "https://bristol-cathedral.co.uk/event/tenebrae-the-journey/"
+        image: "https://bristol-cathedral.co.uk/wp-content/uploads/2026/11/25th-anniversary-alternative-photo-1-e1794590833211.png"
+        tags:
+          - "classical"
+          - "live-music"
+          - "one-night"
+        raw: "**Tenebrae – The Journey** — Fri 29 Jan 2027 | 19:00–21:00 | Bristol Cathedral
+
+
+          Join Tenebrae at Bristol Cathedral for this very special performance of a programme which celebrates 25 years of Tenebrae!"
+        summary: "Tenebrae bring The Journey, their 25th-anniversary programme of sacred choral music across centuries and continents."
+        description: "Join Tenebrae at Bristol Cathedral for this very special performance of a programme which celebrates 25 years of Tenebrae!
+
+
+          \"The Journey is the programme we’ve created especially for our 25th anniversary this season, and we’re delighted to bring it to Bristol Cathedral. The title means a lot to all of us in Tenebrae, but it’s especially meaningful to me. Many of the pieces explore journeys – some geographical, some spiritual – and together they chart a musical path across centuries and continents. But for me, at its core, The Journey is about Tenebrae’s own path over the past twenty-five years. There’s music from programmes that have shaped us as an ensemble, like Russian Treasures and Figure Humaine. We’ve commissioned brand new pieces from several composers who have already made significant contributions to our repertoire, and from others with whom we’re working for the first time. Perhaps most importantly, this is music that takes us on our most profound emotional journeys. All of this music is deeply moving, and I honestly don’t believe there’s any group who can perform it quite like Tenebrae. I could not be more proud of how far this ensemble has come, and of the shared journey that lies ahead of us.” – Nigel Short"
+        confidence: "high"
+      - id: "churches/bristol-cathedral#d4c8b80d98"
+        sourceId: "churches/bristol-cathedral"
+        title: "Tenebrae Effect Workshop"
+        subcategory: "Music, Talks & Workshops"
+        occurrence:
+          kind: "single"
+          date: "2027-01-30"
+          startTime: "09:30"
+          endTime: "12:00"
+        status: "scheduled"
+        url: "https://bristol-cathedral.co.uk/event/tenebrae-effect-workshop/"
+        image: "https://bristol-cathedral.co.uk/wp-content/uploads/2026/11/P1183118.jpg"
+        tags:
+          - "workshop"
+          - "classical"
+          - "hands-on"
+        raw: "**Tenebrae Effect Workshop** — Sat 30 Jan 2027 | 09:30–12:00 | Bristol Cathedral
+
+
+          Join Nigel Short, Artistic Director of Tenebrae, to sing some wonderful music and learn how Tenebrae creates its unique choral sound."
+        summary: "Sing with Nigel Short of Tenebrae in the Chapter House and learn the techniques behind the choir's sound; sight-reading helps."
+        description: "Join Nigel Short, Artistic Director of Tenebrae, to sing some wonderful music and learn how Tenebrae creates its unique choral sound.
+
+
+          Join Nigel in the Chapter House of Bristol Cathedral to discover what makes Tenebrae’s choral sound so recognisable. Working on music from our 25th Anniversary Album by John Tavener and Kerensa Briggs, you will cover some of the vocal techniques that Tenebrae’s singers use to achieve the group’s trademark ’Passion & Precision’
+
+
+          Sheet music will be provided. We recommend that participants have some familiarity with the music or strong sightreading skills in order to get the most out of this session.
+
+
+          Workshop attendees are entitled to 10% off tickets to Tenebrae’s performance at Bristol Cathedral the previous evening. This discount code will be sent to workshop attendees via email after they have completed their ticket purchase for the workshop."
+        confidence: "high"
+      - id: "churches/bristol-cathedral#9b90154e15"
+        sourceId: "churches/bristol-cathedral"
+        title: "Candlelight: Tribute to Fleetwood Mac"
+        subcategory: "Music"
+        occurrence:
+          kind: "single"
+          date: "2027-01-30"
+          startTime: "21:00"
+          endTime: "22:00"
+        status: "scheduled"
+        url: "https://bristol-cathedral.co.uk/event/candlelight-tribute-to-fleetwood-mac-2/"
+        image: "https://bristol-cathedral.co.uk/wp-content/uploads/2025/01/571770-Candlelight_MEDIAKIT_GENERIC_2024_01_28_Sala-Fernando-De-Rojas-del-Circulo-de-Bellas-Artes_MADRID_SP_43-e7b075-original-1737470763.jpg"
+        tags:
+          - "tribute-act"
+          - "live-music"
+          - "classical"
+        raw: "**Candlelight: Tribute to Fleetwood Mac** — Sat 30 Jan 2027 | 21:00–22:00 | Bristol Cathedral
+
+
+          Experience Fleetwood Mac’s timeless melodies in a new light. From iconic harmonies to beloved classics, their greatest hits come to life in a beautiful Candlelight atmosphere."
+        summary: "Candlelight tribute to Fleetwood Mac — Dreams, Landslide, Go Your Own Way — in the cathedral."
+        description: "Experience Fleetwood Mac’s timeless melodies in a new light. From iconic harmonies to beloved classics, their greatest hits come to life in a beautiful Candlelight atmosphere.
+
+
+          **The music that awaits you**
+
+
+          - Everywhere
+
+
+          - Gypsy
+
+
+          - You Make Loving Fun
+
+
+          - Never Going Back Again
+
+
+          - Don’t Stop
+
+
+          - Gold Dust Woman
+
+
+          - Go Your Own Way
+
+
+          - Landslide
+
+
+          - Little Lies
+
+
+          - Songbird
+
+
+          - Rhiannon
+
+
+          - The Chain
+
+
+          - Dreams
+
+
+          - Say You Love Me
+
+
+          - Second Hand News
+
+
+          This concert experience is a tribute. It is not associated with, endorsed by or sponsored by the artist, their heirs or their official representatives."
+        confidence: "high"
+      - id: "churches/bristol-cathedral#8488e1b555"
+        sourceId: "churches/bristol-cathedral"
+        title: "Candlelight: The Best of Hans Zimmer"
+        subcategory: "Music"
+        occurrence:
+          kind: "single"
+          date: "2027-02-13"
+          startTime: "21:00"
+          endTime: "22:00"
+        status: "scheduled"
+        url: "https://bristol-cathedral.co.uk/event/candlelight-the-best-of-hans-zimmer-2/"
+        image: "https://bristol-cathedral.co.uk/wp-content/uploads/2026/01/e3012768-1395-11f0-baa7-66dc5d784391.jpg"
+        tags:
+          - "tribute-act"
+          - "live-music"
+          - "classical"
+        raw: "**Candlelight: The Best of Hans Zimmer** — Sat 13 Feb 2027 | 21:00–22:00 | Bristol Cathedral
+
+
+          Experience Hans Zimmer’s most iconic film scores in a new light. Surrounded by the warm glow of thousands of candles, live musicians bring unforgettable melodies from Inception, Interstellar, The Lion King, Gladiator and more to life in a breathtaking concert."
+        summary: "Candlelight concert of Hans Zimmer film scores — Inception, Interstellar, Gladiator, Dune."
+        description: "Experience Hans Zimmer’s most iconic film scores in a new light. Surrounded by the warm glow of thousands of candles, live musicians bring unforgettable melodies from Inception, Interstellar, The Lion King, Gladiator and more to life in a breathtaking concert.
+
+
+          **The music that awaits you**
+
+
+          - Time from Inception–Hans Zimmer
+
+
+          - This Land from The Lion King–Hans Zimmer
+
+
+          - Madagascar–Hans Zimmer
+
+
+          - Supermarine from Dunkirk–Hans Zimmer
+
+
+          - The Pacific–Hans Zimmer
+
+
+          - The Dark Knight–Hans Zimmer
+
+
+          - Gladiator Suite–Hans Zimmer
+
+
+          - Interstellar–Calmly
+
+
+          - Dune Suite (Herald of a New Age)–Hans Zimmer
+
+
+          - Discombobulate from Sherlock Holmes–Hans Zimmer
+
+
+          - Pirates Of The Caribbean Suite from Pirates of the Caribbean–Hans Zimmer
+
+
+          - Man of Steel–Hans Zimmer
+
+
+          - Wonder Woman Theme from Batman v Superman: Dawn of Justice–Hans Zimmer
+
+
+          This concert experience is a tribute. It is not associated with, endorsed by or sponsored by the artist, their heirs or their official representatives."
+        confidence: "high"
+      - id: "churches/bristol-cathedral#75d85cccb2"
+        sourceId: "churches/bristol-cathedral"
+        title: "Candlelight: Ed Sheeran & Coldplay"
+        subcategory: "Music"
+        occurrence:
+          kind: "single"
+          date: "2027-02-26"
+          startTime: "19:00"
+          endTime: "20:00"
+        status: "scheduled"
+        url: "https://bristol-cathedral.co.uk/event/candlelight-ed-sheeran-coldplay-3/"
+        image: "https://bristol-cathedral.co.uk/wp-content/uploads/2026/01/e2f77b32-1395-11f0-baa7-66dc5d784391.jpg"
+        tags:
+          - "tribute-act"
+          - "live-music"
+          - "classical"
+        raw: "**Candlelight: Ed Sheeran & Coldplay** — Fri 26 Feb 2027 | 19:00–20:00 | Bristol Cathedral
+
+
+          Experience the heartfelt songs of Coldplay and Ed Sheeran reimagined in an intimate Candlelight setting. From Yellow and Perfect to Photograph and more, rediscover the melodies that have become the soundtrack to unforgettable moments."
+        summary: "Candlelight tribute to Coldplay and Ed Sheeran, arranged for strings."
+        description: "Experience the heartfelt songs of Coldplay and Ed Sheeran reimagined in an intimate Candlelight setting. From Yellow and Perfect to Photograph and more, rediscover the melodies that have become the soundtrack to unforgettable moments.
+
+
+          The music that awaits you
+
+
+          - Clocks–Coldplay
+
+
+          - Something Just Like This–The Chainsmokers, Coldplay
+
+
+          - Bad Habits–Ed Sheeran
+
+
+          - Adventure of a Lifetime–Coldplay
+
+
+          - Fix You–Coldplay
+
+
+          - Photograph–Ed Sheeran
+
+
+          - The Scientist–Coldplay
+
+
+          - Feelslikeimfallinginlove–Coldplay
+
+
+          - Shivers–Ed Sheeran
+
+
+          - Perfect–Ed Sheeran
+
+
+          - Viva La Vida–Coldplay
+
+
+          - A Sky Full Of Stars–Coldplay
+
+
+          - Shape Of You–Ed Sheeran
+
+
+          This concert experience is a tribute. It is not associated with, endorsed by or sponsored by the artist, their heirs or their official representatives."
+        confidence: "high"
+      - id: "churches/bristol-cathedral#815a742b78"
+        sourceId: "churches/bristol-cathedral"
+        title: "Candlelight: Tribute to Fleetwood Mac"
+        subcategory: "Music"
+        occurrence:
+          kind: "single"
+          date: "2027-02-26"
+          startTime: "21:00"
+          endTime: "22:00"
+        status: "scheduled"
+        url: "https://bristol-cathedral.co.uk/event/candlelight-tribute-to-fleetwood-mac-3/"
+        image: "https://bristol-cathedral.co.uk/wp-content/uploads/2025/01/571770-Candlelight_MEDIAKIT_GENERIC_2024_01_28_Sala-Fernando-De-Rojas-del-Circulo-de-Bellas-Artes_MADRID_SP_43-e7b075-original-1737470763.jpg"
+        tags:
+          - "tribute-act"
+          - "live-music"
+          - "classical"
+        raw: "**Candlelight: Tribute to Fleetwood Mac** — Fri 26 Feb 2027 | 21:00–22:00 | Bristol Cathedral
+
+
+          Experience Fleetwood Mac’s timeless melodies in a new light. From iconic harmonies to beloved classics, their greatest hits come to life in a beautiful Candlelight atmosphere."
+        summary: "Candlelight tribute to Fleetwood Mac's greatest hits."
+        description: "Experience Fleetwood Mac’s timeless melodies in a new light. From iconic harmonies to beloved classics, their greatest hits come to life in a beautiful Candlelight atmosphere.
+
+
+          **The music that awaits you**
+
+
+          - Everywhere
+
+
+          - Gypsy
+
+
+          - You Make Loving Fun
+
+
+          - Never Going Back Again
+
+
+          - Don’t Stop
+
+
+          - Gold Dust Woman
+
+
+          - Go Your Own Way
+
+
+          - Landslide
+
+
+          - Little Lies
+
+
+          - Songbird
+
+
+          - Rhiannon
+
+
+          - The Chain
+
+
+          - Dreams
+
+
+          - Say You Love Me
+
+
+          - Second Hand News
+
+
+          This concert experience is a tribute. It is not associated with, endorsed by or sponsored by the artist, their heirs or their official representatives."
+        confidence: "high"
+      - id: "churches/bristol-cathedral#0ae568a699"
+        sourceId: "churches/bristol-cathedral"
+        title: "Chorister for the Day"
+        subcategory: "Family Activities, Music, Talks & Workshops"
+        occurrence:
+          kind: "single"
+          date: "2027-02-27"
+          startTime: "10:45"
+          endTime: "16:30"
+        status: "scheduled"
+        url: "https://bristol-cathedral.co.uk/event/chorister-for-the-day/"
+        image: "https://bristol-cathedral.co.uk/wp-content/uploads/2023/10/Join-the-Choir.jpg"
+        tags:
+          - "kids"
+          - "workshop"
+          - "booking-required"
+        raw: "**Chorister for the Day** — Sat 27 Feb 2027 | 10:45–16:30 | Bristol Cathedral
+
+
+          Is your child in Year 4 and passionate about singing? Chorister for the Day is a unique opportunity for children and their families to experience what it’s like to be part of the renowned Cathedral Choir."
+        summary: "A taster day for Year 4 singers: a workshop with the choir, trying on robes and learning about Evensong, while parents meet chorister families."
+        description: "**Be a Chorister for the Day – Explore Life as a Chorister at Bristol Cathedral**
+
+
+          Is your child in Year 4 and passionate about singing? *Chorister for the Day* is a unique opportunity for children and their families to experience what it’s like to be part of the renowned Cathedral Choir.
+
+
+          Throughout the day, your child will participate in a fun and interactive singing workshop, try on chorister robes, and gain an understanding of what life as a chorister involves. They will also learn about Evensong and the musical traditions of the Cathedral. Parents will have the chance to meet and chat with chorister families over coffee, learning about the commitment, rewards, and opportunities that come with being a chorister.
+
+
+          Becoming a chorister at Bristol Cathedral opens doors to a world-class musical education and exceptional opportunities. Choristers receive free vocal lessons, funding for instrumental lessons, and perform in prestigious events, including appearances on national TV, radio, and international tours. All of our choristers are educated at Bristol Cathedral Choir School.
+
+
+          If your child enjoys singing and is interested in joining this historic tradition, *Chorister for the Day* is the perfect chance to explore whether becoming a chorister is the right fit for them.
+
+
+          **[Book Your Child’s Place](https://bristolcathedral.churchsuite.com/-/forms/pqrzb58t)**
+
+
+          **[Click here to find out more about the choir](https://bristol-cathedral.co.uk/worship/choir/)**
+
+
+          For more information contact
+
+
+          William Forrest
+
+
+          Music Assistant
+
+
+          0117 946 8173
+
+
+          William.forrest@bristol-cathedral.co.uk"
+        confidence: "high"
+      - id: "churches/bristol-cathedral#c5981d6077"
+        sourceId: "churches/bristol-cathedral"
+        title: "Trinity Sunday Eucharist"
+        subcategory: "Special Services"
+        occurrence:
+          kind: "single"
+          date: "2027-05-23"
+          startTime: "10:00"
+          endTime: "11:15"
+        status: "scheduled"
+        url: "https://bristol-cathedral.co.uk/event/trinity-sunday/"
+        image: "https://bristol-cathedral.co.uk/wp-content/uploads/2023/10/Cathedral-Eucharist-scaled.jpg"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "classical"
+          - "free-entry"
+        raw: "**Trinity Sunday Eucharist** — Sun 23 May 2027 | 10:00–11:15 | Bristol Cathedral | Free
+
+
+          Join us for our biggest service of the week with the Cathedral Choir or Consort, including hymns, beautiful choral music, a sermon and the taking of Holy Communion."
+        summary: "The cathedral's Feast of Title: a sung Eucharist with the full choir, followed by a choristers' instrumental recital."
+        description: "Bristol Cathedral is formally known as The Cathedral Church of the Holy and Undivided Trinity. We celebrate Trinity Sunday, our Feast of Title, with a joyful Eucharist sung by the full Cathedral Choir. This will be followed by an instrumental; recital given by the Cathedral Choristers, with a retiring collection going towards the Choir Tour Fund.
+
+
+          **Children of all ages are also invited to join us for prayers, bible readings, teaching and fun activities in a safe, playful, and prayerful environment during the 10.00am Eucharist in term time.**"
+        confidence: "high"
+    notes: "Read through the catalogued Tribe REST api route with categories=music,special-services,community,family-activities,guided-tours,talks-workshops,exhibitions and start_date=2026-12-04: 42 rows, one page, running to 23 May 2027 — the full forward horizon. Same-day repeat sittings are folded into one event (Festive Wreath Workshop x2, Toddlers' Carols x3, Christmas Classics x2), giving 38 events. Also read /whats-on/christmas/ (200), which carried nothing the API did not. Four Lord Mayor's Chapel events (Bristol Chamber Choir 13 Dec, Pride Carol Service 14 Dec, Blue Christmas 15 Dec, Nine Lessons and Carols 20 Dec) carry venue churches/lord-mayors-chapel and will duplicate that source's own rows. The commercial Candlelight (Fever) concerts are recorded and tagged tribute-act where they are tribute programmes. Mailbox (data/gb-bristol/mail/2026-12-04/churches.yaml): the 4 Dec 'Christmas starts here' campaign (https://mailchi.mp/bristol-cathedral/december-2026) supplied prices the API leaves empty — Carols by Candlelight £10.26–£38.76 incl. fee, Festive Wreath Making £55, Family Carols no charge but booking required, and 'No booking required' for the services; the 3 Dec News & Notes supplied the Advent Quiet Day's hours (09:30–12:30) and leader (Canon Dr Simon Taylor), which the event page still lists as all-day with details to follow, and says the wreath workshops are now discounted. The newsletter gives Toddlers' Carols' last sitting as 2.30pm where the event page says 2.00pm; the page is taken. The newsletter also mentions a 'Christmas Story Trail' with no dates; not recorded. Regular said and choral services (category 'services') are left out per the hint; the 'exhibitions' category returned nothing in the window, so All God's Children was not re-recorded this run."
+  - sourceId: "churches/st-mary-redcliffe"
+    fetch:
+      ok: true
+      url: "https://tockify.com/api/ngevent?calname=stmaryredcliffeevents&max=200&startms=1796342400000&endms=1814400000000"
+      status: 200
+    events:
+      - id: "churches/st-mary-redcliffe#3b9ce51fad"
+        sourceId: "churches/st-mary-redcliffe"
+        title: "Treefest 2026"
+        occurrence:
+          kind: "run"
+          start: "2026-12-04"
+          end: "2026-12-06"
+        status: "scheduled"
+        timesText: "Fri 4 Dec 10:00–18:00; Sat 5 Dec 10:00–17:00; Sun 6 Dec 12:00–16:00"
+        url: "https://www.stmaryredcliffe.co.uk/treefest2026"
+        image: "https://irp.cdn-website.com/21812df9/dms3rep/multi/opt/treefest-2018_44360626640_o-77759153-1920w.jpg"
+        tags:
+          - "christmas"
+          - "seasonal"
+          - "community"
+          - "family"
+          - "fundraiser"
+        raw: "**Treefest 2026** — Friday 4 December 10:00am–6:00pm; Saturday 5 December 10:00am–5:00pm; Sunday 6 December 12:00noon–4:00pm.
+
+
+          After a year off in 2025, Treefest is back! Treefest is a spectacular festive display of Christmas trees held within the splendid church of St Mary Redcliffe. The festival features dozens of Christmas trees designed local people, schools, businesses, charities, community groups and other organisations – all displayed in the atmospheric gothic surrounds of St Mary Redcliffe. There will also be live musical performances throughout Treefest."
+        summary: "St Mary Redcliffe's Christmas tree festival is back after a year off: dozens of trees decorated by schools, charities and businesses fill the gothic nave, with live music through the weekend. A fundraiser for the church."
+        confidence: "high"
+      - id: "churches/st-mary-redcliffe#923fc407ce"
+        sourceId: "churches/st-mary-redcliffe"
+        title: "Family Carol Service"
+        subcategory: "Treefest"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+          startTime: "18:00"
+        status: "scheduled"
+        url: "https://www.stmaryredcliffe.co.uk/treefest2026"
+        tags:
+          - "christmas"
+          - "family"
+        raw: "SATURDAY 5 DECEMBER — 6:00pm Family Carol Service (Treefest programme)."
+        summary: "A family carol service among the Treefest trees on the Saturday evening."
+        confidence: "high"
+      - id: "churches/st-mary-redcliffe#ef6a3eedad"
+        sourceId: "churches/st-mary-redcliffe"
+        title: "Rock Choir"
+        subcategory: "Treefest"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+          startTime: "19:00"
+        status: "scheduled"
+        url: "https://www.stmaryredcliffe.co.uk/treefest2026"
+        tags:
+          - "christmas"
+          - "live-music"
+          - "community"
+        raw: "SATURDAY 5 DECEMBER — 7:00pm Rock Choir (Treefest programme)."
+        summary: "Rock Choir sing in the church on Treefest Saturday, after the family carol service."
+        confidence: "medium"
+      - id: "churches/st-mary-redcliffe#aa1004b397"
+        sourceId: "churches/st-mary-redcliffe"
+        title: "Cinematic Music By Candlelight"
+        occurrence:
+          kind: "single"
+          date: "2026-12-09"
+          startTime: "18:30"
+          endTime: "20:00"
+        status: "scheduled"
+        url: "https://tockify.com/stmaryredcliffeevents/detail/35/1796841000000"
+        tags:
+          - "christmas"
+          - "classical"
+          - "live-music"
+        raw: "**Cinematic Music By Candlelight** — Wed 9 Dec 2026, 18:30–20:00, St Mary Redcliffe Church.
+
+
+          Step into a world of magic, nostalgia, and festive wonder with Cinematic Music by Candlelight - a heartwarming evening of iconic film music and festive favourites. From the enchantment of Harry Potter to the romance of La La Land, this concert brings together unforgettable movie moments and timeless festive tunes in one stunning candlelit setting. Featuring London’s The Lunar Trio (Piano, Violin &"
+        summary: "London's Lunar Trio (piano, violin and more) play film music from Harry Potter to La La Land plus festive favourites, by candlelight."
+        confidence: "high"
+      - id: "churches/st-mary-redcliffe#b4694cbc7b"
+        sourceId: "churches/st-mary-redcliffe"
+        title: "The Christmas Orchestra Concert"
+        occurrence:
+          kind: "single"
+          date: "2026-12-18"
+          startTime: "18:30"
+          endTime: "21:30"
+        status: "scheduled"
+        url: "https://tockify.com/stmaryredcliffeevents/detail/33/1797618600000"
+        tags:
+          - "christmas"
+          - "classical"
+          - "live-music"
+        raw: "**The Christmas Orchestra Concert** — Fri 18 Dec 2026, 18:30–21:30.
+
+
+          The Christmas Orchestra returns for 2026, after a fantastic run of sold-out shows in 2024 and 2025! We’re thrilled to be bringing our unique concert experience to more locations than ever before. Prepare to immerse yourself in the magic of the festive season and create lasting memories together! On 18th December, our tour makes a special stop at St Mary's Redcliffe, Bristol, bringing the Christmas"
+        summary: "The touring Christmas Orchestra stops at St Mary Redcliffe with its festive concert, after sold-out runs in 2024 and 2025."
+        confidence: "high"
+      - id: "churches/st-mary-redcliffe#9244ae02be"
+        sourceId: "churches/st-mary-redcliffe"
+        title: "Christmas at the Musicals with Nadia Eide"
+        occurrence:
+          kind: "single"
+          date: "2026-12-21"
+          startTime: "19:00"
+          endTime: "21:00"
+        status: "scheduled"
+        url: "https://tockify.com/stmaryredcliffeevents/detail/32/1797879600000"
+        tags:
+          - "christmas"
+          - "musical"
+          - "live-music"
+        raw: "**Christmas at the Musicals with Nadia Eide** — Mon 21 Dec 2026, 19:00–21:00.
+
+
+          Overview Featuring songs from Phantom of the Opera, Sound of Music, Wizard of Oz and more in the ultimate celebration of songs from stage and screen. Christmas at the Musicals at St Mary Redcliffe No 1 selling classical soprano and star of The Voice UK, Nadia Eide is touring her brand new Christmas concert tour Christmas At The Musicals in November and December 2026."
+        summary: "Soprano Nadia Eide, of The Voice UK, sings stage and screen favourites — Phantom, The Sound of Music, The Wizard of Oz — in a Christmas show."
+        confidence: "high"
+    notes: "Read the catalogued Tockify api route with startms/endms for 4 Dec 2026–1 Jul 2027: six rows (Treefest as three daily instances, folded into one run here) and nothing after 21 Dec. Also read /treefest2026 (200) for Treefest's opening hours, its Family Carol Service and Rock Choir slots on Sat 5 Dec, and the Treefest image; /music (200) carried no dated text, and /recitals and /church-services (both 200) carried no dated text either — the Christmas services banner on /church-services is an image. No St Mary Redcliffe carol services were found in readable form. Tockify descriptions are capped at ~400 chars; event pages were not opened. Prices are not in the API rows."
+  - sourceId: "churches/clifton-cathedral"
+    fetch:
+      ok: false
+      url: "https://cliftoncathedral.org.uk/"
+      error: "TLS certificate mismatch: the host now presents a certificate for domainlore.uk / domainlore.co.uk (a domain marketplace), for both the bare and www hostnames, so nothing was served."
+    events: []
+    notes: "The catalogued domain no longer serves the cathedral: its certificate belongs to domainlore, which suggests cliftoncathedral.org.uk has lapsed or been parked. A web search found no replacement site this run (only a Bristol Bach Choir concert at Clifton Cathedral on 19 Jun 2027, on the choir's own site). Stage 1 should find the cathedral's current domain before the next harvest."
+  - sourceId: "churches/new-room"
+    fetch:
+      ok: true
+      url: "https://www.newroombristol.org.uk/events/"
+      status: 200
+    events:
+      - id: "churches/new-room#a0c2fc6ff4"
+        sourceId: "churches/new-room"
+        title: "\"Do All You Can\" Christmas Activity"
+        occurrence:
+          kind: "run"
+          start: "2026-12-01"
+          end: "2026-12-23"
+        status: "scheduled"
+        timesText: "Mon–Sat 10:00–16:00 (closed Bank Holiday Mondays)"
+        url: "https://www.newroombristol.org.uk/event/do-all-you-can-christmas-activity/?event_date=2026-12-04"
+        image: "https://www.newroombristol.org.uk/wp-content/uploads/2026/11/ChristmasEvent-Banner-600x400.png"
+        price:
+          free: true
+          text: "Free, donations welcome"
+        tags:
+          - "christmas"
+          - "family"
+          - "drop-in"
+          - "free-entry"
+        raw: "**\"Do All You Can\" Christmas Activity** — 1–23 December 2026, Monday to Saturday 10am–4pm (closed Bank Holiday Mondays), in the Café and Chapel. Free; donations welcome.
+
+
+          Inspired by John Wesley's \"Do all the good you can\": choose a star, write a message of kindness and hang it on one of the Christmas trees."
+        summary: "Pick a star, write a message of kindness and hang it on the Christmas trees in Wesley's 18th-century chapel or the café. Free, all ages (children with an adult)."
+        confidence: "high"
+      - id: "churches/new-room#f96da1ba7d"
+        sourceId: "churches/new-room"
+        title: "Christmas Carols by Candlelight"
+        occurrence:
+          kind: "single"
+          date: "2026-12-08"
+          startTime: "18:00"
+          endTime: "19:00"
+        status: "scheduled"
+        timesText: "Carols 18:00–19:00; café-bar open from 17:00"
+        url: "https://www.newroombristol.org.uk/event/christmas-carols-by-candlelight-26/?event_date=2026-12-08"
+        image: "https://www.newroombristol.org.uk/wp-content/uploads/2026/11/CbCBanner-600x400.png"
+        price:
+          free: false
+          text: "£7 advance / £8 on the door"
+          min: 7
+          max: 8
+          currency: "GBP"
+        tags:
+          - "christmas"
+          - "booking-required"
+          - "heritage"
+        raw: "**Christmas Carols by Candlelight** — Tuesday 8 December 2026, 6pm–7pm (café-bar from 5pm), the Chapel. £7 in advance / £8 on the door. [Book](https://buytickets.at/johnwesleysnewroom/2528970)
+
+
+          The chapel's annual candlelit evening of traditional carols, with mulled wine and mince pies in the café-bar beforehand."
+        summary: "Candlelit carols in the oldest Methodist chapel in the world, with mulled wine and mince pies beforehand. Sing along or just listen."
+        confidence: "high"
+      - id: "churches/new-room#d7065802a1"
+        sourceId: "churches/new-room"
+        title: "Community Choir Carols"
+        occurrence:
+          kind: "single"
+          date: "2026-12-09"
+          startTime: "12:00"
+          endTime: "13:00"
+        status: "scheduled"
+        url: "https://www.newroombristol.org.uk/event/community-choir-carols/?event_date=2026-12-09"
+        image: "https://www.newroombristol.org.uk/wp-content/uploads/2026/11/Community-Choir-Christmas-Carols-600x400.png"
+        price:
+          free: true
+          text: "Free with retiring collection."
+        tags:
+          - "christmas"
+          - "community"
+          - "free-entry"
+        raw: "**Community Choir Carols** — Wednesday 9 December 2026, 12pm–1pm, the Chapel. Free with retiring collection.
+
+
+          The New Room's Community Choir performs classic Christmas tunes at lunchtime."
+        summary: "A lunchtime carol showcase by the New Room's community choir in the chapel. Free, with a retiring collection."
+        confidence: "high"
+      - id: "churches/new-room#5e5e86ac31"
+        sourceId: "churches/new-room"
+        title: "Live at the New Room: GreenMatthews' Gaudete!"
+        occurrence:
+          kind: "single"
+          date: "2026-12-15"
+          startTime: "19:00"
+          endTime: "21:45"
+        status: "scheduled"
+        url: "https://www.newroombristol.org.uk/event/live-at-the-new-room-greenmatthews-gaudete/?event_date=2026-12-15"
+        image: "https://www.newroombristol.org.uk/wp-content/uploads/2026/04/Gaudete-silhouette-scaled-e1777294598799-600x400.jpg"
+        tags:
+          - "christmas"
+          - "folk"
+          - "live-music"
+        raw: "**Live at the New Room: GreenMatthews' Gaudete!** — Tuesday 15 December 2026, 7pm–9:45pm. [Book online](http://www.greenmatthews.co.uk/bristol)
+
+
+          GreenMatthews' winter show, toured for twelve years: carols, winter folk songs and tunes spanning six centuries, on early woodwinds, violin and unusual instruments."
+        summary: "GreenMatthews' twelfth Christmas tour, in an expanded line-up: six centuries of carols, winter folk songs and tunes on early woodwind, violin and unusual instruments. Booking via the band."
+        confidence: "high"
+      - id: "churches/new-room#c6db6d0ffa"
+        sourceId: "churches/new-room"
+        title: "Christmas Communion and Carols in the Courtyard"
+        occurrence:
+          kind: "single"
+          date: "2026-12-18"
+          startTime: "13:00"
+          endTime: "14:30"
+        status: "scheduled"
+        timesText: "Communion 13:00–13:30, carols in the courtyard from 13:30"
+        url: "https://www.newroombristol.org.uk/event/christmas-communion-carols/?event_date=2026-12-18"
+        image: "https://www.newroombristol.org.uk/wp-content/uploads/2026/11/Christmas-Communion-Header-600x400.png"
+        price:
+          free: true
+          text: "Free with retiring collection."
+        tags:
+          - "christmas"
+          - "outdoor"
+          - "free-entry"
+          - "community"
+        raw: "**Christmas Communion and Carols in the Courtyard** — Friday 18 December 2026, 1pm–2:30pm. Free with retiring collection.
+
+
+          The last Communion of the year, on Charles Wesley's birthday, followed by carols in the courtyard for the Broadmead community."
+        summary: "The year's last Communion on Charles Wesley's birthday, then an open carol singalong in the courtyard for anyone passing through Broadmead."
+        confidence: "high"
+    notes: "curl failed (HTTP/2 stream reset, then a TLS EOF on HTTP/1.1), but the fetch tool reached /events/ and got 200 with real listings — the catalogued path is right, and the SiteGround challenge noted in the hints did not appear. The index gives day and month only; each event's own page was opened (5 fetches) for the year, times and prices. The pages' text was available only as a paraphrase, so `description` is left off and `raw` holds the listing facts. Skipped the weekly Friday Communion Service (a said service)."
+  - sourceId: "churches/st-james-priory"
+    fetch:
+      ok: true
+      url: "https://www.stjamespriory.org.uk/"
+      status: 200
+    events: []
+    notes: "curl failed (TLS EOF / HTTP/2 reset), but the fetch tool got the homepage with 200 and no challenge. It has no events or what's-on page: only regular Mass times, a 'Notice: Abbot David' about Masses on 8 & 9 April with no year (stale, not recorded), and nav to /timetable/ and /news/. No Christmas programme was published. Nothing on today."
+  - sourceId: "churches/lord-mayors-chapel"
+    fetch:
+      ok: true
+      url: "https://www.achurchnearyou.com/church/33378/service-and-events/events-all/"
+      status: 200
+    events:
+      - id: "churches/lord-mayors-chapel#46588f84ca"
+        sourceId: "churches/lord-mayors-chapel"
+        title: "Choral Mattins at The Lord Mayor's Chapel"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every First, Second, Fourth Sunday at 11 a.m. for 1 hour"
+          startTime: "11:00"
+        status: "scheduled"
+        tags:
+          - "classical"
+          - "heritage"
+        raw: "**Choral Mattins at The Lord Mayor's Chapel** — Every First, Second, Fourth Sunday at 11 a.m. for 1 hour.
+
+
+          Everyone is welcome to join us to worship at The Lord Mayor’s Chapel. On the 1st, 2nd and 4th Sunday we hold Choral Mattins and on the 3rd and 5th Sunday it is a Eucharist."
+        summary: "Sung Mattins with the chapel choir on most Sunday mornings in the city council's own medieval chapel."
+        confidence: "high"
+      - id: "churches/lord-mayors-chapel#15578bfa70"
+        sourceId: "churches/lord-mayors-chapel"
+        title: "Pride Carol Service"
+        occurrence:
+          kind: "single"
+          date: "2026-12-14"
+          startTime: "17:30"
+          endTime: "18:30"
+        status: "scheduled"
+        url: "https://bristol-cathedral.co.uk/event/pride-carol-service/"
+        tags:
+          - "christmas"
+          - "lgbtq"
+          - "community"
+        raw: "**Pride Carol Service** — 14 Dec 2026, 5:30 p.m. for 1 hour.
+
+
+          Join us for a Pride Carol Service in Bristol, hosted at the historic Lord Mayor’s Chapel. In partnership with Christians at Bristol Pride, this inclusive Christmas carol service provides a safe and welcoming space for the LGBTQ+ community and allies to celebrate the festive season together. Enjoy carols, community, and seasonal joy in one of Bristol’s most historic venues"
+        summary: "An inclusive carol service run with Christians at Bristol Pride for the LGBTQ+ community and allies."
+        confidence: "high"
+      - id: "churches/lord-mayors-chapel#bdf6ebbf1f"
+        sourceId: "churches/lord-mayors-chapel"
+        title: "The Festival of Nine Lessons and Carols"
+        occurrence:
+          kind: "single"
+          date: "2026-12-20"
+          startTime: "16:00"
+          endTime: "17:30"
+        status: "scheduled"
+        url: "https://bristol-cathedral.co.uk/event/nine-lessons-and-carols/"
+        tags:
+          - "christmas"
+          - "classical"
+        raw: "**The Festival of Nine Lessons and Carols** — 20 Dec 2026, 4 p.m. for 1 hour, 30 mins.
+
+
+          Join us at the Lord Mayor’s Chapel for the Festival of Nine Lessons and Carols, a cherished Christmas tradition. This beautiful service of carols and readings is sung by the chapel choir, bringing the story of the season to life in the chapel’s historic and atmospheric setting."
+        summary: "The chapel choir's Nine Lessons and Carols in one of Bristol's most atmospheric small buildings."
+        confidence: "high"
+    notes: "A Church Near You lists six items. Recorded: Choral Mattins (recurring choral service), Pride Carol Service, and Nine Lessons and Carols. Skipped per the hint: the Eucharist (3rd/5th Sundays), Blue Christmas (a reflective service; on the cathedral's diary too) and Christmas Day Holy Communion. The two Christmas services link out to the cathedral's pages, so they duplicate churches/bristol-cathedral rows. Bristol Chamber Choir's 13 Dec concert here is on the cathedral's diary, not this page."
+  - sourceId: "churches/all-saints-clifton"
+    fetch:
+      ok: true
+      url: "https://www.allsaintsclifton.org/Groups/296532/Whats_On_Featured.aspx"
+      status: 200
+    events:
+      - id: "churches/all-saints-clifton#2863627d64"
+        sourceId: "churches/all-saints-clifton"
+        title: "All Saints Arts Concert Matinée - Brandon String Quartet"
+        subcategory: "All Saints Arts - Concert Matinée Series 2026"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+          startTime: "16:00"
+          endTime: "17:00"
+        status: "scheduled"
+        image: "https://www.allsaintsclifton.org/Images/content/2491/1632019.jpg"
+        price:
+          free: true
+          text: "Admission to Concert Matinées is free. Retiring collection (cash/card)"
+        tags:
+          - "classical"
+          - "live-music"
+          - "free-entry"
+          - "matinee"
+        raw: "**All Saints Arts Concert Matinée - Brandon String Quartet** — Saturday 5th December 4:00pm – 5:00pm
+
+
+          Part of the All Saints Arts - Concert Matinée Series 2026. Brandon String Quartet - Mozart - Quartet in C K. 465 'The Dissonance' and Dvorak - Quartet in F 'The American'. Admission to Concert Matinées is free. Retiring collection (cash/card). Refreshments available after the concert."
+        summary: "The Brandon String Quartet play Mozart's 'Dissonance' quartet and Dvořák's 'American' in a free hour-long Saturday matinée, with refreshments after."
+        confidence: "high"
+      - id: "churches/all-saints-clifton#da3f31f3e6"
+        sourceId: "churches/all-saints-clifton"
+        title: "Advent Pilgrimage"
+        occurrence:
+          kind: "single"
+          date: "2026-12-06"
+          startTime: "17:00"
+          endTime: "18:00"
+        status: "scheduled"
+        image: "https://www.allsaintsclifton.org/Images/content/2491/1623202.png"
+        tags:
+          - "seasonal"
+          - "christmas"
+        raw: "**Advent Pilgrimage** — Sunday 6th December 5:00pm – 6:00pm
+
+
+          A journey through the season of Advent, with seasonal words, music and time for quiet reflection."
+        summary: "An hour's journey through Advent in words, music and quiet reflection."
+        confidence: "high"
+      - id: "churches/all-saints-clifton#be9983bb73"
+        sourceId: "churches/all-saints-clifton"
+        title: "Walks For All - Ashton Court"
+        occurrence:
+          kind: "single"
+          date: "2026-12-12"
+          startTime: "10:15"
+          endTime: "13:00"
+        status: "scheduled"
+        venue:
+          name: "Ashton Court"
+        image: "https://www.allsaintsclifton.org/Images/content/2491/1635334.png"
+        tags:
+          - "outdoor"
+          - "community"
+        raw: "**Walks For All - Ashton Court** — Saturday 12th December 10:15am – 1:00pm"
+        summary: "The parish's open walking group heads out round Ashton Court for the morning."
+        confidence: "high"
+      - id: "churches/all-saints-clifton#e4014cc30a"
+        sourceId: "churches/all-saints-clifton"
+        title: "All Saints Christmas Carol Service"
+        occurrence:
+          kind: "single"
+          date: "2026-12-20"
+          startTime: "17:00"
+          endTime: "18:00"
+        status: "scheduled"
+        image: "https://www.allsaintsclifton.org/Images/content/2491/1623208.png"
+        tags:
+          - "christmas"
+          - "classical"
+        raw: "**All Saints Christmas Carol Service** — Sunday 20th December 5:00pm – 6:00pm
+
+
+          The All Saints' Annual Christmas Carol Service. A service of readings and carols - all welcome!"
+        summary: "All Saints' annual service of readings and carols, at one of Clifton's main music churches."
+        confidence: "high"
+      - id: "churches/all-saints-clifton#2d463f33ba"
+        sourceId: "churches/all-saints-clifton"
+        title: "The Christmas Story"
+        occurrence:
+          kind: "single"
+          date: "2026-12-24"
+          startTime: "16:00"
+          endTime: "17:30"
+        status: "scheduled"
+        timesText: "16:00 for 16:30"
+        image: "https://www.allsaintsclifton.org/Images/content/2491/1623231.png"
+        tags:
+          - "christmas"
+          - "family"
+          - "kids"
+        raw: "**The Christmas Story - 4.00pm for 4.30pm** — Thursday 24th December 4:00pm – 5:30pm
+
+
+          A short service for all ages telling the story of the first Christmas, with familiar carols and Blessing of the Crib. Join us at 4.00pm for hot chocolate and festive nibbles!"
+        summary: "A short all-ages Christmas Eve service with carols and the blessing of the crib; hot chocolate from 4pm before the 4.30 start."
+        confidence: "high"
+      - id: "churches/all-saints-clifton#4b79774d0a"
+        sourceId: "churches/all-saints-clifton"
+        title: "Christmas Midnight Mass"
+        occurrence:
+          kind: "single"
+          date: "2026-12-24"
+          startTime: "22:00"
+          endTime: "23:30"
+        status: "scheduled"
+        image: "https://www.allsaintsclifton.org/Images/content/2491/1623229.jpg"
+        tags:
+          - "christmas"
+          - "late-night"
+        raw: "**Christmas Midnight Mass** — Thursday 24th December 10:00pm – 11:30pm
+
+
+          Join us for the first Mass of Christmas."
+        summary: "The first Mass of Christmas, from 10pm on Christmas Eve in this Anglo-Catholic church."
+        confidence: "high"
+      - id: "churches/all-saints-clifton#b40da87996"
+        sourceId: "churches/all-saints-clifton"
+        title: "Christmas Day Eucharist with Carols"
+        occurrence:
+          kind: "single"
+          date: "2026-12-25"
+          startTime: "10:00"
+          endTime: "11:00"
+        status: "scheduled"
+        image: "https://www.allsaintsclifton.org/Images/content/2491/1198701.jpg"
+        tags:
+          - "christmas"
+          - "family"
+        raw: "**Christmas Day Eucharist with Carols** — Friday 25th December 10:00am – 11:00am
+
+
+          An all-ages Christmas Eucharist with carols. Everyone is welcome!"
+        summary: "An all-ages Christmas morning Eucharist with carols."
+        confidence: "high"
+      - id: "churches/all-saints-clifton#04accf01b7"
+        sourceId: "churches/all-saints-clifton"
+        title: "All Saints Book Group - Book to be announced"
+        occurrence:
+          kind: "single"
+          date: "2027-01-21"
+          startTime: "19:00"
+          endTime: "21:00"
+        status: "scheduled"
+        tags:
+          - "reading-group"
+        raw: "**All Saints Book Group - Book to be announced** — Thursday 21st January 7:00pm – 9:00pm"
+        summary: "The parish book group's January meeting; the book is still to be announced."
+        confidence: "high"
+    notes: "The Featured Events page covers the next two months; its rows are not links, so events carry no url. Also opened the Autumn/Winter 2026/27 Full Guide (/Groups/450676/Whats_On_Autumn.aspx, 200) — it is an image or booklet with no readable text, as the hint says, so the full season (including any concerts beyond these) is not captured. Year inferred and weekdays checked against 2026/2027. Walks For All meets at Ashton Court, not the church."
+  - sourceId: "churches/holy-trinity-westbury-on-trym"
+    fetch:
+      ok: true
+      url: "https://www.westbury-parish-church.org.uk/organ-elevenses/"
+      status: 200
+    events:
+      - id: "churches/holy-trinity-westbury-on-trym#ecba430a9f"
+        sourceId: "churches/holy-trinity-westbury-on-trym"
+        title: "Organ Elevenses with Richard Johnson"
+        subcategory: "Organ Elevenses"
+        occurrence:
+          kind: "single"
+          date: "2026-12-19"
+          startTime: "10:30"
+        status: "scheduled"
+        timesText: "Coffee and cake from 10:30; 40-minute recital at 11:00"
+        url: "https://www.westbury-parish-church.org.uk/organ-elevenses/"
+        price:
+          free: true
+          text: "The suggested donation is £5 for adults, with under 18s free of charge."
+        tags:
+          - "christmas"
+          - "classical"
+          - "live-music"
+        raw: "**Saturday 19th December** — Organ Elevenses. A festive programme of Organ Elevenses performed by Richard Johnson. Coffee and cake will be served from 10.30am, and the 40-minute recital will begin at 11am."
+        summary: "A festive 40-minute organ recital by Richard Johnson, with coffee and cake first; proceeds to the organ fund."
+        confidence: "high"
+      - id: "churches/holy-trinity-westbury-on-trym#371a85307b"
+        sourceId: "churches/holy-trinity-westbury-on-trym"
+        title: "Organ Elevenses with David Bednall"
+        subcategory: "Organ Elevenses"
+        occurrence:
+          kind: "single"
+          date: "2027-01-16"
+          startTime: "10:30"
+        status: "scheduled"
+        timesText: "Coffee and cake from 10:30; 40-minute recital at 11:00"
+        url: "https://www.westbury-parish-church.org.uk/organ-elevenses/"
+        price:
+          free: true
+          text: "The suggested donation is £5 for adults, with under 18s free of charge."
+        tags:
+          - "classical"
+          - "live-music"
+        raw: "2027 — 16th January – [David Bednall](https://www.westbury-parish-church.org.uk/wp-content/uploads/2025/01/About-David-Bednall.pdf)"
+        summary: "David Bednall gives the January Organ Elevenses recital, with coffee and cake beforehand."
+        confidence: "high"
+      - id: "churches/holy-trinity-westbury-on-trym#929aacb542"
+        sourceId: "churches/holy-trinity-westbury-on-trym"
+        title: "Organ Elevenses with Oliver Condy"
+        subcategory: "Organ Elevenses"
+        occurrence:
+          kind: "single"
+          date: "2027-02-13"
+          startTime: "10:30"
+        status: "scheduled"
+        timesText: "Coffee and cake from 10:30; 40-minute recital at 11:00"
+        url: "https://www.westbury-parish-church.org.uk/organ-elevenses/"
+        price:
+          free: true
+          text: "The suggested donation is £5 for adults, with under 18s free of charge."
+        tags:
+          - "classical"
+          - "live-music"
+        raw: "2027 — 13th February – [Oliver Condy](https://www.westbury-parish-church.org.uk/wp-content/uploads/2025/10/About-Oliver-Condy.pdf)"
+        summary: "Oliver Condy plays the February Organ Elevenses, a 40-minute Saturday-morning recital with coffee and cake."
+        confidence: "high"
+      - id: "churches/holy-trinity-westbury-on-trym#12b01cea97"
+        sourceId: "churches/holy-trinity-westbury-on-trym"
+        title: "Organ Elevenses with Mark Lee"
+        subcategory: "Organ Elevenses"
+        occurrence:
+          kind: "single"
+          date: "2027-03-13"
+          startTime: "10:30"
+        status: "scheduled"
+        timesText: "Coffee and cake from 10:30; 40-minute recital at 11:00"
+        url: "https://www.westbury-parish-church.org.uk/organ-elevenses/"
+        price:
+          free: true
+          text: "The suggested donation is £5 for adults, with under 18s free of charge."
+        tags:
+          - "classical"
+          - "live-music"
+        raw: "2027 — 13th March – Mark Lee"
+        summary: "Mark Lee plays the March Organ Elevenses, a 40-minute Saturday-morning recital with coffee and cake first."
+        confidence: "high"
+      - id: "churches/holy-trinity-westbury-on-trym#1d0684a3e0"
+        sourceId: "churches/holy-trinity-westbury-on-trym"
+        title: "Bellringers' Christmas Tree Sale"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+          startTime: "09:00"
+          endTime: "14:00"
+        status: "scheduled"
+        url: "https://www.westbury-parish-church.org.uk/bellringers-christmas-tree-sale/"
+        image: "https://www.westbury-parish-church.org.uk/wp-content/uploads/2022/11/ChristmasTree600x400.jpg"
+        tags:
+          - "christmas"
+          - "market"
+          - "outdoor"
+        raw: "**Christmas Tree Sale** — This year’s Christmas tree sale by the Bellringers will take place in the churchyard on Saturday 5th December between 9am and 2pm. For more information, including how to pre-order your tree, please go to our [Bellringers’ Christmas Tree Sale page](https://www.westbury-parish-church.org.uk/bellringers-christmas-tree-sale/)."
+        summary: "The bellringers sell Christmas trees in the churchyard; pre-orders taken."
+        confidence: "high"
+      - id: "churches/holy-trinity-westbury-on-trym#e99d6f647f"
+        sourceId: "churches/holy-trinity-westbury-on-trym"
+        title: "Wreath-Making"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+          startTime: "10:00"
+          endTime: "12:30"
+        status: "scheduled"
+        venue:
+          name: "The College"
+        image: "https://www.westbury-parish-church.org.uk/wp-content/uploads/2026/09/Christmas-wreath-1024x1015.png"
+        price:
+          free: false
+          text: "£48, including all materials, tuition and Christmas refreshments"
+          min: 48
+          max: 48
+          currency: "GBP"
+        tags:
+          - "christmas"
+          - "workshop"
+          - "crafts"
+          - "booking-required"
+        raw: "**Wreath-Making** — Join us at The College on Saturday 5th December from 10am to 12.30pm, and make your very own Christmas wreath for your home. Tickets cost £48 and include all materials (a wreath, plenty of foliage, ribbons, etc), tuition and Christmas refreshments. Booking is essential – please contact Jane Wightman via the Parish Office to book your place."
+        summary: "Make your own Christmas wreath with all materials, tuition and refreshments included; book through the parish office."
+        confidence: "medium"
+      - id: "churches/holy-trinity-westbury-on-trym#2e2044d7bb"
+        sourceId: "churches/holy-trinity-westbury-on-trym"
+        title: "Christingle Service"
+        occurrence:
+          kind: "single"
+          date: "2026-12-13"
+          startTime: "16:00"
+        status: "scheduled"
+        url: "https://www.westbury-parish-church.org.uk/advent-christmas/"
+        tags:
+          - "christmas"
+          - "family"
+          - "kids"
+        raw: "**Sunday 13th December** — Christingle service in aid of The Children’s Society, with Westbury-on-Trym C of E Academy, at 4pm"
+        summary: "A family Christingle service with the local C of E academy, raising money for The Children's Society."
+        confidence: "high"
+      - id: "churches/holy-trinity-westbury-on-trym#776fa14d32"
+        sourceId: "churches/holy-trinity-westbury-on-trym"
+        title: "Service of Nine Lessons and Carols"
+        occurrence:
+          kind: "single"
+          date: "2026-12-20"
+          startTime: "18:30"
+        status: "scheduled"
+        url: "https://www.westbury-parish-church.org.uk/advent-christmas/"
+        tags:
+          - "christmas"
+          - "classical"
+        raw: "**Sunday 20th December** — Service of Nine Lessons and Carols at 6.30pm (live-streamed)"
+        summary: "Nine Lessons and Carols in Westbury's medieval parish church; live-streamed too."
+        confidence: "high"
+      - id: "churches/holy-trinity-westbury-on-trym#436b6c3857"
+        sourceId: "churches/holy-trinity-westbury-on-trym"
+        title: "Crib Service"
+        occurrence:
+          kind: "single"
+          date: "2026-12-24"
+          startTime: "16:00"
+        status: "scheduled"
+        url: "https://www.westbury-parish-church.org.uk/advent-christmas/"
+        tags:
+          - "christmas"
+          - "family"
+          - "kids"
+        raw: "**Thursday 24th December, Christmas Eve** — Crib Service at 4pm"
+        summary: "A Christmas Eve crib service for families."
+        confidence: "high"
+      - id: "churches/holy-trinity-westbury-on-trym#d510a82da7"
+        sourceId: "churches/holy-trinity-westbury-on-trym"
+        title: "Midnight Mass"
+        occurrence:
+          kind: "single"
+          date: "2026-12-24"
+          startTime: "23:00"
+        status: "scheduled"
+        url: "https://www.westbury-parish-church.org.uk/advent-christmas/"
+        tags:
+          - "christmas"
+          - "late-night"
+        raw: "**Thursday 24th December, Christmas Eve** — Midnight Mass at 11pm"
+        summary: "Midnight Mass from 11pm on Christmas Eve."
+        confidence: "high"
+    notes: "Read both catalogued listings routes: /organ-elevenses/ (fetch.url) and /advent-christmas/ (200). Organ Elevenses recorded as one single per named player through March 2027. From the Advent page kept the music and Christmas family events (Christingle, Nine Lessons and Carols, Crib Service, Midnight Mass, the Bellringers' tree sale, wreath-making) and left out the said services, Compline, Teatime Church, Blue Christmas and the regular Sunday Eucharists. Not recorded: the Advent Trail of ten decorated trees 'From 1st December' — no end date given. The Advent Carol Service (29 Nov), FlyBy Choir Compline (30 Nov) and Tearfund service (3 Dec) have passed. Organ Elevenses is free with a suggested £5 donation, recorded as free."
+  - sourceId: "churches/bristol-harbourside-churches"
+    fetch:
+      ok: true
+      url: "https://www.bristolharboursidechurches.org/christmas-2026"
+      status: 200
+    events:
+      - id: "churches/bristol-harbourside-churches#54678cb990"
+        sourceId: "churches/bristol-harbourside-churches"
+        title: "Wreath Making"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+          startTime: "10:00"
+          endTime: "14:00"
+        status: "scheduled"
+        venue:
+          name: "Holy Trinity, Hotwells"
+        url: "https://hthandsscbristol.churchsuite.com/events/w6n9dmfa"
+        tags:
+          - "christmas"
+          - "workshop"
+          - "crafts"
+        raw: "Saturday 5th December, 10am-2pm – [Wreath Making](https://hthandsscbristol.churchsuite.com/events/w6n9dmfa) : join us to learn and create beautiful wreaths"
+        summary: "Learn to make a Christmas wreath at Holy Trinity, Hotwells."
+        confidence: "high"
+      - id: "churches/bristol-harbourside-churches#e7901d66bb"
+        sourceId: "churches/bristol-harbourside-churches"
+        title: "Clifton Singers Advent Concert"
+        occurrence:
+          kind: "single"
+          date: "2026-12-06"
+          startTime: "15:00"
+        status: "scheduled"
+        venue:
+          name: "Holy Trinity, Hotwells"
+        tags:
+          - "christmas"
+          - "classical"
+          - "live-music"
+        raw: "Sunday 6th December, 3pm - Clifton Singers Advent Concert– Get into the Christmas Spirit with songs from the Clifton Singers Choir."
+        summary: "The Clifton Singers choir give a Sunday-afternoon Advent concert of seasonal songs at Holy Trinity, Hotwells."
+        confidence: "high"
+      - id: "churches/bristol-harbourside-churches#080722a55b"
+        sourceId: "churches/bristol-harbourside-churches"
+        title: "Christingle Service"
+        occurrence:
+          kind: "single"
+          date: "2026-12-12"
+          startTime: "16:00"
+        status: "scheduled"
+        venue:
+          name: "Holy Trinity, Hotwells"
+        tags:
+          - "christmas"
+          - "family"
+          - "kids"
+        raw: "Saturday 12th December, 4pm – Christingle Service - A joyful family-friendly service celebrating Jesus as the Light of the World. Together we’ll build Christingles—each with its bright candle—to remind us of God’s love and the hope that shines in the darkness. All ages are welcome to join in this warm and meaningful Christmas tradition."
+        summary: "A family Christingle service where everyone builds their own candle-topped Christingle."
+        confidence: "high"
+      - id: "churches/bristol-harbourside-churches#e1f98cebce"
+        sourceId: "churches/bristol-harbourside-churches"
+        title: "Lunchtime Carols"
+        occurrence:
+          kind: "single"
+          date: "2026-12-15"
+          startTime: "12:30"
+        status: "scheduled"
+        venue:
+          name: "Saint Stephen's Church"
+        tags:
+          - "christmas"
+          - "drop-in"
+        raw: "Tuesday 15th December, 12:30pm – Lunchtime Carols - Hear the Christmas Story and sing favourite carols. Perfect for a Christmas break from work!"
+        summary: "A lunchtime break of carols and the Christmas story at Saint Stephen's in the Old City."
+        confidence: "high"
+      - id: "churches/bristol-harbourside-churches#26ec13ccd9"
+        sourceId: "churches/bristol-harbourside-churches"
+        title: "Community Carol Service"
+        occurrence:
+          kind: "single"
+          date: "2026-12-20"
+          startTime: "19:00"
+        status: "scheduled"
+        venue:
+          name: "Holy Trinity, Hotwells"
+        tags:
+          - "christmas"
+          - "community"
+          - "food-drink"
+        raw: "Sunday 20th December, 7pm – Community Carol Service: Hear the Christmas story, and sing your favourite carols. Mince pies and refreshments will be served after the service."
+        summary: "Hotwells' community carol service, with mince pies afterwards."
+        confidence: "high"
+      - id: "churches/bristol-harbourside-churches#48107a997f"
+        sourceId: "churches/bristol-harbourside-churches"
+        title: "Nativity Service"
+        occurrence:
+          kind: "single"
+          date: "2026-12-24"
+          startTime: "16:00"
+        status: "scheduled"
+        venue:
+          name: "Holy Trinity, Hotwells"
+        tags:
+          - "christmas"
+          - "family"
+          - "kids"
+        raw: "Thursday 24th December, 4pm - Nativity Service - Join us for our joyful Nativity Service as we retell the story of the very first Christmas! With carols, costumes, and plenty of smiles, children help bring the story of Jesus’ birth to life. A lovely celebration for the whole family!"
+        summary: "A Christmas Eve nativity where children in costume help tell the story, with carols."
+        confidence: "high"
+      - id: "churches/bristol-harbourside-churches#aeb4f487cb"
+        sourceId: "churches/bristol-harbourside-churches"
+        title: "Bethlehem Midnight Communion"
+        occurrence:
+          kind: "single"
+          date: "2026-12-24"
+          startTime: "21:00"
+        status: "scheduled"
+        venue:
+          name: "Saint Stephen's Church"
+        tags:
+          - "christmas"
+          - "late-night"
+        raw: "Thursday 24th December, 9pm – Bethlehem Midnight Communion - A traditional candle-lit service as midnight falls in Bethlehem"
+        summary: "A candlelit Christmas Eve communion timed for midnight in Bethlehem — 9pm in Bristol."
+        confidence: "high"
+    notes: "Read the catalogued Christmas 2026 page. Venue set per event: Holy Trinity (Clifton Vale, Hotwells) or Saint Stephen's (St Stephen's Street, BS1), neither separately catalogued. Not recorded: Resonate: Cider and Carols (Tue 1 Dec, passed) and Christmas Day Family Communion (a plain communion). The page's only image is a generic stock header, so events carry none. Only two rows link out (to ChurchSuite); the rest have no link."
+  - sourceId: "churches/bristol-district-organists-association"
+    fetch:
+      ok: true
+      url: "https://www.bdoa.org.uk/public-events/"
+      status: 200
+    events:
+      - id: "churches/bristol-district-organists-association#9b3402db56"
+        sourceId: "churches/bristol-district-organists-association"
+        title: "JOHN DAVENPORT - Saturday Morning Organ Treats"
+        subcategory: "Public recitals"
+        occurrence:
+          kind: "single"
+          date: "2026-12-12"
+          startTime: "10:30"
+          endTime: "11:45"
+        status: "scheduled"
+        venue:
+          name: "Redland Park URC Church"
+        url: "https://www.bdoa.org.uk/events/december-organ-treats/"
+        tags:
+          - "classical"
+          - "live-music"
+        raw: "**JOHN DAVENPORT - Saturday Morning Organ Treats** — Sat 12 Dec 2026, 10:30 am - 11:45 am, Redland Park URC Church.
+
+
+          The series of Saturday Morning Organ Treats concerts continue at Redland Park United Reformed Church. Tea, Coffee and Cake at 10.30am followed at 11am by 45 mins of music, played this month by John Davenport, Director of Music at All Saints Clifton."
+        summary: "John Davenport, Director of Music at All Saints Clifton, plays 45 minutes of organ music after tea, coffee and cake at Redland Park URC."
+        confidence: "high"
+      - id: "churches/bristol-district-organists-association#d21b86d956"
+        sourceId: "churches/bristol-district-organists-association"
+        title: "PAUL WALTON - La Nativité du Seigneur"
+        subcategory: "Public recitals"
+        occurrence:
+          kind: "single"
+          date: "2026-12-14"
+          startTime: "19:00"
+          endTime: "21:00"
+        status: "scheduled"
+        venue:
+          sourceId: "churches/bristol-cathedral"
+        url: "https://www.bdoa.org.uk/events/bristol-cathedral-la-nativite-du-seigneur/"
+        tags:
+          - "christmas"
+          - "classical"
+          - "live-music"
+        raw: "**PAUL WALTON - La Nativité du Seigneur** — Mon 14 Dec 2026, 7:00 pm - 9:00 pm, Bristol Cathedral.
+
+
+          Paul Walton's annual performance of Messiaen's La Nativité du Seigneur takes place this year on Monday 14th December at 7.00 pm in Bristol Cathedral."
+        summary: "Paul Walton's annual performance of Messiaen's Nativity cycle on the cathedral organ."
+        confidence: "high"
+      - id: "churches/bristol-district-organists-association#c941a9f894"
+        sourceId: "churches/bristol-district-organists-association"
+        title: "BRISTOL CATHEDRAL - LUKE BOND"
+        subcategory: "Public recitals"
+        occurrence:
+          kind: "single"
+          date: "2026-12-15"
+          startTime: "13:15"
+          endTime: "14:00"
+        status: "scheduled"
+        venue:
+          sourceId: "churches/bristol-cathedral"
+        url: "https://www.bdoa.org.uk/events/bristol-cathedral-luke-bond/"
+        tags:
+          - "classical"
+          - "live-music"
+        raw: "**BRISTOL CATHEDRAL - LUKE BOND** — Tue 15 Dec 2026, 1:15 pm - 2:00 pm, Bristol Cathedral.
+
+
+          Luke Bond, Tuesday 15th December Throughout 2026, Bristol Cathedral is celebrating the return of its historic organ following 18 months of meticulous restoration. Many of [...]"
+        summary: "Luke Bond's Tuesday lunchtime recital on the restored cathedral organ."
+        confidence: "high"
+      - id: "churches/bristol-district-organists-association#a9591339ad"
+        sourceId: "churches/bristol-district-organists-association"
+        title: "RICHARD JOHNSON - ORGAN ELEVENSES"
+        subcategory: "Public recitals"
+        occurrence:
+          kind: "single"
+          date: "2026-12-19"
+          startTime: "10:30"
+          endTime: "11:45"
+        status: "scheduled"
+        venue:
+          sourceId: "churches/holy-trinity-westbury-on-trym"
+        url: "https://www.bdoa.org.uk/events/richard-johnson-organ-elevenses-2/"
+        tags:
+          - "christmas"
+          - "classical"
+          - "live-music"
+        raw: "**RICHARD JOHNSON - ORGAN ELEVENSES** — Sat 19 Dec 2026, 10:30 am - 11:45 am, Westbury-on-Trym Parish Church.
+
+
+          Hot drinks and cake are served from 1030; the music begins at 11.00 and lasts around 40 mins."
+        summary: "Richard Johnson's festive Organ Elevenses at Westbury-on-Trym: cake from 10.30, music at 11."
+        confidence: "high"
+      - id: "churches/bristol-district-organists-association#c2f40b8d86"
+        sourceId: "churches/bristol-district-organists-association"
+        title: "NIGEL DAVIES - Saturday Morning Organ Treats"
+        subcategory: "Public recitals"
+        occurrence:
+          kind: "single"
+          date: "2027-01-23"
+          startTime: "10:30"
+          endTime: "11:45"
+        status: "scheduled"
+        venue:
+          name: "Redland Park URC Church"
+        url: "https://www.bdoa.org.uk/events/nigel-davies-saturday-morning-organ-treats/"
+        tags:
+          - "classical"
+          - "live-music"
+        raw: "**NIGEL DAVIES - Saturday Morning Organ Treats** — Sat 23 Jan 2027, 10:30 am - 11:45 am, Redland Park URC Church.
+
+
+          The series of Saturday Morning Organ Treats concerts continue at Redland Park United Reformed Church. Tea, Coffee and Cake at 10.30am followed at 11am by 45 mins of music, performed this month by Nigel Davies."
+        summary: "Nigel Davies plays the January Organ Treat at Redland Park URC, after tea and cake."
+        confidence: "high"
+      - id: "churches/bristol-district-organists-association#82eac63bb1"
+        sourceId: "churches/bristol-district-organists-association"
+        title: "ASHLEY MARSHFIELD - Saturday Morning Organ Treats"
+        subcategory: "Public recitals"
+        occurrence:
+          kind: "single"
+          date: "2027-02-20"
+          startTime: "10:30"
+          endTime: "11:45"
+        status: "scheduled"
+        venue:
+          name: "Redland Park URC Church"
+        url: "https://www.bdoa.org.uk/events/ashley-marshfield-organ-treats/"
+        tags:
+          - "classical"
+          - "live-music"
+        raw: "**ASHLEY MARSHFIELD - Saturday Morning Organ Treats** — Sat 20 Feb 2027, 10:30 am - 11:45 am, Redland Park URC Church.
+
+
+          The series of Saturday Morning Organ Treats concerts continue at Redland Park United Reformed Church. Tea, Coffee and Cake at 10.30am followed at 11am by 45 mins of music. This month's soloist is Ashley Marshfield, Director of Music at King's Bruton, Somerset."
+        summary: "Ashley Marshfield, Director of Music at King's Bruton, plays the February Organ Treat."
+        confidence: "high"
+      - id: "churches/bristol-district-organists-association#7aeeb44306"
+        sourceId: "churches/bristol-district-organists-association"
+        title: "DAVID BEDNALL - Saturday Morning Organ Treats"
+        subcategory: "Public recitals"
+        occurrence:
+          kind: "single"
+          date: "2027-03-20"
+          startTime: "10:30"
+          endTime: "11:45"
+        status: "scheduled"
+        venue:
+          name: "Redland Park URC Church"
+        url: "https://www.bdoa.org.uk/events/david-bednall-organ-treats/"
+        tags:
+          - "classical"
+          - "live-music"
+        raw: "**DAVID BEDNALL - Saturday Morning Organ Treats** — Sat 20 Mar 2027, 10:30 am - 11:45 am, Redland Park URC Church.
+
+
+          The series of Saturday Morning Organ Treats concerts continue at Redland Park United Reformed Church. Tea, Coffee and Cake at 10.30am followed at 11am by 45 mins of music, performed this month by David Bednall."
+        summary: "David Bednall plays the March Organ Treat at Redland Park URC."
+        confidence: "high"
+      - id: "churches/bristol-district-organists-association#69333b5550"
+        sourceId: "churches/bristol-district-organists-association"
+        title: "Saturday Morning Organ Treats"
+        subcategory: "Public recitals"
+        occurrence:
+          kind: "single"
+          date: "2027-04-17"
+          startTime: "10:30"
+          endTime: "11:45"
+        status: "scheduled"
+        venue:
+          name: "Redland Park URC Church"
+        url: "https://www.bdoa.org.uk/events/saturday-morning-organ-treats/"
+        tags:
+          - "classical"
+          - "live-music"
+        raw: "**Saturday Morning Organ Treats** — Sat 17 Apr 2027, 10:30 am - 11:45 am, Redland Park URC Church.
+
+
+          The series of Saturday Morning Organ Treats concerts continue at Redland Park United Reformed Church. Tea, Coffee and Cake at 10.30am followed at 11am by 45 mins of music."
+        summary: "April's Organ Treat at Redland Park URC; the player is not yet named."
+        confidence: "high"
+      - id: "churches/bristol-district-organists-association#c259760e36"
+        sourceId: "churches/bristol-district-organists-association"
+        title: "ANDREW MILLINGTON - Saturday Morning Organ Treats"
+        subcategory: "Public recitals"
+        occurrence:
+          kind: "single"
+          date: "2027-05-22"
+          startTime: "10:30"
+          endTime: "11:45"
+        status: "scheduled"
+        venue:
+          name: "Redland Park URC Church"
+        url: "https://www.bdoa.org.uk/events/andrew-millington-organ-treats/"
+        tags:
+          - "classical"
+          - "live-music"
+        raw: "**ANDREW MILLINGTON - Saturday Morning Organ Treats** — Sat 22 May 2027, 10:30 am - 11:45 am, Redland Park URC Church.
+
+
+          The series of Saturday Morning Organ Treats concerts continue at Redland Park United Reformed Church. Tea, Coffee and Cake at 10.30am followed at 11am by 45 mins of music. The soloist this month is Andrew Millington."
+        summary: "Andrew Millington plays the May Organ Treat at Redland Park URC."
+        confidence: "high"
+    notes: "Public Recitals page lists nine recitals from 12 Dec 2026 to 22 May 2027 — the whole forward list. Venue set per event: cathedral and Westbury rows point to their catalogued sources (and duplicate rows there); Redland Park URC is not catalogued. Prices are not printed, so left off. The 17 Apr 2027 Organ Treat has no player named yet."

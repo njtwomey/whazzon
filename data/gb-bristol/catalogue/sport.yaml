@@ -9,7 +9,13 @@ sources:
     category: sport
     kind: organiser
     status: provisional
-    url: https://www.bcfc.co.uk/match-centre/teams/bristol-city/fixtures
+    url:
+      - role: listings
+        url: https://www.bcfc.co.uk/match-centre/teams/bristol-city/fixtures/
+      - role: ics
+        url: https://www.bcfc.co.uk/wp-json/afz/v1/fixtures/ical/upcoming/men
+        note: >-
+          The fixtures page's own "ADD ALL" calendar button (X-WR-CALNAME "Bristol City FC First Team Fixtures Upcoming"). The whole remaining season — 28 fixtures from 5 Dec 2026 to 1 May 2027 on 2026-12-04 — with competition, ground and match-centre link, where the page shows a rolling window of about nine.
     area: Ashton Gate
     tags: [ football, fixtures, ticketed ]
     cadence: weekly
@@ -22,7 +28,7 @@ sources:
       HTML. Only about the next ten fixtures appear, so this is not the whole
       season — the page is a rolling window, not a season list.
     notes: >-
-      Verified 2026-08-17: /fixtures/ is gone, the club moved to /match-centre/teams/bristol-city/fixtures. Page header reads "Bristol City", and ten dated fixtures are server-rendered, starting Birmingham City v Bristol City, Saturday 22 August 2026, 12:30.
+      Verified 2026-08-17: /fixtures/ is gone, the club moved to /match-centre/teams/bristol-city/fixtures. Page header reads "Bristol City", and ten dated fixtures are server-rendered, starting Birmingham City v Bristol City, Saturday 22 August 2026, 12:30. Curated 2026-12-04: url became a list: the listings page (now with its trailing slash, which the bare path redirects to) plus an ics route for the club's own season feed, which the 2026-08-28 and 2026-09-11 harvests both read. Re-checked today: the feed answered 200 with 28 VEVENTs, Bristol City v Swansea City on 5 Dec 2026 first, and the fixtures page still links it.
     addedAt: "2026-08-16"
     address:
       lat: 51.453802

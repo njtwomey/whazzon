@@ -114,3 +114,79 @@ sources:
     notes: >-
       Closed 2026-08-17 — a lapsed domain with no successor site. bristolfoodconnections.com still resolves but 301s straight to https://kavarnadecatur.com/, an unrelated US business, so the 200 that check-urls sees is somebody else's page. Bristol Food Network files the festival under past projects and states "Bristol Food Network ran the Bristol Food Connections festival in 2014, 15 & 16. In 2017 a new independent organisation was set up to run the festival, Food Connections CIC", giving no website for that CIC; no later edition is traceable. URL left pointing at the dead domain deliberately: check-urls skips closed sources, so it records what was catalogued without being re-flagged. Bristol Food Fest (Canons Marsh, 6-7 June 2026) is a separate free street-food festival, not this one, and would be a new source rather than a rename.
     addedAt: "2026-08-16"
+
+  - id: food-drink/lost-and-grounded
+    name: Lost and Grounded Brewers — taproom
+    category: food-drink
+    kind: venue
+    status: provisional
+    url: https://www.lostandgrounded.co.uk/taproom-events
+    area: St Philips
+    address:
+      street: 91 Whitby Road
+      city: Bristol
+      postcode: BS4 4AR
+    tags:
+      - brewery
+      - taproom
+      - beer
+      - markets
+      - christmas
+    cadence: monthly
+    hints: |
+      Short page that mixes standing items (taproom hours, weekend street-food
+      residency, brewery tours) with one-off events. Record only the one-offs
+      as events, plus tours as `recurring` if a pattern is stated. Big annual
+      events include the Oktoberfest and a pre-Christmas gift market (Mr.
+      Hippo's Winter Emporium).
+    notes: "Verified 2026-12-04: page \"Taproom & Events — Lost and Grounded Brewers\" lists \"Mr. Hippo's Winter Emporium Fri 4th + Sat 5th December\" and Brewery Tours. The address is from /contact."
+    addedAt: 2026-12-04
+
+  - id: food-drink/square-food-foundation
+    name: Square Food Foundation
+    category: food-drink
+    kind: venue
+    status: provisional
+    url: https://www.squarefoodfoundation.co.uk/courses-classes/
+    homepage: https://www.squarefoodfoundation.co.uk/
+    area: Knowle West
+    address:
+      street: The Park, Daventry Road
+      city: Bristol
+      postcode: BS4 1DQ
+    tags:
+      - cookery-school
+      - classes
+      - charity
+      - family
+      - free
+    cadence: monthly
+    hints: |
+      Charity cookery school. Each class type is a card with an age range and
+      dates (e.g. holiday classes for 8–14s, 21 and 22 Dec 2026). Record
+      one-off dated classes as single events and multi-week courses as
+      `recurring`. Corporate team-building and recipe kits are not public
+      events. /events redirects here.
+    notes: 'Verified 2026-12-04: /events 301s to /courses-classes/, titled "Courses & classes". It lists holiday classes "Age range 8–14 / One-off classes / Dates 21st + 22nd December 2026" and Food leaders "10th + 11th February". The address is from the footer.'
+    addedAt: 2026-12-04
+
+  - id: food-drink/bristol-vegan-christmas-market
+    name: Bristol Vegan Christmas Market
+    category: food-drink
+    kind: festival
+    status: provisional
+    url: https://veganchristmasmarket.co.uk/bristol/
+    tags:
+      - christmas
+      - vegan
+      - market
+      - food
+      - gifts
+    cadence: quarterly
+    hints: |
+      Christmas-only, one day a year. Indoors at the Elmgrove Centre, Redland
+      (BS6 6AH, per the page), 10am–4pm, £3 on the door. Record it as a single
+      event with the venue in the event. The organiser's Cardiff and Gloucester
+      markets are on sibling pages and are out of area.
+    notes: 'Verified 2026-12-04: page "Bristol – Vegan Christmas Market Co". It reads "held at the Elmgrove Centre, Elmgrove Road, Redland, BS6 6AH 12th December 2026 ... 10am to 4pm". No address is set on the source because the organiser is not the venue.'
+    addedAt: 2026-12-04

@@ -1,0 +1,578 @@
+schema: "whazzon.harvest/1"
+locationId: "gb-bristol"
+date: "2026-12-04"
+category: "festivals"
+harvestedAt: "2026-12-04T17:51:51Z"
+prompt:
+  name: "stage2-harvest"
+  version: "5"
+model: "claude-opus-5-5"
+observations:
+  - sourceId: "festivals/bristol-harbour-festival"
+    fetch:
+      ok: true
+      url: "https://www.bristolharbourfestival.co.uk/"
+      status: 200
+    events:
+      - id: "festivals/bristol-harbour-festival#a35e7402ab"
+        sourceId: "festivals/bristol-harbour-festival"
+        title: "Bristol Harbour Festival 2027"
+        occurrence:
+          kind: "undated"
+          note: "The homepage banner reads \"2027 DATES COMING SOON\" and gives no date, month or weekend for the 2027 edition."
+        status: "scheduled"
+        url: "https://www.bristolharbourfestival.co.uk/"
+        tags:
+          - "festival"
+          - "outdoor"
+          - "free-entry"
+          - "family"
+          - "multi-day"
+        raw: "Homepage banner: **2027 DATES COMING SOON**.
+
+
+          The hero still carries the finished edition, \"Bristol Harbour Festival 17-19 July 2026\", with its layout \"along the harbourside, from Thekla to Underfall Yard, with the water at its centre\".\n"
+        summary: "Bristol's big free harbourside weekend of music, dance, circus and boats, confirmed for 2027 but not yet dated — the site says only that dates are coming soon."
+        confidence: "medium"
+    notes: "Two fetches (programme-at-a-glance and homepage, both www). The programme page still holds the full 17-19 July 2026 running order by weekday only, all of it finished, so none of it is recorded. The homepage banner now reads \"2027 DATES COMING SOON\" — new since the August runs — and that is recorded as one undated row. No Christmas or winter programming of any kind. The homepage still carries the stale 2024 line \"Friday 19th - Sunday 21st July 2024\" lower down."
+  - sourceId: "festivals/balloon-fiesta"
+    fetch:
+      ok: true
+      url: "https://bristolballoonfiesta.co.uk/"
+      status: 200
+    events:
+      - id: "festivals/balloon-fiesta#292adc5c4d"
+        sourceId: "festivals/balloon-fiesta"
+        title: "Bristol International Balloon Fiesta 2027"
+        occurrence:
+          kind: "run"
+          start: "2027-08-13"
+          end: "2027-08-15"
+        status: "scheduled"
+        timesText: "Mass ascents approx 6am and 6pm each day, weather permitting; opening ceremony Friday morning; Nightglow Friday and Saturday evenings; closing ceremony approx 7pm Sunday. \"Schedule coming soon.\""
+        url: "https://bristolballoonfiesta.co.uk/"
+        price:
+          free: true
+          text: "\"The Fiesta is free-to-attend, and you do not require a ticket unless you plan to drive to the event.\""
+        tags:
+          - "festival"
+          - "outdoor"
+          - "family"
+          - "free-entry"
+          - "multi-day"
+        raw: "**13th - 15th August 2027** — \"from Friday 13 to Sunday 15 August 2027\".
+
+
+          - **Friday 13 August**: \"Witness the opening of the Fiesta on Friday 13 August, with our morning opening ceremony\", plus the evening Nightglow.
+
+          - **Saturday 14 August**: over 100 hot air balloons in mass ascents at dawn and dusk, weather permitting, alongside arena entertainment.
+
+          - **Sunday 15 August**: \"Wrap up the Fiesta weekend on Sunday 15 August, with our final day of entertainment.\" Closing ceremony approx 7pm.
+
+
+          Each day: \"Schedule coming soon.\"\n"
+        summary: "Three free days of mass balloon ascents at dawn and dusk over Ashton Court, with Nightglows on the Friday and Saturday evenings. Day-by-day schedules are still to come."
+        confidence: "high"
+    notes: "One fetch. The homepage now lays out the 2027 edition day by day (Fri 13 - Sun 15 August 2027; weekdays check for 2027) with approximate ascent times but \"Schedule coming soon\" for each day. Same title as the August runs, so it re-observes the same row. Nothing in December or January. Links to /whats-on/a-day-in-a-nutshell and /whats-on/fiesta-city were not followed."
+  - sourceId: "festivals/upfest"
+    fetch:
+      ok: true
+      url: "https://www.upfest.co.uk/whats-on/"
+      status: 200
+    events:
+      - id: "festivals/upfest#e443d5d540"
+        sourceId: "festivals/upfest"
+        title: "24 Walls of Christmas"
+        occurrence:
+          kind: "run"
+          start: "2026-12-01"
+          end: "2026-12-24"
+        status: "scheduled"
+        url: "https://www.upfest.co.uk/whats-on/24-walls-of-christmas/"
+        image: "https://upfest.lon1.digitaloceanspaces.com/wp-content/uploads/2026/11/05150711/IMG_8409-768x903.jpg"
+        tags:
+          - "christmas"
+          - "street-art"
+          - "exhibition"
+          - "free-entry"
+        raw: "**[24 walls of Christmas](https://www.upfest.co.uk/whats-on/24-walls-of-christmas/)** — 1 – 24 December 2026.
+
+
+          \"A window advent calendar of scale-model Upfest walls by RaygunsAndRobots.\"\n"
+        summary: "A window advent calendar: each day of December a new scale-model Upfest wall by RaygunsAndRobots appears in the window."
+        confidence: "medium"
+      - id: "festivals/upfest#84bed02818"
+        sourceId: "festivals/upfest"
+        title: "Upfest Christmas Show 2026"
+        occurrence:
+          kind: "run"
+          start: "2026-12-04"
+          end: "2026-12-24"
+        status: "scheduled"
+        url: "https://www.upfest.co.uk/whats-on/upfest-christmas-show-2026/"
+        image: "https://upfest.lon1.digitaloceanspaces.com/wp-content/uploads/2026/11/05133052/Upfest-Christmas-Show-768x1023.jpg"
+        tags:
+          - "christmas"
+          - "exhibition"
+          - "street-art"
+          - "illustration"
+          - "contemporary"
+        raw: "**[Upfest Christmas Show 2026](https://www.upfest.co.uk/whats-on/upfest-christmas-show-2026/)** — 4 – 24 December 2026.
+
+
+          \"A brand-new festive show of street art, illustration and contemporary art.\"\n"
+        summary: "A festive selling show of street art, illustration and contemporary art at the Upfest Gallery, opening today and running to Christmas Eve."
+        confidence: "high"
+      - id: "festivals/upfest#ce0ec9fce1"
+        sourceId: "festivals/upfest"
+        title: "Late Night Christmas Shopping at Upfest Gallery"
+        occurrence:
+          kind: "single"
+          date: "2026-12-10"
+        status: "scheduled"
+        timesText: "Until 7pm"
+        url: "https://www.upfest.co.uk/whats-on/late-night-christmas-shopping-at-upfest-gallery/"
+        image: "https://upfest.lon1.digitaloceanspaces.com/wp-content/uploads/2026/11/05133047/Late-night-Christmas-shopping-768x1024.jpeg"
+        tags:
+          - "christmas"
+          - "late-opening"
+          - "street-art"
+        raw: "**[Late Night Christmas Shopping at Upfest Gallery](https://www.upfest.co.uk/whats-on/late-night-christmas-shopping-at-upfest-gallery/)** — 10 & 17 December 2026, until 7pm.
+
+
+          \"Christmas shopping, but make it colourful!\"\n"
+        summary: "The Upfest Gallery stays open until 7pm for Christmas shopping among prints, originals and gifts from street artists (first of two late nights)."
+        confidence: "high"
+      - id: "festivals/upfest#a90972d7db"
+        sourceId: "festivals/upfest"
+        title: "Late Night Christmas Shopping at Upfest Gallery"
+        occurrence:
+          kind: "single"
+          date: "2026-12-17"
+        status: "scheduled"
+        timesText: "Until 7pm"
+        url: "https://www.upfest.co.uk/whats-on/late-night-christmas-shopping-at-upfest-gallery/"
+        image: "https://upfest.lon1.digitaloceanspaces.com/wp-content/uploads/2026/11/05133047/Late-night-Christmas-shopping-768x1024.jpeg"
+        tags:
+          - "christmas"
+          - "late-opening"
+          - "street-art"
+        raw: "**[Late Night Christmas Shopping at Upfest Gallery](https://www.upfest.co.uk/whats-on/late-night-christmas-shopping-at-upfest-gallery/)** — 10 & 17 December 2026, until 7pm.
+
+
+          \"Christmas shopping, but make it colourful!\"\n"
+        summary: "The Upfest Gallery stays open until 7pm for Christmas shopping among prints, originals and gifts from street artists (second of two late nights)."
+        confidence: "high"
+      - id: "festivals/upfest#feca51a159"
+        sourceId: "festivals/upfest"
+        title: "RaygunsAndRobots Model Walls Exhibition"
+        occurrence:
+          kind: "run"
+          start: "2027-01-02"
+          end: "2027-01-30"
+        status: "scheduled"
+        url: "https://www.upfest.co.uk/whats-on/raygunsandrobots-model-walls-exhibition/"
+        image: "https://upfest.lon1.digitaloceanspaces.com/wp-content/uploads/2026/11/05133005/IMG_8402-1-768x993.jpg"
+        tags:
+          - "exhibition"
+          - "street-art"
+          - "sculpture"
+        raw: "**[RaygunsAndRobots Model Walls Exhibition](https://www.upfest.co.uk/whats-on/raygunsandrobots-model-walls-exhibition/)** — 2 – 30 January 2027.
+
+
+          \"A miniature celebration of Bristol's street art culture by RaygunsAndRobots.\"\n"
+        summary: "RaygunsAndRobots' scale models of Bristol street-art walls, shown together after their advent-calendar run in the window."
+        confidence: "high"
+    notes: "Two fetches. The catalogued /festivals/ page is unchanged (Upfest 2026 and Weston Wallz 2026 under \"Upcoming\", no dates, no 2027/2028 edition named), so the existing undated Upfest row is deliberately not re-recorded — a different note would fork it. The dated programme lives at **/whats-on/**, which the catalogue does not record: it lists four Upfest Gallery events (North Street), all recorded here — a December window advent calendar, the Christmas Show (4-24 Dec), two late-night shopping evenings (10 and 17 Dec, recorded as two rows, no weekdays printed) and a January model-walls exhibition. No start times or prices printed; free-entry on the window display is inferred from its being a window and is the only tag not stated. Catalogue handover: add https://www.upfest.co.uk/whats-on/ as the listings route."
+  - sourceId: "festivals/st-pauls-carnival"
+    fetch:
+      ok: true
+      url: "https://www.stpaulscarnival.net/news"
+      status: 200
+    events: []
+    notes: "Two fetches (homepage and /news). No dated events at all. The newest items are a board/advisory-board webinar post (20 Oct 2026, no event date) and a Black History Month round-up (14 Oct). A post \"Building towards Carnival 2027 and beyond\" speaks of \"the successful return of a full-scale St Pauls Carnival in 2027\" — still a year only. The existing undated 2027 row from 2026-08-28 still stands and is not re-recorded (a reworded note would fork it). No Christmas or New Year activity."
+  - sourceId: "festivals/bristol-pride"
+    fetch:
+      ok: true
+      url: "https://www.bristolpride.co.uk/events/"
+      status: 200
+    events:
+      - id: "festivals/bristol-pride#668e38cde1"
+        sourceId: "festivals/bristol-pride"
+        title: "Pillion"
+        occurrence:
+          kind: "single"
+          date: "2026-12-17"
+          startTime: "20:00"
+        status: "scheduled"
+        venue:
+          sourceId: "cinema/watershed"
+        url: "https://bristolpride.co.uk/events/pillion/"
+        image: "https://bristolpride.co.uk/wp-content/uploads/2026/11/2e03fafefb1ca65b636dd709dd25c042f824ddc6dd700022a005128248ec9161._SX1080_FMpng_-e1794501131360-1500x1000-c-default.png"
+        price:
+          free: false
+          text: "£12/9.50/7"
+          min: 7
+          max: 12
+          currency: "GBP"
+        tags:
+          - "screening"
+          - "lgbtq"
+          - "christmas"
+          - "arthouse"
+        raw: "**Pillion** — Friday 17 December, 8pm — Watershed — £12/9.50/7.
+
+
+          \"A very special anniversary screening of Pillion at the Watershed.\" [Book at Watershed](https://www.watershed.co.uk/whatson/14443/pillion)\n"
+        summary: "Bristol Pride's festive screening of Pillion, the dom-sub biker romance set over the Christmas holidays, introduced by Pride's director and followed by a Queer Vision social in the Watershed bar."
+        description: "Listed by Watershed as part of \"Festive Fun at Watershed: Pillion\", Thu 17 Dec, 20:00 (ends 21:56).
+
+
+          A quiet, unassuming Londoner named Colin starts a dom-sub relationship with a towering biker called Ray over the Christmas holidays, and learns about its pleasures, pains, and his own limits.
+
+
+          Introduced by Daryn Carter, Director of Bristol Pride, and followed by a social meet-up in the Café & Bar hosted by Queer Vision Film Festival.\n"
+        confidence: "high"
+      - id: "festivals/bristol-pride#1881bf4912"
+        sourceId: "festivals/bristol-pride"
+        title: "Bristol Pride 2027"
+        occurrence:
+          kind: "run"
+          start: "2027-06-26"
+          end: "2027-07-11"
+        status: "scheduled"
+        url: "https://www.bristolpride.co.uk/events/"
+        tags:
+          - "festival"
+          - "lgbtq"
+          - "community"
+          - "multi-day"
+        raw: "Header: **2027: 26 June - 11 July** · **Pride Day: Sat 10 July**.\n"
+        summary: "Bristol Pride's 2027 fortnight of events across the city, building to Pride Day on the Downs on Saturday 10 July. Only Pride Day is listed so far."
+        confidence: "high"
+      - id: "festivals/bristol-pride#7dfa23ea5a"
+        sourceId: "festivals/bristol-pride"
+        title: "Pride Day 2027"
+        occurrence:
+          kind: "single"
+          date: "2027-07-10"
+          startTime: "12:00"
+        status: "scheduled"
+        venue:
+          name: "The Downs"
+        url: "https://bristolpride.co.uk/events/pride-day/"
+        image: "https://bristolpride.co.uk/wp-content/uploads/2026/01/PRIDE25_SHOTAWAY_ALL_375-scaled-e1769535452909-1500x1000-c-default.jpg"
+        price:
+          free: false
+          text: "£ various"
+        tags:
+          - "festival"
+          - "lgbtq"
+          - "outdoor"
+          - "live-music"
+          - "community"
+        raw: "**Pride Day 2027** — Saturday 10 July, 12pm — The Downs — £ various.
+
+
+          \"Pride Day 2027 will take place on Saturday 10 July on The Downs.\" [Book Tickets](https://bristolpride.co.uk/tickets/)\n"
+        summary: "Bristol Pride's main day on the Downs, the centrepiece of the 2027 festival fortnight. Tickets are on sale or due imminently; the page says both."
+        confidence: "high"
+    notes: "Three fetches: the events index, the Pillion and Pride Day pages (both opened since the index gives titles and dates only), plus one fetch of the Watershed page Pillion links to. **Weekday conflict, resolved:** Bristol Pride prints Pillion as \"Friday 17 December\", but 17 December 2026 is a Thursday, and Watershed's own page lists it \"Thu 17 Dec, 20:00\" under its festive season; the image was uploaded 2026/11 — so 2026-12-17 is recorded, with Pride's wrong weekday left verbatim in raw. The index also still shows \"The Official Afterparty, Saturday 11 July\" at O2 Academy, which is the finished 2026 afterparty (11 July is a Saturday in 2026, a Sunday in 2027) and is not recorded. 2027 dates are new: \"2027: 26 June - 11 July\", Pride Day Sat 10 July (weekdays check). The Pride Day page says 2027 tickets \"go on sale on 27 November\" and also \"2027 Tickets On Sale soon!\". The heading still reads \"Bristol Pride 2026 | 27 June - 12 July\"."
+  - sourceId: "festivals/love-saves-the-day"
+    fetch:
+      ok: true
+      url: "https://www.lovesavestheday.org/"
+      status: 200
+    events:
+      - id: "festivals/love-saves-the-day#31ba3c1cb9"
+        sourceId: "festivals/love-saves-the-day"
+        title: "Love Saves the Day 2027"
+        occurrence:
+          kind: "run"
+          start: "2027-05-29"
+          end: "2027-05-30"
+        status: "scheduled"
+        url: "https://tickets.lovesavestheday.org/events/95955/love-saves-the-day-2027/"
+        tags:
+          - "festival"
+          - "live-music"
+          - "electronic"
+          - "outdoor"
+          - "multi-day"
+        raw: "**LOVE SAVES THE DAY RETURNS FOR 2027** — **29-30 MAY**, ASHTON COURT, BRISTOL.
+
+
+          Image alt text: \"Love Saves 2027, Ashton Court, 29th & 30th of May.\" [Buy tickets](https://tickets.lovesavestheday.org/events/95955/love-saves-the-day-2027/) · [See Tickets](https://lovesavestheday.seetickets.com/event/love-saves-the-day/ashton-court/3751131)\n"
+        summary: "Bristol's biggest music festival returns to Ashton Court over the late-May bank holiday weekend; no lineup announced yet."
+        confidence: "medium"
+    notes: "Two fetches (homepage and /buytickets). The 2027 edition is now dated: \"LOVE SAVES THE DAY RETURNS FOR 2027 / 29-30 MAY / ASHTON COURT, BRISTOL\", year from the heading and alt text; 29 May 2027 is a Saturday, but the page prints no weekday, so medium confidence. No prices or lineup printed. **For the fold:** the 2026-08-28 run recorded \"Love Saves the Day 2027\" as `undated`; this dated row gets a different id, so that undated row will be carried indefinitely as a duplicate and wants retiring. Ticket links point to tickets.lovesavestheday.org and lovesavestheday.seetickets.com — candidate booking routes. Mail binding matched nothing this pull."
+  - sourceId: "festivals/forwards"
+    fetch:
+      ok: true
+      url: "https://www.forwardsbristol.co.uk/"
+      status: 200
+    events:
+      - id: "festivals/forwards#68f18b6aa1"
+        sourceId: "festivals/forwards"
+        title: "The Chemical Brothers — FORWARDS 2027"
+        occurrence:
+          kind: "single"
+          date: "2027-08-29"
+        status: "scheduled"
+        url: "https://forwardsbristol.seetickets.com/event/forwards-bristol/clifton-downs/3760821"
+        image: "https://cdn.prod.website-files.com/68b702cccff3664ee890de7d/6b06baee8b66705e319be967_TCB%20MOB%20WEB.jpg"
+        price:
+          free: false
+          text: "Earlybird day £55.50 + Charity Donation + Downs Levy (£64.28 total); weekend £109.80 (£122.93 total). Earlybirds went off sale at midnight on 1 December and prices rose; current prices not printed."
+        tags:
+          - "festival"
+          - "live-music"
+          - "electronic"
+          - "headliner"
+          - "outdoor"
+        raw: "**THE CHEMICAL BROTHERS headline Sunday at FORWARDS** — \"The duo will headline Sunday 29th August with a brand new live show.\"
+
+
+          \"For its sixth festival edition, FORWARDS will unveil a refreshed format centred around its major main stage… A dynamic bill of cutting edge global music artists and local talent will also be announced alongside a wider FORWARDS offering in spring 2027.\"\n"
+        summary: "The Chemical Brothers headline the Sunday of Forwards 2027 on the Downs with a new live show; the rest of the bill comes in spring."
+        confidence: "high"
+      - id: "festivals/forwards#c44f487415"
+        sourceId: "festivals/forwards"
+        title: "Bicep — FORWARDS 2027"
+        occurrence:
+          kind: "undated"
+          note: "The website says \"BICEP & The Chemical Brothers headline FORWARDS 2027\" and \"FORWARDS will return in 2027\" without saying which day Bicep play; only the Sunday, 29 August, is dated anywhere (in the newsletter, for The Chemical Brothers)."
+        status: "scheduled"
+        url: "https://forwardsbristol.seetickets.com/event/forwards-bristol/clifton-downs/3760821"
+        image: "https://cdn.prod.website-files.com/68b702cccff3664ee890de7d/6b0474eca2ecfef2bb60c258_BICEP%20MOB%20WEB.jpg"
+        tags:
+          - "festival"
+          - "live-music"
+          - "electronic"
+          - "headliner"
+          - "outdoor"
+        raw: "**BICEP & The Chemical Brothers headline FORWARDS 2027.** \"FORWARDS will return in 2027\" — \"Tickets on sale now!\"\n"
+        summary: "Belfast duo Bicep are the second headliner announced for Forwards 2027 on the Downs; the site doesn't yet say which day."
+        confidence: "medium"
+    notes: "Two web fetches (homepage, /buytickets) plus four messages from the mail file (data/gb-bristol/mail/2026-12-04/festivals.yaml), folded into this one observation. The website names both 2027 headliners but prints no date at all. The date comes only from the mail: \"The Chemical Brothers headline Sunday at FORWARDS 2027\" (received 2026-11-25) says \"Sunday 29th August\" — a Sunday in 2027, so high confidence. The Saturday is implied by weekend tickets but never dated, so Bicep stays undated. Prices come from \"Tickets on General Sale now\" (2026-11-30) and \"Earlybirds go off sale tonight at midnight\" (2026-12-01): earlybird day £64.28 and weekend £122.93 all-in, rising after 1 Dec; the website prints no price. The fourth message (audience survey, 2026-09-29) carries no event. Presale was 10:00 Sun 29 Nov, general sale 12:00 Mon 30 Nov — both passed. The 2026 lineup page (/lineup) is now gone from the nav; the catalogued /lineup URL should probably point at the homepage until a 2027 lineup appears. Ticketing moved to SeeTickets (forwardsbristol.seetickets.com/event/forwards-bristol/clifton-downs/3760821)."
+  - sourceId: "festivals/simple-things"
+    fetch:
+      ok: true
+      url: "https://www.simplethingsfestival.co.uk/"
+      status: 200
+    events: []
+    notes: "One fetch. No events and no next-edition dates: the homepage hero has no text, and the nav still points to \"Essential Information 2026\", artists, venues, tickets and an opening & afterparty page for the finished October 2026 edition. No Christmas or New Year events. Not recorded: nothing forward-dated."
+  - sourceId: "festivals/bristol-light-festival"
+    fetch:
+      ok: true
+      url: "https://bristollightfestival.org/bristol-light-festival-2027/"
+      status: 200
+    events:
+      - id: "festivals/bristol-light-festival#ed6954008e"
+        sourceId: "festivals/bristol-light-festival"
+        title: "Bristol Light Festival 2027"
+        occurrence:
+          kind: "run"
+          start: "2027-02-18"
+          end: "2027-02-27"
+        status: "scheduled"
+        url: "https://bristollightfestival.org/bristol-light-festival-2027/"
+        image: "https://bristollightfestival.org/wp-content/uploads/2026/11/A479E1EA-62BD-43EC-AB53-2F299A3975CE-2-1024x652.png"
+        price:
+          free: true
+          text: "Free, city-wide"
+        tags:
+          - "festival"
+          - "outdoor"
+          - "free-entry"
+          - "family"
+          - "multi-day"
+        raw: "**Bristol Light Festival 2027 — 18 - 27 February.** \"Bristol Light Festival will return to the city for ten unmissable nights from 18 – 27 February 2027.\"
+
+
+          Homepage: \"The seventh edition will illuminate the city from Thursday 18 - Saturday 27th February 2027*\".
+
+
+          Installations announced: **Colossus** (Louxor Spectacle), **Crocus Field** (Jigantics), **Fired Up** (Designs in Air), **Swing Song** (Bristol Light Festival).\n"
+        summary: "Ten nights of free light installations across the city centre; the first four 2027 works — Colossus, Crocus Field, Fired Up and Swing Song — are announced, with locations still to come."
+        confidence: "high"
+    notes: "Two fetches, both with a browser user-agent via curl (the host 403s automated fetchers, per the hint): homepage and the new edition page /bristol-light-festival-2027/, which is where the record is taken from. Weekdays Thursday 18 / Saturday 27 Feb 2027 check. The homepage date carries an asterisk whose footnote is not in the page text. Installations are named but not located or timed. The 10 Nov \"first wave of artists\" newsletter sits in unmatched.yaml and was not harvested, per the contract; the festivals mail file had nothing for this source."
+  - sourceId: "festivals/encounters"
+    fetch:
+      ok: true
+      url: "https://encounters.film/"
+      status: 200
+    events: []
+    notes: "One fetch. Nothing forward-dated. The homepage still promotes the finished 2026 festival (\"this September\") and a Sirāt live AV show on \"Sept 24\" at The Prospect Building (past). A \"European Film Awards livestream, Saturday 17 January, from 5pm GMT\" links to /efa-2026: 17 January is a Saturday in 2026, not 2027, so that is January 2026's ceremony, stale, and not recorded. No 2027 festival dates, no Christmas events."
+  - sourceId: "festivals/slapstick"
+    fetch:
+      ok: true
+      url: "https://slapstick.org.uk/"
+      status: 200
+    events:
+      - id: "festivals/slapstick#2f30489a98"
+        sourceId: "festivals/slapstick"
+        title: "Slapstick Festival 2027"
+        occurrence:
+          kind: "run"
+          start: "2027-02-10"
+          end: "2027-02-14"
+        status: "scheduled"
+        url: "https://slapstick.org.uk/"
+        image: "https://slapstick.org.uk/wp-content/uploads/2026/10/Gala_2027_Website_Banner.webp"
+        tags:
+          - "festival"
+          - "comedy"
+          - "screening"
+          - "classic"
+          - "multi-day"
+        raw: "Slapstick Festival 2027: \"From 10–14 February, five exciting days celebrating the brilliance, invention and sheer joy of classic screen comedy.\"\n"
+        summary: "Five days of silent and classic screen comedy across Bristol venues, with guest conversations and the Silent Comedy Gala."
+        confidence: "high"
+    notes: "Three fetches (homepage, /upcoming-events/, /all-events/). The 2027 festival is 10-14 February (the catalogue hint says January — it is February; 10 Feb 2027 is a Wednesday). /upcoming-events/ lists nothing; /all-events/ still shows the finished 2026 programme and autumn 2026 Conversations, no 2027 events. The homepage has banner images whose **filenames** name 2027 events — Withnail & I at 40 (Wed 10 Feb 20:30), The Kid Brother 1927 (Fri 12 Feb 16:00), La Di Dah: Jake Thackray (Sat 13 Feb 11:30), Su Pollard Fully Charged (Sat 13 Feb 14:00), Alison Steadman Comedy Legend (Sun 14 Feb 15:00), Edgar Wright: A Celebration (Sun 14 Feb 18:00), Hot Fuzz 20th Anniversary (Sun 14 Feb 20:30) — weekdays all fit 2027, but no text, link or venue accompanies them, so they are not recorded as events; next run should find them on /all-events/. The Silent Comedy Gala (Fri 12 Feb 2027, Beacon Hall) is already on the log via music/bristol-beacon."
+  - sourceId: "festivals/winter-lanterns"
+    fetch:
+      ok: true
+      url: "https://www.lanternparade.org/"
+      status: 200
+    events:
+      - id: "festivals/winter-lanterns#bcac1347fc"
+        sourceId: "festivals/winter-lanterns"
+        title: "Bedminster Winter Lantern Parade"
+        occurrence:
+          kind: "single"
+          date: "2027-01-16"
+          startTime: "16:30"
+        status: "scheduled"
+        url: "https://www.lanternparade.org/"
+        tags:
+          - "family"
+          - "outdoor"
+          - "community"
+          - "seasonal"
+        raw: "**Saturday 16 January, 4.30pm.** \"Save the date – parade day is 16 January 2027 (weather dependant).\"
+
+
+          \"Celebrating creativity, inclusiveness and the magical spirit of BS3.\" Donations invited (\"Donate now\").\n"
+        summary: "South Bristol's big community lantern parade winds through Bedminster after dark; weather dependent."
+        confidence: "high"
+    notes: "One fetch. The parade is now dated: \"Saturday 16 January, 4.30pm\" with \"parade day is 16 January 2027 (weather dependant)\" — 16 Jan 2027 is a Saturday. This supersedes the undated row from earlier runs, which has a different id and will be carried as a duplicate until retired. No price (donations invited), no route, and no lantern-making workshops listed despite the hint — the menu is Road Closures, Become a Sponsor, Donate, Volunteer, Contact. No image other than sponsor logos."
+  - sourceId: "festivals/craft-beer-festival"
+    fetch:
+      ok: true
+      url: "https://bristolcraftbeerfestival.co.uk/tickets/"
+      status: 200
+    events:
+      - id: "festivals/craft-beer-festival#2c5fe4d496"
+        sourceId: "festivals/craft-beer-festival"
+        title: "Bristol Craft Beer Festival 2027"
+        occurrence:
+          kind: "run"
+          start: "2027-06-11"
+          end: "2027-06-12"
+        status: "scheduled"
+        timesText: "Friday Night 18:00-23:00 · Saturday Afternoon 11:30-16:30 · Saturday Night 18:00-23:00"
+        url: "https://bristolcraftbeerfestival.co.uk/tickets/"
+        price:
+          free: false
+          text: "Sessions from £53.50 (group early bird) / £56-£63 early bird / £68 general sale from 2 Mar '27, all incl. £6 booking fee; weekend early bird £142 incl. £12 booking fee. All your beer included."
+          min: 53.5
+          max: 142
+          currency: "GBP"
+        tags:
+          - "festival"
+          - "beer"
+          - "food-drink"
+          - "tasting"
+          - "booking-required"
+        raw: "**Bristol Craft Beer Festival 2027** — 11th — 12th June 2027, Harbourside, Bristol. \"All your beer included with your ticket.\"
+
+
+          - Friday Night — Friday 11 June 2027, 18:00 - 23:00 — from £53.50
+
+          - Saturday Afternoon — Saturday 12 June 2027, 11:30 - 16:30 — from £60.50
+
+          - Saturday Night — Saturday 12 June 2027, 18:00 - 23:00 — from £53.50
+
+          - Weekend (Early Bird) — \"Access all three Bristol Craft Beer Festival 2027 public sessions\" — £142.00
+
+
+          \"Subject to event permissions.\"\n"
+        summary: "Three all-inclusive tasting sessions of independent craft beer on the Harbourside; early-bird tickets on sale until general sale opens on 2 March."
+        confidence: "high"
+    notes: "Two fetches (homepage and /tickets/). The 2027 edition is dated with sessions and prices on /tickets/ (weekdays check). The \"2026 Line-up\" link is stale. No promotional image other than the We Are Beer logo. \"Subject to event permissions.\""
+  - sourceId: "festivals/luminate-ashton-court"
+    fetch:
+      ok: true
+      url: "https://luminate.live/ashton-court"
+      status: 200
+    events:
+      - id: "festivals/luminate-ashton-court#39779febc5"
+        sourceId: "festivals/luminate-ashton-court"
+        title: "Luminate at Ashton Court"
+        occurrence:
+          kind: "run"
+          start: "2026-11-27"
+          end: "2026-12-28"
+        status: "scheduled"
+        timesText: "Entry 4.30pm to 8pm start, in timed slots; 1.25km, 60–90 minutes. Closed Fri 25 Dec."
+        url: "https://bookings.luminate.live/tickets/ashton-court/calendar"
+        image: "https://luminate.live/assets/trail-maps/ashton-court.jpg"
+        price:
+          free: false
+          text: "Adult £17.75 (best value, Mon–Thu) to £25.45 (super peak, Saturdays & Christmas week); child 3–15 £12.75–£16.95; under 3s free; family ticket (2+2) from £53.50; £2.75 booking fee per order."
+          min: 12.75
+          max: 25.45
+          currency: "GBP"
+        tags:
+          - "christmas"
+          - "family"
+          - "outdoor"
+          - "booking-required"
+          - "seasonal"
+        raw: "**Ashton Estate re-imagined in light** — Open Fri 27 Nov – Mon 28 Dec 2026 · Entry 4.30pm to 8pm start, in timed slots. 1.25km · 60–90 minutes.
+
+
+          \"Luminate is back at Ashton Court for year two… Step into Ashton Court after dark and discover a Christmas adventure made for exploring. Get hands-on with Light Play, discover spectacular installations and see what happens when you play with the magic. Then warm up around the firepits…\"
+
+
+          Prices (adult / child 3–15): Best value Mon–Thu £17.75 / £13.50 · Off-peak Mon–Thu £19.45 / £12.75 · Standard Mon–Thu £22.45 / £14.85 · Festive (after Christmas) £23.45 / £14.85 · Peak (Fridays & Sundays) £23.45 / £15.95 · Super peak (Saturdays & Christmas week) £25.45 / £16.95.\n"
+        summary: "A 1.25km Christmas light trail through Ashton Court after dark, with interactive Light Play, installations and firepits; timed entry, about an hour to ninety minutes."
+        confidence: "high"
+    notes: "Two fetches of the one page: WebFetch for the listing, then curl (browser UA) to read the price-band calendar, whose only \"Closed\" cell is Fri 25 Dec (class b-closed, \"Fri 25 Dec – closed\"). Run recorded per the hint, not per slot. The page prints \"Child 3–15\" off-peak £12.75 below best-value £13.50, verbatim."
+  - sourceId: "festivals/bristol-on-ice"
+    fetch:
+      ok: true
+      url: "https://crowleisuregroup.co.uk/bristol-on-ice/"
+      status: 200
+    events:
+      - id: "festivals/bristol-on-ice#816a51f29d"
+        sourceId: "festivals/bristol-on-ice"
+        title: "Bristol On Ice"
+        occurrence:
+          kind: "run"
+          start: "2026-11-28"
+          end: "2026-12-27"
+        status: "scheduled"
+        timesText: "Daily 12pm – 10pm; last skating session 9pm. Closed 30 November and Christmas Day. Rink opening delayed: \"Expected to open 05/12\"."
+        url: "https://crowleisuregroup.co.uk/bristol-on-ice/"
+        image: "https://crowleisuregroup.co.uk/wp-content/uploads/2026/09/Bristol-On-Ice-2026-274x300.png"
+        price:
+          free: true
+          text: "Free entry. Skating: adults 17+ £14.95, children 5–17 £12.95, family (2+2) £49.95, skate aids £5. Ride tokens £1 each on the day."
+        tags:
+          - "christmas"
+          - "outdoor"
+          - "family"
+          - "free-entry"
+          - "seasonal"
+        raw: "**Bristol On Ice** — Saturday 28th November – Sunday 27th December, at The Amphitheatre, Bristol Harbour. \"Ice skating, plenty of rides, tipi bars and live music from 12pm daily.\" 12pm – 10pm. Closed 30 November and Christmas Day.
+
+
+          Notice: \"Bristol Ice Rink's opening is delayed. Expected to open 05/12.\" Tickets for sessions before 05/12/26 are valid for any alternative dates.
+
+
+          \"Free Entry to Bristol on Ice\". Skating: adults 17+ £14.95, children 5–17 £12.95, family £49.95, skate aids £5. Ride tokens £1.\n"
+        summary: "A Christmas ice rink and fair in the Harbourside Amphitheatre with rides, tipi bars and live music; free to enter, skating paid. The rink itself is due to open on 5 December."
+        confidence: "high"
+    notes: "One WebFetch (curl cannot connect to this host, per the hint). The rink-delay notice still stands today (\"Expected to open 05/12\"), so the fair is open but the ice is not until tomorrow; the run is recorded as advertised with the notice in timesText. The page is inconsistent on ride-token bundles (promo: £20 bundle includes 5 free tokens; FAQ: 25 tokens for £20), so neither is put in price."

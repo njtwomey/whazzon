@@ -292,3 +292,162 @@ sources:
     notes: >-
       Verified 2026-08-17: this is the UK Men's Sheds Association shed finder, right page for a human but unusable to a fetcher. Kept the URL as the human front door and recorded the JSON endpoint that actually carries the data in hints.
     addedAt: "2026-08-16"
+
+  - id: making/sparks-bristol
+    name: Sparks Bristol
+    category: making
+    kind: venue
+    status: provisional
+    url: https://sparksbristol.co.uk/whatson/
+    homepage: https://sparksbristol.co.uk/
+    area: Broadmead
+    address:
+      street: 78 Broadmead
+      city: Bristol
+    tags:
+      - sustainability
+      - repair-cafe
+      - workshops
+      - exhibitions
+      - community
+      - free
+    cadence: weekly
+    hints: |
+      A sustainability "department store" run by Artspace Lifespace (who run
+      making/the-island) and the Global Goals Centre. The /whatson/ page is an
+      EventON calendar showing one month at a time, with dates, times,
+      organiser and type per row. Many rows repeat weekly (Sunday Repair Cafe,
+      repair and alteration service, jewellery workshops), so collapse those
+      into `recurring`. Exhibitions run for weeks, so record them as `run`.
+      /events/ and /whats-on/ are broken (an EventON settings error and a 404).
+    notes: |
+      Verified 2026-12-04: /whatson/ is headed "What's on" with "Current Month December 2026" and lists The Global
+      Portrait Project (2–24 Dec), Colombian Lantern Making, Global Gifts Fest 2026 (5 Dec), the Sparks Repair Cafe and
+      The Great Toy Rehoming (6 Dec). The site gives two postcodes: footer "78 Broadmead, Bristol, BS1 3JA", event rows
+      "BS1 3DS", so the postcode is left out.
+    addedAt: 2026-12-04
+
+  - id: making/made-in-bristol-gift-fair
+    name: Made in Bristol Gift Fair
+    category: making
+    kind: festival
+    status: provisional
+    url: https://www.madeinbristolshop.co.uk/giftfair
+    tags:
+      - christmas
+      - makers
+      - craft
+      - design
+      - free
+    cadence: quarterly
+    hints: |
+      Christmas-only. Up to 200 designer-makers at Bristol Beacon on three
+      separate days, with different traders each day. Record each day as its
+      own single event with `venue` set to Bristol Beacon (music/bristol-beacon),
+      not as one run. The Beacon's own listing shows the range as "Sun 6 Dec–Sat
+      12 Dec" and leaves out 28 Nov, so take the dates from this page.
+    notes: 'Verified 2026-12-04: page "Gift Fair — Made in Bristol", headed "MADE IN BRISTOL GIFT FAIR 2026". It reads "Up to 200 designer-makers ... Bristol Beacon ... Saturday 28 November, Sunday 6 December, Saturday 12 December, 10:00–16:00". Also listed at https://bristolbeacon.org/whats-on/made-in-bristol-gift-fair-2026/ (Bridgehouse).'
+    addedAt: 2026-12-04
+
+  - id: making/mon-pote
+    name: Mon Pote
+    category: making
+    kind: venue
+    status: provisional
+    url: https://monpote.co.uk/pages/events
+    area: North Street, Bedminster
+    address:
+      street: 217a North Street
+      city: Bristol
+      postcode: BS3 1JJ
+    tags:
+      - makers
+      - workshops
+      - christmas
+      - independent
+      - shop
+    cadence: monthly
+    hints: |
+      Homeware shop with a top-floor studio: floristry, candle-making and craft
+      workshops, plus a seasonal Maker's Market (2026: 29 Nov, 6 and 13 Dec).
+      Record each market date as a single event. Shop opening hours are not
+      events.
+    notes: "Verified 2026-12-04: page \"Events | Mon Pote | Bedminster shopping\". It lists \"29th November | 6th & 13th December | mon pote maker's market\", and the footer reads \"217a North Street, Bristol BS3 1JJ\"."
+    addedAt: 2026-12-04
+
+  - id: making/clay-shed
+    name: Clay Shed
+    category: making
+    kind: venue
+    status: provisional
+    url: https://www.clayshed.co.uk/one-day-workshops
+    homepage: https://www.clayshed.co.uk/
+    area: Lawrence Hill
+    address:
+      street: Unit 6 Lawrence Hill Industrial Estate, Russell Town Avenue
+      city: Bristol
+      postcode: BS5 9LT
+    tags:
+      - ceramics
+      - pottery
+      - workshops
+      - studio
+    cadence: monthly
+    hints: |
+      Ceramics studio. One-day workshops are a Squarespace shop of products
+      (throwing tasters, guest-artist workshops such as teapots and sculptural
+      glaze). Each product page carries its dates, and a taster sold as
+      "Saturday mornings" is one `recurring` event. Membership, courses and
+      gift vouchers are not events. It also holds an annual ceramics selling
+      market (2026: Sat 21 Nov) and talks (/bristol-ceramics-events).
+    notes: 'Verified 2026-12-04: page "Join us for pottery and ceramics workshops in Bristol — ... Clay Shed", banner "New dates for Jan - Mar 2027 available". The footer gives the address above.'
+    addedAt: 2026-12-04
+
+  - id: making/frankenstein-press
+    name: Frankenstein Press
+    category: making
+    kind: venue
+    status: provisional
+    url: https://frankensteinpress.com/adults-and-kids-creative-workshops-bristol/
+    homepage: https://frankensteinpress.com/
+    area: North Street, Bedminster
+    address:
+      street: 31 North Street, Bedminster
+      city: Bristol
+      postcode: BS3 1EN
+    tags:
+      - printmaking
+      - letterpress
+      - linocut
+      - workshops
+      - christmas
+    cadence: monthly
+    hints: |
+      Printmaking studio. Workshops are WooCommerce products under /workshop/
+      (linocut, Linocut Christmas Cards, wood engraving, woodcut, letterpress,
+      bookmaking), each with its own dates. Seasonal one-offs such as the
+      Christmas Mini Market are announced as news posts under /news/.
+    notes: 'Verified 2026-12-04: page "Printmaking Workshops For Kids & Adults | Frankenstein Press", listing Linocut with Anna Ruiz, Linocut Christmas Cards Workshop and Wood engraving with Ben Goodman. The address is from /about/. www.frankensteinpress.co.uk does not answer; the live domain is .com.'
+    addedAt: 2026-12-04
+
+  - id: making/pottymouth-workshop
+    name: Pottymouth Workshop
+    category: making
+    kind: organiser
+    status: provisional
+    url: https://www.pottymouthworkshop.com/bristol-pop-up-pottery-workshops-handbuilding
+    tags:
+      - pottery
+      - workshops
+      - pop-up
+      - christmas
+    cadence: monthly
+    hints: |
+      Pop-up pottery workshops held in other people's spaces: breweries, cafés,
+      city farms. Set `venue` on each and match it to the catalogue (e.g.
+      food-drink/wiper-and-true, family/windmill-hill-city-farm). The same
+      company runs Bath and Cheltenham sessions on sibling pages, so drop
+      those. A Christmas page (/christmas-pottery-classes) carries the festive
+      workshops. The site is Wix and some text renders client-side.
+    notes: 'Verified 2026-12-04: Bristol page lists "Make a mug at The Old Market Assembly Sat 05 Dec", "Clay chess set at Chance & Counters Tue 08 Dec", "Make & Sculpt a Christmas Bauble Wed 09 Dec Wiper and True Barrel Store, St Werburgh" and "Pottery Painting Sat 12 Dec Windmill Hi[ll]". /seasonal-workshops redirects to /christmas-pottery-classes, headed "Winter & Christmas Pottery Workshops".'
+    addedAt: 2026-12-04

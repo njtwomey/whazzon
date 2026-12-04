@@ -1,0 +1,314 @@
+schema: "whazzon.harvest/1"
+locationId: "gb-bristol"
+date: "2026-12-04"
+category: "food-drink"
+harvestedAt: "2026-12-04T17:52:29Z"
+prompt:
+  name: "stage2-harvest"
+  version: "5"
+model: "claude-opus-5-5"
+observations:
+  - sourceId: "food-drink/wapping-wharf"
+    fetch:
+      ok: true
+      url: "https://www.wappingwharf.co.uk/latest-news"
+      status: 200
+    events: []
+    notes: "Nothing on, and nothing Christmas. curl with a browser user-agent got HTTP 403 on /latest-news; WebFetch read it fine (200), so WebFetch is the route for this host. The feed shows 20 posts: the two newest (\"2 days ago\") are trader openings — OLMO from Little Hollows Pasta, Caper & Cure and Carmen Street Wine at the former Bertha's site, and the craft store About Yarn Time — followed by the 3 July anniversary post (passed) and older openings. The most recent Christmas post is \"Join us for this year's Christmas celebrations\" from 19 Nov 2024, which is two Christmases old and not recorded. The homepage (second fetch) carries no December 2026 / January 2027 / Christmas content either. Two fetches."
+  - sourceId: "food-drink/left-handed-giant"
+    fetch:
+      ok: false
+      url: "https://lefthandedgiant.com/collections/brewery-tours-and-events"
+      status: 429
+      error: "Shopify storefront refused every fetcher: WebFetch got HTTP 429 Too Many Requests (Retry-After: 60) twice, ~20s and ~110s apart; curl with a browser user-agent got HTTP 403 with a \"Verifying your connection... Enable JavaScript and cookies to continue\" challenge page, including on /products.json."
+    events: []
+    notes: "Not reached, so this is a recorded gap rather than \"nothing on\". The same 429/403 pair hit all three Shopify brewery stores in this category (Left Handed Giant, Wiper and True, Bristol Beer Factory) within the same minutes, which looks like Shopify rate-limiting this run's address after a busy fan-out rather than anything about the stores themselves; worth retrying on its own next run. "
+  - sourceId: "food-drink/wiper-and-true"
+    fetch:
+      ok: false
+      url: "https://wiperandtrue.com/collections/events"
+      status: 429
+      error: "Shopify storefront refused every fetcher: WebFetch got HTTP 429 Too Many Requests (Retry-After: 60) twice, ~20s and ~110s apart; curl with a browser user-agent got HTTP 403 with a \"Verifying your connection... Enable JavaScript and cookies to continue\" challenge page, including on /products.json."
+    events: []
+    notes: "Not reached, so this is a recorded gap rather than \"nothing on\". The same 429/403 pair hit all three Shopify brewery stores in this category (Left Handed Giant, Wiper and True, Bristol Beer Factory) within the same minutes, which looks like Shopify rate-limiting this run's address after a busy fan-out rather than anything about the stores themselves; worth retrying on its own next run. Per today's catalogue sweep, the catalogued https://www.wiperandtrue.com/pages/events redirects to https://wiperandtrue.com/collections/events, so that is what was tried; the catalogue URL wants updating to it (not independently confirmed this run, since nothing on the host answered)."
+  - sourceId: "food-drink/bristol-beer-factory"
+    fetch:
+      ok: false
+      url: "https://bristolbeerfactory.co.uk/collections/tours-tastings"
+      status: 429
+      error: "Shopify storefront refused every fetcher: WebFetch got HTTP 429 Too Many Requests (Retry-After: 60) twice, ~20s and ~110s apart; curl with a browser user-agent got HTTP 403 with a \"Verifying your connection... Enable JavaScript and cookies to continue\" challenge page, including on /products.json."
+    events: []
+    notes: "Not reached, so this is a recorded gap rather than \"nothing on\". The same 429/403 pair hit all three Shopify brewery stores in this category (Left Handed Giant, Wiper and True, Bristol Beer Factory) within the same minutes, which looks like Shopify rate-limiting this run's address after a busy fan-out rather than anything about the stores themselves; worth retrying on its own next run. "
+  - sourceId: "food-drink/bristol-whisky-festival"
+    fetch:
+      ok: false
+      url: "https://www.bristolwhisky.co.uk/"
+      error: "DNS lookup failed: curl exit 6, could not resolve host www.bristolwhisky.co.uk"
+    events: []
+    notes: "Still has no DNS record, exactly as the 2026-08-17 catalogue note says. Nothing further tried: the note already records that the organiser site (thewhiskylounge.com) loops through an age-verification redirect. The source needs a stage 1 decision (re-point at the organiser, or close) rather than re-harvesting each run."
+  - sourceId: "food-drink/lost-and-grounded"
+    fetch:
+      ok: true
+      url: "https://www.lostandgrounded.co.uk/taproom-events"
+      status: 200
+    events:
+      - id: "food-drink/lost-and-grounded#e0404b05a6"
+        sourceId: "food-drink/lost-and-grounded"
+        title: "Mr. Hippo's Winter Emporium"
+        subcategory: "Winter Market"
+        occurrence:
+          kind: "run"
+          start: "2026-12-04"
+          end: "2026-12-05"
+        status: "scheduled"
+        timesText: "Fri 4 Dec 16:00–22:00; Sat 13:00–22:00"
+        url: "https://www.lostandgrounded.co.uk/news/winter-emporium-event"
+        image: "https://images.squarespace-cdn.com/content/v1/5f23e81b859af33a15095ddc/7371587e-19c4-41fe-b1d1-7e61317c1179/L%26G_Xmas-market_Facebook-square_Nov26_D3.png"
+        tags:
+          - "christmas"
+          - "market"
+          - "crafts"
+          - "live-music"
+          - "seasonal"
+        raw: "**Mr. Hippo's Winter Emporium** — Fri 4th + Sat 5th December
+
+
+          The season of giving is here, and we're helping you with some gifting inspiration at Mr. Hippo's Winter Emporium!
+
+
+          Post: Friday 4th December 4-10PM / Saturday 6th December 1-10PM. More than 25 traders. Music — Friday: Harry's Folk Jam Session 16:00–18:00, Razzomo 19:00–21:00; Saturday: Razzomo 15:00–16:30, Philo 17:00–18:00, The Overmorrow 19:00–21:00. Food from Ardito's Kitchen; mulled cider; £1 from every pint to Caring in Bristol, plus a collection of essential items.\n"
+        summary: "The brewery's two-day Christmas gift market in the taproom: more than 25 Bristol and South West makers, live folk and band sets both days, Ardito's street food and mulled cider, with £1 a pint going to Caring in Bristol."
+        description: "Friday 4th December 4-10PM
+
+          Saturday 6th December 1-10PM
+
+          91 Whitby Road, BS4 4AR
+
+
+          The season of giving is here, and we're helping you with some gifting inspiration at Mr. Hippo's Winter Emporium!
+
+
+          **TRADERS**
+
+
+          With more than 25 traders setting up shop at our taproom, grab a pint and peruse the wears of some of best makers across Bristol, the South West and beyond! Martin Parr Photography, Oh My Pie, Corries Creations, Bon Clothing, Thunderchair / Dark Arts, Rob Halhead Prints, Carnhill Workshop, Tough Luck Glass, Sara Quinn Art, Rufnek Clothing / Prints, Ginger Beard Preserves, Sapi Prints, Bosk Audio, Becky Loades Pottery, Meaningful Soup Prints, Sandra Moore Art, Rio Wild, Sarah Ray Draws, Sam Espensen Cocktails, Cathrine Long Art, Wye Weave Jewellery, Yasmin Brook Illustration, Alex Smith Honey / Beeswax, Kerycha Webb Jewellery.
+
+
+          **MUSIC**
+
+
+          FRIDAY: Harry's Folk Jam Session - 16:00 - 18:00; Razzomo - 19:00 - 21:00
+
+
+          SATURDAY: Razzomo - 15:00-16:30; Philo - 17:00 - 18:00; The Overmorrow - 19:00 - 21:00
+
+
+          **FOOD**
+
+
+          Ardito's Kitchen will be lining our stomachs with their satisfying soul food – think tacos, arepas and burgers, warming and full of bold, vibrant flavours!
+
+
+          **DONATIONS**
+
+
+          In this season of giving, not only will we be donating £1 from every pint sold to our chosen charity Caring in Bristol, but we will also be hosting a collection of the following essential items: jams & spreads, tea, beans, long-life milk, period products, toiletries, cooking oil, pasta, noodles, condiment, tinned foods, rice.
+
+
+          And of course, no winter market would be complete without a few seasonal beverages to warm you through – expect mulled cider along with our line-up of fresh and varied beer range.\n"
+        confidence: "high"
+      - id: "food-drink/lost-and-grounded#9844d6f8c0"
+        sourceId: "food-drink/lost-and-grounded"
+        title: "Brewery Tours"
+        occurrence:
+          kind: "recurring"
+          pattern: "Saturdays from 2pm (and some Fridays from 4pm)"
+          startTime: "14:00"
+        status: "scheduled"
+        url: "https://www.lostandgroundedstore.co.uk/brewery-tours"
+        tags:
+          - "brewery"
+          - "tour"
+          - "tasting"
+          - "booking-required"
+        raw: "**Brewery Tours** — Let a member of our crew take you on a journey behind the scenes of our brewhouse in Bristol and learn more about how we make our delicious beers! Available on Saturdays from 2pm (and some Fridays from 4pm): 45 min Tour including tasting beer straight from the tank; Flight of 3 × 1/3 pints with Guided Tasting; 10% OFF Merch. [Book a Tour](https://www.lostandgroundedstore.co.uk/brewery-tours)\n"
+        summary: "A 45-minute behind-the-scenes tour of the brewhouse with beer straight from the tank, followed by a guided tasting flight of three thirds. Saturdays from 2pm, some Fridays from 4pm; booked online."
+        confidence: "high"
+    notes: "Two fetches: the Taproom & Events page and the Winter Emporium news post it links. The page gives \"Fri 4th + Sat 5th December\"; the post prints \"Friday 4th December 4-10PM\" and \"Saturday 6th December 1-10PM\". 4 Dec 2026 is a Friday and 5 Dec is the Saturday, while 6 Dec is a Sunday, so the post's \"6th\" is taken as a typo and the event recorded as 4–5 December, using the post's times. Ardito's Kitchen's every-weekend street-food residency is a standing item and is not recorded, per the hint; taproom opening hours likewise. The \"Book a Tour\" link goes to a separate store, lostandgroundedstore.co.uk, which was not opened, so the tour price is not known."
+  - sourceId: "food-drink/square-food-foundation"
+    fetch:
+      ok: true
+      url: "https://www.squarefoodfoundation.co.uk/courses-classes/"
+      status: 200
+    events:
+      - id: "food-drink/square-food-foundation#9ea919a8e2"
+        sourceId: "food-drink/square-food-foundation"
+        title: "Holiday classes"
+        occurrence:
+          kind: "run"
+          start: "2026-12-21"
+          end: "2026-12-22"
+        status: "scheduled"
+        timesText: "Monday and/or Tuesday, 10am – 2pm"
+        url: "https://www.squarefoodfoundation.co.uk/courses-classes/holiday-classes/"
+        price:
+          free: true
+          text: "Free"
+        ageRestriction: "8–14"
+        tags:
+          - "kids"
+          - "workshop"
+          - "hands-on"
+          - "school-holidays"
+          - "booking-required"
+        raw: "**Holiday classes** — Fun daytime sessions for children to learn cooking and enjoy a fresh, homemade meal during the school holidays. Age range 8–14 / Course length One-off classes / Dates 21st + 22nd December 2026\n"
+        summary: "Free four-hour cookery classes for 8–14s over the Christmas holidays, with a freshly made lunch included; aimed at children on Targeted Free School Meals. Register interest with the school."
+        description: "Fun, hands-on cookery classes for children that run during the school holidays.
+
+
+          **Who's it for?** These daytime sessions are aimed at children aged 8–14 who are under the Targeted Free School Meals umbrella (please contact us if this does not apply). They provide a fun, educational activity during the school holidays, with a freshly made lunch included.
+
+
+          When running, these classes usually happen 4 days a week (Mondays to Thursdays), and we offer each child 1 class per week. If there's space, we can book your child onto more.
+
+
+          - Dates: 21st + 22nd December 2026
+
+          - Times: Monday and/or Tuesday, 10am – 2pm
+
+          - Cost: Free
+
+          - Location: Square Food Foundation, Daventry Road, Bristol
+
+          - Skill level: No skills required
+
+
+          What you'll learn: how to cook family-favourite meals from scratch; how to use a knife safely; how to make your food even more delicious.
+
+
+          Accessibility & support: Our kitchen is wheelchair accessible. We have experience supporting people with a range of learning needs.\n"
+        confidence: "high"
+      - id: "food-drink/square-food-foundation#9a815c7306"
+        sourceId: "food-drink/square-food-foundation"
+        title: "Recipe for success"
+        occurrence:
+          kind: "recurring"
+          pattern: "8-week course, 22nd January – 19th March 2027 (term-time)"
+          start: "2027-01-22"
+          end: "2027-03-19"
+        status: "scheduled"
+        url: "https://www.squarefoodfoundation.co.uk/courses-classes/recipe-for-success/"
+        ageRestriction: "16–21"
+        tags:
+          - "courses"
+          - "young-people"
+          - "hands-on"
+        raw: "**Recipe for success** — A course designed to provide young people with the tools towards independence. Age range 16–21 / Course length 8 weeks / Dates 22nd January – 19th March 2027 (term-time)\n"
+        summary: "An eight-week cookery course for 16–21-year-olds building the kitchen skills for living independently, running through the spring term."
+        confidence: "high"
+      - id: "food-drink/square-food-foundation#24d26e75d6"
+        sourceId: "food-drink/square-food-foundation"
+        title: "Welcome spaces"
+        occurrence:
+          kind: "recurring"
+          pattern: "Monthly, January–April 2027 (dates TBC)"
+        status: "scheduled"
+        url: "https://www.squarefoodfoundation.co.uk/courses-classes/welcome-spaces/"
+        ageRestriction: "Any"
+        tags:
+          - "community"
+          - "family"
+          - "hands-on"
+        raw: "**Welcome spaces** — These evening sessions offer a chance for local individuals and families to cook together and share a delicious meal. Age range Any / Course length Monthly / Dates January-April 2027 (dates TBC)\n"
+        summary: "Monthly evening sessions where local people and families cook together and share a meal; dates for January to April are still to be confirmed."
+        confidence: "medium"
+      - id: "food-drink/square-food-foundation#3f775fd523"
+        sourceId: "food-drink/square-food-foundation"
+        title: "Food leaders"
+        occurrence:
+          kind: "run"
+          start: "2027-02-10"
+          end: "2027-02-11"
+        status: "scheduled"
+        url: "https://www.squarefoodfoundation.co.uk/courses-classes/food-leaders/"
+        ageRestriction: "18+"
+        tags:
+          - "courses"
+          - "community"
+        raw: "**Food leaders** — Our training course for community leaders to learn how to deliver their own cookery classes. Age range 18+ / Course length 2 days / Dates 10th + 11th February 2027\n"
+        summary: "A two-day training course for community leaders who want to run cookery classes of their own."
+        confidence: "high"
+      - id: "food-drink/square-food-foundation#3dd12d5f58"
+        sourceId: "food-drink/square-food-foundation"
+        title: "How to be a chef"
+        occurrence:
+          kind: "recurring"
+          pattern: "12-week course, 14th April – 8th July 2027"
+          start: "2027-04-14"
+          end: "2027-07-08"
+        status: "scheduled"
+        url: "https://www.squarefoodfoundation.co.uk/courses-classes/how-to-be-a-chef/"
+        ageRestriction: "16–25"
+        tags:
+          - "courses"
+          - "young-people"
+        raw: "**How to be a chef** — Our flagship course for young people who are not currently in full-time education, employment or training. Age range 16–25 / Course length 12 weeks / Dates 14th April – 8th July 2027\n"
+        summary: "The school's flagship twelve-week chef training course for 16–25-year-olds not in education, employment or training."
+        confidence: "high"
+      - id: "food-drink/square-food-foundation#9efa726fa8"
+        sourceId: "food-drink/square-food-foundation"
+        title: "Cooking connections"
+        occurrence:
+          kind: "recurring"
+          pattern: "12-week course, 27th April – 20th July 2027 (term-time)"
+          start: "2027-04-27"
+          end: "2027-07-20"
+        status: "scheduled"
+        url: "https://www.squarefoodfoundation.co.uk/courses-classes/cooking-connections/"
+        ageRestriction: "18+"
+        tags:
+          - "courses"
+          - "community"
+          - "accessible"
+        raw: "**Cooking connections** — A fun and friendly cooking group open to adults with learning disabilities or mental health issues. Age range 18+ / Course length 12 weeks / Dates 27th April – 20th July 2027 (term-time)\n"
+        summary: "A friendly twelve-week cooking group for adults with learning disabilities or mental health issues."
+        confidence: "high"
+    notes: "Six class/course cards, all recorded. Opened one detail page (holiday classes, the only December item) for times and cost; the other cards were left at the index. The page warns \"All our courses are subject to funding therefore the dates and times may change slightly throughout the year.\" Multi-week courses are `recurring` with the stated date range, per the hint; their weekday and times are not on the index, so the pattern is the card's own wording. Welcome spaces says \"January-April 2027 (dates TBC)\", recorded as recurring with that wording and no dates. Back in the kitchen appears in the site menu but not among the cards, so it is not recorded. Team building, catering, kitchen hire and recipe kits are not public events. Prices are only stated for holiday classes (Free); the page intro says classes are \"free and subsidised\"."
+  - sourceId: "food-drink/bristol-vegan-christmas-market"
+    fetch:
+      ok: true
+      url: "https://veganchristmasmarket.co.uk/bristol/"
+      status: 200
+    events:
+      - id: "food-drink/bristol-vegan-christmas-market#fee699873c"
+        sourceId: "food-drink/bristol-vegan-christmas-market"
+        title: "Bristol Vegan Christmas Market"
+        occurrence:
+          kind: "single"
+          date: "2026-12-12"
+          startTime: "10:00"
+          endTime: "16:00"
+        status: "scheduled"
+        venue:
+          name: "Elmgrove Centre"
+          area: "Redland"
+          address:
+            street: "Elmgrove Road"
+            city: "Bristol"
+            postcode: "BS6 6AH"
+        url: "https://veganchristmasmarket.co.uk/bristol/"
+        price:
+          free: false
+          text: "£3 on the door, under-16s free with a paying adult"
+          min: 0
+          max: 3
+          currency: "GBP"
+        tags:
+          - "christmas"
+          - "market"
+          - "seasonal"
+          - "family"
+        raw: "**Bristol Vegan Christmas Market** is held at the Elmgrove Centre, Elmgrove Road, Redland, BS6 6AH — 12th December 2026. The event opens from 10am to 4pm. Tickets are £3 on the door, with under-16s going free with a paying adult. We take cash and card payments on entry, and there is a free soft-play for the little ones. Dogs are welcome.\n"
+        summary: "An award-winning one-day vegan Christmas market of gifts, products and food stalls in a converted Victorian church in Redland, with free soft-play for small children."
+        confidence: "high"
+    notes: "One fetch. The page is the organiser's Bristol market page; the date carries no weekday, but 12 December 2026 is a Saturday, consistent with a one-day weekend market. The Elmgrove Centre is not a catalogued source, so the venue is given by name with the address the page prints. Cardiff and Gloucester sibling markets are out of area and not read."

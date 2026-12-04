@@ -107,10 +107,13 @@ sources:
       halls, libraries and church rooms — set `venue.name` from the row rather
       than assuming a WEA building, because there isn't one.
       Dates print as `dd/mm/yyyy`, which is day-first.
+      A plain fetch now gets a Cloudflare "Just a moment..." challenge (403);
+      send a browser user-agent, which gets the real page.
     notes: >-
       Verified 2026-08-17: the filtered page returns 200 with 18 Bristol
       references. The form exposes further filters (`category`, `sub_category`,
       per-day checkboxes, `items_per_page`) if a run ever needs narrowing.
+      Curated 2026-12-04: hint extended: re-checked today, a plain fetch got the Cloudflare challenge (403) and a browser user-agent got the real page (200), now listing courses again (dates 05/01/2027 and 04/03/2027 among them) after the empty search the 2026-09-11 harvest found.
     addedAt: "2026-08-17"
     verifiedAt: "2026-08-17"
 
@@ -125,15 +128,18 @@ sources:
     hints: |
       Public lectures and open research events. Free and open to the public
       despite looking institutional — worth including.
-      Nothing is server-rendered here. The "Forthcoming events" block is a
-      Timely embed and the page itself says events only appear once cookie
-      preferences are set. The calendar is
-      https://calendar.time.ly/s4f7hatq/list (numeric id 15953078), which is
-      client-rendered — its HTML holds no event data and its sitemap lists only
-      the posterboard view. The underlying API,
-      calendar.time.ly/api/calendars/15953078/events, exists but 403s "not
+      Nothing is server-rendered on /events/. The "Forthcoming events" block is
+      a Timely embed and the page itself says events only appear once cookie
+      preferences are set. Harvest the calendar instead:
+      https://calendar.time.ly/s4f7hatq/list (numeric id 15953078). A plain
+      fetch of it holds no event data (and now redirects to the posterboard
+      view), but headless Chrome renders the list with every forthcoming event.
+      Each event also has a server-rendered page,
+      https://calendar.time.ly/s4f7hatq/event/<slug>?instance_id=<yyyymmddhhmmss>,
+      with a JSON-LD Event block carrying the address and UTC times. The
+      underlying API, calendar.time.ly/api/calendars/15953078/events, 403s "not
       authorized" without the token the embed script mints, so there is no
-      unauthenticated route. Needs a JS-capable fetcher.
+      unauthenticated route — the rendered calendar is the way in.
     notes: >-
       Re-homed from `citywide/university-of-bristol` on 2026-08-17, which is now
       closed. A university publishing its own public programme is a teaching
@@ -148,4 +154,31 @@ sources:
       too fragmented to catalogue as one source. Read
       `education/university-of-bristol-alumni` for the half of this institution
       that a plain fetch can actually read.
+      Curated 2026-12-04: hint rewritten to say the Timely calendar is harvestable with a JS render, as the 2026-09-11 harvest did, rather than leaving the source with no route. Re-checked today: /events/ still renders nothing; headless Chrome rendered calendar.time.ly/s4f7hatq/list with 11 events (Digital and Immersive Participatory Arts for Creative Health, Wed 9 Dec, first), and an event page answered 200 with its JSON-LD Event.
     addedAt: "2026-08-16"
+
+  - id: education/festival-of-economics
+    name: Festival of Economics
+    category: education
+    kind: festival
+    status: provisional
+    url: https://economicsfestival.co.uk/
+    tags:
+      - talks
+      - festival
+      - economics
+      - annual
+    cadence: quarterly
+    hints: |
+      Annual, mid-November, mostly at Watershed Cinema 1 plus a few "Central
+      Bristol" sessions. The homepage carries the current programme, with date,
+      time and venue on every session. Between festivals it says "See you in
+      2027" and still shows last year's programme, so don't re-record past
+      sessions as upcoming. Set `venue.sourceId` to cinema/watershed where it
+      matches. /previous-events/ is the archive.
+    notes: |
+      Verified 2026-12-04: titled "Festival of Economics – Autumn 2027 | Bristol, UK". It thanks attendees of the 2026
+      festival and lists the 2026 programme (13–17 Nov: Bank of England sessions, Catherine Mann at Watershed). The About
+      page says it is in its 15th year (14 editions since 2012). It is the surviving strand of the Bristol Ideas programme,
+      and its url should replace education/bristol-ideas, which is closed.
+    addedAt: 2026-12-04

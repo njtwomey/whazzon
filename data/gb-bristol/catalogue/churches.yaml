@@ -11,7 +11,13 @@ sources:
     category: churches
     kind: venue
     status: provisional
-    url: https://bristol-cathedral.co.uk/whats-on/
+    url:
+      - role: listings
+        url: https://bristol-cathedral.co.uk/whats-on/
+      - role: api
+        url: https://bristol-cathedral.co.uk/wp-json/tribe/events/v1/events
+        note: >-
+          The Events Calendar REST API. Unfiltered it is 2,405 rows led by the daily said services, so always pass categories= with slugs, comma-separated — music, special-services, community, family-activities, guided-tours, talks-workshops, exhibitions — and leave services out (the list is at /wp-json/tribe/events/v1/categories). Takes per_page=50, start_date and end_date; returns full body text and image URLs.
     mail:
       from:
       - "*@bristol-cathedral.co.uk"
@@ -34,7 +40,7 @@ sources:
       billed as a musical event, not for every said Eucharist), and exhibitions
       in the cloisters (`run`).
     notes: >-
-      Verified 2026-08-17: /whats-on/ answers 200 and is the real listing.
+      Verified 2026-08-17: /whats-on/ answers 200 and is the real listing. Curated 2026-12-04: url became a list with an api route for the Tribe REST endpoint the 2026-09-11 harvest read the diary through. Re-checked today: categories=music returned 27 rows from Christmas at the Movies (4 Dec 2026) and the six non-service categories together 21 more; the categories endpoint lists music:93, special-services:43, services:28 among eight.
     addedAt: "2026-08-17"
     verifiedAt: "2026-08-17"
     address:
@@ -53,6 +59,10 @@ sources:
         url: https://www.stmaryredcliffe.co.uk/music
         note: >-
           Where the recital and choir programme actually is. Two hundred references to concerts, recitals, organ and choir against seven on the main what-on page — but its dates skew historical, so read the year.
+      - role: api
+        url: https://tockify.com/api/ngevent?calname=stmaryredcliffeevents&max=200
+        note: >-
+          Tockify's public API behind the Tockify widget that is the only content of /whats-on. Without a range it starts some weeks back, so pass startms and endms (epoch milliseconds) for the forward window. Each event has a page at https://tockify.com/stmaryredcliffeevents/detail/<eid.uid>/<eid.tid> with a JSON-LD Event block; description text is capped at 400 characters.
     homepage: https://www.stmaryredcliffe.co.uk/
     area: Redcliffe
     tags: [ major, free, classical, heritage ]
@@ -64,7 +74,7 @@ sources:
       Famous for its organ and its choral foundation, so the concerts here are
       the point rather than a sideline.
     notes: >-
-      Verified 2026-08-17: both routes answer 200. The 968 KB and 1 MB page weights are the site's own, not an error.
+      Verified 2026-08-17: both routes answer 200. The 968 KB and 1 MB page weights are the site's own, not an error. Curated 2026-12-04: added the Tockify api route, handed over by both the 2026-08-28 and 2026-09-11 harvests, which read the diary through it. Re-checked today: 200 with 23 rows unranged and 5 for 4 Dec 2026 onward (Treefest 5-6 Dec, Cinematic Music By Candlelight 9 Dec, The Christmas Orchestra Concert 18 Dec, Christmas at the Musicals 21 Dec), and the detail page for uid 35 answered 200 with its JSON-LD Event.
     addedAt: "2026-08-17"
     verifiedAt: "2026-08-17"
     address:
@@ -133,3 +143,142 @@ sources:
     address:
       lat: 51.458657
       lon: -2.593018
+
+  - id: churches/lord-mayors-chapel
+    name: The Lord Mayor's Chapel
+    category: churches
+    kind: venue
+    status: provisional
+    url: https://www.achurchnearyou.com/church/33378/service-and-events/events-all/
+    area: College Green
+    address:
+      street: College Green, Park Street
+      city: Bristol
+      postcode: BS1 5TB
+    tags:
+      - heritage
+      - civic
+      - free
+      - carols
+      - choral
+    cadence: monthly
+    hints: |
+      The only church in England owned by a city council. Bristol Cathedral has looked
+      after it since 2023, so some of its events also appear on the cathedral's
+      what's-on. Expect duplicates with churches/bristol-cathedral.
+      The A Church Near You page mixes regular services (Choral Mattins on the 1st, 2nd
+      and 4th Sundays; Eucharist on the 3rd and 5th) with dated one-offs. Record the
+      Christmas services that are billed as musical events (Nine Lessons and Carols,
+      Pride Carol Service) and skip the plain Christmas Day communion.
+      Visiting choirs hire it. Bristol Chamber Choir's concert on 13 Dec 2026 is listed
+      on the choir's site, not here.
+    notes: "Verified 2026-12-04: \"Events – The Lord Mayor's Chapel – A Church Near You\". Pride Carol Service 14 Dec 2026 5:30pm, Blue Christmas 15 Dec 7pm, Festival of Nine Lessons and Carols 20 Dec 2026 4pm, Christmas Day Holy Communion. The address is from the event rows. The cathedral's /venue/the-lord-mayors-chapel/ URL redirects to the cathedral homepage, so it is not a usable listing."
+    addedAt: 2026-12-04
+
+  - id: churches/all-saints-clifton
+    name: All Saints Clifton
+    category: churches
+    kind: venue
+    status: provisional
+    url: https://www.allsaintsclifton.org/Groups/296532/Whats_On_Featured.aspx
+    area: Clifton
+    address:
+      street: 68 Pembroke Road
+      locality: Clifton
+      city: Bristol
+      postcode: BS8 3ED
+    tags:
+      - classical
+      - choral
+      - organ
+      - heritage
+    cadence: monthly
+    hints: |
+      An Anglo-Catholic church with a strong music tradition and John Piper windows,
+      and one of Clifton's main concert churches. It runs its own "All Saints Arts –
+      Concert Matinée" series and hosts the Bristol Early Music Festival, Bristol Bach
+      Choir, Bristol Chamber Choir and the BDOA lunchtime organ recitals.
+      The full season guide is an image or booklet, not text. The Featured Events page
+      is the readable listing.
+    notes: "Verified 2026-12-04: \"All Saints Clifton : What's On? - Featured Events\". It listed All Saints Arts Concert Matinée – Brandon String Quartet, Sat 5 Dec 4–5pm (Mozart K.465), and links to an Autumn/Winter 2026/27 guide covering Christmas 2026. The address is from the footer."
+    addedAt: 2026-12-04
+
+  - id: churches/holy-trinity-westbury-on-trym
+    name: Holy Trinity Church, Westbury-on-Trym
+    category: churches
+    kind: venue
+    status: provisional
+    url:
+      - role: listings
+        url: https://www.westbury-parish-church.org.uk/organ-elevenses/
+        note: year-round monthly Saturday organ recital series
+      - role: listings
+        url: https://www.westbury-parish-church.org.uk/advent-christmas/
+        note: seasonal page (Advent & Christmas 2026); expect it to be replaced each year
+    area: Westbury-on-Trym
+    address:
+      street: Church Road
+      locality: Westbury-on-Trym
+      city: Bristol
+      postcode: BS9 3EQ
+    tags:
+      - organ
+      - carols
+      - choral
+      - free
+      - heritage
+    cadence: monthly
+    hints: |
+      Medieval parish church. Organ Elevenses is a monthly Saturday 10.30am recital,
+      with proceeds going to the organ fund. Record each recital as a `single`, not as
+      `recurring`, because each has a named player.
+      The Advent page lists services and concerts together. Keep the ones billed as
+      music (Advent Carol Service, Nine Lessons and Carols, visiting-choir Compline
+      concerts) and leave out the said services.
+    notes: 'Verified 2026-12-04: "Organ Elevenses – Holy Trinity Church, Westbury-on-Trym" lists 14 Nov (Alison Howell), 19 Dec 2026 (Richard Johnson) and 16 Jan 2027 (David Bednall). "Advent & Christmas 2026" lists the Advent Carol Service 29 Nov, "Concert Compline" by the FlyBy Choir 30 Nov, and Nine Lessons and Carols. The address is from the page footer.'
+    addedAt: 2026-12-04
+
+  - id: churches/bristol-harbourside-churches
+    name: Bristol Harbourside Churches (Saint Stephen's City & Holy Trinity Hotwells)
+    category: churches
+    kind: venue
+    status: provisional
+    url: https://www.bristolharboursidechurches.org/christmas-2026
+    area: Old City
+    tags:
+      - carols
+      - concerts
+      - heritage
+    cadence: quarterly
+    hints: |
+      One parish, two buildings: Saint Stephen's City Church (21 St Stephen's Street,
+      BS1) and Holy Trinity, Clifton Vale, Hotwells (BS8 4ST). Set the venue per event.
+      Saint Stephen's has a long-running lunchtime concert series ("Lunchtime Live @ St
+      Stephen's"), but the /lunchtime-live and /parish-calendar pages had no dated text
+      in their HTML, so the URL is the seasonal Christmas page. After Christmas,
+      re-check whether the calendar has become readable.
+    notes: "Verified 2026-12-04: \"Christmas 2026 — Bristol Harbourside Churches\". Listed: Wreath Making 5 Dec, Clifton Singers Advent Concert Sun 6 Dec 3pm, Christingle 12 Dec, Community Carol Service Sun 20 Dec 7pm. Saint Stephen's former standalone site, saint-stephens.com, is now an expired Squarespace page (404), so don't use it. The address field is omitted because the source covers two buildings."
+    addedAt: 2026-12-04
+
+  - id: churches/bristol-district-organists-association
+    name: Bristol and District Organists' Association — public recitals
+    category: churches
+    kind: organiser
+    status: provisional
+    url: https://www.bdoa.org.uk/public-events/
+    tags:
+      - organ
+      - free
+      - classical
+      - lunchtime
+    cadence: monthly
+    hints: |
+      Lists organ recitals across Bristol churches: the Cathedral, All Saints Clifton,
+      Redland Park URC's "Saturday Morning Organ Treats", Christ Church with St Ewen's
+      weekly lunchtime recitals and St Aldhelm's Bedminster's Friday concerts. That makes
+      it the safety net for churches with no listing of their own.
+      Set `venue.sourceId` where the church is catalogued (churches/bristol-cathedral,
+      churches/all-saints-clifton). Most recitals are free with a retiring collection.
+      Ignore "Members' events", which are not public.
+    notes: "Verified 2026-12-04: the title reads \"Public Recitals - Bristol and District Organists' Association\". Listed: John Davenport – Saturday Morning Organ Treats Sat 12 Dec 2026 at Redland Park URC, Paul Walton – Messiaen La Nativité du Seigneur Mon 14 Dec 2026 at Bristol Cathedral, Luke Bond Tue 15 Dec 2026."
+    addedAt: 2026-12-04

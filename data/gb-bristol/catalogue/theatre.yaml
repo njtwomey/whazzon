@@ -63,7 +63,7 @@ sources:
     category: theatre
     kind: venue
     status: provisional
-    url: https://www.atgtickets.com/venues/bristol-hippodrome/
+    url: https://www.atgtickets.com/venues/bristol-hippodrome/whats-on/
     area: City Centre
     address:
       street: St Augustine's Parade
@@ -77,6 +77,8 @@ sources:
       Large receiving house for West End tours, musicals and panto, operated by
       ATG. Books up to a year ahead — use a long forward horizon. Listings live
       on the ATG platform rather than a venue-owned site.
+    notes: >-
+      Curated 2026-12-04: url moved to the /whats-on/ path. The venue root now redirects there (a 307 to /whats-on, then on to /whats-on/), and the page is titled "What's On | Bristol Hippodrome Box Office".
     addedAt: "2026-08-16"
 
   - id: theatre/wardrobe-theatre
@@ -84,7 +86,13 @@ sources:
     category: theatre
     kind: venue
     status: provisional
-    url: https://thewardrobetheatre.com/
+    url:
+      - role: listings
+        url: https://thewardrobetheatre.com/
+      - role: api
+        url: https://thewardrobetheatre.com/wp-json/wp/v2/shows?per_page=100
+        note: >-
+          WordPress REST for the shows post type, with ACF fields event_start_date, event_end_date, date_display, show_time and price_display — the whole diary where the homepage shows about five. Ordered by publication, newest first, not by show date — 453 posts over 5 pages (&page=N) on 2026-12-04, and long-running shows can sit on later pages, so page until every start date is past; some posts are not shows (a digital brochure with no dates). Add &_embed=wp:featuredmedia for poster image URLs.
     mail:
       from:
       - "*@thewardrobetheatre.com"
@@ -102,7 +110,7 @@ sources:
       — 94KB of chrome with no show links and no dates in it — so do not follow
       the nav there. Individual shows live at /shows/<slug>/.
     notes: >-
-      Verified 2026-08-17: header reads "The Wardrobe Theatre", address given as The Old Market Assembly, 25 West Street, Old Market, BS2 0DF, which agrees with area: Old Market. Five dated shows server-rendered on the homepage, e.g. Action Hero: A Song & Dance, Weds 9th – Sat 12th Sept 2026.
+      Verified 2026-08-17: header reads "The Wardrobe Theatre", address given as The Old Market Assembly, 25 West Street, Old Market, BS2 0DF, which agrees with area: Old Market. Five dated shows server-rendered on the homepage, e.g. Action Hero: A Song & Dance, Weds 9th – Sat 12th Sept 2026. Curated 2026-12-04: url became a list with an api route for the shows REST endpoint the 2026-09-11 harvest used for 59 of its 62 rows. Re-checked today: 200, 100 shows on the first page with start dates running to July 2027, and _embed=wp:featuredmedia returned image source_url values.
     addedAt: "2026-08-16"
     address:
       lat: 51.45708
@@ -113,7 +121,7 @@ sources:
     category: theatre
     kind: venue
     status: provisional
-    url: https://circomedia.com/whats-on/
+    url: https://www.circomedia.com/events/
     area: St Pauls
     tags: [ circus, physical-theatre, independent ]
     cadence: weekly
@@ -121,6 +129,8 @@ sources:
       Circus and physical theatre in a converted church. Part training school,
       part venue — distinguish public performances from courses and classes,
       and only record the former.
+    notes: >-
+      Curated 2026-12-04: url moved. The 2026-09-11 harvest found the apex redirecting to www; today both circomedia.com/whats-on/ and www.circomedia.com/whats-on/ 301 to https://www.circomedia.com/events/, the page the site's nav now links as What's On. It answers 200 with dated public shows from Wed 23 Dec 2026 into April 2027 and per-show pages under /events/<slug>/.
     addedAt: "2026-08-16"
     address:
       lat: 51.461213
@@ -130,7 +140,7 @@ sources:
     name: Bristol Improv Theatre
     category: theatre
     kind: venue
-    status: provisional
+    status: closed
     url: https://improvtheatre.co.uk/
     area: Clifton
     tags: [ improv, comedy, independent ]
@@ -146,7 +156,7 @@ sources:
       months, so record them as `occurrence.kind: recurring` rather than one
       event per date.
     notes: >-
-      Verified 2026-08-17: header reads "Bristol Improv Theatre", address 50 St Paul's Rd, Clifton, BS8 1LP, which agrees with area: Clifton. Dated shows server-rendered, e.g. Fire & Dice Thu 27 Aug and Adventures of the Improvised Sherlock Holmes Fri 11 Sep. The catalogued /whats-on path is a stub, and www redirects to the apex.
+      Verified 2026-08-17: header reads "Bristol Improv Theatre", address 50 St Paul's Rd, Clifton, BS8 1LP, which agrees with area: Clifton. Dated shows server-rendered, e.g. Fire & Dice Thu 27 Aug and Adventures of the Improvised Sherlock Holmes Fri 11 Sep. The catalogued /whats-on path is a stub, and www redirects to the apex. Curated 2026-12-04: status closed. The Board of Trustees emailed on 12 Oct 2026 (subject "Important Announcement from Bristol Improv Theatre: Theatre Closure", filed in data/gb-bristol/mail/2026-12-04/unmatched.yaml) that the theatre closed its doors with immediate effect on 9 October 2026: the charity was judged unsustainable after a review of its finances, all remaining events, classes and activities are cancelled, and no fundraising campaign is planned. Today improvtheatre.co.uk and www.improvtheatre.co.uk both answer 403 "Site Disabled" (an Azure "This web app is stopped" page) and /events/ fails at TLS, so the url correction the 2026-09-11 harvest asked for (/events/?filter=Events on the apex) was not applied — there is nothing left to point at.
     addedAt: "2026-08-16"
     address:
       lat: 51.458755
@@ -157,10 +167,12 @@ sources:
     category: theatre
     kind: venue
     status: provisional
-    url: https://www.redgravetheatre.com/whats-on/
+    url: https://redgravetheatre.com/whats-on
     area: Clifton
     tags: [ receiving-house, amateur, community ]
     cadence: weekly
+    notes: >-
+      Curated 2026-12-04: url moved to the apex host. www.redgravetheatre.com/whats-on/ redirects twice and lands on https://redgravetheatre.com/whats-on, which today lists Dick Whittington (4 Dec 2026 to 3 Jan 2027) onward, each row with an explicit year.
     addedAt: "2026-08-16"
     address:
       lat: 51.460133
@@ -319,3 +331,182 @@ sources:
     notes: >-
       Verified 2026-08-17: the catalogued /theatre-film-television/ path is now a 404. /theatre/events/ is titled "Events | Department of Theatre | University of Bristol" and names the venue as "Wickham Theatre, Cantocks Close, off Woodland Road, Bristol". It currently reads "There are currently no events scheduled" — mid-August, out of term — which is why the harvest recorded it as reachable but empty. Left provisional rather than dormant: an empty vacation diary is not evidence of a year's silence.
     addedAt: "2026-08-16"
+
+  - id: theatre/backstage-bristol
+    name: Backstage Bristol
+    category: theatre
+    kind: aggregator
+    status: provisional
+    url:
+      - role: listings
+        url: https://backstagebristol.com/events/
+      - role: ics
+        url: https://backstagebristol.com/events/?ical=1
+        note: The Events Calendar export; answered 200 on 2026-12-04 with 27 VEVENTs
+    tags:
+      - aggregator
+      - christmas
+      - amateur
+      - fringe
+    cadence: weekly
+    hints: |
+      Independent Bristol theatre news and listings site. It is the only theatre-specific
+      aggregator found, and it picks up community and amateur companies (Kelvin Players,
+      BAOS) as well as the main venues. The seasonal category
+      /events/category/christmas-theatre/ held 19 dated Christmas shows on 2026-12-04.
+      It also lists shows in Bath and Weston-super-Mare (The Egg, Bath Forum, Front Room
+      Theatre), which are outside the radius, so drop them. Each row is one listing that
+      spans the whole run ("All day" entries), so record it as a `run`. Set
+      `venue.sourceId` when the venue is already catalogued (the Old Vic, Tobacco
+      Factory, Wardrobe, Redgrave, Alma Tavern, Loco Klub).
+    notes: 'Verified 2026-12-04: the title reads "Events for December 2026 – Backstage Bristol". The Christmas Theatre category listed Cinderella: A Fairytale (Bristol Old Vic), A Christmas Carol and Little Snowy Hare (Tobacco Factory / Spielman Theatre), Dick Whittington (Redgrave), Goldilock, Stock & Three Smoking Bears (Wardrobe) and the Spiegeltent season. The ics route was fetched and returns VCALENDAR data.'
+    addedAt: 2026-12-04
+
+  - id: theatre/bristol-spiegeltent
+    name: The Bristol Spiegeltent
+    category: theatre
+    kind: venue
+    status: provisional
+    url: https://bristolspiegeltent.co.uk/christmas-events/
+    area: Harbourside
+    tags:
+      - christmas
+      - seasonal
+      - cabaret
+      - family
+      - music
+    cadence: quarterly
+    hints: |
+      Christmas-only. A temporary mirror tent on the Harbourside that runs from late
+      November to 31 December and is dormant the rest of the year. Harvest it in early
+      November and again through December.
+      The what's-on page is a WooCommerce shop with 22 products shown 12 per page
+      ("Showing 1–12 of 22"), so read page 2 as well.
+      Morning and afternoon sittings of the same family show are separate products.
+      Record each as a `single`, but don't treat the products as different events.
+      The "Christmas Parties 2026" dinner packages are private-party bookings, not
+      public shows. Leave them out.
+      The Bristol Ensemble programmes family concerts here, so expect overlap with
+      music/bristol-ensemble.
+    notes: "Verified 2026-12-04: the title reads \"Whats On 2026 - The Bristol Spiegeltent\". Listed: Bristol's Big Drag Pageant 26 Nov, Club Spiegel 15th anniversary 27 Nov, Wallace & Gromit with live brass band 29 Nov, Tales from the Deep Dark Wood with the Bristol Ensemble 5 Dec, Peter & the Wolf Live 6 Dec. The venue's own pages give no postcode. The Bristol Ensemble's listing gives \"Waterfront Square, Off Canons Way, The Harbourside\", so address is omitted."
+    addedAt: 2026-12-04
+
+  - id: theatre/kelvin-players
+    name: Kelvin Players
+    category: theatre
+    kind: venue
+    status: provisional
+    url: https://www.kelvinplayers.co.uk/
+    area: Bishopston
+    address:
+      street: 253B Gloucester Road
+      locality: Bishopston
+      city: Bristol
+      postcode: BS7 8NY
+    tags:
+      - amateur
+      - community
+      - studio
+    cadence: monthly
+    hints: |
+      Amateur company with its own studio theatre on Gloucester Road, home since 1989.
+      It stages at least five in-house productions a year and hosts visiting companies.
+      The homepage is the season listing: each show has a date range, a 19:30 curtain
+      and a Saturday matinee. Record each show as a `run`. Tickets are sold through
+      TicketSource (ticketsource.com/kelvinplayers).
+    notes: "Verified 2026-12-04: the title reads \"Kelvin Players • Bristol Theatre Company\". It listed Welcome to Thebes 1–5 Dec 2026, 3Women 23–27 Feb 2027, Quiz 13–17 Apr 2027 and The Riot on the Hill 22–26 Jun 2027. The address is from the site's footer."
+    addedAt: 2026-12-04
+
+  - id: theatre/kingswood-players
+    name: The Kingswood Players
+    category: theatre
+    kind: organiser
+    status: provisional
+    url: https://www.thekingswoodplayers.co.uk/upcoming
+    area: Kingswood
+    tags:
+      - amateur
+      - community
+      - panto
+      - family
+    cadence: monthly
+    hints: |
+      Amateur company with 60 years of pantomimes. The family panto is always in
+      January, so the Christmas-season panto is dated the following year. Performances
+      are at Kingswood Community Centre, High Street, Kingswood, BS15 4AB. The site
+      states the address but it isn't catalogued, so give it inline as the event's venue.
+      The panto plays on scattered Saturdays (four performances), so record a `single`
+      per performance date, not one run across the gaps.
+    notes: 'Verified 2026-12-04: /productions redirects to /upcoming, titled "Upcoming Productions — The Kingswood Players". It lists Sleeping Beauty, a traditional family pantomime, on Sat 23 Jan and Sat 30 Jan 2027 with matinee and evening shows. Previous panto: Sinbad the Sailor (sold out).'
+    addedAt: 2026-12-04
+
+  - id: theatre/baos
+    name: Bristol Amateur Operatic Society (BAOS)
+    category: theatre
+    kind: organiser
+    status: provisional
+    url: https://www.baosbristol.co.uk/book
+    tags:
+      - amateur
+      - musical-theatre
+      - youth
+    cadence: monthly
+    hints: |
+      Amateur musical-theatre society that performs in other people's venues: the
+      Redgrave Theatre (set venue.sourceId theatre/redgrave-theatre), Newman Hall and
+      Oatley Hall at St Monica's Trust. It also runs a youth company (BAOS Youth) and a
+      choir (BAOS Sings). Ticketing is on TicketSource (ticketsource.com/ilovebaos),
+      which gives a clean per-performance list.
+    notes: "Verified 2026-12-04: the title reads \"Tickets — BAOS Bristol\". It listed BAOS Youth \"Written In The Stars\" 11–12 Dec 2026 and Legally Blonde the Musical at the Redgrave 2–5 Jun 2027. TicketSource showed three performances of Written in the Stars at Oatley Hall, St Monica's Trust."
+    addedAt: 2026-12-04
+
+  - id: theatre/the-mount-without
+    name: The Mount Without
+    category: theatre
+    kind: venue
+    status: provisional
+    url: https://www.themountwithout.co.uk/whats-on
+    area: Kingsdown
+    address:
+      street: Upper Church Lane, St Michael's Hill
+      city: Bristol
+      postcode: BS2 8FN
+    tags:
+      - independent
+      - cabaret
+      - music
+      - christmas
+      - heritage
+    cadence: weekly
+    hints: |
+      Deconsecrated church (St Michael on the Mount Without) that now works as an
+      events venue. Its programme mixes variety, dance, concerts, storytelling and
+      exhibitions, so tag each event rather than assuming theatre.
+      The resident dance company IMPERMANENCE stages "Xmas on the Mount" every December.
+      Record it as one `run`, not one event per night.
+      Squarespace events list, with a per-event Google Calendar / ICS link.
+    notes: "Verified 2026-12-04: the title reads \"What's On — The Mount Without\". Listed: The Crick Crack Club Christmas Carols Show for families (6 Dec 2026), Voices of Freedom Ukrainian carols concert (7 Dec 2026), and exhibitions into Feb 2027. The homepage advertises Xmas on the Mount, 15–21 Dec, 7.30pm, £25. The address is from the site footer."
+    addedAt: 2026-12-04
+
+  - id: theatre/winterbourne-medieval-barn
+    name: Winterbourne Medieval Barn
+    category: theatre
+    kind: venue
+    status: provisional
+    url: https://winterbournebarn.org.uk/events-and-workshops/
+    area: Winterbourne
+    tags:
+      - heritage
+      - community
+      - christmas
+      - family
+    cadence: monthly
+    hints: |
+      A 14th-century tithe barn run by a trust. The programme is mostly workshops, talks
+      and family crafts, with a filter category for music and drama. Its Christmas
+      highlight is "Carols in the Barn", a drama retelling of the Christmas story with
+      carols put on by the local St Michael's Church. It plays two afternoons in
+      mid-December, so record one `single` per afternoon.
+      It sits near the edge of the 12 km radius (Winterbourne, South Glos).
+    notes: 'Verified 2026-12-04: the title reads "Events and workshops – Winterbourne Medieval Barn". Listed: Christmas Wreath Workshop Sat 5 Dec, Carols in The Barn Sat 12 Dec 3pm (and Sun 13 Dec), Christmas Family Craft Session Wed 23 Dec. The footer gives "Winterbourne Court Farm Barn, Church Lane, Winterbourne" with no postcode, so address is omitted. It fits theatre loosely and could also sit in making or family.'
+    addedAt: 2026-12-04

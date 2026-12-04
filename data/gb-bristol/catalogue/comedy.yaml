@@ -33,7 +33,7 @@ sources:
     name: Bristol Improv Theatre — comedy programme
     category: comedy
     kind: venue
-    status: provisional
+    status: closed
     url: https://www.improvtheatre.co.uk/?filter=Events
     homepage: https://www.improvtheatre.co.uk/
     area: Clifton
@@ -45,7 +45,7 @@ sources:
       listings and leaves the performances. Use the filtered view here and leave
       the unfiltered root to theatre/bristol-improv-theatre.
     notes: >-
-      Verified 2026-08-17: page names the venue at 50 St Paul's Rd, Clifton, BS8 1LP, with dated shows from Aug to Dec 2026 (Unscripted Players' Big Summer Show, 20-22 Aug; The Noise Next Door, 23-24 Oct). The catalogued /whats-on path does not exist. Deliberately catalogued under both theatre and comedy — the venue's output genuinely sits in both. Dedup at compile time on event id: the two entries read the same site, this one through the Events filter, so the performances they share generate identical ids.
+      Verified 2026-08-17: page names the venue at 50 St Paul's Rd, Clifton, BS8 1LP, with dated shows from Aug to Dec 2026 (Unscripted Players' Big Summer Show, 20-22 Aug; The Noise Next Door, 23-24 Oct). The catalogued /whats-on path does not exist. Deliberately catalogued under both theatre and comedy — the venue's output genuinely sits in both. Dedup at compile time on event id: the two entries read the same site, this one through the Events filter, so the performances they share generate identical ids. Curated 2026-12-04: status closed. The Board of Trustees emailed on 12 Oct 2026 (subject "Important Announcement from Bristol Improv Theatre: Theatre Closure", filed in data/gb-bristol/mail/2026-12-04/unmatched.yaml) that the theatre closed its doors with immediate effect on 9 October 2026: the charity was judged unsustainable after a review of its finances, all remaining events, classes and activities are cancelled, and no fundraising campaign is planned. Today improvtheatre.co.uk and www.improvtheatre.co.uk both answer 403 "Site Disabled" (an Azure "This web app is stopped" page) and /events/ fails at TLS, so the url correction the 2026-09-11 harvest asked for (/events/?filter=Events on the apex) was not applied — there is nothing left to point at.
     addedAt: "2026-08-16"
 
   - id: comedy/bristol-comedy-garden
@@ -80,7 +80,13 @@ sources:
     category: comedy
     kind: venue
     status: provisional
-    url: https://www.henandchicken.com/events/category/comedy/
+    url:
+      - role: listings
+        url: https://www.henandchicken.com/events/category/comedy/
+      - role: ics
+        url: https://www.henandchicken.com/events/category/comedy/?post_type=tribe_events&ical=1&eventDisplay=list
+        note: >-
+          The comedy category's own "Subscribe to calendar" feed (linked as /?post_type=tribe_events&tribe_events_cat=comedy&ical=1&eventDisplay=list, which 301s here). Title, times and link but no price or image, and capped at about 30 events, so it sizes the diary; the HTML is better for cards.
     homepage: https://www.henandchicken.com/
     area: Bedminster
     tags: [ pub, club, stand-up ]
@@ -92,12 +98,69 @@ sources:
       jazz, theatre, talks and a weekly modern jive class. Event titles are
       prefixed with their genre ("Comedy:", "Music:", "Talk:") — strip that
       prefix rather than keeping it in the title.
-      Ignore the <title> tag. It is a stale plugin artefact reading "Events from
-      January 4, 2025 – January 21, 2025"; the body is current. Take dates from
-      the listing rows, which give day and month but no year.
+      Take dates from the listing rows, which give day and month but no year.
       There is a REST API if the HTML is awkward:
       /wp-json/tribe/events/v1/events?per_page=50&page=N returns JSON with
       start_date, and reported 206 events across the whole diary.
     notes: >-
-      Verified 2026-08-17: header reads "Live Comedy in Bristol | The Hen & Chicken", the comedy category page lists 12 dated September 2026 shows with prices, and the site states the Comedy Box has operated out of the venue since 1998. Host venue for The Comedy Box; listings substantially overlap with comedy/the-comedy-box, so dedup on event id.
+      Verified 2026-08-17: header reads "Live Comedy in Bristol | The Hen & Chicken", the comedy category page lists 12 dated September 2026 shows with prices, and the site states the Comedy Box has operated out of the venue since 1998. Host venue for The Comedy Box; listings substantially overlap with comedy/the-comedy-box, so dedup on event id. Curated 2026-12-04: url became a list with an ics route for the category feed the 2026-09-11 harvest sized the diary with, and the hint about a stale <title> was retired. Re-checked today: the feed answered 200 with 25 VEVENTs from Ian Stone on 4 Dec 2026, and the page <title> now tracks the view ("Events from December 4 – February 25, 2027 › Comedy").
     addedAt: "2026-08-16"
+
+  - id: comedy/the-gaffe
+    name: The Gaffe Comedy Club
+    category: comedy
+    kind: venue
+    status: provisional
+    url: https://www.headfirstbristol.co.uk/whats-on/gaffe-comedy-club
+    homepage: https://www.thegaffecomedyclub.com/
+    area: Old City
+    address:
+      street: 20 Wine Street
+      city: Bristol
+      postcode: BS1 2BD
+    tags:
+      - stand-up
+      - comedy-club
+      - independent
+    cadence: weekly
+    hints: |
+      Bristol's only full-time comedy club. Thu/Fri/Sat club nights, with two
+      Saturday sittings (7pm and 9pm). Record the house nights as `recurring`
+      and the touring and work-in-progress shows as `single`. The venue site
+      loads a Headfirst embed by JavaScript, so use Headfirst. Its /christmas
+      page is a December party-booking pitch with no dates. A second room,
+      The Robin Hood (56 St Michael's Hill, BS2 8DX), runs free nights and is
+      named on the venue's site. Ticket Tailor (thegaffecomedyclub) is for
+      touring dates outside Bristol only.
+    notes: |
+      Verified 2026-12-04: thegaffecomedyclub.com titled "THE GAFFE — BRISTOL'S HOME OF COMEDY", "20 Wine Street,
+      Bristol, BS1 2BD", embeds headfirstbristol.co.uk/embed/v3/inject. The Headfirst page, headed "The Gaffe Comedy
+      Club", lists Joe Daymond, Shappi Khorsandi WIP, Rosie Jones and others. Headfirst /whats-on/the-gaffe is a 404.
+      Ticket Tailor showed "No events currently listed". Same Vintry Building as music/dareshack (see below).
+    addedAt: 2026-12-04
+
+  - id: comedy/smoke-and-mirrors
+    name: Smoke & Mirrors Comedy & Magic Theatre
+    category: comedy
+    kind: venue
+    status: provisional
+    url: https://smokeandmirrorsbar.com/tickets
+    homepage: https://smokeandmirrorsbar.com/
+    area: Denmark Street
+    address:
+      street: 8 Denmark Street
+      city: Bristol
+      postcode: BS1 5DQ
+    tags:
+      - magic
+      - comedy
+      - cabaret
+      - pub
+    cadence: monthly
+    hints: |
+      Pub with a small 1920s-style theatre. The programme is a standing
+      comedy-and-magic show on fixed nights, so record it as one `recurring`
+      event with the nights stated, not a dated event per show. Christmas
+      party packages (/christmas) are private-hire offers, not public events.
+    notes: 'Verified 2026-12-04: smokeandmirrorsbar.co.uk forwards to smokeandmirrorsbar.com (Squarespace), titled "Smoke & Mirrors | Book Your Unforgettable Night Out Now". It states "Smoke & Mirrors 8 Denmark St Bristol BS1 5DQ". /tickets is titled "Book Magic Show Tickets". The show nights were not legible in the HTML, so the booking widget is probably client-side.'
+    addedAt: 2026-12-04

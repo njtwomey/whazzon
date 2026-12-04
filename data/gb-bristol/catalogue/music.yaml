@@ -9,7 +9,7 @@ sources:
     category: music
     kind: venue
     status: provisional
-    url: https://bristolbeacon.org/whats-on/
+    url: https://bristolbeacon.org/whats-on-all/
     mail:
       from:
       - "*@bristolbeacon-mail.org"
@@ -27,6 +27,8 @@ sources:
       long refurbishment. Several rooms of very different sizes — a folk gig in
       the small hall and an orchestral concert in the main hall both appear
       here. Books a year or more ahead for classical: use a long horizon.
+    notes: >-
+      Curated 2026-12-04: url moved from /whats-on/, a curated landing page of carousels (510 KB of highlights, not the diary), to /whats-on-all/, titled "What's On - all events" — the full chronological list, paginated at /whats-on-all/page/N/ with pages to 13 linked from the first today.
     addedAt: "2026-08-16"
 
   - id: music/o2-academy
@@ -45,14 +47,17 @@ sources:
     tags: [ touring, mid-size, commercial ]
     cadence: weekly
     hints: |
-      Main mid-size touring venue. Books several months ahead. Gigs are
-      server-rendered on the venue root; the /events path is a JavaScript
-      search-and-filter view that returns an empty result list to a fetcher, so
-      use the root and not /events.
+      Main mid-size touring venue. Books several months ahead. The venue root
+      server-renders only a featured selection, many cards without dates, so it
+      is not the diary. The full list is /events, a JavaScript view that is an
+      empty shell to a plain fetch but renders in headless Chrome, about twenty
+      events a page. Pagination is a real query parameter, ?Page=N with a
+      capital P (/events?Page=2 and so on) — render every page to the end.
     notes: |
       Verified 2026-08-17: root page is headed "O2 Academy Bristol" and lists dated gigs (Amy Winehouse Experience
       5 Sep 2026, Coldplace 10 Sep, Holy Holy 11 Sep). The catalogued /events path returns 200 but renders zero
       listings without JavaScript, which is why it harvested nothing.
+      Curated 2026-12-04: hint rewritten: it said to use the root and avoid /events, which is now the wrong way round. Re-checked today: a plain fetch of /events?Page=2 has no listings, while headless Chrome rendered /events with 20 events from Fri 04 Dec and /events?Page=2 with 19 more from Mon 22 Feb.
     addedAt: "2026-08-16"
 
   - id: music/thekla
@@ -76,10 +81,25 @@ sources:
       strands; /live/ and /club/ are the fuller single-strand lists, and /live/
       alone ran to about 70 dated gigs when checked. Dates are written in
       Fri.21.Aug.26 form.
+      /live/ server-renders only about three months (December to February on
+      2026-12-04); later months load on scroll by a POST to
+      https://www.theklabristol.co.uk/wp-content/themes/dhp/includes/ajax/ajax_guide.php
+      with the form fields the page carries as hidden guide_* inputs
+      (guide_post_type=gigs, guide_is_template_gig_guide=true,
+      guide_is_template_club_guide=false, guide_post_type_date_field=gig_date,
+      guide_post_card_strip_heading=LIVE MUSIC, guide_post_button_field=gig_button,
+      guide_acf_banner_group_string=gig_guide_banners) plus
+      guide_prev_month and guide_prev_year set to the last month already shown
+      (e.g. February, 2027), isArchiveCall=0 and isTypeFilter=0. Each call
+      returns the next three months as HTML; repeat until you pass the page's
+      guide_end_year and guide_end_year_end_month (December 2027 for /live/ on
+      2026-12-04). /club/ carries its own hidden values (guide_post_type=club-nights,
+      CLUB NIGHT, club_guide_banners) and ends at December 2026.
     notes: |
       Verified 2026-08-17: page header reads "Thekla Bristol", footer address "The Grove, East Mud Dock, Bristol,
       BS1 4RB" matches the catalogue, and dated gigs run from 21 Aug 2026 onward. The catalogued /whats-on/ path is a
       genuine 404.
+      Curated 2026-12-04: hint extended with the ajax route for later months, which the 2026-09-11 harvest used. Re-checked today: /live/ served Dec 2026 to Feb 2027, and one POST with guide_prev_month=February, guide_prev_year=2027 returned March to May 2027 (40 dated gigs, Lansdowne on Tue.02.Mar.27 first). A POST is not a route, so this stays in hints.
     addedAt: "2026-08-16"
 
   - id: music/the-fleece
@@ -87,7 +107,7 @@ sources:
     category: music
     kind: venue
     status: provisional
-    url: https://www.thefleece.co.uk/events/
+    url: https://thefleece.co.uk/whats-on/
     mail:
       from:
       - "*@thefleece.co.uk"
@@ -100,6 +120,8 @@ sources:
       lon: -2.589464
     tags: [ independent, rock, grassroots ]
     cadence: weekly
+    notes: >-
+      Curated 2026-12-04: url moved from https://www.thefleece.co.uk/events/, which now redirects to the apex host and 404s there, to https://thefleece.co.uk/whats-on/, the page the site's own navigation calls What's On. Re-checked today: 200, "View 152 events" opening on Fri 4 Dec 2026, paginated about a dozen to a page at /whats-on/page/N/, with /whats-on/gigs/, /whats-on/club-nights/ and /whats-on/local/ as strands.
     addedAt: "2026-08-16"
 
   - id: music/exchange
@@ -291,13 +313,18 @@ sources:
       Record shop with in-store performances and signings, many free. This path
       is already scoped to the Bristol store, so no cross-store filtering is
       needed. A browser user-agent is required — the host 403s the default
-      fetcher. Content is a Next.js app: nothing is in the served HTML as
-      markup, and the listings arrive in the streamed self.__next_f payload, so
-      a headless browser is the reliable route.
+      fetcher. Content is a Next.js app, but neither the served HTML nor its
+      self.__next_f payload carries the listings any more — the payload holds
+      products and store details. The diary is drawn client-side by a DICE
+      widget, so a headless browser is the only route: rendered, the page lists
+      each Bristol event with day, time and price range. Cloudflare served that
+      route a block page on 2026-09-11 but let it through on 2026-12-04, so
+      expect it to fail some runs.
     notes: |
       Verified 2026-08-17: /en-gb/events 403s to a plain fetch but returns 200 to a browser user-agent. The
       Bristol-scoped path is real — the served payload carries the route parameter ["uid","bristol"] and the nav
       labels it "Rough Trade Bristol". No dates were extractable from the HTML because the page renders client-side.
+      Curated 2026-12-04: hint rewritten: the self.__next_f payload no longer carries listings (today it held product release dates and store details, nothing event-shaped). Headless Chrome rendered the page with no Cloudflare block today, listing Christmas Local Tape Market (Sat 5 Dec) onward, among them the Stewart Lee signing on 19 Dec and Shed Seven on 8 Jan.
     addedAt: "2026-08-16"
     address:
       lat: 51.456649
@@ -412,7 +439,7 @@ sources:
     category: music
     kind: venue
     status: provisional
-    url: https://www.thegallimaufry.co.uk/whatson
+    url: https://www.thegallimaufry.co.uk/whats-on/
     mail:
       from:
       - "*@thegallimaufry.co.uk"
@@ -421,17 +448,21 @@ sources:
     tags: [ free, jazz, pub, nightly ]
     cadence: weekly
     hints: |
-      Free nightly music, heavy on jazz and funk. The path is /whatson with no
-      hyphen — /whats-on 404s. Most of the programme is stated as weekly
-      recurring nights (Monday open mic, Friday DJs, Saturday residencies) rather
-      than as dated one-offs, so prefer a recurring occurrence over inventing
-      dates. The dated one-offs on the page are not kept current: when checked
-      they stopped at April 2026 while the venue was still gigging nightly.
+      Free nightly music, heavy on jazz, funk, folk and DJ nights. The listings
+      are at /whats-on/ — the old /whatson path now 301s there, the reverse of
+      what it once did. The page carries one JSON-LD MusicEvent block per dated
+      entry, with start time, price ("Free entry" on most) and a Headfirst
+      link; read those. Regular nights such as the Monday open mic appear as
+      separate dated rows: where the page states the pattern, record one
+      recurring occurrence rather than one event per date. Past entries are
+      not pruned promptly — on 2026-12-04 the list still opened at 11 November
+      — so check every date against today.
     notes: |
       Verified 2026-08-17: page is The Gallimaufry, 26-28 Gloucester Road, Bishopston, BS7 8AL, matching area Gloucester
       Road, and is a genuine live-music listings page. Its latest dated entry was 30 Apr 2026 with nothing for Aug or
       Sep, but external listings show the venue open and programming nightly, so this is an unmaintained calendar rather
       than a dormant venue — left as provisional, not marked dormant.
+      Curated 2026-12-04: url moved from /whatson to /whats-on/ (the old path 301s there and the page's canonical is /whats-on/), and the hint rewritten, since it said the reverse. Re-checked today: 200, JSON-LD MusicEvent rows from 11 Nov 2026 to 11 Jan 2027, including December dates, so the calendar is maintained again rather than stuck at April 2026.
     addedAt: "2026-08-16"
     address:
       lat: 51.471675
@@ -578,3 +609,544 @@ sources:
       not Bristol Beacon, so the id music/bristol-beacon-presents is misleading against the name Bristol Sounds; and the
       footer still reads "copyright 2025".
     addedAt: "2026-08-16"
+
+  - id: music/clock-factory
+    name: Clock Factory
+    category: music
+    kind: venue
+    status: provisional
+    url: https://www.clockfactorybristol.com/events/
+    homepage: https://www.clockfactorybristol.com/
+    area: Broadmead
+    address:
+      street: Silver Street, Broadmead
+      city: Bristol
+      postcode: BS1 2AG
+    tags:
+      - club
+      - electronic
+      - drum-and-bass
+      - nightlife
+    cadence: weekly
+    hints: |
+      Two-room, 700-capacity club, mostly drum and bass, jungle, garage and
+      bass. Many nights are billed "FREE Rave", so record them as free rather
+      than leaving price empty. The /events page is server-rendered with a
+      date and time on every row and runs about two months ahead. It also
+      lists after-parties for promoters' events at other venues (e.g. the
+      "Moon Festival After Party" at 3am on 1 Jan follows Sawmills' NYE).
+      Classes, DJ academy and spoken-word hire have their own pages. They are
+      venue-hire adverts, not a dated programme.
+    notes: |
+      Verified 2026-12-04: page titled "Clock Factory | Events" lists dated events from Fri 4 Dec (GIRLS GOT BASS)
+      through Feb 2027, including "Clock Factory NYE | The Future of Jungle" (Thu 31 Dec, 9pm). The address is from the
+      venue's own contact page ("Silver Street Broadmead Bristol BS1 2AG"). Headfirst gives "63 Union Gate 1st & 2nd
+      Floor, Broadmead BS1 2AG" instead, so the street line needs a human eye.
+    addedAt: 2026-12-04
+
+  - id: music/the-love-inn
+    name: The Love Inn
+    category: music
+    kind: venue
+    status: provisional
+    url: https://www.headfirstbristol.co.uk/whats-on/the-love-inn
+    area: Stokes Croft
+    address:
+      street: 84 Stokes Croft
+      city: Bristol
+      postcode: BS1 3QY
+    tags:
+      - club
+      - electronic
+      - house
+      - nightlife
+    cadence: weekly
+    hints: |
+      Run by Team Love (Love Saves The Day). Mostly house and techno club
+      nights plus residencies, with occasional film club and open-mic nights.
+      It has no website of its own, so Headfirst is the listing. Resident
+      Advisor also carries it (promoter 50033), and citywide/resident-advisor
+      already sees it.
+    notes: |
+      Verified 2026-12-04: Headfirst page headed "The Love Inn", "84 Stokes Croft BS1 3QY", lists dated nights including
+      Merry Synthmas 2026 and "NYE w/ Saoirse, Daisy Moon + A For Alpha". No official venue site turned up in search
+      (Yelp, CAMRA, RA, Songkick only), so there is no homepage.
+    addedAt: 2026-12-04
+
+  - id: music/the-crown
+    name: The Crown
+    category: music
+    kind: venue
+    status: provisional
+    url: https://www.headfirstbristol.co.uk/whats-on/the-crown
+    area: Old City
+    address:
+      street: 10 All Saints Lane
+      city: Bristol
+      postcode: BS1 1JH
+    tags:
+      - club
+      - pub
+      - electronic
+      - drum-and-bass
+      - nightlife
+    cadence: weekly
+    hints: |
+      Historic pub by St Nicholas Market with a two-room basement club. Many
+      weeknight nights are free and run by small promoters, so expect high
+      volume and short notice. Skiddle also lists a "Cavern Club @The Crown"
+      series.
+    notes: |
+      Verified 2026-12-04: Headfirst page headed "The Crown", "Historical rockers pub with a wicked 2 room basement",
+      "10 All Saints Ln BS1 1JH", lists dated club nights (Notizz: A Not So Silent Night, Stoopid Events #004: Santa
+      Slays) and "Psyked x HouseJackers NYE". The slug /the-crown-st-nicholas-market is a 404. No venue website found.
+    addedAt: 2026-12-04
+
+  - id: music/the-jam-jar
+    name: The Jam Jar
+    category: music
+    kind: venue
+    status: provisional
+    url: https://www.headfirstbristol.co.uk/whats-on/jam-jar
+    area: St Jude's
+    address:
+      street: The Old Malt House, Little Ann Street
+      city: Bristol
+      postcode: BS2 9EB
+    tags:
+      - independent
+      - live-music
+      - club
+      - world
+      - grassroots
+    cadence: weekly
+    hints: |
+      Volunteer-led venue with a very broad programme: cumbia, salsa, afro,
+      folk, jazz and club nights, plus workshops such as djembe classes. It
+      has no website of its own. DICE also lists it (dice.fm/venue/the-jam-jar-9m3o).
+    notes: |
+      Verified 2026-12-04: Headfirst page headed "The Jam Jar", "Volunteer-led venue and live music haunt", "The Old
+      Malt House, Little Ann St BS2 9EB", lists dated gigs (Grupo Lokito meets Maryama Cham, Elf Traps + Shunya, Aid Box
+      Community Christmas Party) and "The Jam Jar NYE - Tropical Heatwave". Search found no official site.
+    addedAt: 2026-12-04
+
+  - id: music/cosies
+    name: Cosies
+    category: music
+    kind: venue
+    status: provisional
+    url: https://www.headfirstbristol.co.uk/whats-on/cosies
+    homepage: https://cosies.co.uk/
+    area: St Pauls
+    address:
+      street: 34 Portland Square, St Paul's
+      city: Bristol
+      postcode: BS2 8RG
+    tags:
+      - club
+      - reggae
+      - dub
+      - drum-and-bass
+      - historic
+      - grassroots
+    cadence: weekly
+    hints: |
+      Basement club, open since 1984. Reggae Sunday runs every week, so record
+      it once as `recurring`, not as one event per Sunday. The venue's own
+      /whats-on/ page is an empty shell that embeds the Headfirst venue feed,
+      so read Headfirst directly.
+    notes: |
+      Verified 2026-12-04: cosies.co.uk is titled "WELCOME TO COSIES BRISTOL", "34 Portland Square, St Paul's, Bristol
+      BS2 8RG". Its /whats-on/ HTML has no events and links https://www.headfirstbristol.co.uk/#/venues/cosies. The
+      Headfirst page lists dated nights (Boxed - DnB, Simcoe Sounds: Open decks, Ruffnek Diskotek w/ NEEK).
+    addedAt: 2026-12-04
+
+  - id: music/sawmills
+    name: Sawmills
+    category: music
+    kind: venue
+    status: provisional
+    url: https://www.tickettailor.com/events/sawmillsspace
+    homepage: https://www.sawmills.space/
+    area: St Jude's
+    address:
+      street: Eugene Street
+      city: Bristol
+      postcode: BS5 0TW
+    tags:
+      - club
+      - warehouse
+      - electronic
+      - day-party
+      - major
+    cadence: weekly
+    hints: |
+      Large temporary warehouse venue (nine linked warehouses, about 4,000
+      capacity) from the team behind The Jam Jar. Mostly daytime parties
+      (1pm–10pm) and a few late nights, booked months ahead (into April 2027
+      when checked), so capture the full horizon. The venue's WHAT'S ON page
+      links to this Ticket Tailor shop, which is server-rendered with full
+      dates and times. NYE is Moon Festival (31 Dec, 6pm–3am). Headfirst
+      calls the site "catch-it-while-you-can", so watch for it closing.
+    notes: |
+      Verified 2026-12-04: sawmills.space ("A NEW INDUSTRIAL SPACE FOR UNDERGROUND SOUND", "Sawmills Eugene Street
+      Bristol BS5 0TW") links its WHAT'S ON to tickettailor.com/events/sawmillsspace. That page, titled "Buy tickets –
+      SAWMILLS", lists 9 dated events from 5 Dec 2026 (5 Years of Modern Funktion) to 24 Apr 2027 (Balter Forever).
+      Headfirst /whats-on/sawmills agrees.
+    addedAt: 2026-12-04
+
+  - id: music/lost-horizon
+    name: Lost Horizon
+    category: music
+    kind: venue
+    status: provisional
+    url: https://www.headfirstbristol.co.uk/whats-on/losthorizon
+    homepage: https://www.losthorizonlive.com/
+    area: St Jude's
+    address:
+      street: 1-3 Elton Street, St Judes
+      city: Bristol
+      postcode: BS2 9EH
+    tags:
+      - club
+      - live-music
+      - dub
+      - cabaret
+      - independent
+    cadence: weekly
+    hints: |
+      350-capacity venue from the team behind Glastonbury's Shangri-La. Club
+      nights, dub, live bands, plus a "cultural programme" of workshops,
+      drag panto and markets. The venue site's /tickets-1 page says "All
+      tickets are available from ... Headfirst Bristol" and loads the
+      Headfirst embed by JavaScript, so its HTML has no events. Read Headfirst.
+    notes: |
+      Verified 2026-12-04: losthorizonlive.com titled "LOST HORIZON LIVE", footer "Lost Horizon HQ 1-3 Elton St St Judes
+      Bristol BS2 9EH". The Headfirst page lists dated events (Peter's Pan - The All Drag, Adult Panto; The Analogue
+      Lounge Christmas Party) and "LOST HORIZON X GHOSTS OF GARAGE" for NYE.
+    addedAt: 2026-12-04
+
+  - id: music/document
+    name: DOCUMENT
+    category: music
+    kind: venue
+    status: provisional
+    url: https://www.headfirstbristol.co.uk/whats-on/document
+    homepage: https://document-bristol.com/
+    area: St Jude's
+    address:
+      street: Pennywell Road
+      city: Bristol
+      postcode: BS5 0TL
+    tags:
+      - club
+      - warehouse
+      - electronic
+      - major
+    cadence: weekly
+    hints: |
+      3,000-capacity former records warehouse run by the team behind Motion,
+      used for big-name club events, markets and hire. document-bristol.com
+      /whats-on/ renders an empty "Events" section with no events in its HTML,
+      so use Headfirst. Large one-off events here are often sold by the touring
+      promoter, so cross-check citywide/resident-advisor.
+    notes: |
+      Verified 2026-12-04: document-bristol.com is titled "Home - Document", says "the team behind Motion and Marble
+      Factory", footer "Pennywell Road, Bristol, BS5 0TL". /whats-on/ had no events in its HTML. The Headfirst page lists
+      dated events (Bugged Out presents Sven Väth; Document Presents: Sasha; SHINE ft. Paul Van Dyk) and "OUR PLACE: NYE".
+    addedAt: 2026-12-04
+
+  - id: music/the-thunderbolt
+    name: The Thunderbolt
+    category: music
+    kind: venue
+    status: provisional
+    url: https://www.thethunderbolt.net/new-page
+    homepage: https://www.thethunderbolt.net/
+    area: Totterdown
+    address:
+      street: 124 Bath Road, Totterdown
+      city: Bristol
+      postcode: BS4 3ED
+    tags:
+      - live-music
+      - independent
+      - rock
+      - folk
+      - grassroots
+      - pub
+    cadence: weekly
+    hints: |
+      Small gig venue in a listed former tollhouse. The listings page really
+      is at /new-page (a Squarespace slug). It shows full dates about three
+      months ahead. Some event URLs carry an old year in the path
+      (/new-events/2022/...) but show a current date, so take the date from
+      the page text, not the URL. Ignore "PRIVATE PARTY" rows.
+    notes: |
+      Verified 2026-12-04: page titled "Whats on — The Thunderbolt" lists dated gigs from 4 Dec 2026 to 12 Mar 2027,
+      including a free Christmas Eve family afternoon (24 Dec, 4–8pm) and "Fondue New Year's Eve Party: All Vinyl 60s
+      70s 80s" (31 Dec). Footer gives "124 Bath Road, Totterdown, Bristol, BS4 3ED" (the site misprints "B S4"). It is
+      on Headfirst's NYE list.
+    addedAt: 2026-12-04
+
+  - id: music/mr-wolfs
+    name: Mr Wolfs
+    category: music
+    kind: venue
+    status: provisional
+    url: https://www.headfirstbristol.co.uk/whats-on/mr-wolfs
+    homepage: https://www.mrwolfs.com/
+    area: Old City
+    address:
+      street: 32 St Nicholas Street
+      city: Bristol
+      postcode: BS1 1TG
+    tags:
+      - live-music
+      - grassroots
+      - independent
+      - nightlife
+      - open-mic
+    cadence: weekly
+    hints: |
+      Long-running small venue with bands most nights, then DJs late. Monday
+      is a free open mic and there are regular comedy nights, so record
+      repeating nights as `recurring`. The venue site's events section is an
+      empty placeholder, and curl cannot load the site (WebFetch can), so use
+      Headfirst.
+    notes: |
+      Verified 2026-12-04: WebFetch of mrwolfs.com shows Mr Wolfs, "32 St Nicholas St, Bristol, BS1 1TG", with an
+      events placeholder and no dates. The Headfirst page lists dated gigs (Christmas Brass Bonanza, The Hucklebuck) and
+      "MR WOLF'S BIG NYE HOUSE PARTY".
+    addedAt: 2026-12-04
+
+  - id: music/old-market-assembly
+    name: The Old Market Assembly
+    category: music
+    kind: venue
+    status: provisional
+    url: https://www.headfirstbristol.co.uk/whats-on/old-market-assembly
+    homepage: https://www.oldmarketassembly.co.uk/whats-on/
+    area: Old Market
+    address:
+      street: 25 West Street, Old Market
+      city: Bristol
+      postcode: BS2 0DF
+    tags:
+      - live-music
+      - cabaret
+      - lgbtq
+      - food-and-drink
+    cadence: weekly
+    hints: |
+      Bar, restaurant and events space. "Assembly Nights" on Fridays and
+      Saturdays bring live music, drag and cabaret. The Wardrobe Theatre is in
+      the same building and is catalogued separately as theatre/wardrobe-theatre,
+      so skip Wardrobe shows here. The venue site's /whats-on/ loads a Headfirst
+      embed by JavaScript, so use Headfirst. Skip supper-club and tasting-menu
+      rows unless they are ticketed public events.
+    notes: |
+      Verified 2026-12-04: oldmarketassembly.co.uk/contact/ gives "25 West Street, Old Market, Bristol, BS2 0DF". The
+      Headfirst page lists Bristol Hornstars Big Band Christmas Special, "I Kissed A Girl: Office Christmas Party" and
+      "New Years Eve at Old Market Assembly".
+    addedAt: 2026-12-04
+
+  - id: music/the-full-moon-attic-bar
+    name: The Full Moon & Attic Bar
+    category: music
+    kind: venue
+    status: provisional
+    url: https://www.headfirstbristol.co.uk/whats-on/the-attic-bar
+    area: Stokes Croft
+    address:
+      street: 1 North Street
+      city: Bristol
+      postcode: BS1 3PR
+    tags:
+      - club
+      - pub
+      - electronic
+      - dub
+      - nightlife
+      - market
+    cadence: weekly
+    hints: |
+      Pub, club and courtyard at the city end of Stokes Croft. DJ nights and
+      live music, plus markets and workshops (e.g. "We are Vintage Christmas
+      Market", "Get Crafty"), so not every row is music. Headfirst files the
+      venue under /the-attic-bar.
+    notes: |
+      Verified 2026-12-04: Headfirst page headed "The Full Moon & Attic Bar", "1 North St BS1 3PR", lists dated nights
+      (Intrigue Xmas Party, Jurassic Audio Presents: Christmas Rumble) and "New Years Eve at the Moon: Unglued, Higgo &
+      More". Search found no official site (Skiddle and listings sites only).
+    addedAt: 2026-12-04
+
+  - id: music/bristol-choral-society
+    name: Bristol Choral Society
+    category: music
+    kind: organiser
+    status: provisional
+    url: https://www.bristolchoral.co.uk/events
+    tags:
+      - classical
+      - choral
+      - christmas
+    cadence: monthly
+    hints: |
+      Large symphonic choir. Its main concerts are at Bristol Beacon (set venue.sourceId
+      music/bristol-beacon) and the Christmas Messiah is an annual fixture. The events
+      page includes Come & Sing workshop days. Those are participatory, so tag them and
+      don't present them as concerts.
+    notes: 'Verified 2026-12-04: "Bristol Choral Society - Events". Handel: Messiah Sat 19 Dec 2026 7pm Bristol Beacon; Come & Sing Haydn Nelson Mass 9 Jan 2027; Haydn Nelson Mass & Mozart Requiem 13 Mar 2027.'
+    addedAt: 2026-12-04
+
+  - id: music/bristol-ensemble
+    name: Bristol Ensemble
+    category: music
+    kind: organiser
+    status: provisional
+    url: https://bristolensemble.com/events/
+    tags:
+      - classical
+      - orchestra
+      - christmas
+      - candlelight
+      - family
+    cadence: weekly
+    hints: |
+      Bristol's professional chamber orchestra, and the busiest Christmas classical
+      programmer in the city: a dozen dated December concerts. Most are at St George's
+      Bristol (set venue.sourceId music/st-georges-bristol) and at the Spiegeltent.
+      The list also includes their dates outside the radius (Bath Abbey, Malmesbury
+      Abbey, Badminton House, Tewkesbury Abbey). Drop those.
+      Many concerts are joint billings with choirs that are proposed separately (City
+      of Bristol Choir, Exultate Singers, Bristol Bach Choir), so the same concert will
+      arrive from both sources.
+    notes: "Verified 2026-12-04: \"Events from December 4 – January 23, 2027 – Bristol Ensemble\". Bristol dates: Spiegeltent Tales from the Deep Dark Wood 5 Dec, Bristol Bach Choir Spirit of Christmas 12 Dec, Christmas Spectacular 17 and 18 Dec, Festive Fiesta 19 Dec, Children's Christmas Carnival 20 Dec, Christmas Brass by Candlelight 21 Dec, A Baroque Christmas by Candlelight 22 Dec, Handel's Messiah by Candlelight 23 Dec, all at St George's."
+    addedAt: 2026-12-04
+
+  - id: music/bristol-bach-choir
+    name: Bristol Bach Choir
+    category: music
+    kind: organiser
+    status: provisional
+    url: https://www.bristolbach.org.uk/concerts/
+    tags:
+      - classical
+      - choral
+      - christmas
+    cadence: monthly
+    hints: |
+      About five concerts a season, spread across Redland Park URC, St George's, St
+      Monica's (Cote Lane) and Clifton Cathedral. The annual Christmas concert is
+      "Spirit of Christmas". The Come and Sing day is participatory.
+    notes: "Verified 2026-12-04: \"Concerts - Bristol Bach Choir\". Events 2026–27: 17 Oct 2026 Redland Park URC; 12 Dec 2026 7.30pm St George's \"Spirit of Christmas\" with the Bristol Ensemble; 30 Jan 2027 Come and Sing, St Monica's; 20 Mar 2027 St Monica's; 19 Jun 2027 Clifton Cathedral."
+    addedAt: 2026-12-04
+
+  - id: music/exultate-singers
+    name: Exultate Singers
+    category: music
+    kind: organiser
+    status: provisional
+    url:
+      - role: listings
+        url: https://www.exultatesingers.org/concerts/
+      - role: ics
+        url: https://www.exultatesingers.org/concerts/?ical=1
+        note: The Events Calendar export; answered 200 on 2026-12-04 with the Carols by Candlelight VEVENTs
+    tags:
+      - classical
+      - choral
+      - christmas
+      - carols
+    cadence: monthly
+    hints: |
+      Chamber choir conducted by David Ogden. The annual "Carols by Candlelight" plays
+      two dates at St James' Priory (set venue.sourceId churches/st-james-priory).
+      The /concerts/ page's <title> wrongly says "Events from 13 May 2023 – 18 December
+      2023". Ignore it. The body lists the current upcoming events.
+    notes: "Verified 2026-12-04: the /concerts/ body lists Carols by Candlelight Wed 9 Dec 7:30pm and Sat 12 Dec, St James Priory, Whitson Street, plus Christmas Spectacular 2026 (with the Bristol Ensemble at St George's). The ics route returned VEVENTs with LOCATION St James Priory."
+    addedAt: 2026-12-04
+
+  - id: music/city-of-bristol-choir
+    name: City of Bristol Choir
+    category: music
+    kind: organiser
+    status: provisional
+    url: https://www.cityofbristolchoir.org.uk/concerts/
+    tags:
+      - classical
+      - choral
+      - christmas
+    cadence: monthly
+    hints: |
+      Two Christmas concerts each year at St George's Bristol: a Christmas Spectacular
+      with the Bristol Ensemble and a carol "Festive Fiesta". The page has forthcoming
+      and past concerts in one list, under a "Past concerts" heading. Stop at that
+      heading.
+    notes: "Verified 2026-12-04: \"Forthcoming concerts – City of Bristol Choir\". Christmas Spectacular 17 Dec 2026 7:30pm and Festive Fiesta 19 Dec 2026 7:30pm, both at St George's; Mahler 2 on 24 Apr 2027 at Bristol Beacon; Summer Jazz and Soul 20 Jun 2027."
+    addedAt: 2026-12-04
+
+  - id: music/bristol-gay-mens-chorus
+    name: Bristol Gay Men's Chorus
+    category: music
+    kind: organiser
+    status: provisional
+    url: https://www.bristolgaymenschorus.org/events
+    tags:
+      - choral
+      - lgbtq
+      - christmas
+      - community
+    cadence: monthly
+    hints: |
+      HarmonySite events table with start date, time and title. It mixes public
+      performances with choir festivals and social events. Keep only public
+      performances.
+      Several Christmas dates are outside the radius (Slimbridge Wetland Centre). Drop
+      those. Their annual Christmas concert in Tyntesfield chapel is just inside it.
+    notes: "Verified 2026-12-04: \"Bristol Gay Men's Chorus Upcoming Events\". Christmas performance at Slimbridge Sun 6 Dec 2026 2pm; \"Two Christmas Choirs...and a partridge in a pear tree\" Sat 12 Dec 2026 6pm. The site advertises an RSS feed (dbaction.php?action=rss&dbase=events), which I did not fetch, so no feed route is given."
+    addedAt: 2026-12-04
+
+  - id: music/fitzhardinge-consort
+    name: The Fitzhardinge Consort
+    category: music
+    kind: organiser
+    status: provisional
+    url: https://fitzhardingeconsort.com/events/
+    tags:
+      - classical
+      - choral
+      - christmas
+      - carols
+      - candlelight
+    cadence: monthly
+    hints: |
+      Chamber choir whose Carols by Candlelight at St George's Bristol sells out every
+      year. It also sings at Bristol Cathedral and in Tyntesfield chapel. Sold-out
+      dates are still events. Record them with whatever availability the page states.
+    notes: "Verified 2026-12-04: \"Events from December 8 – May 27, 2027 – Fitzhardinge Consort\". Carols by Candlelight Tue 8 Dec 2026 7.30pm and 15 Dec 2026, St George's Bristol, Great George Street. A National Trust listing has them at Tyntesfield chapel on 19 Dec (not seen on this page)."
+    addedAt: 2026-12-04
+
+  - id: music/bristol-chamber-choir
+    name: Bristol Chamber Choir
+    category: music
+    kind: organiser
+    status: provisional
+    url: https://www.bristolchamberchoir.org.uk/
+    tags:
+      - classical
+      - choral
+      - a-cappella
+      - christmas
+    cadence: monthly
+    hints: |
+      The performing name of the Bristol Madrigal Society, founded in 1837. Mainly
+      a cappella, singing in city churches: Redland Park URC, the Lord Mayor's Chapel
+      (set venue.sourceId churches/lord-mayors-chapel), Christ Church with St Ewen and
+      All Saints Clifton. There is no separate events page. Concerts are in the
+      homepage's Events section.
+      **403 "Checking Your Request" to curl with a browser user-agent.** WebFetch read
+      it, so treat the 403 as a bot wall, not a dead site.
+    notes: Verified 2026-12-04 via WebFetch (curl got a 403). Christmas Carol Concert Sun 6 Dec 2026 3pm, Redland Park URC; Music for the Christmas Season Sun 13 Dec 2026 3pm, Lord Mayor's Chapel; Concert for Lent 21 Mar 2027, Christ Church with St Ewen; Summer Concert 4 Jul 2027, All Saints Clifton.
+    addedAt: 2026-12-04

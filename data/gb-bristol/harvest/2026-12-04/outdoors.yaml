@@ -1,0 +1,69 @@
+schema: "whazzon.harvest/1"
+locationId: "gb-bristol"
+date: "2026-12-04"
+category: "outdoors"
+harvestedAt: "2026-12-04T17:52:29Z"
+prompt:
+  name: "stage2-harvest"
+  version: "5"
+model: "claude-opus-5-5"
+observations:
+  - sourceId: "outdoors/ashton-court"
+    fetch:
+      ok: true
+      url: "https://www.bristol.gov.uk/residents/museums-parks-sports-and-culture/parks-and-open-spaces/parks-and-estates/ashton-court-estate"
+      status: 200
+    events:
+      - id: "outdoors/ashton-court#60576c389a"
+        sourceId: "outdoors/ashton-court"
+        title: "Ashton Court parkrun"
+        subcategory: "Activities"
+        occurrence:
+          kind: "recurring"
+          pattern: "every Saturday"
+        status: "scheduled"
+        url: "http://www.parkrun.org.uk/ashton-court/"
+        price:
+          free: true
+          text: "free"
+        tags:
+          - "running"
+          - "weekly"
+          - "free-entry"
+          - "mass-participation"
+        raw: "parkrun: a free 5km run every Saturday; register at the [Parkrun website](http://www.parkrun.org.uk/ashton-court/)\n"
+        summary: "A free weekly 5km run around the Ashton Court estate every Saturday, open to anyone registered with parkrun. The council page gives no start time or meeting point."
+        confidence: "high"
+    notes: "Location page as the hint says; the parkrun line is unchanged and recorded again as the only `recurring` it states. Christmas lines, verbatim: closing \"5.15pm in November, December and January\"; \"Ashton Court Estate is open over the Christmas period but check the dates for car parks and cafes\"; car parks and the estate \"Open every day over the Christmas period including Christmas Day\". No seasonal event is billed on the council page.
+
+
+      The linked https://ashtoncourtmansion.org/whats-on (Bristol Historic Buildings Trust / Ashton Court Mansion Trust; second fetch) now carries a real Christmas programme: Christmas Parties (November – December 2026), Shared Christmas Party (12 Dec), Little Nest Event – Winter Christmas Special (19 Dec), The Beehive – A Christmas 50s, 60s and 70s Day Party (19 Dec), Christmas harmonica & Sing-along workshop (20 Dec), Switch Off Before Christmas: Festive Lampshade Workshop (20 Dec), Bristol Film Festival screenings of How the Grinch Stole Christmas and Home Alone (21 Dec), plus items dated 13 Dec and 31 Jan 2027. Deliberately not recorded here — the mansion is a separate organisation and not catalogued — but it is now a busy diary, and stage 1 should add it as a source (it would also overlap with any Bristol Film Festival source)."
+  - sourceId: "outdoors/the-downs"
+    fetch:
+      ok: true
+      url: "https://www.bristol.gov.uk/residents/museums-parks-sports-and-culture/parks-and-open-spaces/parks-and-estates/the-downs"
+      status: 200
+    events: []
+    notes: "No diary, as the hint says. The \"Events on the Downs\" heading still lists only three bare operator links with no dates (Adventure Cinema, Downs Concerts / teamlove.org, Bristol SU Welcome Fair), not recorded for the same reason as previous runs. One festive-period line: \"Closed: 25 and 26 December, and 1 January\" (in the facilities section, i.e. toilets, not the open space, which \"is open at all times\")."
+  - sourceId: "outdoors/leigh-woods"
+    fetch:
+      ok: false
+      url: "https://www.nationaltrust.org.uk/visit/bath-bristol/leigh-woods/whats-on"
+      status: 200
+      error: "Radware bot wall served as HTTP 200: title \"Radware Page\", body \"Verifying your browser before proceeding\". Same interstitial from curl with a browser user-agent on /whats-on and from WebFetch on the place page /leigh-woods."
+    events: []
+    notes: "Unreadable today, so not recorded as empty. The 2026-08-28 run did get through with a browser UA and reported /whats-on as a genuine 404 with events inline on the place page; today the wall is back on both, which confirms the interstitial is intermittent. The catalogued /whats-on path should still be swapped for the place page https://www.nationaltrust.org.uk/visit/bath-bristol/leigh-woods per that run."
+  - sourceId: "outdoors/blaise-castle-estate"
+    fetch:
+      ok: true
+      url: "https://www.bristol.gov.uk/residents/museums-parks-sports-and-culture/parks-and-open-spaces/parks-and-estates/blaise-castle-estate"
+      status: 200
+    events: []
+    notes: "No diary, as the hint says; the estate's programme is harvested under museums/blaise-museum and was not crawled from here. Festive lines: closing \"5.15pm in November, December and January\"; \"Car parks are closed on 25 December\"; toilets closed 25 December. The ParkRun link still states no day, time or price, so it is not recorded."
+  - sourceId: "outdoors/avon-gorge-nature-reserve"
+    fetch:
+      ok: true
+      url: "https://avongorge.org.uk/whats-on/"
+      status: 200
+    events: []
+    notes: "Nothing on. Under \"Upcoming Events:\" the page lists nothing, only a \"Newer →\" link; followed it to /whats-on/page/2/, which is equally empty and links on to /page/3/ — the pagination is a broken archive widget, not a hidden programme, so stopped there. No December or January walks or talks are listed. Two fetches."

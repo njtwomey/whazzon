@@ -1,0 +1,1812 @@
+schema: "whazzon.harvest/1"
+locationId: "gb-bristol"
+date: "2026-12-04"
+category: "gardens"
+harvestedAt: "2026-12-04T17:55:00Z"
+prompt:
+  name: "stage2-harvest"
+  version: "5"
+model: "claude-opus-5-5"
+observations:
+  - sourceId: "gardens/university-botanic-garden"
+    fetch:
+      ok: true
+      url: "https://botanic-garden.bristol.ac.uk/events/"
+      status: 200
+    events:
+      - id: "gardens/university-botanic-garden#1735b37434"
+        sourceId: "gardens/university-botanic-garden"
+        title: "Plant Collections and Glasshouses"
+        occurrence:
+          kind: "ongoing"
+        status: "scheduled"
+        timesText: "Winter season (from 2 November 2026): Main Garden Mon-Fri 10:00am-4:00pm (or dusk if sooner); Glasshouses Mon-Fri 10:30am-3:30pm; closed Saturdays and Sundays. Christmas & New Year closure Thu 24 Dec to Mon 4 Jan, reopening Tue 5 Jan."
+        url: "https://botanic-garden.bristol.ac.uk/plan-your-visit/"
+        price:
+          free: false
+          text: "Adults, staff and alumni: DAISY Day ticket; Friends of the Garden, under-18s, students and essential carers free"
+        tags:
+          - "permanent-collection"
+          - "nature"
+          - "heritage"
+        raw: "**Winter Opening Times and Prices** — \"We are open five days a week in the winter season (from 2nd November 2026 - spring). Main Garden open 10:00am - 4:00pm (or dusk if sooner) Monday - Friday. Glasshouses open 10:30am - 3:30pm (or dusk if sooner) Monday - Friday. No refreshments during the winter months.\" \"Saturdays and Sundays closed.\"
+
+
+          Announcement: \"The tropical pool room is currently closed - other glasshouse rooms remain open.\" \"Christmas & New Year closure will be from Thursday 24th of December to Monday 4th of January, reopening on Tuesday 5th of January.\""
+        summary: "The University garden in Stoke Bishop on winter hours: weekdays only, glasshouses until 3.30pm, no café, and shut from Christmas Eve until 5 January. The tropical pool room is closed for now."
+        confidence: "high"
+      - id: "gardens/university-botanic-garden#453daeb398"
+        sourceId: "gardens/university-botanic-garden"
+        title: "Lecture: The Knepp Estate"
+        occurrence:
+          kind: "single"
+          date: "2027-01-21"
+          startTime: "19:30"
+          endTime: "21:00"
+        status: "scheduled"
+        venue:
+          name: "The Frank Lecture Theatre, Wills Physics Laboratory"
+          area: "Tyndall Avenue"
+        url: "https://botanic-garden.bristol.ac.uk/event/lecture-the-knepp-estate/"
+        tags:
+          - "talk"
+          - "nature"
+        raw: "**Lecture: The Knepp Estate** — Thursday 21 January 2027 at 7:30 pm to 9:00 pm, The Frank Lecture Theatre, Wills Physics Laboratory, Tyndall Avenue.
+
+
+          \"Charlie Harpur Head Gardener, Knepp Estate. Charlie joined the Knepp team as Head Gardener in early 2022 to oversee the rewilding of Knepp's Walled Garden, as well as the development […]\""
+        summary: "Knepp's head gardener Charlie Harpur on rewilding the estate's walled garden, the opening lecture of the garden's 2027 winter series."
+        confidence: "high"
+      - id: "gardens/university-botanic-garden#e0adc96863"
+        sourceId: "gardens/university-botanic-garden"
+        title: "Lecture: Pip Smith The Fragrant Garden"
+        occurrence:
+          kind: "single"
+          date: "2027-02-18"
+          startTime: "19:30"
+          endTime: "21:00"
+        status: "scheduled"
+        venue:
+          name: "The Frank Lecture Theatre, Wills Physics Laboratory"
+          area: "Tyndall Avenue"
+        url: "https://botanic-garden.bristol.ac.uk/event/the-fragrant-garden/"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "talk"
+          - "free-entry"
+        raw: "**Lecture: Pip Smith The Fragrant Garden** — Thursday 18 February 2027 at 7:30 pm to 9:00 pm, The Frank Lecture Theatre. Free.
+
+
+          \"Gardens can be fragrant all year round with scent throughout the seasons. In this talk Pip explores what fragrance is, the historical uses of fragrant plants and recommends a range […]\""
+        summary: "Pip Smith on scent in the garden through the year: what fragrance is, how fragrant plants have been used, and which ones to grow. Free."
+        confidence: "high"
+      - id: "gardens/university-botanic-garden#88825b8b71"
+        sourceId: "gardens/university-botanic-garden"
+        title: "Lecture: Jean Vernon – The Secret Lives of Garden Bees"
+        occurrence:
+          kind: "single"
+          date: "2027-03-18"
+          startTime: "19:30"
+          endTime: "21:00"
+        status: "scheduled"
+        venue:
+          name: "The Frank Lecture Theatre, Wills Physics Laboratory"
+          area: "Tyndall Avenue"
+        url: "https://botanic-garden.bristol.ac.uk/event/secret-lives-of-garden-bees/"
+        tags:
+          - "talk"
+          - "wildlife"
+        raw: "**Lecture: Jean Vernon – The Secret Lives of Garden Bees** — Thursday 18 March 2027 at 7:30 pm to 9:00 pm, The Frank Lecture Theatre.
+
+
+          \"This is a gentle introduction to our garden bumblebees and solitary bees. Jean is on a mission to unravel, demystify and explain the intricate balance of nature, and to introduce […]\""
+        summary: "Jean Vernon gives a gentle introduction to the bumblebees and solitary bees that turn up in an ordinary garden."
+        confidence: "high"
+    notes: "The /events/ index lists just three upcoming events, all winter lectures from 21 Jan to 18 Mar 2027, so there is nothing on in December. The Feb and Mar lectures that the last run recorded as \"To be announced\" now have speakers. Only the Fragrant Garden lecture prints a price (Free). The garden is on winter hours (Mon-Fri only) with a Christmas closure from 24 Dec to 4 Jan, recorded on the ongoing collection row. Winter garden entry for adults is a \"DAISY Day\" ticket, and no amount is printed."
+  - sourceId: "gardens/national-garden-scheme"
+    fetch:
+      ok: true
+      url: "https://ngs.org.uk/gardens/in/bristol/"
+      status: 200
+    events: []
+    notes: "Out of season. The Bristol page now says \"25 Private Gardens to visit in Bristol\" but still prints no dates. All 12 listed garden pages were opened (cheap, one fetch each) and every one says \"This garden has now completed its National Garden Scheme openings for this year.\" There are no 2027 openings yet, which fits the February publication pattern in the catalogue notes. The page also has an \"All gardens\" link (?all_gardens) that was not followed."
+  - sourceId: "gardens/grow-wilder"
+    fetch:
+      ok: true
+      url: "https://www.avonwildlifetrust.org.uk/events?tags=661"
+      status: 200
+    events:
+      - id: "gardens/grow-wilder#4dcb90347f"
+        sourceId: "gardens/grow-wilder"
+        title: "Grow Leader & Grow Wilder volunteer celebration"
+        occurrence:
+          kind: "single"
+          date: "2026-12-11"
+          startTime: "15:00"
+          endTime: "17:00"
+        status: "scheduled"
+        timesText: "3:00pm - 5:00pm"
+        url: "https://www.avonwildlifetrust.org.uk/events/2026-12-11-grow-leader-grow-wilder-volunteer-celebration"
+        image: "https://www.avonwildlifetrust.org.uk/sites/default/files/styles/grid_teaser/public/2026-05/WhatsApp%20Image%202026-03-06%20at%2017.17.47.jpeg?h=4521fff0&itok=2XLvfTYm"
+        tags:
+          - "volunteering"
+          - "community"
+          - "seasonal"
+        raw: "**Grow Leader & Grow Wilder volunteer celebration** — Friday 11 December 2026, 3:00pm - 5:00pm, Grow Wilder, Bristol.
+
+
+          \"Join the Avon Wildlife Trust team, volunteers and Grow Leaders at Grow Wilder, for a special celebration of people, nature and community.\""
+        summary: "An end-of-year get-together at Grow Wilder for the site's volunteers and Grow Leader course members, hosted by the Avon Wildlife Trust team."
+        confidence: "high"
+      - id: "gardens/grow-wilder#70d5f8c025"
+        sourceId: "gardens/grow-wilder"
+        title: "Youth Community - Zine Making with Western Forest"
+        occurrence:
+          kind: "single"
+          date: "2026-12-15"
+          startTime: "18:00"
+          endTime: "20:00"
+        status: "scheduled"
+        timesText: "6:00pm - 8:00pm"
+        url: "https://www.avonwildlifetrust.org.uk/events/2026-12-15-youth-community-zine-making-western-forest"
+        image: "https://www.avonwildlifetrust.org.uk/sites/default/files/styles/grid_teaser/public/2026-10/image00013.jpeg?h=71976bb4&itok=2XLvfTYm"
+        tags:
+          - "young-people"
+          - "workshop"
+          - "poetry"
+        raw: "**Youth Community - Zine Making with Western Forest** — Tuesday 15 December 2026, 6:00pm - 8:00pm, Grow Wilder, Bristol.
+
+
+          \"Come to our winter Youth Community Gathering - with zine making with Western Forest, poetry writing with Aurora Amaryllis and free pizza!\""
+        summary: "The winter Youth Community gathering: zine-making with Western Forest and poetry writing with Aurora Amaryllis, with free pizza."
+        confidence: "high"
+      - id: "gardens/grow-wilder#ce7fbe17b7"
+        sourceId: "gardens/grow-wilder"
+        title: "Traditional Hedgelaying 30 January 2027"
+        occurrence:
+          kind: "single"
+          date: "2027-01-30"
+          startTime: "09:30"
+          endTime: "16:00"
+        status: "scheduled"
+        timesText: "9:30am - 4:00pm"
+        url: "https://www.avonwildlifetrust.org.uk/events/2027-01-30-traditional-hedgelaying"
+        image: "https://www.avonwildlifetrust.org.uk/sites/default/files/styles/grid_teaser/public/2022-11/midland.jpg?h=242cd5c8&itok=85tOiNQf"
+        tags:
+          - "workshop"
+          - "heritage"
+          - "hands-on"
+          - "outdoor"
+        raw: "**Traditional Hedgelaying 30 January 2027** — Saturday 30 January 2027, 9:30am - 4:00pm, Grow Wilder, Bristol.
+
+
+          \"Each winter, we offer 1-day workshops teaching traditional hedgelaying: A heritage craft that creates wildlife habitats.\""
+        summary: "A one-day outdoor workshop in traditional hedgelaying, the heritage craft of cutting and laying a hedge so it thickens into wildlife habitat."
+        confidence: "high"
+      - id: "gardens/grow-wilder#2f03f44dc1"
+        sourceId: "gardens/grow-wilder"
+        title: "Youth Community Gathering - River Themed!"
+        occurrence:
+          kind: "single"
+          date: "2027-02-06"
+          startTime: "18:00"
+          endTime: "20:00"
+        status: "scheduled"
+        timesText: "6:00pm - 8:00pm"
+        url: "https://www.avonwildlifetrust.org.uk/events/2027-02-06-youth-community-gathering-river-themed"
+        image: "https://www.avonwildlifetrust.org.uk/sites/default/files/styles/grid_teaser/public/2026-11/Eventbrite%20Event%20header%20images%20%284%29.png?h=c855054e&itok=o4RzOZWm"
+        tags:
+          - "young-people"
+          - "nature"
+          - "community"
+        raw: "**Youth Community Gathering - River Themed!** — Saturday 6 February 2027, 6:00pm - 8:00pm, Grow Wilder, Bristol.
+
+
+          \"Join us for our first Youth Community Gathering for 2027! Delving into our rivers, what they mean to us and how we can protect them.\""
+        summary: "The first Youth Community gathering of 2027, about Bristol's rivers: what they mean to people and how to protect them."
+        confidence: "high"
+      - id: "gardens/grow-wilder#19a22f3e8e"
+        sourceId: "gardens/grow-wilder"
+        title: "Traditional Hedgelaying 13 February 2027"
+        occurrence:
+          kind: "single"
+          date: "2027-02-13"
+          startTime: "09:30"
+          endTime: "16:00"
+        status: "scheduled"
+        timesText: "9:30am - 4:00pm"
+        url: "https://www.avonwildlifetrust.org.uk/events/2027-02-13-traditional-hedgelaying-13-february-2027"
+        image: "https://www.avonwildlifetrust.org.uk/sites/default/files/styles/grid_teaser/public/2022-11/midland.jpg?h=242cd5c8&itok=85tOiNQf"
+        tags:
+          - "workshop"
+          - "heritage"
+          - "hands-on"
+          - "outdoor"
+        raw: "**Traditional Hedgelaying 13 February 2027** — Saturday 13 February 2027, 9:30am - 4:00pm, Grow Wilder, Bristol.
+
+
+          \"Each winter, we offer 1-day workshops teaching traditional hedgelaying: A heritage craft that creates wildlife habitats.\""
+        summary: "The second of the winter hedgelaying days: a full day learning to cut and lay a hedge by hand."
+        confidence: "high"
+      - id: "gardens/grow-wilder#b7781715cd"
+        sourceId: "gardens/grow-wilder"
+        title: "Grow Leader Course - Spring 2027"
+        occurrence:
+          kind: "run"
+          start: "2027-04-16"
+          end: "2027-07-16"
+        status: "scheduled"
+        timesText: "Taught sessions are 9am-4pm, practical workdays are 10am-3pm"
+        url: "https://www.avonwildlifetrust.org.uk/events/2027-04-16-grow-leader-course-spring-2027"
+        image: "https://www.avonwildlifetrust.org.uk/sites/default/files/styles/grid_teaser/public/2026-06/Grow%20Leader%202025.jpg?h=19f14c2c&itok=L_aTnvfv"
+        tags:
+          - "courses"
+          - "hands-on"
+          - "multi-day"
+        raw: "**Grow Leader Course - Spring 2027** — Friday 16 April 2027 - Friday 16 July 2027. Taught sessions are 9am-4pm, practical workdays are 10am-3pm. Grow Wilder, Bristol.
+
+
+          \"A journey in agroecological skills, personal growth & community leadership with mixed classroom and practical sessions.\""
+        summary: "A three-month course at Grow Wilder in agroecological growing and community leadership, mixing classroom days with practical workdays."
+        confidence: "high"
+    notes: "The tag-661 feed returned 4 events, all located at \"Grow Wilder, Bristol\". Two more rows located at Grow Wilder, the volunteer celebration (11 Dec) and the Youth Community zine-making (15 Dec), appear only in the unfiltered /events feed and are not in the tag feed. They are recorded here, not under gardens/avon-wildlife-trust, following the hint's location rule. So the tag filter is not complete for Grow Wilder, and filtering the unfiltered feed by location may be the better route. No prices are printed."
+  - sourceId: "gardens/avon-wildlife-trust"
+    fetch:
+      ok: true
+      url: "https://www.avonwildlifetrust.org.uk/events"
+      status: 200
+    events:
+      - id: "gardens/avon-wildlife-trust#f812aae275"
+        sourceId: "gardens/avon-wildlife-trust"
+        title: "Woodland Adventures (for Beavers, Cubs and Scouts)"
+        occurrence:
+          kind: "run"
+          start: "2026-11-02"
+          end: "2027-03-31"
+        status: "scheduled"
+        timesText: "Evenings 6-8pm. The day is flexible and depends on group."
+        venue:
+          name: "Folly Farm"
+          area: "Bristol"
+        url: "https://www.avonwildlifetrust.org.uk/folly-farm-scout-groups"
+        image: "https://www.avonwildlifetrust.org.uk/sites/default/files/styles/grid_teaser/public/2026-10/Scouts%20event%201.png?h=2a71c125&itok=xLILjBJO"
+        tags:
+          - "young-people"
+          - "outdoor"
+          - "booking-required"
+        raw: "**Woodland Adventures (for Beavers, Cubs and Scouts)** — Monday 2 November 2026 - Wednesday 31 March 2027. Evenings 6-8pm. The day is flexible and depends on group. Folly Farm, Bristol.
+
+
+          \"Get ready for Woodland Adventures at Folly Farm – for Scout groups, skills and outdoor discovery!\""
+        summary: "Evening woodland sessions at Folly Farm booked by Beaver, Cub and Scout groups: bushcraft skills and outdoor discovery, on a night arranged with each group."
+        confidence: "medium"
+      - id: "gardens/avon-wildlife-trust#60e42bc3a8"
+        sourceId: "gardens/avon-wildlife-trust"
+        title: "Keynsham Local Group - Yuletide and the wildside!"
+        occurrence:
+          kind: "single"
+          date: "2026-12-11"
+          startTime: "19:30"
+          endTime: "21:00"
+        status: "scheduled"
+        timesText: "7:30pm - 9:00pm"
+        venue:
+          name: "Baptist Church Hall, Keynsham"
+          area: "Keynsham"
+        url: "https://www.avonwildlifetrust.org.uk/events/2026-12-11-keynsham-local-group-yuletide-and-wildside"
+        image: "https://www.avonwildlifetrust.org.uk/sites/default/files/styles/grid_teaser/public/2021-09/Stag.jpg?h=5e404636&itok=cSE2N2Xu"
+        tags:
+          - "christmas"
+          - "talk"
+          - "quiz"
+          - "wildlife"
+        raw: "**Keynsham Local Group - Yuletide and the wildside!** — Friday 11 December 2026, 7:30pm - 9:00pm, Baptist Church Hall, Keynsham.
+
+
+          \"Our members evening, open to all, with short talks, a wildlife quiz and festive refreshments.\""
+        summary: "The Keynsham group's Christmas members' evening, open to anyone: short talks, a wildlife quiz and festive refreshments."
+        confidence: "high"
+      - id: "gardens/avon-wildlife-trust#c9e97d1e9a"
+        sourceId: "gardens/avon-wildlife-trust"
+        title: "Wildlife Explorers (0-5 years) 16 December"
+        occurrence:
+          kind: "single"
+          date: "2026-12-16"
+          startTime: "10:00"
+          endTime: "12:00"
+        status: "scheduled"
+        timesText: "10:00am - 12:00pm"
+        venue:
+          name: "Folly Farm"
+          area: "Bristol"
+        url: "https://www.avonwildlifetrust.org.uk/events/2026-12-16-wildlife-explorers-0-5-years-16-december"
+        image: "https://www.avonwildlifetrust.org.uk/sites/default/files/styles/grid_teaser/public/2026-10/Forest%20school%20Folly%20young.jpg?h=2a71c125&itok=REBm66z7"
+        tags:
+          - "kids"
+          - "family"
+          - "outdoor"
+          - "nature"
+        raw: "**Wildlife Explorers (0-5 years) 16 December** — Wednesday 16 December 2026, 10:00am - 12:00pm, Folly Farm, Bristol.
+
+
+          \"Let's make Wednesdays a little wilder, with your 0-5 year olds!\""
+        summary: "A morning of outdoor play and nature discovery at Folly Farm for under-fives and their grown-ups."
+        confidence: "high"
+      - id: "gardens/avon-wildlife-trust#c9d9e7b02f"
+        sourceId: "gardens/avon-wildlife-trust"
+        title: "Keynsham Local Group - The secret lives of Somerset birds"
+        occurrence:
+          kind: "single"
+          date: "2027-01-08"
+          startTime: "19:30"
+          endTime: "21:00"
+        status: "scheduled"
+        timesText: "7:30pm - 9:00pm"
+        venue:
+          name: "Baptist Church Hall, Keynsham"
+          area: "Keynsham"
+        url: "https://www.avonwildlifetrust.org.uk/events/2027-01-08-keynsham-local-group-secret-lives-somerset-birds"
+        image: "https://www.avonwildlifetrust.org.uk/sites/default/files/styles/grid_teaser/public/2023-09/Grey_Wagtail_%20Derbyshire_cpt_Philip_Precey.jpg?h=dbfb23f9&itok=sshcE6Ga"
+        tags:
+          - "talk"
+          - "wildlife"
+        raw: "**Keynsham Local Group - The secret lives of Somerset birds** — Friday 8 January 2027, 7:30pm - 9:00pm, Baptist Church Hall, Keynsham.
+
+
+          \"A talk with Nick Patel, nature guide and conservationist.\""
+        summary: "Nature guide and conservationist Nick Patel talks about the birds of Somerset."
+        confidence: "high"
+      - id: "gardens/avon-wildlife-trust#48a5c8f69b"
+        sourceId: "gardens/avon-wildlife-trust"
+        title: "Chew Valley Local Group: Jumble sale"
+        occurrence:
+          kind: "single"
+          date: "2027-01-09"
+          startTime: "10:00"
+          endTime: "15:00"
+        status: "scheduled"
+        timesText: "10:00am - 3:00pm"
+        venue:
+          name: "Chew Magna Old School Room"
+          area: "Chew Magna"
+        url: "https://www.avonwildlifetrust.org.uk/events/2027-01-09-chew-valley-local-group-jumble-sale"
+        image: "https://www.avonwildlifetrust.org.uk/sites/default/files/styles/grid_teaser/public/2025-05/wildlifetrusts_42318958347.jpg?h=d91a9b22&itok=aLi-8jmC"
+        tags:
+          - "fundraiser"
+          - "community"
+        raw: "**Chew Valley Local Group: Jumble sale** — Saturday 9 January 2027, 10:00am - 3:00pm, Chew Magna Old School Room, North East Somerset.
+
+
+          \"The Chew Valley Local Group's annual jumble sale, in aid of Avon Wildlife Trust.\""
+        summary: "The Chew Valley group's annual jumble sale, raising money for the Trust."
+        confidence: "high"
+      - id: "gardens/avon-wildlife-trust#337c1c5454"
+        sourceId: "gardens/avon-wildlife-trust"
+        title: "Woodland Explorers (for home-educators) January"
+        occurrence:
+          kind: "single"
+          date: "2027-01-12"
+          startTime: "10:00"
+          endTime: "12:30"
+        status: "scheduled"
+        timesText: "10:00am - 12:30pm"
+        venue:
+          name: "Folly Farm"
+          area: "Bristol"
+        url: "https://www.avonwildlifetrust.org.uk/events/2027-01-12-woodland-explorers-home-educators-january"
+        image: "https://www.avonwildlifetrust.org.uk/sites/default/files/styles/grid_teaser/public/2026-10/Forest%20school%20Folly%20young%202.jpg?h=2a71c125&itok=LvaFzRcx"
+        tags:
+          - "kids"
+          - "outdoor"
+          - "nature"
+        raw: "**Woodland Explorers (for home-educators) January** — Tuesday 12 January 2027, 10:00am - 12:30pm, Folly Farm, Bristol.
+
+
+          \"Woodland Explorers: Nature, discovery and adventure for home-education!\""
+        summary: "A morning of woodland nature and adventure at Folly Farm for home-educated children."
+        confidence: "high"
+      - id: "gardens/avon-wildlife-trust#90b3eefe46"
+        sourceId: "gardens/avon-wildlife-trust"
+        title: "Chew Valley Local Group - Wilder Woodlands"
+        occurrence:
+          kind: "single"
+          date: "2027-01-28"
+          startTime: "19:45"
+          endTime: "21:00"
+        status: "scheduled"
+        timesText: "7:45pm - 9:00pm"
+        venue:
+          name: "Chew Magna Old School Room"
+          area: "Chew Magna"
+        url: "https://www.avonwildlifetrust.org.uk/events/2027-01-28-chew-valley-local-group-wilder-woodlands"
+        image: "https://www.avonwildlifetrust.org.uk/sites/default/files/styles/grid_teaser/public/2024-03/%28c%29%20George%20Cook%20%281%29.jpg?h=2389892c&itok=uvdRTnm4"
+        tags:
+          - "talk"
+          - "nature"
+        raw: "**Chew Valley Local Group - Wilder Woodlands** — Thursday 28 January 2027, 7:45pm - 9:00pm, Chew Magna Old School Room, North East Somerset.
+
+
+          \"An illustrated talk by Andy Jones, Nature Reserves Manager at Avon Wildlife Trust, about the Wilder Woodlands intiative at Goblin Combe.\""
+        summary: "The Trust's nature reserves manager Andy Jones explains the Wilder Woodlands work at Goblin Combe, in an illustrated talk."
+        confidence: "high"
+      - id: "gardens/avon-wildlife-trust#7f4a044dfe"
+        sourceId: "gardens/avon-wildlife-trust"
+        title: "Keynsham Local Group - Sea and sky: Wildlife stories from the South West"
+        occurrence:
+          kind: "single"
+          date: "2027-02-12"
+          startTime: "19:30"
+          endTime: "21:00"
+        status: "scheduled"
+        timesText: "7:30pm - 9:00pm"
+        venue:
+          name: "Baptist Church Hall, Keynsham"
+          area: "Keynsham"
+        url: "https://www.avonwildlifetrust.org.uk/events/2027-02-12-keynsham-local-group-sea-and-sky-wildlife-stories-south-west"
+        tags:
+          - "talk"
+          - "wildlife"
+        raw: "**Keynsham Local Group - Sea and sky: Wildlife stories from the South West** — Friday 12 February 2027, 7:30pm - 9:00pm, Baptist Church Hall, Keynsham.
+
+
+          \"A talk with Henry Kirkwood, wildlife filmaker\""
+        summary: "Wildlife filmmaker Henry Kirkwood tells stories of filming in the South West."
+        confidence: "high"
+      - id: "gardens/avon-wildlife-trust#c4297a01ae"
+        sourceId: "gardens/avon-wildlife-trust"
+        title: "Keynsham Local Group - Life below the surface: Exploring the relationship between river water quality and wildlife behaviour"
+        occurrence:
+          kind: "single"
+          date: "2027-03-12"
+          startTime: "19:30"
+          endTime: "21:00"
+        status: "scheduled"
+        timesText: "7:30pm - 9:00pm"
+        venue:
+          name: "Baptist Church Hall, Keynsham"
+          area: "Keynsham"
+        url: "https://www.avonwildlifetrust.org.uk/events/2027-03-12-keynsham-local-group-life-below-surface-exploring-relationship-between-river"
+        image: "https://www.avonwildlifetrust.org.uk/sites/default/files/styles/grid_teaser/public/2025-05/beaver_0.jpg?h=5f29f7b4&itok=EUM-OEgE"
+        tags:
+          - "talk"
+          - "wildlife"
+        raw: "**Keynsham Local Group - Life below the surface: Exploring the relationship between river water quality and wildlife behaviour** — Friday 12 March 2027, 7:30pm - 9:00pm, Baptist Church Hall, Keynsham.
+
+
+          \"A talk with Aleks Domanski, wildlife filmmaker\""
+        summary: "Wildlife filmmaker Aleks Domanski on how river water quality changes the way wildlife behaves."
+        confidence: "high"
+      - id: "gardens/avon-wildlife-trust#a451ff1de4"
+        sourceId: "gardens/avon-wildlife-trust"
+        title: "Keynsham Local Group - Patagonia: Ice, peaks and predators"
+        occurrence:
+          kind: "single"
+          date: "2027-04-09"
+          startTime: "19:30"
+          endTime: "21:00"
+        status: "scheduled"
+        timesText: "7:30pm - 9:00pm"
+        venue:
+          name: "Baptist Church Hall, Keynsham"
+          area: "Keynsham"
+        url: "https://www.avonwildlifetrust.org.uk/events/2027-04-09-keynsham-local-group-patagonia-ice-peaks-and-predators"
+        image: "https://www.avonwildlifetrust.org.uk/sites/default/files/styles/grid_teaser/public/2026-08/Ainsworth_bay_and_Marinelli_Glacier.jpg?h=d74d88d4&itok=l2htzJga"
+        tags:
+          - "talk"
+          - "wildlife"
+        raw: "**Keynsham Local Group - Patagonia: Ice, peaks and predators** — Friday 9 April 2027, 7:30pm - 9:00pm, Baptist Church Hall, Keynsham.
+
+
+          \"A talk by Kathy Farrell, vice chair of Keynsham Local Group\""
+        summary: "The Keynsham group's vice chair Kathy Farrell on Patagonia's glaciers, mountains and predators."
+        confidence: "high"
+    notes: "The unfiltered feed reports 16 results across two pages (/events and /events?page=1), and both were read. Six rows located at Grow Wilder were left out here and recorded under gardens/grow-wilder. No prices are printed on the index. The Woodland Adventures row is a bookable programme for Scout groups, not a public session, so its confidence is medium. Its link is /folly-farm-scout-groups, not an /events/ page."
+  - sourceId: "gardens/bristol-allotments"
+    fetch:
+      ok: true
+      url: "https://www.bristol.gov.uk/residents/museums-parks-sports-and-culture/allotments-and-gardens"
+      status: 200
+    events: []
+    notes: "The page is still purely administrative (apply for a plot, pay rent, guide, Allotments Forum, bee disease advisory, a Blaise nursery link) and has nothing dated. As the catalogue notes already say, whether this stays a source is a stage 1 decision. A DWP cyber-incident banner is showing across bristol.gov.uk."
+  - sourceId: "gardens/bristol-botanical-society"
+    fetch:
+      ok: true
+      url: "https://bristolnats.org.uk/events/"
+      status: 200
+    events:
+      - id: "gardens/bristol-botanical-society#fd1273a0c8"
+        sourceId: "gardens/bristol-botanical-society"
+        title: "From Ardnamurchan to the Forest of Dean"
+        occurrence:
+          kind: "single"
+          date: "2026-12-09"
+        status: "scheduled"
+        url: "https://bristolnats.org.uk/events/from-ardnamurchan-to-the-forest-of-dean/"
+        tags:
+          - "talk"
+          - "wildlife"
+        raw: "**From Ardnamurchan to the Forest of Dean** — 09.12.2026.
+
+
+          \"British birding 'From ARDNAMURCHAN to the FOREST OF DEAN'. Speaker: Tom Mabbett (Naturetrek). This is an indoor lecture meeting. Venue: The main…\""
+        summary: "Naturetrek's Tom Mabbett on British birding from the west Highlands down to the Forest of Dean, an indoor lecture meeting."
+        confidence: "high"
+      - id: "gardens/bristol-botanical-society#5e20f4bd82"
+        sourceId: "gardens/bristol-botanical-society"
+        title: "Chew Valley Lake"
+        occurrence:
+          kind: "single"
+          date: "2026-12-13"
+        status: "scheduled"
+        venue:
+          name: "Chew Valley Lake"
+          area: "Chew Valley"
+        url: "https://bristolnats.org.uk/events/chew-valley-lake-2/"
+        tags:
+          - "wildlife"
+          - "outdoor"
+          - "guided-tour"
+        raw: "**Chew Valley Lake** — 13.12.2026.
+
+
+          \"Leader: Giles Morris. We will visit some of the enclosures and hides around the Lake for which it is essential to have a permit…\""
+        summary: "A winter birdwatching outing round the hides and enclosures at Chew Valley Lake, led by Giles Morris. Some hides need a permit."
+        confidence: "high"
+      - id: "gardens/bristol-botanical-society#8773f92304"
+        sourceId: "gardens/bristol-botanical-society"
+        title: "The Millenium Seed Bank"
+        occurrence:
+          kind: "single"
+          date: "2026-12-16"
+        status: "scheduled"
+        venue:
+          name: "Online (Zoom)"
+        url: "https://bristolnats.org.uk/events/the-millenium-seed-bank/"
+        tags:
+          - "talk"
+          - "nature"
+        raw: "**The Millenium Seed Bank** — 16.12.2026.
+
+
+          \"Speaker: Alice Hudson (Kew Gardens). This is a Zoom meeting. Dr Alice Hudson has worked at the Millennium Seed Bank for 9 years, starting…\""
+        summary: "Kew's Dr Alice Hudson, nine years at the Millennium Seed Bank, on its work banking the world's wild plant seeds. On Zoom."
+        confidence: "high"
+      - id: "gardens/bristol-botanical-society#ed5bbc29b8"
+        sourceId: "gardens/bristol-botanical-society"
+        title: "New Year Plant Hunt"
+        occurrence:
+          kind: "single"
+          date: "2027-01-03"
+        status: "scheduled"
+        venue:
+          name: "Feeder Road / Netham Park"
+          area: "Netham"
+        url: "https://bristolnats.org.uk/events/new-year-plant-hunt/"
+        tags:
+          - "nature"
+          - "outdoor"
+          - "seasonal"
+        raw: "**New Year Plant Hunt** — 03.01.2027.
+
+
+          \"Around Feeder Road/Netham Park in Bristol. Take part in the Botanical Society of Britain and Ireland's annual quest to discover as many species in…\""
+        summary: "The society's contribution to BSBI's annual New Year Plant Hunt: a walk round Feeder Road and Netham Park counting everything still in flower."
+        confidence: "high"
+      - id: "gardens/bristol-botanical-society#1235aa8767"
+        sourceId: "gardens/bristol-botanical-society"
+        title: "BTO Garden BirdWatch"
+        occurrence:
+          kind: "single"
+          date: "2027-01-13"
+        status: "scheduled"
+        venue:
+          name: "Redland Quaker Meeting House"
+          area: "Redland"
+        url: "https://bristolnats.org.uk/events/bto-garden-birdwatch/"
+        tags:
+          - "talk"
+          - "wildlife"
+        raw: "**BTO Garden BirdWatch** — 13.01.2027.
+
+
+          \"Venue: The Main Meeting Room, Redland Quaker Meeting House … Daphne Havercroft is…\""
+        summary: "Daphne Havercroft on the BTO Garden BirdWatch survey, an indoor meeting at Redland Quaker Meeting House."
+        confidence: "medium"
+      - id: "gardens/bristol-botanical-society#ee44db4e38"
+        sourceId: "gardens/bristol-botanical-society"
+        title: "Avalon Marshes"
+        occurrence:
+          kind: "single"
+          date: "2027-01-17"
+        status: "scheduled"
+        venue:
+          name: "Avalon Marshes"
+          area: "Somerset Levels"
+        url: "https://bristolnats.org.uk/events/avalon-marshes/"
+        tags:
+          - "wildlife"
+          - "outdoor"
+        raw: "**Avalon Marshes** — 17.01.2027.
+
+
+          \"The Avalon Reserves should be full of wintering ducks, herons/egrets and waders, this makes raptors likely and then there are the wintering passerines –…\""
+        summary: "A winter birding field trip to the Avalon Marshes reserves on the Somerset Levels, for ducks, egrets, waders and raptors."
+        confidence: "high"
+      - id: "gardens/bristol-botanical-society#d18144d155"
+        sourceId: "gardens/bristol-botanical-society"
+        title: "Watercress Farm Rewilding Project"
+        occurrence:
+          kind: "single"
+          date: "2027-01-20"
+        status: "scheduled"
+        venue:
+          name: "Redland Quaker Meeting House"
+          area: "Redland"
+        url: "https://bristolnats.org.uk/events/watercress-farm-rewilding-project/"
+        tags:
+          - "talk"
+          - "nature"
+        raw: "**Watercress Farm Rewilding Project** — 20.01.2027.
+
+
+          \"Venue: Redland Quaker Meeting House. Speaker: Eric Heath, Director of Natural Capital and Ecology, Belmont Estate. 'I've always loved the outdoors and nature; I've…\""
+        summary: "Eric Heath of the Belmont Estate on rewilding Watercress Farm."
+        confidence: "high"
+      - id: "gardens/bristol-botanical-society#6abab20775"
+        sourceId: "gardens/bristol-botanical-society"
+        title: "Keynsham Urban & Riverside"
+        occurrence:
+          kind: "single"
+          date: "2027-01-31"
+          startTime: "13:00"
+        status: "scheduled"
+        venue:
+          name: "Keynsham railway station (meeting point)"
+          area: "Keynsham"
+        url: "https://bristolnats.org.uk/events/keynsham-urban-riverside/"
+        tags:
+          - "nature"
+          - "outdoor"
+        raw: "**Keynsham Urban & Riverside** — 31.01.2027.
+
+
+          \"Sunday 31st January, 1:00pm: KEYNSHAM URBAN AND RIVERSIDE Winter botany. Meet at Keynsham railway station.\""
+        summary: "A winter botany walk through Keynsham town and along the river, meeting at the railway station."
+        confidence: "high"
+      - id: "gardens/bristol-botanical-society#cd146a6439"
+        sourceId: "gardens/bristol-botanical-society"
+        title: "BOC Coach Trip to the Exe Estuary"
+        occurrence:
+          kind: "single"
+          date: "2027-02-14"
+        status: "scheduled"
+        venue:
+          name: "Exe Estuary and Dawlish Warren"
+          area: "Devon"
+        url: "https://bristolnats.org.uk/events/boc-coach-trip-to-the-exe-estuary/"
+        tags:
+          - "wildlife"
+          - "outdoor"
+        raw: "**BOC Coach Trip to the Exe Estuary** — 14.02.2027.
+
+
+          \"BNS members are once again invited to join the BOC coach trip to the Exe Estuary and Dawlish Warren. This area is usually full…\""
+        summary: "Members join the Bristol Ornithological Club coach to the Exe Estuary and Dawlish Warren for winter waders and wildfowl."
+        confidence: "high"
+      - id: "gardens/bristol-botanical-society#798acd251a"
+        sourceId: "gardens/bristol-botanical-society"
+        title: "Clevedon Coast"
+        occurrence:
+          kind: "single"
+          date: "2027-02-27"
+        status: "scheduled"
+        venue:
+          name: "Clevedon Coast"
+          area: "Clevedon"
+        url: "https://bristolnats.org.uk/events/clevedon-coast-2/"
+        tags:
+          - "wildlife"
+          - "outdoor"
+        raw: "**Clevedon Coast** — 27.02.2027.
+
+
+          \"Details to come.\""
+        summary: "A birding field meeting on the Clevedon coast. Details are still to come."
+        confidence: "medium"
+      - id: "gardens/bristol-botanical-society#0aed137537"
+        sourceId: "gardens/bristol-botanical-society"
+        title: "Portishead"
+        occurrence:
+          kind: "single"
+          date: "2027-03-13"
+        status: "scheduled"
+        venue:
+          name: "Portishead"
+          area: "Portishead"
+        url: "https://bristolnats.org.uk/events/portishead/"
+        tags:
+          - "wildlife"
+          - "outdoor"
+        raw: "**Portishead** — 13.03.2027.
+
+
+          \"Details to come…\""
+        summary: "A field meeting at Portishead. Details are still to come."
+        confidence: "medium"
+      - id: "gardens/bristol-botanical-society#8cf9bf5442"
+        sourceId: "gardens/bristol-botanical-society"
+        title: "Pilning"
+        occurrence:
+          kind: "single"
+          date: "2027-04-11"
+        status: "scheduled"
+        venue:
+          name: "Pilning"
+          area: "Pilning"
+        url: "https://bristolnats.org.uk/events/pilning/"
+        tags:
+          - "wildlife"
+          - "outdoor"
+        raw: "**Pilning** — 11.04.2027.
+
+
+          \"Details to come…\""
+        summary: "A field meeting at Pilning on the Severn shore. Details are still to come."
+        confidence: "medium"
+    notes: "The index lists 12 meetings from 9 Dec 2026 to 11 Apr 2027. Dates are printed as DD.MM.YYYY with no times except Keynsham (1:00pm). Following the hint, no prices are given and subcategory is left off. Section icons show 4 botany items, 7 ornithology and 1 untagged, so this feed is society-wide, not botany-only, as the catalogue notes already flag. Venue text is often truncated on the index (\"Venue: The main…\"), and venue is left off where it is not legible. No event pages were opened. The three spring rows say only \"Details to come\"."
+  - sourceId: "gardens/the-community-farm"
+    fetch:
+      ok: true
+      url: "https://www.thecommunityfarm.co.uk/events/"
+      status: 200
+    events:
+      - id: "gardens/the-community-farm#7d30c75572"
+        sourceId: "gardens/the-community-farm"
+        title: "Festive Willow Weaving"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+          startTime: "10:00"
+          endTime: "13:00"
+        status: "sold-out"
+        timesText: "10:00 am - 1:00 pm"
+        url: "https://www.thecommunityfarm.co.uk/events/424-festive-willow-weaving"
+        image: "https://www.thecommunityfarm.co.uk/media/com_eventbooking/images/thumbs/festive4.jpg"
+        tags:
+          - "christmas"
+          - "workshop"
+          - "crafts"
+        raw: "**Festive Willow Weaving** — 05-12-2026, 10:00 am - 1:00 pm — fully booked.
+
+
+          \"Get into the seasonal spirit with a relaxed and creative morning of willow weaving.\""
+        summary: "A relaxed morning weaving festive willow decorations at the farm. Fully booked."
+        confidence: "high"
+      - id: "gardens/the-community-farm#8782e46f25"
+        sourceId: "gardens/the-community-farm"
+        title: "Festive Willow Weaving"
+        occurrence:
+          kind: "single"
+          date: "2026-12-11"
+          startTime: "10:00"
+          endTime: "13:00"
+        status: "sold-out"
+        timesText: "10:00 am - 1:00 pm"
+        url: "https://www.thecommunityfarm.co.uk/events/425-festive-willow-weaving-2"
+        image: "https://www.thecommunityfarm.co.uk/media/com_eventbooking/images/thumbs/festive4.jpg"
+        tags:
+          - "christmas"
+          - "workshop"
+          - "crafts"
+        raw: "**Festive Willow Weaving** — 11-12-2026, 10:00 am - 1:00 pm — fully booked.
+
+
+          \"Get into the seasonal spirit with a relaxed and creative morning of willow weaving.\""
+        summary: "The second festive willow-weaving morning. Also fully booked."
+        confidence: "high"
+      - id: "gardens/the-community-farm#8432f50d6f"
+        sourceId: "gardens/the-community-farm"
+        title: "Owl Prowl - December"
+        occurrence:
+          kind: "single"
+          date: "2026-12-13"
+          startTime: "19:00"
+          endTime: "21:00"
+        status: "sold-out"
+        timesText: "7:00 pm - 9:00 pm"
+        url: "https://www.thecommunityfarm.co.uk/events/429-owl-prowl-16"
+        image: "https://www.thecommunityfarm.co.uk/media/com_eventbooking/images/thumbs/owl_prowl.jpg"
+        tags:
+          - "wildlife"
+          - "outdoor"
+          - "guided-tour"
+        raw: "**Owl Prowl - December** — 13-12-2026, 7:00 pm - 9:00 pm — fully booked.
+
+
+          \"Join us for a night-time Owl Prowl here at The Farm, led by owl expert Chris Sperring, MBE.\""
+        summary: "A night-time walk round the farm listening and looking for owls with owl expert Chris Sperring MBE. Fully booked."
+        confidence: "high"
+      - id: "gardens/the-community-farm#8ae827cb69"
+        sourceId: "gardens/the-community-farm"
+        title: "Owl Prowl - the last in the season!"
+        occurrence:
+          kind: "single"
+          date: "2027-01-09"
+          startTime: "19:00"
+          endTime: "21:00"
+        status: "sold-out"
+        timesText: "7:00 pm - 9:00 pm"
+        url: "https://www.thecommunityfarm.co.uk/events/430-owl-prowl-17"
+        image: "https://www.thecommunityfarm.co.uk/media/com_eventbooking/images/thumbs/owl_prowl.jpg"
+        tags:
+          - "wildlife"
+          - "outdoor"
+          - "guided-tour"
+        raw: "**Owl Prowl - the last in the season!** — 09-01-2027, 7:00 pm - 9:00 pm — fully booked.
+
+
+          \"Join us for a night-time Owl Prowl here at The Farm, led by owl expert Chris Sperring, MBE.\""
+        summary: "The season's last night-time owl walk with Chris Sperring MBE. Fully booked."
+        confidence: "high"
+      - id: "gardens/the-community-farm#d1b0d22057"
+        sourceId: "gardens/the-community-farm"
+        title: "Peg Loom Weaving Workshop"
+        occurrence:
+          kind: "single"
+          date: "2027-01-23"
+          startTime: "10:00"
+          endTime: "15:00"
+        status: "scheduled"
+        timesText: "10:00 am - 3:00 pm"
+        url: "https://www.thecommunityfarm.co.uk/events/537-peg-looming-workshop"
+        image: "https://www.thecommunityfarm.co.uk/media/com_eventbooking/images/thumbs/peg_mat.jpg"
+        tags:
+          - "workshop"
+          - "textiles"
+          - "beginners"
+        raw: "**Peg Loom Weaving Workshop** — 23-01-2027, 10:00 am - 3:00 pm.
+
+
+          \"Join us for a welcoming, hands-on introduction to peg loom weaving.\""
+        summary: "A day-long beginners' introduction to peg loom weaving."
+        confidence: "high"
+      - id: "gardens/the-community-farm#d2b02764ea"
+        sourceId: "gardens/the-community-farm"
+        title: "Wassail 2027"
+        occurrence:
+          kind: "single"
+          date: "2027-01-30"
+          startTime: "12:30"
+          endTime: "15:30"
+        status: "scheduled"
+        timesText: "12:30 pm - 3:30 pm"
+        url: "https://www.thecommunityfarm.co.uk/events/538-wassail-2027"
+        image: "https://www.thecommunityfarm.co.uk/media/com_eventbooking/images/thumbs/Wassail_Seasonal_Event.jpg"
+        tags:
+          - "seasonal"
+          - "folk"
+          - "family"
+          - "outdoor"
+        raw: "**Wassail 2027** — 30-01-2027, 12:30 pm - 3:30 pm.
+
+
+          \"Come and gather at The Farm to wake-up the apple trees at our traditional Wassail!\""
+        summary: "The farm's traditional wassail: an afternoon of waking the apple trees with song, noise and cider."
+        confidence: "high"
+      - id: "gardens/the-community-farm#28c480ff3b"
+        sourceId: "gardens/the-community-farm"
+        title: "Winter Pick & Pickle Fermentation Workshop"
+        occurrence:
+          kind: "single"
+          date: "2027-02-05"
+          startTime: "10:00"
+          endTime: "13:00"
+        status: "scheduled"
+        timesText: "10:00 am - 1:00 pm"
+        url: "https://www.thecommunityfarm.co.uk/events/540-winter-pick-and-pickle-fermentation-workshop"
+        image: "https://www.thecommunityfarm.co.uk/media/com_eventbooking/images/thumbs/pickle_2.jpg"
+        tags:
+          - "workshop"
+          - "food-drink"
+          - "beginners"
+        raw: "**Winter Pick & Pickle Fermentation Workshop** — 05-02-2027, 10:00 am - 1:00 pm.
+
+
+          \"Join us for a relaxed fermentation workshop, designed for beginners.\""
+        summary: "Pick winter veg on the farm, then learn to ferment it, in a morning workshop for beginners."
+        confidence: "high"
+      - id: "gardens/the-community-farm#8c73d78939"
+        sourceId: "gardens/the-community-farm"
+        title: "Introduction to Willow Weaving"
+        occurrence:
+          kind: "single"
+          date: "2027-02-13"
+          startTime: "10:00"
+          endTime: "13:00"
+        status: "scheduled"
+        timesText: "10:00 am - 1:00 pm"
+        url: "https://www.thecommunityfarm.co.uk/events/542-introduction-to-willow-weaving-2"
+        image: "https://www.thecommunityfarm.co.uk/media/com_eventbooking/images/thumbs/willow1.jpg"
+        tags:
+          - "workshop"
+          - "crafts"
+          - "beginners"
+        raw: "**Introduction to Willow Weaving** — 13-02-2027, 10:00 am - 1:00 pm.
+
+
+          \"Join us for a relaxed and enjoyable day learning the traditional craft of willow weaving in a beautiful farm setting.\""
+        summary: "A beginners' morning in the traditional craft of willow weaving."
+        confidence: "high"
+      - id: "gardens/the-community-farm#555be507cf"
+        sourceId: "gardens/the-community-farm"
+        title: "Winter Pick & Pickle Fermentation Workshop"
+        occurrence:
+          kind: "single"
+          date: "2027-03-06"
+          startTime: "10:00"
+          endTime: "13:00"
+        status: "scheduled"
+        timesText: "10:00 am - 1:00 pm"
+        url: "https://www.thecommunityfarm.co.uk/events/541-winter-pick-and-pickle-fermentation-workshop-2"
+        image: "https://www.thecommunityfarm.co.uk/media/com_eventbooking/images/thumbs/pickle_2.jpg"
+        tags:
+          - "workshop"
+          - "food-drink"
+          - "beginners"
+        raw: "**Winter Pick & Pickle Fermentation Workshop** — 06-03-2027, 10:00 am - 1:00 pm.
+
+
+          \"Join us for a relaxed fermentation workshop, designed for beginners.\""
+        summary: "A repeat of the beginners' pick-and-ferment morning."
+        confidence: "high"
+      - id: "gardens/the-community-farm#7e5a06288c"
+        sourceId: "gardens/the-community-farm"
+        title: "Community Farmer Day March - Spring on The Farm"
+        occurrence:
+          kind: "single"
+          date: "2027-03-27"
+          startTime: "10:00"
+          endTime: "15:00"
+        status: "scheduled"
+        timesText: "10:00 am - 3:00 pm"
+        url: "https://www.thecommunityfarm.co.uk/events/544-cvs-community-farmer-day-11"
+        image: "https://www.thecommunityfarm.co.uk/media/com_eventbooking/images/thumbs/20220312_150843_1.jpg"
+        tags:
+          - "volunteering"
+          - "hands-on"
+          - "outdoor"
+        raw: "**Community Farmer Day March - Spring on The Farm** — 27-03-2027, 10:00 am - 3:00 pm.
+
+
+          \"Dig in to an unforgettable Spring day on The Farm! Get muddy, connect with nature, and experience the magic of growing food together.\""
+        summary: "A day of hands-on spring work on the farm, from sowing to weeding."
+        confidence: "high"
+      - id: "gardens/the-community-farm#ae8f2961d8"
+        sourceId: "gardens/the-community-farm"
+        title: "Community Farmer Day April - Spring on The Farm"
+        occurrence:
+          kind: "single"
+          date: "2027-04-24"
+          startTime: "10:00"
+          endTime: "15:00"
+        status: "scheduled"
+        timesText: "10:00 am - 3:00 pm"
+        url: "https://www.thecommunityfarm.co.uk/events/553-cvs-community-farmer-day-12"
+        image: "https://www.thecommunityfarm.co.uk/media/com_eventbooking/images/thumbs/5aa80f10-ac84-408b-a6b1-0ed6bc31c265.jpg"
+        tags:
+          - "volunteering"
+          - "hands-on"
+          - "outdoor"
+        raw: "**Community Farmer Day April - Spring on The Farm** — 24-04-2027, 10:00 am - 3:00 pm.
+
+
+          \"Dig in to an unforgettable Spring day on The Farm! Get muddy, connect with nature, and experience the magic of growing food together.\""
+        summary: "An April day working alongside the growers on the farm."
+        confidence: "high"
+      - id: "gardens/the-community-farm#852d3e6bba"
+        sourceId: "gardens/the-community-farm"
+        title: "Community Farmer Day May - Spring on The Farm"
+        occurrence:
+          kind: "single"
+          date: "2027-05-15"
+          startTime: "10:00"
+          endTime: "15:00"
+        status: "scheduled"
+        timesText: "10:00 am - 3:00 pm"
+        url: "https://www.thecommunityfarm.co.uk/events/554-cvs-community-farmer-day-13"
+        image: "https://www.thecommunityfarm.co.uk/media/com_eventbooking/images/thumbs/DSC01385.JPG"
+        tags:
+          - "volunteering"
+          - "hands-on"
+          - "outdoor"
+        raw: "**Community Farmer Day May - Spring on The Farm** — 15-05-2027, 10:00 am - 3:00 pm.
+
+
+          \"Dig in to an unforgettable Spring day on The Farm! Get muddy, connect with nature, and experience the magic of growing food together.\""
+        summary: "A May day working alongside the growers on the farm."
+        confidence: "high"
+      - id: "gardens/the-community-farm#3a3bfcf920"
+        sourceId: "gardens/the-community-farm"
+        title: "Community Farmer Day June - Summer on The Farm"
+        occurrence:
+          kind: "single"
+          date: "2027-06-05"
+          startTime: "10:00"
+          endTime: "15:00"
+        status: "scheduled"
+        timesText: "10:00 am - 3:00 pm"
+        url: "https://www.thecommunityfarm.co.uk/events/556-cvs-community-farmer-day-15"
+        image: "https://www.thecommunityfarm.co.uk/media/com_eventbooking/images/thumbs/Copy_of_covid_marketgarden_sprinkler_walk_2.jpg"
+        tags:
+          - "volunteering"
+          - "hands-on"
+          - "outdoor"
+        raw: "**Community Farmer Day June - Summer on The Farm** — 05-06-2027, 10:00 am - 3:00 pm.
+
+
+          \"Dig in to an unforgettable day on The Farm! Get muddy, connect with nature, and experience the magic of growing food together.\""
+        summary: "An early-summer day of hands-on work on the farm."
+        confidence: "high"
+      - id: "gardens/the-community-farm#71bba3eb30"
+        sourceId: "gardens/the-community-farm"
+        title: "Community Farmer Day June - Summer on The Farm"
+        occurrence:
+          kind: "single"
+          date: "2027-06-26"
+          startTime: "10:00"
+          endTime: "15:00"
+        status: "scheduled"
+        timesText: "10:00 am - 3:00 pm"
+        url: "https://www.thecommunityfarm.co.uk/events/555-cvs-community-farmer-day-14"
+        image: "https://www.thecommunityfarm.co.uk/media/com_eventbooking/images/thumbs/planting_winter_salad_and_weeding_beds.jpg"
+        tags:
+          - "volunteering"
+          - "hands-on"
+          - "outdoor"
+        raw: "**Community Farmer Day June - Summer on The Farm** — 26-06-2027, 10:00 am - 3:00 pm.
+
+
+          \"Dig in to an unforgettable day on The Farm! Get muddy, connect with nature, and experience the magic of growing food together.\""
+        summary: "A second June day of hands-on work on the farm."
+        confidence: "high"
+      - id: "gardens/the-community-farm#03fae2cd30"
+        sourceId: "gardens/the-community-farm"
+        title: "Community Farmer Day July - Summer on The Farm"
+        occurrence:
+          kind: "single"
+          date: "2027-07-17"
+          startTime: "10:00"
+          endTime: "15:00"
+        status: "scheduled"
+        timesText: "10:00 am - 3:00 pm"
+        url: "https://www.thecommunityfarm.co.uk/events/557-cvs-community-farmer-day-16"
+        image: "https://www.thecommunityfarm.co.uk/media/com_eventbooking/images/thumbs/CommunityFarmMAH-92.jpg"
+        tags:
+          - "volunteering"
+          - "hands-on"
+          - "outdoor"
+        raw: "**Community Farmer Day July - Summer on The Farm** — 17-07-2027, 10:00 am - 3:00 pm.
+
+
+          \"Dig in to an unforgettable day on The Farm! Get muddy, connect with nature, and experience the magic of growing food together.\""
+        summary: "A July day working alongside the growers on the farm."
+        confidence: "high"
+      - id: "gardens/the-community-farm#a0513a2bcd"
+        sourceId: "gardens/the-community-farm"
+        title: "Community Farmer Day August - Summer on The Farm"
+        occurrence:
+          kind: "single"
+          date: "2027-08-21"
+          startTime: "10:00"
+          endTime: "15:00"
+        status: "scheduled"
+        timesText: "10:00 am - 3:00 pm"
+        url: "https://www.thecommunityfarm.co.uk/events/558-cvs-community-farmer-day-17"
+        image: "https://www.thecommunityfarm.co.uk/media/com_eventbooking/images/thumbs/5.jpg"
+        tags:
+          - "volunteering"
+          - "hands-on"
+          - "outdoor"
+        raw: "**Community Farmer Day August - Summer on The Farm** — 21-08-2027, 10:00 am - 3:00 pm.
+
+
+          \"Dig in to an unforgettable day on The Farm! Get muddy, connect with nature, and experience the magic of growing food together.\""
+        summary: "An August day working alongside the growers on the farm."
+        confidence: "high"
+      - id: "gardens/the-community-farm#7c1d32c69c"
+        sourceId: "gardens/the-community-farm"
+        title: "Community Farmer Day Sept - Autumn on The Farm"
+        occurrence:
+          kind: "single"
+          date: "2027-09-11"
+          startTime: "10:00"
+          endTime: "15:00"
+        status: "scheduled"
+        timesText: "10:00 am - 3:00 pm"
+        url: "https://www.thecommunityfarm.co.uk/events/559-cvs-community-farmer-day-18"
+        image: "https://www.thecommunityfarm.co.uk/media/com_eventbooking/images/thumbs/Copy_of_TCF_0922_MAH-12.jpg"
+        tags:
+          - "volunteering"
+          - "hands-on"
+          - "outdoor"
+        raw: "**Community Farmer Day Sept - Autumn on The Farm** — 11-09-2027, 10:00 am - 3:00 pm.
+
+
+          \"Dig in to an unforgettable day on The Farm! Get muddy, connect with nature, and experience the magic of growing food together.\""
+        summary: "A September day of harvest-time work on the farm."
+        confidence: "high"
+      - id: "gardens/the-community-farm#eb9c9eb7b8"
+        sourceId: "gardens/the-community-farm"
+        title: "Community Farmer Day Oct - Autumn on The Farm"
+        occurrence:
+          kind: "single"
+          date: "2027-10-16"
+          startTime: "10:00"
+          endTime: "15:00"
+        status: "scheduled"
+        timesText: "10:00 am - 3:00 pm"
+        url: "https://www.thecommunityfarm.co.uk/events/560-cvs-community-farmer-day-19"
+        image: "https://www.thecommunityfarm.co.uk/media/com_eventbooking/images/thumbs/00000PORTRAIT_00000_BURST20201010163909120.jpg"
+        tags:
+          - "volunteering"
+          - "hands-on"
+          - "outdoor"
+        raw: "**Community Farmer Day Oct - Autumn on The Farm** — 16-10-2027, 10:00 am - 3:00 pm.
+
+
+          \"Dig in to an unforgettable day on The Farm! Get muddy, connect with nature, and experience the magic of growing food together.\""
+        summary: "An October day of autumn work on the farm."
+        confidence: "high"
+      - id: "gardens/the-community-farm#4f7a3b7ac2"
+        sourceId: "gardens/the-community-farm"
+        title: "Community Farmer Day Nov - Autumn on The Farm"
+        occurrence:
+          kind: "single"
+          date: "2027-11-06"
+          startTime: "10:00"
+          endTime: "15:00"
+        status: "scheduled"
+        timesText: "10:00 am - 3:00 pm"
+        url: "https://www.thecommunityfarm.co.uk/events/561-cvs-community-farmer-day-20"
+        image: "https://www.thecommunityfarm.co.uk/media/com_eventbooking/images/thumbs/collecting_apples.jpg"
+        tags:
+          - "volunteering"
+          - "hands-on"
+          - "outdoor"
+        raw: "**Community Farmer Day Nov - Autumn on The Farm** — 06-11-2027, 10:00 am - 3:00 pm.
+
+
+          \"Dig in to an unforgettable day on The Farm! Get muddy, connect with nature, and experience the magic of growing food together.\""
+        summary: "A November day of autumn work on the farm."
+        confidence: "high"
+      - id: "gardens/the-community-farm#e72e2960cc"
+        sourceId: "gardens/the-community-farm"
+        title: "Seasonal Organic Growing Course"
+        occurrence:
+          kind: "run"
+          start: "2027-04-16"
+          end: "2027-05-21"
+        status: "scheduled"
+        timesText: "16-04-2027 10:00 am to 21-05-2027 3:00 pm"
+        url: "https://www.thecommunityfarm.co.uk/events/539-seasonal-organic-growing-course-3"
+        image: "https://www.thecommunityfarm.co.uk/media/com_eventbooking/images/thumbs/CommunityFarmMAH-5.jpg"
+        tags:
+          - "courses"
+          - "beginners"
+          - "hands-on"
+        raw: "**Seasonal Organic Growing Course** — 16-04-2027 10:00 am to 21-05-2027 3:00 pm.
+
+
+          \"A friendly, 6-week course offering a gentle, practical introduction to growing fruit, vegetables, and herbs using organic methods.\""
+        summary: "A six-week practical introduction to growing fruit, veg and herbs organically, taught on the farm."
+        confidence: "high"
+    notes: "Took the whole forward list (20 rows, 5 Dec 2026 to 6 Nov 2027) from one index page. The index marks four rows \"fully booked\": both Festive Willow Weaving mornings and both Owl Prowls. No prices are printed on the index. The weekly volunteering programme (Tue/Thu and some Saturdays) is described in prose and was not recorded as an event. The site carries a Wassail raffle in its shop."
+  - sourceId: "gardens/blaise-plant-nursery"
+    fetch:
+      ok: true
+      url: "https://www.bristol.gov.uk/blaise-plant-nursery"
+      status: 200
+    events:
+      - id: "gardens/blaise-plant-nursery#ad1e68cf2c"
+        sourceId: "gardens/blaise-plant-nursery"
+        title: "Blaise Plant Nursery open to visitors"
+        occurrence:
+          kind: "ongoing"
+        status: "scheduled"
+        timesText: "Opening times for 2026 — 1 March to 30 September: Monday to Saturday 9am to 5pm, Sundays and Bank Holidays 10am to 4pm. 1 October to 22 December: Monday to Saturday 9am to 4pm, Sundays and Bank Holidays 10am to 4pm. Closed Easter Sunday."
+        url: "https://www.bristol.gov.uk/blaise-plant-nursery"
+        image: "https://www.bristol.gov.uk/images/Subsites/Blaise%20Plant%20Nursery/Blaise.jpg"
+        tags:
+          - "plant-sale"
+          - "seasonal"
+        raw: "**Blaise Plant Nursery** — \"Where quality is grown in\". Opening times for 2026: 1 March to 30 September — Monday to Saturday: 9am to 5pm; Sundays and Bank Holidays: 10am to 4pm. 1 October to 22 December — Monday to Saturday: 9am to 4pm; Sundays and Bank Holidays: 10am to 4pm. Closed Easter Sunday.
+
+
+          \"Discover Blaise Plant Nursery, a hidden gem of land, glasshouses and polytunnels.\" \"As you explore, refuel at our on-site café.\""
+        summary: "The council's plant nursery at Kings Weston Road, with glasshouses, polytunnels and a café. On winter hours until it closes for the season on 22 December. The page gives no opening times after that date."
+        confidence: "high"
+    notes: "Same two seasonal patterns as before, still headed \"Opening times for 2026\". The second season ends 22 December, and nothing is printed for 23 Dec to 28 Feb, so the nursery is presumably closed then. That is not stated, so it was not recorded. The address printed is Kings Weston Road, Lawrence Weston BS11 0XF, which still disagrees with the catalogued area of Henbury."
+  - sourceId: "gardens/redcatch-community-garden"
+    fetch:
+      ok: true
+      url: "https://www.redcatchcommunitygarden.com/events-calendar"
+      status: 200
+    events:
+      - id: "gardens/redcatch-community-garden#32816852ea"
+        sourceId: "gardens/redcatch-community-garden"
+        title: "Willow Wreathmaking Workshops"
+        occurrence:
+          kind: "run"
+          start: "2026-12-05"
+          end: "2026-12-08"
+        status: "scheduled"
+        timesText: "Saturday 5th December, 10am-12pm OR 2-4pm; Tuesday 8th December, 6-8pm"
+        url: "https://www.redcatchcommunitygarden.com/event-details/willow-wreathmaking-workshops-2026-12-05-10-00"
+        image: "https://static.wixstatic.com/media/63dd54_fb7c55d6b17b439c8fa09d8d04412029~mv2.png/v1/fill/w_1429,h_2000,al_c/63dd54_fb7c55d6b17b439c8fa09d8d04412029~mv2.png"
+        price:
+          free: false
+          text: "£38 per person"
+          min: 38
+          max: 38
+          currency: "GBP"
+        tags:
+          - "christmas"
+          - "workshop"
+          - "crafts"
+          - "booking-required"
+        raw: "**Willow Wreathmaking Workshops** — Sat 05 Dec, Redcatch Community Garden. Other dates: Sat 05 Dec, 14:00; Tue 08 Dec, 18:00.
+
+
+          \"Fancy getting creative this festive season by making something truly unique and personal and sustainable? We are now taking bookings for our annual Christmas Wreathmaking workshops!\" Book via [TryBooking](https://www.trybooking.com/uk/GZNK)."
+        summary: "Make a willow Christmas wreath with seasonal foliage under the heated Canopy, with mulled cider and Christmas tunes. Three sessions over two days, £38."
+        description: "**WILLOW WREATH MAKING WORKSHOPS**
+
+
+          Fancy getting creative this festive season by making something truly unique and personal and sustainable? We are now taking bookings for our annual Christmas Wreathmaking workshops! With three festive sessions to choose from:
+
+
+          - Saturday 5th December, 10am-12pm OR 2-4pm
+
+          - Tuesday 8th December, 6-8pm
+
+
+          This is our 8th year running this lovely workshop! Our welcoming, experienced gardeners will show you how to make a willow-based wreath using seasonal foliage with some carefully selected natural festive decorations. To help get in the festive swing, there will be Christmas tunes, homemade festive treats and spiced mulled cider to accompany us!
+
+
+          NB: If you have made a wreath with us before, please bring the willow along and you can redecorate it alongside a new one which could be a table decoration or gift.
+
+
+          Held in our beautiful Canopy. Please bring secateurs if you have them!
+
+
+          £38 per person
+
+
+          [Book your spot now via TryBooking!](https://www.trybooking.com/uk/GZNK)"
+        confidence: "high"
+      - id: "gardens/redcatch-community-garden#b9ded311b2"
+        sourceId: "gardens/redcatch-community-garden"
+        title: "Community Carols"
+        occurrence:
+          kind: "single"
+          date: "2026-12-11"
+          startTime: "18:00"
+          endTime: "19:00"
+        status: "scheduled"
+        url: "https://www.redcatchcommunitygarden.com/event-details/community-carols-4"
+        image: "https://static.wixstatic.com/media/63dd54_118501e089ac4d32a4ffcda642ecee68~mv2.png/v1/fill/w_1587,h_2245,al_c/63dd54_118501e089ac4d32a4ffcda642ecee68~mv2.png"
+        price:
+          free: true
+          text: "Free festive fun for the whole family!"
+        tags:
+          - "christmas"
+          - "family"
+          - "free-entry"
+          - "community"
+        raw: "**Community Carols** — Fri 11 Dec, 18:00 – 19:00, Redcatch Community Garden.
+
+
+          \"Join us on Friday 11th December from 6-7pm to get your singing voice on and join us for some traditional carols and Christmas Hits! Mulled cider, apple juice and Christmas sweet treats available.\""
+        summary: "An hour of carols and Christmas hits at the garden, with mulled cider and sweet treats. Free and for all ages."
+        description: "Join us on Friday 11th December from 6-7pm to get your singing voice on and join us for some traditional carols and Christmas Hits!
+
+
+          Mulled cider, apple juice and Christmas sweet treats available
+
+
+          Free festive fun for the whole family!"
+        confidence: "high"
+      - id: "gardens/redcatch-community-garden#9358fb0eba"
+        sourceId: "gardens/redcatch-community-garden"
+        title: "George's Festive Science Workshops"
+        occurrence:
+          kind: "single"
+          date: "2026-12-12"
+          startTime: "10:00"
+        status: "scheduled"
+        timesText: "Two sessions: 10am-12pm and 1-3pm"
+        url: "https://www.redcatchcommunitygarden.com/event-details/georges-festive-science-workshops-2026-12-12-10-00"
+        image: "https://static.wixstatic.com/media/63dd54_d512fdaf0f81405c9d9e23aeab3e0edd~mv2.png/v1/fill/w_1587,h_2245,al_c/63dd54_d512fdaf0f81405c9d9e23aeab3e0edd~mv2.png"
+        price:
+          free: false
+          text: "£10 each (includes 1 child + 1 adult entry + gift from Father Christmas!)"
+          min: 10
+          max: 10
+          currency: "GBP"
+        ageRestriction: "Aimed at children aged 4-11"
+        tags:
+          - "christmas"
+          - "kids"
+          - "workshop"
+          - "booking-required"
+        raw: "**George's Festive Science Workshops** — Sat 12 Dec, Redcatch Community Garden. Other dates: Sat 12 Dec, 13:00.
+
+
+          \"Step into wonderful world of experimentation with George's Festive Science at Redcatch Community Garden!\" Book via [TryBooking](https://www.trybooking.com/uk/HFJC)."
+        summary: "Festive science for 4 to 11-year-olds: snowflake slime, \"Elvish electricity\" and a visit from Father Christmas. Two sessions, £10 for a child and an adult."
+        description: "Step into the wonderful world of experimentation with George's Festive Science Workshops at Redcatch Community Garden!
+
+
+          Join us on Saturday 12th December 2026 for an exciting day of experimentation and discovery as we delve into the realms of chemistry, physics and art...
+
+
+          Choose from two exciting sessions:
+
+
+          - 10am-12pm
+
+          - 1-3pm
+
+
+          **Snowflake Slime:** Create gooey, colourful fun to take home!
+
+          **Elvish Electricity:** Learn about static electricity and create some yourself!
+
+          & more exciting experimentation!
+
+
+          Plus...meet Father Christmas!
+
+
+          Aimed at children aged 4-11
+
+
+          Tickets: £10 each (includes 1 child + 1 adult entry + gift from Father Christmas!)
+
+
+          Book your ticket now via TryBooking: <https://www.trybooking.com/uk/HFJC>
+
+
+          P.S. Don't forget to bring a container to take your slime home!
+
+
+          NB: If you need to cancel, your ticket it is full refundable up to 72 hours before the event."
+        confidence: "high"
+      - id: "gardens/redcatch-community-garden#8a6e43da3b"
+        sourceId: "gardens/redcatch-community-garden"
+        title: "Meet Elsa & Anna @ Redcatch Community Garden!"
+        occurrence:
+          kind: "single"
+          date: "2026-12-19"
+          startTime: "11:15"
+          endTime: "12:30"
+        status: "scheduled"
+        timesText: "11:15 – 12:30 (the TryBooking list gives 9:45 AM for \"Frozen show with Anna & Elsa\" the same day)"
+        url: "https://www.redcatchcommunitygarden.com/event-details/meet-elsa-anna-redcatch-community-garden-6"
+        image: "https://static.wixstatic.com/media/63dd54_395194c6e61b43d48c400c39aadf1380~mv2.png/v1/fill/w_1587,h_2245,al_c/63dd54_395194c6e61b43d48c400c39aadf1380~mv2.png"
+        price:
+          free: false
+          text: "£8 per child"
+          min: 8
+          max: 8
+          currency: "GBP"
+        tags:
+          - "christmas"
+          - "kids"
+          - "family"
+          - "booking-required"
+        raw: "**Meet Elsa & Anna @ Redcatch Community Garden!** — Sat 19 Dec, 11:15 – 12:30, Redcatch Community Garden.
+
+
+          \"Back by popular demand! Join Magical Moon Entertainment for a fun afternoon and enjoy enchanted dance performances, games, bubbles & lots of fun!\" Book via [TryBooking](https://www.trybooking.com/uk/GZNZ)."
+        summary: "Frozen characters Elsa and Anna visit the garden for dancing, games and bubbles, with a cupcake and hot chocolate. Fancy dress welcome, £8 per child."
+        description: "Join Magical Moon Entertainment on Saturday 19th December 2026 from 11:15am-12:30pm for enchanted dance performances, games, bubbles & lots of fun!
+
+
+          Includes Disney cupcake & hot chocolate
+
+
+          Fancy dress welcome
+
+
+          £8 per child
+
+
+          Accompanied children only (adults don't need a ticket)
+
+
+          [Book now via TryBooking!](https://www.trybooking.com/uk/GZNZ)"
+        confidence: "medium"
+      - id: "gardens/redcatch-community-garden#2a74286eb4"
+        sourceId: "gardens/redcatch-community-garden"
+        title: "RCG Wassail with Choirs for Good"
+        occurrence:
+          kind: "single"
+          date: "2027-01-09"
+          startTime: "12:00"
+          endTime: "16:00"
+        status: "scheduled"
+        url: "https://www.redcatchcommunitygarden.com/event-details/rcg-wassail-with-choirs-for-good"
+        image: "https://static.wixstatic.com/media/63dd54_6636fa84750149798aa990c75e676d66~mv2.png/v1/fill/w_1587,h_2245,al_c/63dd54_6636fa84750149798aa990c75e676d66~mv2.png"
+        price:
+          free: true
+          text: "FREE event"
+        tags:
+          - "seasonal"
+          - "folk"
+          - "family"
+          - "free-entry"
+        raw: "**RCG Wassail with Choirs for Good** — Sat 09 Jan, 12:00 – 16:00 (09 Jan 2027).
+
+
+          \"Join us and Choirs for Good on Saturday 9th January 2026 to celebrate the blessing of the apple trees with song and a special Wassail Ceremony\""
+        summary: "A free wassail to bless the garden's apple trees: crown-making crafts, a singing workshop with Choirs for Good, then a noisy procession at 3pm."
+        description: "Join us for our special FREE event on Saturday 9th January 2027 to celebrate the blessing of the apple trees with song and a special Wassail Ceremony
+
+
+          Bring pots, sticks or anything else to make a noise with and to wake the trees!
+
+
+          Mulled Cider, Mulled Apple & hot food available.
+
+
+          **Details:**
+
+
+          - 12-1pm - Crafts & Crown-Making Workshop
+
+          - 2pm - Free Singing Workshop with Choirs for Good
+
+          - 3pm - Procession & Blessing Ceremony
+
+          - 3-4pm - Canopy open for dancing and singing"
+        confidence: "high"
+      - id: "gardens/redcatch-community-garden#c3bec313d7"
+        sourceId: "gardens/redcatch-community-garden"
+        title: "Burns Night Ceilidh"
+        occurrence:
+          kind: "single"
+          date: "2027-01-24"
+          startTime: "18:30"
+        status: "scheduled"
+        timesText: "6:30-9:30pm (event page body); 18:30 – 21:00 (Time & Location box). Doors and food from 6:30pm, dancing from 7pm"
+        url: "https://www.redcatchcommunitygarden.com/event-details/burns-night-ceilidh-4"
+        image: "https://static.wixstatic.com/media/63dd54_a1e2ffd3b58d45ffa9020d072ca4d308~mv2.png/v1/fill/w_1587,h_2245,al_c/63dd54_a1e2ffd3b58d45ffa9020d072ca4d308~mv2.png"
+        price:
+          free: false
+          text: "Tickets £12.50 each; optional Vegan Haggis, Neeps & Tatties £7.50"
+          min: 12.5
+          max: 20
+          currency: "GBP"
+        tags:
+          - "dance"
+          - "folk"
+          - "live-music"
+          - "booking-required"
+        raw: "**Burns Night Ceilidh** — Sun 24 Jan, 18:30 – 21:00 (24 Jan 2027), Redcatch Community Garden.
+
+
+          \"Join us for an evening of traditional dancing and merriment to celebrate Burns Night!\" Book via [TryBooking](https://www.trybooking.com/uk/HHHV)."
+        summary: "The garden's third Burns Night ceilidh, with Mr Medler and the March Hares and an optional vegan haggis supper. £12.50."
+        description: "Join us for an evening of traditional dancing and merriment to celebrate Burns Night! Don your best tartan and come and spend some time with the fantastic Mr Medler and the March Hares...
+
+
+          Sunday 24th January 2027, 6:30-9:30pm
+
+
+          **Details:**
+
+
+          - Doors and food from 6:30pm
+
+          - Dancing from 7pm
+
+          - Break included
+
+          - Fantastic live band playing traditional music
+
+          - Licensed bar available
+
+          - Tickets £12.50 each with optional added food (see below)
+
+
+          Food Option: Vegan Haggis, Neeps & Tatties made using homegrown ingredients - £7.50
+
+
+          NB: All children must be accompanied.
+
+
+          [Book now via TryBooking](https://www.trybooking.com/uk/HHHV)"
+        confidence: "medium"
+      - id: "gardens/redcatch-community-garden#17a8701289"
+        sourceId: "gardens/redcatch-community-garden"
+        title: "Decades Disco for over 50s!"
+        occurrence:
+          kind: "single"
+          date: "2027-01-29"
+          startTime: "18:30"
+        status: "scheduled"
+        url: "https://www.trybooking.com/uk/event/128014"
+        image: "https://www.trybooking.com/uk/UserData/Homepage/Y/EHI128014-e7c096413f4840f8a2be4046b987ec05.jpeg"
+        tags:
+          - "disco"
+          - "dance"
+          - "dj"
+        raw: "**Decades Disco for over 50s!** — Friday 29 January 2027 6:30 PM (TryBooking).
+
+
+          \"Join us for another special event in collaboration with DJ Steve Carpenter of Decades Disco! Friday 29th November 2027, 6:30-9pm at RCG!\""
+        summary: "A disco night for the over-50s with DJ Steve Carpenter of Decades Disco."
+        confidence: "medium"
+      - id: "gardens/redcatch-community-garden#d9d1327ebf"
+        sourceId: "gardens/redcatch-community-garden"
+        title: "ADHD Women's Circle"
+        occurrence:
+          kind: "single"
+          date: "2026-12-09"
+          startTime: "18:00"
+          endTime: "20:00"
+        status: "scheduled"
+        url: "https://www.redcatchcommunitygarden.com/event-details/adhd-womens-circle-2026-12-09-18-00"
+        image: "https://www.trybooking.com/uk/UserData/Homepage/Y/ESI47371-98959f80db4042b69acae9a2881b91a4.png"
+        price:
+          free: false
+          text: "PAYF on a sliding scale - please see ticket options"
+        tags:
+          - "wellbeing"
+          - "talk"
+          - "booking-required"
+        raw: "**ADHD Women's Circle** — Wed 09 Dec, Knowle. TryBooking: \"Monthly Wednesdays, 6-8pm. PAYF on a sliding scale - please see ticket options. Includes a hot drink and cake at half time!\""
+        summary: "The monthly evening peer circle for women with ADHD, with a facilitator, pay-what-you-feel tickets and a hot drink and cake at half time."
+        confidence: "medium"
+      - id: "gardens/redcatch-community-garden#a3b115fb76"
+        sourceId: "gardens/redcatch-community-garden"
+        title: "Free Community Lunches"
+        occurrence:
+          kind: "recurring"
+          pattern: "every Tuesday"
+          startTime: "12:00"
+        status: "scheduled"
+        timesText: "12:00 – 13:30"
+        url: "https://www.redcatchcommunitygarden.com/event-details/free-community-lunches-2026-12-08-12-00"
+        image: "https://static.wixstatic.com/media/63dd54_1c0953f0b62048cb974e2366ca999e62~mv2.png/v1/fill/w_1587,h_2245,al_c/63dd54_1c0953f0b62048cb974e2366ca999e62~mv2.png"
+        price:
+          free: true
+          text: "Free; please consider making a small donation if you are able to"
+        tags:
+          - "weekly"
+          - "food-drink"
+          - "community"
+          - "free-entry"
+        raw: "**Free Community Lunches** — Tue 08 Dec, 12:00 – 13:30. Other dates: Tue 15 Dec, Tue 22 Dec.
+
+
+          \"Join us every Tuesday in our warm canopy for our Welcoming Spaces Community Lunch! Everyone is invited to enjoy a delicious two-course meal, hot drinks and company.\" \"Text to book!\""
+        summary: "A free two-course lunch every Tuesday under the heated Canopy, cooked from as much of the garden's own produce as possible. Book by text."
+        description: "**WELCOMING SPACES - FREE COMMUNITY LUNCHES**
+
+
+          Join us every Tuesday in our warm canopy for our Welcoming Spaces Community Lunch! Everyone is invited to enjoy a delicious two-course meal, hot drinks and company. Our meals are made using as much homegrown Garden produce as possible and prepared by our wonderful staff and volunteers.
+
+
+          This project is funded by our community activities; please consider making a small donation if you are able to.
+
+
+          Book via text or speak to staff at Roots Café."
+        confidence: "high"
+      - id: "gardens/redcatch-community-garden#7f8a803e9e"
+        sourceId: "gardens/redcatch-community-garden"
+        title: "Knitting and Crochet Group"
+        occurrence:
+          kind: "recurring"
+          pattern: "every Wednesday and/or Saturday from 11:30am-1pm"
+          startTime: "11:30"
+        status: "scheduled"
+        url: "https://www.redcatchcommunitygarden.com/event-details/knitting-and-crochet-group-2026-12-05-11-30"
+        image: "https://static.wixstatic.com/media/63dd54_c44b04b50276424bac2834132825115d~mv2.png/v1/fill/w_1587,h_2245,al_c/63dd54_c44b04b50276424bac2834132825115d~mv2.png"
+        price:
+          free: true
+          text: "FREE"
+        tags:
+          - "weekly"
+          - "crafts"
+          - "textiles"
+          - "beginners"
+        raw: "**Knitting and Crochet Group** — Sat 05 Dec, 11:30 – 13:00, Knowle. Other dates: Wed 09 Dec, Sat 12 Dec, Wed 16 Dec.
+
+
+          \"Would you like to learn to knit or crochet? Do you already knit or crochet and want to join a friendly group?\""
+        summary: "A free, friendly knit-and-natter twice a week. Needles and yarn are provided and beginners are welcome."
+        description: "**FREE KNITTING AND CROCHET GROUP**
+
+
+          Would you like to learn to knit or crochet? Do you already knit or crochet and want to join a friendly group? Join us every Wednesday and/or Saturday from 11:30am-1pm for an informal knit, crochet and chat at Redcatch Community Garden.
+
+
+          - Needles and yarn provided or bring your own.
+
+          - Suitable for beginners and experienced makers alike!
+
+          - Funded by your kind donations and RCG activities."
+        confidence: "high"
+      - id: "gardens/redcatch-community-garden#a7a72323f9"
+        sourceId: "gardens/redcatch-community-garden"
+        title: "Wellbeing in the Garden"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Thursday, 10:30am-12:30pm"
+          startTime: "10:30"
+        status: "scheduled"
+        url: "https://www.redcatchcommunitygarden.com/event-details/wellbeing-in-the-garden-2026-12-10-10-30"
+        image: "https://static.wixstatic.com/media/63dd54_b1f1cc7f27d045e58520b77c2687cf91~mv2.png/v1/fill/w_1587,h_2245,al_c/63dd54_b1f1cc7f27d045e58520b77c2687cf91~mv2.png"
+        tags:
+          - "weekly"
+          - "wellbeing"
+          - "drop-in"
+          - "hands-on"
+        raw: "**Wellbeing in the Garden** — Thu 10 Dec, 10:30 – 12:30. Other dates: Thu 17 Dec.
+
+
+          \"For adults looking to spend more time at the Garden - no gardening experience required!\""
+        summary: "A weekly drop-in morning of gentle gardening, or colouring and crafts for anyone who would rather not dig, with tea and a chat. For adults, no experience needed."
+        description: "**Wellbeing in the Garden**
+
+
+          Every Thursday, 10:30am-12:30pm
+
+
+          For adults looking to spend more time at the Garden - no gardening experience required!
+
+
+          - Activities include seed harvesting, light weeding, digging, wheelbarrowing and general garden help
+
+          - Enjoy the beautiful vegetables and flowers, have a chat and relax with a cup of tea
+
+          - For those who prefer not to garden, we also offer colouring and craft activities
+
+
+          For more information, email or drop-in today!"
+        confidence: "high"
+      - id: "gardens/redcatch-community-garden#0252417868"
+        sourceId: "gardens/redcatch-community-garden"
+        title: "Tai Chi Qigong Shibashi for over 55's"
+        occurrence:
+          kind: "recurring"
+          pattern: "Fridays, 3-3:45pm"
+          startTime: "15:00"
+        status: "scheduled"
+        url: "https://www.redcatchcommunitygarden.com/event-details/tai-chi-qigong-shibashi-for-over-55s-2026-12-11-15-00"
+        image: "https://static.wixstatic.com/media/63dd54_158c4fb27efb41619e8bc9d7df8228a0~mv2.png/v1/fill/w_1587,h_2245,al_c/63dd54_158c4fb27efb41619e8bc9d7df8228a0~mv2.png"
+        price:
+          free: false
+          text: "£2 per session - payable on arrival by cash or card"
+          min: 2
+          max: 2
+          currency: "GBP"
+        tags:
+          - "weekly"
+          - "wellbeing"
+          - "drop-in"
+          - "beginners"
+        raw: "**Tai Chi Qigong Shibashi for over 55's** — Fri 11 Dec, 15:00 – 15:45, Knowle. Other dates: Fri 18 Dec.
+
+
+          \"Easy to learn gentle movements to improve balance, flexibility, strength and wellbeing. Fridays, 3-3:45pm with opportunity for tea and a chat afterwards!\""
+        summary: "Gentle tai chi qigong for over-55s with Jayne, done standing or seated. A £2 drop-in with tea afterwards."
+        description: "Tai Chi Qigong Shibashi for over 55's with Jayne at Redcatch Community Garden!
+
+
+          **What to Expect**
+
+
+          - Easy to learn gentle movements to improve balance, flexibility, strength and wellbeing.
+
+          - Movements can be done standing or seated
+
+          - Beginners welcome!
+
+          - Drop-in, no need to book
+
+          - £2 per session - payable on arrival by cash or card
+
+          - Wear comfortable clothing
+
+
+          **Session Time**
+
+
+          Fridays, 3-3:45pm with opportunity for tea and a chat afterwards!"
+        confidence: "high"
+      - id: "gardens/redcatch-community-garden#c89005bb7a"
+        sourceId: "gardens/redcatch-community-garden"
+        title: "Be Yourself"
+        occurrence:
+          kind: "recurring"
+          pattern: "Monday afternoons 12-1pm"
+          startTime: "12:00"
+        status: "scheduled"
+        url: "https://www.redcatchcommunitygarden.com/event-details/be-yourself-2026-12-07-12-00"
+        image: "https://static.wixstatic.com/media/63dd54_7c2c44be436c43edac69f57bd6d6d2d4~mv2.png/v1/fill/w_1080,h_1080,al_c/63dd54_7c2c44be436c43edac69f57bd6d6d2d4~mv2.png"
+        ageRestriction: "11-16 years"
+        tags:
+          - "weekly"
+          - "young-people"
+          - "booking-required"
+        raw: "**Be Yourself** — Mon 07 Dec, 12:00 – 13:00. Other dates: Mon 14 Dec, Mon 21 Dec.
+
+
+          \"Be Yourself is a weekly group for those aged 11-16 years, neurodiverse (diagnosed or undiagnosed) and unable to access full-time education.\""
+        summary: "A weekly group for neurodivergent 11 to 16-year-olds who are out of full-time education: shared interests, cooking and chat, run by session practitioners. Booking essential."
+        description: "Be Yourself is a weekly group for those aged 11-16 years, neurodiverse (diagnosed or undiagnosed) and unable to access full-time education.
+
+
+          **When?** Monday afternoons 12-1pm at Redcatch Community Garden in the Canopy, which is a heated indoor area within the Garden.
+
+
+          **What happens?** This is an opportunity to share interests, cook and chat. The session is led by experienced Session Practitioners and would be particularly appropriate for those with high energy who may need space and support to socialise.
+
+
+          Booking is essential! Please book via TryBooking here: <https://www.trybooking.com/uk/FSSG>
+
+
+          These sessions are kindly funded by The Hargreaves Foundation."
+        confidence: "high"
+      - id: "gardens/redcatch-community-garden#200a0b0f82"
+        sourceId: "gardens/redcatch-community-garden"
+        title: "Art in the Garden"
+        occurrence:
+          kind: "recurring"
+          pattern: "On Mondays, 1:15-3:15pm"
+          startTime: "13:15"
+        status: "scheduled"
+        url: "https://www.redcatchcommunitygarden.com/event-details/art-in-the-garden-2026-12-07-13-15"
+        image: "https://static.wixstatic.com/media/2a4d8c_0612091647414844b8cbd43531186f55~mv2.jpg/v1/fill/w_3358,h_2518,al_c,q_90/2a4d8c_0612091647414844b8cbd43531186f55~mv2.jpg"
+        price:
+          free: true
+          text: "Currently funded and free to attend; suggested donation £3 to £8"
+        tags:
+          - "weekly"
+          - "wellbeing"
+          - "painting"
+          - "beginners"
+        raw: "**Art in the Garden** — Mon 07 Dec, 13:15 – 15:15, Knowle. Other dates: Mon 14 Dec, Mon 21 Dec.
+
+
+          \"An Art & Wellbeing group which allows you to explore a variety of art-making techniques in the relaxing environment of the Redcatch Community Garden. £3-£8 depending on what you can afford.\""
+        summary: "A weekly art and wellbeing group under the heated Canopy, run by a qualified art therapist. Materials provided, and free with a suggested donation."
+        description: "This is an Art & Wellbeing group which allows you to explore a variety of art-making techniques in the relaxing environment of the Redcatch Community Garden. This group provides a sociable, supportive and creative experience for local people.
+
+
+          - On Mondays, 1:15-3:15pm
+
+          - Materials are provided
+
+          - Run by a qualified Art Therapist
+
+          - You can explore the art materials and work on your own projects, or we can suggest approaches
+
+          - Although this is not an art therapy group we make sure it is a safe, accessible space for everyone
+
+          - Suitable for beginners and those with art experience
+
+          - We work under the heated Canopy (safari tent) and go ahead in all weathers
+
+
+          This session is currently funded and therefore free to attend. However, if you can afford it, we suggest a donation of £3 to £8 which will help make the group more sustainable.
+
+
+          To book please email or call."
+        confidence: "high"
+    notes: "The Wix month grid for December 2026 shows one event per day plus \"+N more\", so it undercounts. Also read were /garden-events, /kids-events, /workshops and the TryBooking organiser list (trybooking.com/uk/event/eventlist/redcatchcommunitygardenevents), and 12 /event-details/ pages were opened for the descriptions (the cap). Weekly groups are recorded as recurring. Not recorded because their pages were not opened and no pattern in words was seen: Be Creative (Mon 14:00), Art Together (Thu 13:00), Autumn Term Theatre Workshops (Thu 15:45, kids), Tai Chi Qigong Shibashi (Standing) (Fri 16:00), Pain Café (Wed 9 and 23 Dec, 14:00) and the Thursday Afterschool Gardening Club (TryBooking, wait list). Conflicts: the Elsa & Anna show is 11:15-12:30 on the Wix page but 9:45 AM on TryBooking. Burns Night is 18:30-21:00 in the event box but \"6:30-9:30pm\" in the body. The Wassail summary line says \"9th January 2026\" where the box and body say 2027. Decades Disco is listed for Fri 29 Jan 2027 but its blurb says \"Friday 29th November 2027\". The Step into Christmas evenings and the Christmas market mentioned in the catalogue notes (late Nov to 2 Dec) have passed and are no longer listed."

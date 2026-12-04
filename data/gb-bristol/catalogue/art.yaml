@@ -9,7 +9,13 @@ sources:
     category: art
     kind: venue
     status: provisional
-    url: https://arnolfini.org.uk/whatson/
+    url:
+      - role: listings
+        url: https://arnolfini.org.uk/whats-on/
+      - role: api
+        url: https://arnolfini.org.uk/wp-json/wp/v2/event?per_page=100
+        note: >-
+          WordPress REST for the event post type: link, title and excerpt for the 100 most recently published, with no dates (the acf block is empty). Supplements the index — excerpts, and events published before they reach it — but cannot replace it.
     mail:
       from:
       - "*@arnolfini.org.uk"
@@ -26,6 +32,8 @@ sources:
       Contemporary arts centre — exhibitions plus a busy programme of talks,
       screenings and performance. Exhibitions are `occurrence.kind: run`
       spanning months; the events around them are single dates. Both matter.
+    notes: >-
+      Curated 2026-12-04: url became a list with the api route the 2026-09-11 harvest used for excerpts. Re-checked today: 200, 100 posts, newest UWE Screen Research presents: A Year in a Field (published 3 Dec 2026), acf empty as before. The listings route was also moved from /whatson/ to /whats-on/: check-urls today found /whatson/ 301ing there, and /whats-on/ answers 200 with the event index (whose items still live under /whatson/<slug>/).
     addedAt: "2026-08-16"
 
   - id: art/spike-island
@@ -181,3 +189,97 @@ sources:
     notes: >-
       Verified 2026-08-17: current.html and forthcoming.html both still show "9th December 2016 - 7th January 2017", so the site has published nothing for nine years, and both carry injected casino spam. The business itself looks to still trade — the site gives "Number 1 St Peter's Court, Bedminster Parade, Bristol, BS3 4AQ", Mon–Sat 10am–5pm, and third-party directories were updated in 2025 — so dormant rather than closed. Its Skiddle venue page also reports "No events to display".
     addedAt: "2026-08-16"
+
+  - id: art/estate-of-the-arts
+    name: Estate of the Arts
+    category: art
+    kind: venue
+    status: provisional
+    url: https://www.estateofthearts.co.uk/christmasfair
+    homepage: https://www.estateofthearts.co.uk/
+    area: Bedminster
+    address:
+      street: South Liberty Lane
+      city: Bristol
+      postcode: BS3 2SG
+    tags:
+      - studios
+      - open-studios
+      - makers
+      - christmas
+      - printmaking
+      - ceramics
+    cadence: quarterly
+    hints: |
+      Artists' studio complex that is closed to the public except for its
+      annual Winter Fair & Christmas Market with open studios (2026: opening
+      party Thu 3 Dec 6–9pm; Sat 5 Dec 11–5; Sun 6 Dec 10–4). Record the
+      opening party as a single event and the fair as a two-day run. The
+      workshop and live-music schedule is published late ("TBC").
+    notes: "Verified 2026-12-04: page \"Winter Fair & Christmas Market — Estate of the Arts\", headed \"CHRISTMAS FAIR 5th & 6th December 2026 Open Studios OPENING PARTY THURS 3rd 6-9pm\", with 25+ stalls named per day. It states \"Estate of the Arts South Liberty Lane Bristol BS3 2SG\". Bristol24/7 printed 6–7 Dec; the venue's own page says 5–6."
+    addedAt: 2026-12-04
+
+  - id: art/north-bristol-artists-trail
+    name: North Bristol Artists Trail
+    category: art
+    kind: festival
+    status: provisional
+    url: https://northbristolartists.org.uk/trail/
+    homepage: https://northbristolartists.org.uk/
+    area: Bishopston / Horfield
+    tags:
+      - arts-trail
+      - open-studios
+      - christmas
+      - free
+    cadence: quarterly
+    hints: |
+      Annual open-houses-and-studios trail held the last weekend of November,
+      which works as an early Christmas-shopping trail. Record it as one run
+      (10am–5pm both days). Venues and artists are on the interactive map and
+      venue list; some venues add a Friday preview.
+    notes: 'Verified 2026-12-04: page "Trail – North Bristol Artists", headed "Trail 28th-29th November 2026". It reads "The Trail will run from 10am until 5pm on both Saturday 28th and Sunday 29th November." The 2026 edition is the 25th.'
+    addedAt: 2026-12-04
+
+  - id: art/totterdown-arts-trail
+    name: Totterdown Arts Trail
+    category: art
+    kind: festival
+    status: provisional
+    url: https://totterdownartstrail.org/
+    area: Totterdown
+    tags:
+      - arts-trail
+      - open-studios
+      - free
+    cadence: quarterly
+    hints: |
+      Annual mid-November open-houses trail, Bristol's oldest (it grew out of
+      Front Room). Record it as one run. Artist and venue lists are on
+      /artist-listing/ and the venues page.
+      A curl request with a browser user-agent gets "Empty reply from server",
+      but WebFetch reads it, so use WebFetch.
+    notes: Verified 2026-12-04 via WebFetch only, because curl got an empty reply. Page announces "Totterdown Arts Trail" 2026, theme "Homegrown", Sat 14 Nov 11am–6pm and Sun 15 Nov 11am–5pm, "SPACES HAVE NOW BEEN FILLED!". The 2026 edition has passed; it is kept for next year.
+    addedAt: 2026-12-04
+
+  - id: art/bristol-creatives
+    name: Bristol Creatives — events
+    category: art
+    kind: aggregator
+    status: provisional
+    url: https://www.bristolcreatives.co.uk/event/
+    tags:
+      - aggregator
+      - open-studios
+      - exhibitions
+      - makers
+      - workshops
+    cadence: weekly
+    hints: |
+      Member-posted listings for Bristol's artists and makers: exhibitions,
+      open studios, Christmas markets and workshops. Each card shows an "Event
+      start date" (DD/MM/YYYY) and a location. Some posts bundle several dates
+      ("Christmas Market Dates"), so open the post. Jobs and courses posted by
+      members are not public events.
+    notes: 'Verified 2026-12-04: page "Events - Bristol Creatives". It lists Small Space Big Colour at Traill Gallery (03/12/2026, BS3 4AZ), Bristol Art Club RITUALS (launch 4 Dec, open 5, 6 and 12 Dec), Lisa Malyon Draws at HERE Christmas Market (06/12/2026) and Christmas Creativity Day (21/12/2026).'
+    addedAt: 2026-12-04

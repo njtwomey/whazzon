@@ -54,7 +54,7 @@ sources:
     category: literature
     kind: venue
     status: provisional
-    url: https://gloucesterroadbooks.com/events/
+    url: https://gloucesterroadbooks.com/events-listings/
     homepage: https://gloucesterroadbooks.com/
     area: Gloucester Road
     tags: [ bookshop, independent, author-events ]
@@ -65,7 +65,7 @@ sources:
       it. The events page is not pruned, so past events stay on it: check the
       dates rather than assuming everything listed is still to come.
     notes: >-
-      Verified 2026-08-17: the catalogued gloucesterroadbooks.co.uk does not resolve at all (no DNS, with or without www). The live domain is .com, and the shop is trading — 184 Gloucester Road, Bishopston BS7 8NU, open Mon-Sat, established April 2021. /events/ carries the shop's own name but only the past season (six events, Feb to May 2026), which is why the harvest read nothing from it; the homepage teases a "2026 Events Programme" with no dates attached. No Headfirst mirror exists — four plausible venue slugs all 404.
+      Verified 2026-08-17: the catalogued gloucesterroadbooks.co.uk does not resolve at all (no DNS, with or without www). The live domain is .com, and the shop is trading — 184 Gloucester Road, Bishopston BS7 8NU, open Mon-Sat, established April 2021. /events/ carries the shop's own name but only the past season (six events, Feb to May 2026), which is why the harvest read nothing from it; the homepage teases a "2026 Events Programme" with no dates attached. No Headfirst mirror exists — four plausible venue slugs all 404. Curated 2026-12-04: url moved from /events/ to /events-listings/, as the 2026-08-28 and 2026-09-11 harvests both asked. Re-checked today: /events/ still answers 200 with only the Feb to May 2026 season and nothing links to it, while the shop's navigation points both "Events" and "Upcoming Events" at /events-listings/. That page currently shows no forthcoming events at all — only a "Past Events" image gallery — and the homepage's Upcoming Events teaser still reads "7pm Thursday 16th October", so an empty harvest here is the shop being between programmes, not a bad URL.
     addedAt: "2026-08-16"
     address:
       lat: 51.47837
@@ -153,3 +153,83 @@ sources:
     cadence: monthly
     notes: Small writers' night programming into other venues; URL unverified.
     addedAt: "2026-08-16"
+
+  - id: literature/the-station
+    name: The Station
+    category: literature
+    kind: venue
+    status: provisional
+    url: https://www.headfirstbristol.co.uk/whats-on/the-station
+    homepage: https://creativeyouthnetwork.org.uk/our-spaces/the-station/
+    area: Broadmead
+    address:
+      street: Silver Street
+      city: Bristol
+      postcode: BS1 2AG
+    tags:
+      - talks
+      - book-launch
+      - hire-venue
+      - youth
+    cadence: monthly
+    hints: |
+      Creative Youth Network's former fire station. It is mainly a youth
+      centre, but it is hired out for ticketed author talks and book launches
+      (Owen Jones, Omar El Akkad, Kate Raworth) and for Bristol Film Festival
+      screenings. The CYN "what's on" page is youth clubs for ages 11–25.
+      Don't harvest it as public events. Expect long empty stretches.
+    notes: |
+      Verified 2026-12-04: Headfirst page headed "The Station", "This former fire station is now a permanent youth
+      centre and venue", "Silver St BS1 2AG". Its "What's On" section was empty, with only past recommendations (Owen Jones
+      launch, Omar El Akkad, Kate Raworth). The CYN page confirms the building. Who programmes the literature events is
+      unknown. Bristol Film Festival lists "Withnail & I: 40th Anniversary" here on 28 Jan 2027 (search result, not
+      fetched). Weak source. Propose it only if the harvest keeps finding talks here.
+    addedAt: 2026-12-04
+
+  - id: literature/heron-books
+    name: Heron Books
+    category: literature
+    kind: venue
+    status: provisional
+    url: https://www.heronbooks.co.uk/events/
+    homepage: https://www.heronbooks.co.uk/
+    area: Clifton
+    address:
+      street: 7a Regent Street, Clifton
+      city: Bristol
+      postcode: BS8 4HW
+    tags:
+      - bookshop
+      - independent
+      - author-events
+      - talks
+    cadence: weekly
+    hints: |
+      The Events Calendar (WordPress) list view, showing about two months
+      ahead. Some events are held off-site or are partner events (e.g. Bristol
+      Humanists at Bristol YHA), so take the venue from each listing rather
+      than assuming the shop.
+    notes: 'Verified 2026-12-04: page "Events from 5 December – 16 February, 2027 – Heron Books", 5 events, including Jenny Chandler signing The Capsule Kitchen (5 Dec, at the shop) and Bristol Humanists (7 Dec, Bristol YHA, 14 Narrow Quay). The address is from the homepage, which says the shop moved from the Clifton Arcade in 2025.'
+    addedAt: 2026-12-04
+
+  - id: literature/raise-the-bar
+    name: Raise the Bar
+    category: literature
+    kind: organiser
+    status: provisional
+    url: https://www.rtbspokenword.com/events
+    homepage: https://www.rtbspokenword.com/
+    tags:
+      - poetry
+      - spoken-word
+      - open-mic
+      - workshops
+    cadence: monthly
+    hints: |
+      Bristol's main live poetry promoter, putting on headline nights, open
+      mics and workshops at other venues (The Pickle Factory, Arnolfini). Set
+      `venue` on each, using art/arnolfini where it applies. Squarespace page,
+      one block per event with the date in the heading. Retreats and courses
+      are not events.
+    notes: 'Verified 2026-12-04: page "Poetry & Spoken Word Events — Raise The Bar". It lists Open Mic (19 Nov 2026, The Pickle Factory), Poems on Palestine (28 Nov 2026, part of Bristol Palestine Film Festival) and RTB Poetry Workshop at Arnolfini (printed as "January 16th 2026", probably a typo for 2027, so check the year). The homepage says "running blockbuster spoken word events in Bristol and beyond since 2014". /live-events 404s.'
+    addedAt: 2026-12-04

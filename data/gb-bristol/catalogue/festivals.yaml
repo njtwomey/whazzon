@@ -149,6 +149,13 @@ sources:
     kind: festival
     status: provisional
     url: https://bristollightfestival.org/
+    mail:
+      from:
+      - "info@bristolbid.co.uk"
+      listId:
+      - "5acdc647e5f88ddb03a246197.718783.list-id.mcsv.net"
+      note: >-
+        The festival newsletter, sent by Bristol BID through Mailchimp. BID also mails for other things from the same address, so the List-Id is the binding that means this festival; the From pattern is the schema's required fallback and can catch other BID mail.
     area: City Centre
     tags: [ free, winter, outdoor, art, family ]
     cadence: quarterly
@@ -159,7 +166,7 @@ sources:
       (/bristol-light-festival-2026/, /blf-2025/), and dates are announced first
       under /news/. Installations are only located and dated close to the event.
     notes: >-
-      Verified 2026-08-17 with a browser user-agent: homepage reads "We're back for 2027 from 18-27 February", the seventh edition, Thursday 18 to Saturday 27 February 2027, founded by Bristol BID. The catalogued URL was right all along — this was a bot wall, not a bad URL.
+      Verified 2026-08-17 with a browser user-agent: homepage reads "We're back for 2027 from 18-27 February", the seventh edition, Thursday 18 to Saturday 27 February 2027, founded by Bristol BID. The catalogued URL was right all along — this was a bot wall, not a bad URL. Curated 2026-12-04: mail binding added, observed rather than guessed: the newsletter "Introducing our first wave of artists for 2027" (10 Nov 2026, filed in data/gb-bristol/mail/2026-12-04/unmatched.yaml) came from "Bristol Light Festival" <info@bristolbid.co.uk> with List-Id 5acdc647e5f88ddb03a246197.718783.list-id.mcsv.net. The homepage answered 200 to a browser user-agent today and now leads with "Explore the 2027 installations".
     addedAt: "2026-08-16"
 
   - id: festivals/encounters
@@ -246,3 +253,58 @@ sources:
     tags: [ food-drink, summer, ticketed, beer ]
     cadence: quarterly
     addedAt: "2026-08-16"
+
+  - id: festivals/luminate-ashton-court
+    name: Luminate at Ashton Court
+    category: festivals
+    kind: festival
+    status: provisional
+    url: https://luminate.live/ashton-court
+    area: Ashton Court
+    address:
+      street: Ashton Court
+      locality: Long Ashton
+      city: Bristol
+      postcode: BS41 9JN
+    tags:
+      - christmas
+      - seasonal
+      - light-trail
+      - ticketed
+      - family
+      - outdoor
+    cadence: quarterly
+    hints: |
+      Christmas-only light trail, dormant for the rest of the year. Record it as
+      one run (27 Nov to 28 Dec in 2026) and put the evening entry window in
+      words. Entry is by timed slot, so that is one run, not one event per slot.
+      The page has a price-band calendar, and the "Closed" cells in it are the
+      nights it does not open. Luminate (luminate.live) runs it on several UK
+      estates; take only the Ashton Court page.
+    notes: "Verified 2026-12-04: title \"Luminate at Ashton Court | Bristol's Christmas Light Walk\". It says \"Fri 27 Nov – Mon 28 Dec 2026 · Entry 4.30pm to 8pm start, in timed slots\", 1.25km, 60-90 minutes, \"back at Ashton Court for year two\", address Ashton Court, Long Ashton, Bristol, BS41 9JN. Adult prices run from £17.75 to £25.45."
+    addedAt: 2026-12-04
+
+  - id: festivals/bristol-on-ice
+    name: Bristol On Ice
+    category: festivals
+    kind: festival
+    status: provisional
+    url: https://crowleisuregroup.co.uk/bristol-on-ice/
+    area: Harbourside
+    tags:
+      - christmas
+      - seasonal
+      - ice-skating
+      - rides
+      - outdoor
+      - free-entry
+    cadence: quarterly
+    hints: |
+      Christmas-only rink and fair in the Harbourside Amphitheatre. Record it as
+      one run with the daily hours in words. Skating is sold in hourly sessions,
+      which are not separate events. The page posts delay notices (in 2026 the
+      rink's opening slipped to 5 December), so record what the page says that
+      day. curl could not connect to this host on 2026-12-04, but WebFetch read
+      it fine.
+    notes: Verified 2026-12-04 via WebFetch (curl got no connection). Page heading "Bristol On Ice", run by Crow Leisure Group at The Amphitheatre, Bristol Harbour. It runs Saturday 28 November to Sunday 27 December 2026, daily 12pm-10pm, closed 30 November and Christmas Day. Entry is free, and skating, rides and food are paid. A notice says the rink is "Expected to open 05/12" and earlier tickets are honoured on other dates. Visit Bristol's page for it (403760301) renders in JavaScript and can't be read.
+    addedAt: 2026-12-04

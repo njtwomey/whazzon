@@ -89,11 +89,11 @@ sources:
     hints: |
       Regional newspaper. High volume, low signal — much of it is not an event
       at all. Be selective and prefer items with a date and a venue.
-      Unreachable as of 2026-08-17 and no URL will fix it: the host answers 202
-      with an empty body to WebFetch and to a full Chrome header set alike. Do
-      not spend a slot on it until there is a JS-capable fetcher.
+      Reachable: send a browser user-agent and the catalogued page answers 200
+      with real HTML. The 202 empty-body bot wall seen on 2026-08-17 was gone by
+      2026-08-28, and the page answered again on 2026-09-11 and 2026-12-04.
     notes: >-
-      Checked 2026-08-17: bristolpost.co.uk is a Reach plc bot challenge (202, empty body) on / and on every /whats-on path. bristollive.co.uk is not an alternate route — it redirects to a hey.co.uk domain-broker page, so the Post's own domain remains the only one. No successor URL exists.
+      Checked 2026-08-17: bristolpost.co.uk is a Reach plc bot challenge (202, empty body) on / and on every /whats-on path. bristollive.co.uk is not an alternate route — it redirects to a hey.co.uk domain-broker page, so the Post's own domain remains the only one. No successor URL exists. Curated 2026-12-04: hint rewritten: it said not to spend a slot on this source, but the 2026-08-28 and 2026-09-11 harvests both read it with a browser user-agent. Re-checked today: 200 and 119 KB of real HTML for /whats-on/ (Food and Drink, Music and Nightlife, Family and Kids hubs) to a browser user-agent, and the same to a plain curl.
     addedAt: "2026-08-16"
 
   - id: citywide/skiddle
@@ -136,7 +136,11 @@ sources:
       Do not fetch this URL — every HTML page on ra.co is behind DataDome and
       403s a plain fetch, a Chrome user-agent and a full browser header set
       alike. The wall does not cover the API. POST to https://ra.co/graphql
-      with `Content-Type: application/json` and no auth of any kind:
+      with `Content-Type: application/json` and a browser User-Agent — no auth,
+      but a request without a browser UA gets DataDome's 403. Also send
+      `Referer: https://ra.co/events/uk/bristol` and `Origin: https://ra.co`:
+      the 2026-08-28 and 2026-09-11 runs needed them, and though the UA alone
+      was enough on 2026-12-04 they cost nothing.
 
         query GET_EVENT_LISTINGS($filters: FilterInputDtoInput, $page: Int,
                                  $pageSize: Int) {
@@ -160,7 +164,7 @@ sources:
       `totalResults`. `contentUrl` is site-relative — prefix https://ra.co.
       Venue names come back plain, so match them to the catalogue by name.
     notes: >-
-      Verified 2026-08-17: recovered. The harvest wrote this source off on the 403, but only ra.co's HTML is walled — the GraphQL endpoint is open and unauthenticated. Bristol area 446 returned totalResults 160 for 2026-08-17 to 2026-12-31, at Bristol rooms the catalogue already knows (The Love Inn, Strange Brew, The Gallimaufry, The Jam Jar, Sawmills). The url above stays the human-facing page; the API recipe is in hints.
+      Verified 2026-08-17: recovered. The harvest wrote this source off on the 403, but only ra.co's HTML is walled — the GraphQL endpoint is open and unauthenticated. Bristol area 446 returned totalResults 160 for 2026-08-17 to 2026-12-31, at Bristol rooms the catalogue already knows (The Love Inn, Strange Brew, The Gallimaufry, The Jam Jar, Sawmills). The url above stays the human-facing page; the API recipe is in hints. Curated 2026-12-04: hint changed to name the headers the API wants. Re-checked today: with no user-agent the GraphQL POST got DataDome's 403 (with or without Referer/Origin); with a Chrome user-agent it answered 200 both with and without Referer/Origin — area 446, totalResults 85 for 4 to 31 Dec 2026. So the UA is the requirement today and Referer/Origin are kept as the runs that needed them found.
     addedAt: "2026-08-16"
 
   - id: citywide/eventbrite
@@ -259,3 +263,76 @@ sources:
     notes: >-
       Verified 2026-08-17: UWE's own events search, 206 dated results, listing real public events alongside recruitment ones (SENTIENTS exhibition at Undershed, 18 Jul; Frenchay campus tours, 17 Aug). The catalogued /events path is the landing page and is kept as homepage.
     addedAt: "2026-08-16"
+
+  - id: citywide/bristol-bid-events
+    name: Bristol BID — events
+    category: citywide
+    kind: organiser
+    status: provisional
+    url: https://www.bristolbid.co.uk/events/
+    tags:
+      - city-centre
+      - free
+      - seasonal
+      - community
+    cadence: monthly
+    hints: |
+      The city-centre Business Improvement District (Broadmead, Cabot Circus,
+      Old City, Harbourside, Park Street, Redcliffe). It mixes public events
+      (Illuminated Boat Parade, Treefest at St Mary Redcliffe, the Christmas
+      Star Concert, Bristol Comedy Festival) with sessions for member
+      businesses: business-crime drop-ins, volunteering gardening clubs, yoga.
+      Record only the public ones, and set venue.sourceId where they match
+      (e.g. churches/st-mary-redcliffe). The BID also founded the Bristol Light
+      Festival, which is catalogued separately.
+    notes: 'Verified 2026-12-04: title "Events - Bristol BID". It lists Treefest 2026 (Friday 4-Sunday 6 December, St Mary Redcliffe), the Illuminated Boat Parade (Saturday 5 December, 5.30-6.30pm, Underfall Yard to Bathurst Basin), the Christmas Star Concert (Thursday 10 December, St Mary Redcliffe) and the Bristol Comedy Festival 2027 (14-31 January). Outside my assigned categories; the caller decides.'
+    addedAt: 2026-12-04
+
+  - id: citywide/discover-clifton
+    name: Discover Clifton (Clifton Village BID)
+    category: citywide
+    kind: listing
+    status: provisional
+    url: https://discoverclifton.co.uk/whats-on
+    area: Clifton
+    tags:
+      - neighbourhood
+      - free
+      - seasonal
+      - christmas
+    cadence: monthly
+    hints: |
+      Neighbourhood listing for Clifton Village. Its own dated items come first
+      (light switch-on, Elf on the Shelf trail, Christmas Dubs). Below them are
+      standing blurbs for venues we already catalogue (The Bristol Fringe,
+      Redgrave Theatre) that carry no dates. Ignore those. The Elf on the Shelf
+      trail is a run (1-24 Dec) across "various locations", not a venue event.
+    notes: "Verified 2026-12-04: page titled \"What's On\", nav includes \"About Clifton BID\" and \"Elf on the shelf\". It lists Clifton Village Awards (Thu 19th Nov), Christmas Lights Switch On (Thu 26th Nov, 5-8pm, The Mall Gardens), the Elf on the Shelf Trail (Tue 1st-Thu 24th Dec) and Christmas Dubs in the Village (Fri 27th Nov). Outside my assigned categories; the caller decides."
+    addedAt: 2026-12-04
+
+  - id: citywide/lyzi-unwin-christmas-markets
+    name: Lyzi Unwin — Bristol Christmas markets guide
+    category: citywide
+    kind: aggregator
+    status: provisional
+    url: https://lyziunwin.co.uk/inspiration/bristol-christmas-markets-2026/
+    tags:
+      - christmas
+      - makers
+      - markets
+      - seasonal
+      - editorial
+    cadence: quarterly
+    hints: |
+      Christmas-only. A Bristol blogger's annual round-up of makers' markets,
+      craft fairs and festive pop-ups, one paragraph per market with dates and
+      venue. It is the best single list of small makers' markets: church halls,
+      community centres, shops and studios that appear nowhere else.
+      The URL carries the year (the 2025 edition is a different post), so next
+      season look for the new year's post rather than re-reading this one. It
+      also lists Bath, Frome and Weston-in-Gordano markets, which are outside
+      the radius, so drop those. Many items point only to Instagram. Record each
+      market as a single event or a short run and set `venue` where it is known.
+      Prefer the market's own page when it is catalogued.
+    notes: "Verified 2026-12-04: page titled \"29 Bristol Christmas markets for the best Christmas shopping in 2026 • Lyzi Unwin\". It lists, among others, Clay Shed Ceramics Market (21 Nov), Mon Pote Maker's Market (29 Nov, 6 and 13 Dec), Estate of the Arts Winter Fair (5–6 Dec), Arnos Vale Christmas Market (5–6 Dec), Frankenstein Press Christmas Mini Market (5 Dec), Picton Street Winter Fayre (12 Dec) and BS4 Makers Market Christmas Special (13 Dec)."
+    addedAt: 2026-12-04

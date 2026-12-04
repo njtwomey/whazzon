@@ -90,6 +90,8 @@ for (const locationId of locations) {
   let droppedFinished = 0;
   /** Undated, and no longer listed by a source we successfully read. */
   let droppedUndated = 0;
+  /** Not yet finished, from a source the catalogue says has closed. */
+  let droppedClosed = 0;
 
   for (const { catalogue } of catalogues) {
     let eventCount = 0;
@@ -120,6 +122,19 @@ for (const locationId of locations) {
         const end = endDateOf(event.occurrence);
         if (state === "finished" && end !== undefined && end < finishedCutoff) {
           droppedFinished += 1;
+          continue;
+        }
+
+        /**
+         * A source the catalogue has marked `closed` has nothing on. Its past
+         * still ships (inside the finished window, like anyone's), but anything
+         * not yet finished is dropped: the last run that read it predates the
+         * closure, so its rows would otherwise stay `listed` until their dates
+         * pass — and a recurring row with no end, for ever. Bristol Improv
+         * Theatre closed overnight with 27 future events in the log.
+         */
+        if (source.status === "closed" && state !== "finished") {
+          droppedClosed += 1;
           continue;
         }
 
@@ -289,6 +304,7 @@ for (const locationId of locations) {
         ? `\n  ${droppedFinished} finished before ${finishedCutoff} left out (--keep-finished ${keepFinishedDays})`
         : "") +
       (droppedUndated ? `\n  ${droppedUndated} undated event(s) no longer listed left out` : "") +
+      (droppedClosed ? `\n  ${droppedClosed} upcoming event(s) from closed sources left out` : "") +
       (exact.dropped
         ? `\n  ${exact.dropped} row(s) sharing an event page with another row dropped (${exact.groups} page(s))`
         : "") +

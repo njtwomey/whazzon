@@ -3,14 +3,14 @@
 Where the project actually stands. Update this as things move; `CLAUDE.md` is
 for durable rules and should not accumulate progress notes.
 
-_Last updated: 2026-08-17_
+_Last updated: 2026-12-04_
 
 ## Locations
 
-| location     | stage 1                    | stage 2                           | snapshot     |
-| ------------ | -------------------------- | --------------------------------- | ------------ |
-| `gb-bristol` | 16 categories, 155 sources | 2 runs, 2,066 observations logged | 1,662 events |
-| `ie-cork`    | in progress                | in progress                       | —            |
+| location     | stage 1                    | stage 2                                        | snapshot     |
+| ------------ | -------------------------- | ---------------------------------------------- | ------------ |
+| `gb-bristol` | 18 categories, 235 sources | 5 runs, 671 observations, 11,422 events logged | 4,491 events |
+| `ie-cork`    | in progress                | in progress                                    | —            |
 
 Cork is the second location, and the point of it is that it required no code
 change: a config, a catalogue, an asset, and it appears on the landing page. Its
@@ -18,6 +18,15 @@ change: a config, a catalogue, an asset, and it appears on the landing page. Its
 only in Cork, which is what "categories are a claim about the place" was for.
 
 ## Bristol
+
+**2026-12-04: a Christmas refresh.** First run since 11 September. 69 sources
+added (Christmas markets, light trails, grottos, pantos, carols, choirs, club
+venues), 27 verified catalogue corrections applied, Bristol Improv Theatre
+closed (9 Oct). Full harvest of 217 sources: 663 upcoming events tagged
+`christmas`, 109 `new-year`. `compile` now drops unfinished events from
+`closed` sources. Details and the curation backlog are in
+`data/gb-bristol/harvest/2026-12-04/REPORT.md` — the older notes below are
+history.
 
 ### Stage 1 — catalogue
 

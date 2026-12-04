@@ -1,0 +1,1582 @@
+schema: "whazzon.harvest/1"
+locationId: "gb-bristol"
+date: "2026-12-04"
+category: "family"
+harvestedAt: "2026-12-04T17:53:35Z"
+prompt:
+  name: "stage2-harvest"
+  version: "5"
+model: "claude-opus-5-5"
+observations:
+  - sourceId: "family/bristol-zoo-project"
+    fetch:
+      ok: true
+      url: "https://bristolzoo.org.uk/events/wild-lights"
+      status: 200
+    events:
+      - id: "family/bristol-zoo-project#8f8c7bab00"
+        sourceId: "family/bristol-zoo-project"
+        title: "Wild Lights"
+        occurrence:
+          kind: "run"
+          start: "2026-11-27"
+          end: "2026-12-23"
+        status: "scheduled"
+        timesText: "Evening timed slots, first entry 4.30pm; relaxed sessions Thu 10 and Thu 17 December, 4.30pm–6pm"
+        url: "https://bristolzoo.org.uk/events/wild-lights"
+        image: "https://a.storyblok.com/f/233702/1600x1067/55a9950683/bzp-christmas-lights-103.jpg"
+        price:
+          free: false
+          text: "Pre-booked timed tickets; members 20% off on 27–29 November only"
+        tags:
+          - "christmas"
+          - "seasonal"
+          - "outdoor"
+          - "booking-required"
+          - "immersive"
+        raw: "**WILD LIGHTS AT BRISTOL ZOO PROJECT** — 27 NOVEMBER TO 23 DECEMBER
+
+
+          Brand new for 2026, Wild Lights will bring to life the beautiful features of Bristol Zoo Project through an awe-inspiring display of light and sound. More than 20 separate light installations, including fairybell trees, star arches and tunnels, neon animals and glowing moonscapes, a giant stained glass butterfly and UV dragonflies, and the Mansion House illuminated for the first time.
+
+
+          Relaxed sessions on Thursday 10 December and Thursday 17 December from 4.30pm to 6pm. [Book Wild Lights!](https://buy.myonlinebooking.co.uk/bristolzooproject/sessions.aspx?tid=258)\n"
+        summary: "A new 1.5 km Christmas light trail through the zoo grounds with more than 20 installations, festive food and a fire pit for marshmallows. Pre-booked evening slots; relaxed sessions on 10 and 17 December."
+        confidence: "high"
+      - id: "family/bristol-zoo-project#9556568c83"
+        sourceId: "family/bristol-zoo-project"
+        title: "A Very Merry Zoo: Christmas at Bristol Zoo Project"
+        occurrence:
+          kind: "run"
+          start: "2026-11-23"
+          end: "2027-01-03"
+        status: "scheduled"
+        timesText: "Open daily, 10am – 4pm; Festive Elves' Workshop from 19 December during the school holidays"
+        url: "https://bristolzoo.org.uk/events/a-very-merry-zoo-christmas"
+        image: "https://a.storyblok.com/f/233702/5472x3648/fc4fad60d0/20241109bzpshaunwinter-54.jpg"
+        price:
+          free: false
+          text: "Day ticket; under 2s and carers go free"
+        tags:
+          - "christmas"
+          - "seasonal"
+          - "animals"
+          - "school-holidays"
+          - "outdoor"
+        raw: "**A VERY MERRY ZOO: CHRISTMAS AT BRISTOL ZOO PROJECT** — 23 November - 3 January
+
+
+          Match up the gifts in our Christmas-themed trail to earn a special sticker and get creative with crafts and Christmas wishes at our enchanting Elves’ Post Office. From 19 December, make a magical Christmas tree pine cone decoration to take home and your very own fabulous festive button badge! Available during the school holidays. Plus winter talks and a brand NEW lemur tour.\n"
+        summary: "The zoo's Christmas daytime programme: a Very Merry Mix-Up gift trail with a sticker prize, letters to Santa at the Elves' Post Office, winter talks and a new lemur tour, with a craft workshop from 19 December."
+        confidence: "high"
+    notes: "The catalogued /whats-on (and /events) now redirect to the homepage, which carries no listing — it links two event pages, /events/wild-lights and /events/a-very-merry-zoo-christmas, both read this run. Catalogue URL needs updating; there is no events index to point at, so the homepage is the nearest listings page. Animals are off show during Wild Lights; day tickets are separate."
+  - sourceId: "family/windmill-hill-city-farm"
+    fetch:
+      ok: true
+      url: "https://windmillhillcityfarm.org.uk/blogs/news/28th-of-november-market-cancelled"
+      status: 200
+    events:
+      - id: "family/windmill-hill-city-farm#13d1cb1f7b"
+        sourceId: "family/windmill-hill-city-farm"
+        title: "Windmill Hill Market"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+        status: "scheduled"
+        url: "https://windmillhillcityfarm.org.uk/products/windmill-hill-market"
+        tags:
+          - "market"
+          - "crafts"
+          - "christmas"
+        raw: "Our next Windmill Hill Market will be on **Saturday 5 December**. With over 40 stalls, Windmill Hill Market celebrates local designers, makers and small businesses.\n"
+        summary: "The farm's makers' market, with more than 40 stalls of local designers, makers and small businesses. It falls in the Christmas shopping season; the previous date was called off."
+        confidence: "high"
+      - id: "family/windmill-hill-city-farm#091ff5cd89"
+        sourceId: "family/windmill-hill-city-farm"
+        title: "Windmill Hill Market"
+        occurrence:
+          kind: "single"
+          date: "2026-11-28"
+        status: "cancelled"
+        url: "https://windmillhillcityfarm.org.uk/blogs/news/28th-of-november-market-cancelled"
+        tags:
+          - "market"
+          - "crafts"
+        raw: "Unfortunately, tomorrow's Windmill Hill Market on Saturday 28th of November has been cancelled — forecast high winds and heavy rain, with many stallholders trading under gazebos.\n"
+        summary: "The 28 November makers' market was cancelled because of forecast high winds and heavy rain."
+        confidence: "high"
+    notes: "The whole site (including the catalogued apps/bookthatapp/calendar) returns a Shopify \"Your connection needs to be verified\" 403 to curl, even with a browser user-agent; WebFetch got through. The calendar page read via WebFetch gives course titles only — the dates load client-side — so its many Christmas titles (Christmas Wreath Workshop, Macramé Christmas Decorations, Cyanotype Christmas Baubles and Cards, Pottery Painting Christmas Ornament Special, Winter Watercolour Christmas Cards, Migrateful Festive Snacks, Yuletide Little Folk Gig) are not recorded here, since none could be dated. The four category pages (arts-and-crafts / music-and-performance / food-and-drink …-upcoming-events) carry no events either. Events recorded come from the news post about the market. A product search and the individual product pages hit HTTP 429 after that. Bristol Family Blog links three dated farm product pages (Yuletide Little Folk Gig 5 Dec, The Nutcracker and the Mouse King 12 Dec, Kids' Bucket Drumming Workshop 13 Dec), which are recorded under family/bristol-family-blog with this venue. The sweep's lead about a Christmas makers' market on 28 Nov and 5 Dec is the regular Windmill Hill Market: 28 Nov was cancelled for weather, 5 Dec goes ahead."
+  - sourceId: "family/st-werburghs-city-farm"
+    fetch:
+      ok: true
+      url: "https://swcityfarm.co.uk/events/"
+      status: 200
+    events:
+      - id: "family/st-werburghs-city-farm#bc7546b2ba"
+        sourceId: "family/st-werburghs-city-farm"
+        title: "Winter Fair"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+          startTime: "11:00"
+          endTime: "16:00"
+        status: "scheduled"
+        image: "https://swcityfarm.co.uk/wp-content/uploads/2025/08/DSC08929.jpg"
+        price:
+          free: true
+          text: "FREE ENTRY (Suggested Donation £3)"
+          currency: "GBP"
+        tags:
+          - "christmas"
+          - "market"
+          - "free-entry"
+          - "live-music"
+          - "outdoor"
+        raw: "**WINTER FAIR – SATURDAY 5TH DECEMBER**
+
+
+          St Werburghs City Farm’s Winter Fair is a seasonal celebration at our main Farm site on Watercress Road. The event includes a Christmas Market with local traders and organisations, family activities, storytelling, live music and entertainment, hot food, coffee & cake, and of course plenty of Mulled Wine and delicious beer donated by Bristol Beer Factory!
+
+
+          11am – 4pm @ St Werburgh’s City Farm
+
+
+          FREE ENTRY (Suggested Donation £3)\n"
+        summary: "The farm's free seasonal fair: a Christmas market of local traders, family activities and craft workshops, storytelling, live music, hot food and mulled wine."
+        confidence: "high"
+      - id: "family/st-werburghs-city-farm#261b99445d"
+        sourceId: "family/st-werburghs-city-farm"
+        title: "Women's Hearth & Drum Circle with Starshine Roots"
+        occurrence:
+          kind: "recurring"
+          pattern: "First Tuesday of every month"
+        status: "scheduled"
+        url: "https://starshineroots.org/events/womens-hearth-drum-circle"
+        tags:
+          - "wellbeing"
+          - "community"
+          - "live-music"
+        raw: "**FIRST TUESDAY OF EVERY MONTH- WOMEN’S HEARTH & DRUM CIRCLE WITH STARSHINE ROOTS**
+
+
+          A welcoming circle for women of all experience levels. Hosted by Ruth of Starshine Roots, in the Farm’s Boiling Wells woodland space. [more info & Tickets](https://starshineroots.org/events/womens-hearth-drum-circle)\n"
+        summary: "A monthly drumming circle for women of any experience, held around the hearth in the farm's Boiling Wells woodland."
+        confidence: "high"
+    notes: "A short \"2026 Calendar of Events\" page: the Winter Fair (also announced in the Children's Scrapstore December newsletter, which says Scrapstore runs one of the craft workshops) and the monthly drum circle. Nothing listed for January."
+  - sourceId: "family/puppet-place"
+    fetch:
+      ok: true
+      url: "https://puppetplace.org/whats-on/"
+      status: 200
+    events: []
+    notes: "Nothing upcoming. The only item above \"Past Events (Archive)\" is the Collective Puppet Workshop with Third Figure on Sat 17 & Sun 18 October, now past, so it is not recorded. There is no Christmas programme; the page points readers to Instagram/Facebook for updates."
+  - sourceId: "family/childrens-scrapstore"
+    fetch:
+      ok: true
+      url: "https://www.childrensscrapstore.co.uk/free-events"
+      status: 200
+    events:
+      - id: "family/childrens-scrapstore#a6f9723fd5"
+        sourceId: "family/childrens-scrapstore"
+        title: "Super Saturday! December 2026"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+          startTime: "10:00"
+          endTime: "12:00"
+        status: "scheduled"
+        url: "https://www.childrensscrapstore.co.uk/free-events/super-saturday-december-2026"
+        price:
+          free: true
+          text: "FREE"
+          currency: "GBP"
+        tags:
+          - "kids"
+          - "crafts"
+          - "drop-in"
+          - "free-entry"
+        raw: "**SUPER SATURDAY! DECEMBER 2026**
+
+
+          * Saturday 5 December 2026
+
+          * 10:00 am – 12:00 pm
+
+
+          Welcome to Super Saturday! FREE drop-in craft activities aimed at primary school children and their families running on the 1st Saturday of every month.\n"
+        summary: "The last free drop-in Super Saturday of 2026: craft activities using reclaimed scrap, aimed at primary-age children and their families. First come, first served."
+        confidence: "high"
+      - id: "family/childrens-scrapstore#35c0f4cc7b"
+        sourceId: "family/childrens-scrapstore"
+        title: "Super Saturday! January 2027"
+        occurrence:
+          kind: "single"
+          date: "2027-01-02"
+          startTime: "10:00"
+          endTime: "12:00"
+        status: "scheduled"
+        url: "https://www.childrensscrapstore.co.uk/free-events/super-saturday-january-2027"
+        price:
+          free: true
+          text: "FREE"
+          currency: "GBP"
+        tags:
+          - "kids"
+          - "crafts"
+          - "drop-in"
+          - "free-entry"
+        raw: "**SUPER SATURDAY! JANUARY 2027**
+
+
+          * Saturday 2 January 2027
+
+          * 10:00 am – 12:00 pm
+
+
+          Welcome to Super Saturday! FREE drop-in craft activities aimed at primary school children and their families running on the 1st Saturday of every month.\n"
+        summary: "The first free drop-in Super Saturday of 2027, on the day the Scrapstore reopens after the Christmas closure: scrap craft activities for primary-age children and their families."
+        confidence: "high"
+      - id: "family/childrens-scrapstore#f05a297b00"
+        sourceId: "family/childrens-scrapstore"
+        title: "Super Saturday"
+        occurrence:
+          kind: "recurring"
+          pattern: "1st Saturday of every month, 10:00 am – 12:00 pm"
+          start: "2027-02-06"
+          end: "2027-12-04"
+          startTime: "10:00"
+        status: "scheduled"
+        url: "https://www.childrensscrapstore.co.uk/free-events"
+        price:
+          free: true
+          text: "FREE"
+          currency: "GBP"
+        tags:
+          - "kids"
+          - "crafts"
+          - "drop-in"
+          - "free-entry"
+        raw: "**SUPER SATURDAY!** — dates listed for 2027: Saturday 6 February, 6 March, 3 April, 1 May, 5 June, 3 July, 7 August, 4 September, 2 October, 6 November, 4 December 2027; 10:00 am – 12:00 pm.
+
+
+          Welcome to Super Saturday! FREE drop-in craft activities aimed at primary school children and their families running on the 1st Saturday of every month.\n"
+        summary: "Free monthly drop-in scrap craft mornings for primary-age children and families, on the first Saturday of each month through 2027."
+        confidence: "high"
+      - id: "family/childrens-scrapstore#00e1e165cb"
+        sourceId: "family/childrens-scrapstore"
+        title: "Festive Family Crafting: Seasonal Decorations"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+        status: "scheduled"
+        url: "https://us.list-manage.com/A6XZUHnVBp_?c2id=189f808a56f9b99c0adb21d5d841853d"
+        price:
+          free: false
+          text: "Prices start at £10 for an adult & child ticket"
+          min: 10
+          currency: "GBP"
+        tags:
+          - "christmas"
+          - "crafts"
+          - "workshop"
+          - "booking-required"
+        raw: "The month will start out with our last FREE drop-in Super Saturday of 2026 on the 5th of December. On the same day there is a [Festive Family Crafting](https://us.list-manage.com/A6XZUHnVBp_?c2id=189f808a56f9b99c0adb21d5d841853d) session, where we'll be reusing scrap to make seasonal decorations. ☃
+
+
+          Prices start at £10 for an adult & child ticket, with all income going straight back into supporting our charity.\n"
+        summary: "A paid family craft session making Christmas decorations from reclaimed scrap. From the December newsletter; no time was given."
+        confidence: "medium"
+      - id: "family/childrens-scrapstore#1a076e2f5f"
+        sourceId: "family/childrens-scrapstore"
+        title: "Festive Family Crafting: Cards, Wrapping Paper & Name Tags"
+        occurrence:
+          kind: "single"
+          date: "2026-12-12"
+        status: "scheduled"
+        price:
+          free: false
+          text: "Prices start at £10 for an adult & child ticket"
+          min: 10
+          currency: "GBP"
+        tags:
+          - "christmas"
+          - "crafts"
+          - "workshop"
+          - "booking-required"
+        raw: "There's another Festive Family Crafting workshop on the 12th of December, this time you'll be creating cards, wrapping paper and name tags with scrap materials.
+
+
+          [Find Out More & Book Your Place](https://us.list-manage.com/16Dd3kQ_wr4?c2id=189f808a56f9b99c0adb21d5d841853d)\n"
+        summary: "A second festive family workshop, making Christmas cards, wrapping paper and gift tags from scrap materials. From the December newsletter; no time was given."
+        confidence: "medium"
+      - id: "family/childrens-scrapstore#51e91338b1"
+        sourceId: "family/childrens-scrapstore"
+        title: "Under 5's Messy Play"
+        occurrence:
+          kind: "recurring"
+          pattern: "Weekly on Tuesdays and Wednesdays (except when closed for the holidays)"
+        status: "scheduled"
+        url: "https://www.childrensscrapstore.co.uk/messy-play"
+        price:
+          free: false
+          text: "Prices start at £10 for an adult & child ticket"
+          min: 10
+          currency: "GBP"
+        tags:
+          - "kids"
+          - "hands-on"
+          - "weekly"
+          - "booking-required"
+        raw: "Paid bookable events for children and accompanying adults. We run weekly [Messy Play](https://www.childrensscrapstore.co.uk/messy-play) sessions on Tuesdays and Wednesdays. Booking in advance is recommended to guarantee a place.\n"
+        summary: "Weekly paid sensory messy play for under-fives with an adult, on Tuesdays and Wednesdays. Booking recommended."
+        confidence: "high"
+      - id: "family/childrens-scrapstore#bba5674349"
+        sourceId: "family/childrens-scrapstore"
+        title: "Scrappy Explorers"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Friday (except when closed for the holidays)"
+        status: "scheduled"
+        url: "https://www.childrensscrapstore.co.uk/friday-craft-session"
+        price:
+          free: false
+          text: "Prices start at £10 for an adult & child ticket"
+          min: 10
+          currency: "GBP"
+        tags:
+          - "kids"
+          - "crafts"
+          - "weekly"
+          - "booking-required"
+        raw: "…as well as [Scrappy Explorers](https://www.childrensscrapstore.co.uk/friday-craft-session) sessions on Fridays! All of our sessions are open-ended and child-led.\n"
+        summary: "Weekly paid Friday craft and play session for children with an adult. Sessions are open-ended and led by the children."
+        confidence: "high"
+    notes: "Read /free-events (dated free events, Super Saturdays now listed through December 2027) and /events (paid weekly sessions, which carries no dates). Super Saturdays for December 2026 and January 2027 are recorded as singles; the rest of the 2027 series (6 Feb – 4 Dec 2027, each with its own page) is one recurring row rather than eleven. Past entries on the page (Knitting Socials 19 and 26 Nov, November Super Saturday, etc.) are not recorded. Folded in from the December newsletter (mail file, received 2026-12-04): the Festive Family Crafting sessions on 5 and 12 December, which the website pages did not list, and the holiday closure (open Thu 24 Dec 11am–3pm, then closed Fri 25 Dec 2026 – Fri 1 Jan 2027, reopening Sat 2 Jan). The newsletter's links are Mailchimp redirects, used verbatim. The two older newsletters in the mail file (25 Sep, 29 Oct) describe events now past and add nothing."
+  - sourceId: "family/avon-valley-railway"
+    fetch:
+      ok: true
+      url: "https://www.avonvalleyrailway.org/events/"
+      status: 200
+    events:
+      - id: "family/avon-valley-railway#f6d2997d70"
+        sourceId: "family/avon-valley-railway"
+        title: "Santa Specials"
+        occurrence:
+          kind: "run"
+          start: "2026-12-05"
+          end: "2026-12-24"
+        status: "scheduled"
+        timesText: "Operating 5–6, 12–13, 19–20, 21, 22, 23 and 24 December; trains depart 10:00, 11:30, 13:00, 14:30 and 16:00 (about 50 minutes)"
+        url: "https://www.avonvalleyrailway.org/events/santa-specials/"
+        image: "https://www.avonvalleyrailway.org/wp-content/uploads/2025/07/santa-pic-new-size-scaled.jpg"
+        price:
+          free: false
+          text: "Standard £22–£26 per adult or child; Premium £31–£37; Adult + U1 £28–£43, by date"
+          min: 22
+          max: 43
+          currency: "GBP"
+        tags:
+          - "christmas"
+          - "heritage"
+          - "booking-required"
+        raw: "**SANTA SPECIALS** — Tickets for our Santa Special 2026 are now on sale!
+
+
+          You can enjoy a 50-minute steam train ride along the full length of our line, along with a mince pie or festive shortbread biscuit. Santa will pass through the train saying hello to everyone. Once you’ve returned to Bitton Station, you will visit Santa in his grotto and all the good children will receive a present! Premium Santa Experiences are back for 2026. The festive Christmas donkeys will be returning once again.
+
+
+          Trains depart at 10:00, 11:30, 13:00, 14:30 and 16:00. Dates: 5-6 Dec, 12-13 & 19-20 Dec, 21 Dec, 22 Dec, 23 Dec, 24 Dec.\n"
+        summary: "A 50-minute steam train ride with a mince pie, a visit from Santa on board and in his grotto at Bitton, a present for each child, and Christmas donkeys on the station lawn. Premium first-class seats are also available."
+        description: "Join us at the Avon Valley Railway to make unforgettable Christmas memories onboard our 2026 Santa Special.
+
+
+          You can enjoy a 50-minute steam train ride along the full length of our line, along with a mince pie or festive shortbread biscuit. Santa will pass through the train saying hello to everyone. Once you’ve returned to Bitton Station, you will visit Santa in his grotto and all the good children will receive a present! There will also be the chance for your family group to take photographs and create those special festive memories.
+
+
+          Premium Santa Experiences are back for 2026! Enjoy quality time with Father Christmas from the comfort of our first-class carriage. Children can have their photos taken with Santa and receive their present without having to queue. All Premium Santa passengers will also enjoy a cosy hot chocolate (or grown-ups can select a mini-festive tipple) alongside their festive sweet treat whilst travelling the line.
+
+
+          Finally, the festive Christmas donkeys will be returning once again, accessible to all Santa Special customers on the lawn at Bitton Station (BS30 6HD), either before or after you’ve travelled on the train.
+
+
+          Wheelchair Users, those with Access needs and smaller parties with SEND children who would benefit from a private compartment should contact the railway Booking Office on 0117 932 5538 to purchase tickets.
+
+
+          Your child can expect to receive a soft toy – bespoke to Avon Valley Railway.\n"
+        confidence: "high"
+      - id: "family/avon-valley-railway#cc14068348"
+        sourceId: "family/avon-valley-railway"
+        title: "Carols & Steam"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+          startTime: "19:15"
+          endTime: "21:00"
+        status: "scheduled"
+        timesText: "Gates open 18:30; train departs 19:15, back at Bitton 21:00"
+        url: "https://www.avonvalleyrailway.org/events/carols-steam-evening/"
+        image: "https://www.avonvalleyrailway.org/wp-content/uploads/2025/10/2022-12-11-A-Bryant-Karel-run-round-at-Oldland-in-snow-003-scaled.jpg"
+        price:
+          free: false
+          text: "Adult £13.00, Child (5-15) £7.00, Age 4 and under Free"
+          min: 0
+          max: 13
+          currency: "GBP"
+        tags:
+          - "christmas"
+          - "heritage"
+          - "live-music"
+          - "booking-required"
+        raw: "**CAROLS & STEAM** — choose from two evenings: Sat 5th December, Sun 6th December.
+
+
+          Join us at the Avon Valley Railway for an evening of carol singing and Christmas cheer onboard our steam train! Passengers will alight at Oldland Common and Avon Riverside to sing some carols together, with the Bristol East & Kingswood Brass Band and a special performance by the Avon Valley Railway Choir. Gates open at 18:30; the train departs at 19:15, arriving back to Bitton at 21:00.\n"
+        summary: "An evening steam train with carol singing at Oldland Common and Avon Riverside, accompanied by the Bristol East & Kingswood Brass Band and the railway's choir. A hot drink and mince pie are included."
+        confidence: "high"
+      - id: "family/avon-valley-railway#9fd32cd02b"
+        sourceId: "family/avon-valley-railway"
+        title: "Carols & Steam"
+        occurrence:
+          kind: "single"
+          date: "2026-12-06"
+          startTime: "19:15"
+          endTime: "21:00"
+        status: "scheduled"
+        timesText: "Gates open 18:30; train departs 19:15, back at Bitton 21:00"
+        url: "https://www.avonvalleyrailway.org/events/carols-steam-evening/"
+        image: "https://www.avonvalleyrailway.org/wp-content/uploads/2025/10/2022-12-11-A-Bryant-Karel-run-round-at-Oldland-in-snow-003-scaled.jpg"
+        price:
+          free: false
+          text: "Adult £13.00, Child (5-15) £7.00, Age 4 and under Free"
+          min: 0
+          max: 13
+          currency: "GBP"
+        tags:
+          - "christmas"
+          - "heritage"
+          - "live-music"
+          - "booking-required"
+        raw: "**CAROLS & STEAM** — choose from two evenings: Sat 5th December, Sun 6th December.
+
+
+          Join us at the Avon Valley Railway for an evening of carol singing and Christmas cheer onboard our steam train! Passengers will alight at Oldland Common and Avon Riverside to sing some carols together, with the Bristol East & Kingswood Brass Band and a special performance by the Avon Valley Railway Choir. Gates open at 18:30; the train departs at 19:15, arriving back to Bitton at 21:00.\n"
+        summary: "An evening steam train with carol singing at Oldland Common and Avon Riverside, accompanied by the Bristol East & Kingswood Brass Band and the railway's choir. A hot drink and mince pie are included."
+        confidence: "high"
+      - id: "family/avon-valley-railway#d762300088"
+        sourceId: "family/avon-valley-railway"
+        title: "Twixmas Mince Pie Specials"
+        occurrence:
+          kind: "single"
+          date: "2026-12-27"
+          startTime: "10:45"
+        status: "scheduled"
+        timesText: "Trains depart at 10:45, 12:00, 13:15, 14:30"
+        url: "https://www.avonvalleyrailway.org/events/mince-pie-specials/"
+        image: "https://www.avonvalleyrailway.org/wp-content/uploads/2025/11/british-2381_1280.jpg"
+        price:
+          free: false
+          text: "Adults £15.80, Concessions £14.70, Children (4 – 15) £8.40, 3 and under go FREE"
+          min: 0
+          max: 15.8
+          currency: "GBP"
+        tags:
+          - "christmas"
+          - "heritage"
+        raw: "**TWIXMAS MINCE PIE SPECIALS** — Sunday 27th December 2026 & Friday 1st January 2027. Trains depart at 10:45, 12:00, 13;15, 14:30.
+
+
+          Join us for a trip on board our ‘decked-out’ steam train while we fill the sleepy time between Christmas and New Year’s with some festive cheer. Every passenger will enjoy a mince pie while they travel the line.\n"
+        summary: "Steam train trips in the quiet days between Christmas and New Year on a decorated train, with a mince pie for every passenger."
+        confidence: "high"
+      - id: "family/avon-valley-railway#74ad882db3"
+        sourceId: "family/avon-valley-railway"
+        title: "Twixmas Mince Pie Specials"
+        occurrence:
+          kind: "single"
+          date: "2027-01-01"
+          startTime: "10:45"
+        status: "scheduled"
+        timesText: "Trains depart at 10:45, 12:00, 13:15, 14:30"
+        url: "https://www.avonvalleyrailway.org/events/mince-pie-specials/"
+        image: "https://www.avonvalleyrailway.org/wp-content/uploads/2025/11/british-2381_1280.jpg"
+        price:
+          free: false
+          text: "Adults £15.80, Concessions £14.70, Children (4 – 15) £8.40, 3 and under go FREE"
+          min: 0
+          max: 15.8
+          currency: "GBP"
+        tags:
+          - "christmas"
+          - "new-year"
+          - "heritage"
+          - "bank-holiday"
+        raw: "**TWIXMAS MINCE PIE SPECIALS** — Sunday 27th December 2026 & Friday 1st January 2027. Trains depart at 10:45, 12:00, 13;15, 14:30.
+
+
+          Join us for a trip on board our ‘decked-out’ steam train while we fill the sleepy time between Christmas and New Year’s with some festive cheer. Every passenger will enjoy a mince pie while they travel the line.\n"
+        summary: "Steam train trips in the quiet days between Christmas and New Year on a decorated train, with a mince pie for every passenger."
+        confidence: "high"
+    notes: "Opened all three posts (small programme): Santa Specials, Carols & Steam, Twixmas Mince Pie Specials. Santa Specials recorded as one run with the operating days in timesText, per the hint. Bristol Family Blog gives Santa Specials as \"22 Nov – 24 Dec\"; the railway's own fare table starts at 5–6 Dec, and that is what is recorded."
+  - sourceId: "family/noahs-ark-zoo-farm"
+    fetch:
+      ok: true
+      url: "https://www.noahsarkzoofarm.co.uk/whats-on/upcoming-events/"
+      status: 200
+    events:
+      - id: "family/noahs-ark-zoo-farm#59917c8583"
+        sourceId: "family/noahs-ark-zoo-farm"
+        title: "Meet Santa at Noah's Ark Zoo Farm"
+        occurrence:
+          kind: "run"
+          start: "2026-11-28"
+          end: "2026-12-22"
+        status: "scheduled"
+        timesText: "10:30 - 3:30"
+        url: "https://www.noahsarkzoofarm.co.uk/whats-on/upcoming-events/meet-santa-at-noahs-ark-zoo-farm/"
+        tags:
+          - "christmas"
+          - "animals"
+          - "booking-required"
+        raw: "**MEET SANTA AT NOAH'S ARK ZOO FARM** — 28th Nov - 22nd Dec 2026 · 10:30 - 3:30\n"
+        summary: "Visits to Santa during the zoo farm's Christmas season, 28 November to 22 December. Bristol Family Blog says he is in Santa's Library and pre-booking is required."
+        confidence: "high"
+      - id: "family/noahs-ark-zoo-farm#a620d40203"
+        sourceId: "family/noahs-ark-zoo-farm"
+        title: "Over 70s Go Free This December"
+        occurrence:
+          kind: "run"
+          start: "2026-12-01"
+          end: "2026-12-22"
+        status: "scheduled"
+        url: "https://www.noahsarkzoofarm.co.uk/whats-on/upcoming-events/over-70s-go-free-this-december-1/"
+        price:
+          free: true
+          text: "Over 70s go free"
+        tags:
+          - "animals"
+          - "seasonal"
+        raw: "**OVER 70S GO FREE THIS DECEMBER ❄️** — 1st - 22nd Dec 2026\n"
+        summary: "Free entry for visitors over 70 for most of December, until 22 December."
+        confidence: "high"
+      - id: "family/noahs-ark-zoo-farm#9a8b7a71bb"
+        sourceId: "family/noahs-ark-zoo-farm"
+        title: "Home Educator Nativity"
+        occurrence:
+          kind: "single"
+          date: "2026-12-15"
+        status: "scheduled"
+        url: "https://www.noahsarkzoofarm.co.uk/whats-on/upcoming-events/home-educator-nativity/"
+        tags:
+          - "christmas"
+          - "kids"
+          - "performance"
+        raw: "**HOME EDUCATOR NATIVITY** — 15th Dec 2026\n"
+        summary: "A nativity event for home-educated children at the zoo farm on 15 December."
+        confidence: "high"
+      - id: "family/noahs-ark-zoo-farm#47955fea5e"
+        sourceId: "family/noahs-ark-zoo-farm"
+        title: "Christmas Tree Recycling 2027"
+        occurrence:
+          kind: "run"
+          start: "2027-01-02"
+          end: "2027-01-24"
+        status: "scheduled"
+        timesText: "9:30 - 4:30"
+        url: "https://www.noahsarkzoofarm.co.uk/whats-on/upcoming-events/christmas-tree-recycling-2027/"
+        tags:
+          - "christmas"
+          - "community"
+        raw: "**CHRISTMAS TREE RECYCLING 2027** — 2nd - 24th Jan 2027 · 9:30 - 4:30\n"
+        summary: "Drop off your real Christmas tree for recycling at the farm through most of January."
+        confidence: "high"
+    notes: "Four events, each listed twice (Featured Events and Full Events Calendar) and recorded once. Keeper talks are filtered out as the daily programme. Bristol Family Blog also mentions a December \"Magical Storybook Trail\" and a Christmas Market on 21 & 22 November (now past), neither of which is on this page."
+  - sourceId: "family/avon-valley-adventure-park"
+    fetch:
+      ok: true
+      url: "https://avonvalley.co.uk/events/"
+      status: 200
+    events:
+      - id: "family/avon-valley-adventure-park#59c6fb9dbc"
+        sourceId: "family/avon-valley-adventure-park"
+        title: "Christmas at Avon Valley"
+        occurrence:
+          kind: "run"
+          start: "2026-12-05"
+          end: "2026-12-24"
+        status: "scheduled"
+        timesText: "5th, 6th, 12th, 13th, 19th, 20th, 21st, 22nd, 23rd, 24th December (one widget also lists the 18th); arrive any time from 10am, timed grotto slots"
+        url: "https://avonvalley.co.uk/event/christmas-experience/"
+        image: "https://avonvalley.co.uk/wp-content/uploads/2026/07/251130_AVAP_ChristmasExperience_@giugliotto_@soulmediauk_WebRes_254_.jpg"
+        price:
+          free: false
+          text: "Festive Pass £19.99 pp (toddlers & carers £11.99); Santa’s Grotto Christmas Experience from £38.99 per child, adults from £30.99, under 1s £9.99; Christmas Magic Pass £69.99 pp"
+          min: 9.99
+          max: 69.99
+          currency: "GBP"
+        tags:
+          - "christmas"
+          - "animals"
+          - "booking-required"
+          - "performance"
+        raw: "**CHRISTMAS AT AVON VALLEY** — 5th, 6th, 12th, 13th, 19th, 20th, 21st, 22nd, 23rd, 24th December
+
+
+          Three ways to enjoy Christmas at Avon Valley: the all-inclusive Christmas Magic Pass, the Santa’s Grotto Christmas Experience (group visit to see Santa for a story, Golden Ticket to choose a gift in Santa’s Toy Factory, gingerbread decorating in Mrs Claus’ Gingerbread Parlour), or the Festive Pass (That’s A Wrap! Panto Show, Stardust’s Singing Stable Puppetry Show, the Elf Express miniature railway, Santa’s Post Room, The Grinch).\n"
+        summary: "The adventure park's Christmas days: two new live shows, the Elf Express miniature railway, the Grinch's house and a Santa's Post Room, with grotto tickets adding a Santa story, a gift from the Toy Factory and gingerbread decorating."
+        confidence: "high"
+      - id: "family/avon-valley-adventure-park#2cde005748"
+        sourceId: "family/avon-valley-adventure-park"
+        title: "Lambing LIVE!"
+        occurrence:
+          kind: "run"
+          start: "2027-02-13"
+          end: "2027-02-21"
+        status: "scheduled"
+        url: "https://avonvalley.co.uk/event/lambing-live/"
+        tags:
+          - "animals"
+          - "school-holidays"
+        raw: "**LAMBING LIVE!** — 13th - 21st February 2027\n"
+        summary: "Lambing season at the park over the February 2027 half term."
+        confidence: "high"
+    notes: "Also read /event/christmas-experience/. The Christmas dates are given as 5th, 6th, 12th, 13th, 19th–24th December on the events page, the event FAQ and the listing; the countdown widget on the same page adds the 18th. Recorded as one run with the days in timesText, and the 18th flagged as unconfirmed."
+  - sourceId: "family/cabot-circus-santas-grotto"
+    fetch:
+      ok: true
+      url: "https://www.cabotcircus.co.uk/see-and-do/santas-grotto"
+      status: 200
+    events:
+      - id: "family/cabot-circus-santas-grotto#18b215d07a"
+        sourceId: "family/cabot-circus-santas-grotto"
+        title: "Santa's Grotto"
+        occurrence:
+          kind: "run"
+          start: "2026-11-01"
+          end: "2026-12-24"
+        status: "scheduled"
+        timesText: "November: weekends only, starting Sunday 1 November. December: open every day from Friday 4 to Thursday 24 December. From 11:00."
+        url: "https://www.bookfatherchristmas.co.uk/CabotCircus"
+        price:
+          free: false
+          text: "£8.50 per child, including babies. Grown-ups go free."
+          min: 8.5
+          max: 8.5
+          currency: "GBP"
+        tags:
+          - "christmas"
+          - "kids"
+          - "booking-required"
+        raw: "**SANTA'S GROTTO** — Meet Santa, post your letter to the North Pole and take home a gift. £8.50 per child, grown-ups go free. Sun 1 Nov - 24 Dec, 11:00. Level 1, ODEON Luxe Foyer.
+
+
+          * November: weekends only, starting Sunday 1 November.
+
+          * December: open every day from Friday 4 to Thursday 24 December.
+
+
+          Every child leaves with an age-appropriate gift. The visit lasts around five minutes. Dogs are welcome too. [Book here](https://www.bookfatherchristmas.co.uk/CabotCircus)\n"
+        summary: "A short, traditional Santa visit in the ODEON Luxe foyer: children write and post a letter to the North Pole, meet Santa and leave with a gift. Open daily in December until Christmas Eve."
+        confidence: "high"
+    notes: "The page shows a \"JavaScript is Disabled\" banner but serves its content. December: open every day from Friday 4 to Thursday 24 December."
+  - sourceId: "family/on-the-hill"
+    fetch:
+      ok: true
+      url: "https://www.onthehillbristol.co.uk/whats-on"
+      status: 200
+    events:
+      - id: "family/on-the-hill#72f09f5244"
+        sourceId: "family/on-the-hill"
+        title: "Christmas Market"
+        occurrence:
+          kind: "run"
+          start: "2026-12-05"
+          end: "2026-12-06"
+        status: "scheduled"
+        timesText: "Sat 5 and Sun 6 December, 12:00–16:00"
+        url: "https://www.onthehillbristol.co.uk/whats-on/christmas-market"
+        tags:
+          - "christmas"
+          - "market"
+          - "crafts"
+        raw: "**CHRISTMAS MARKET** — Saturday 5 December 2026, 12:00–16:00 and Sunday 6 December 2026, 12:00–16:00
+
+
+          Step into the festive spirit at our Christmas Market! Across Saturday 5th and Sunday 6th December, from midday-4pm, our community space will be transformed into a winter wonderland filled with local makers, seasonal treats, and plenty of Christmas cheer.\n"
+        summary: "Two afternoons of local makers' stalls and seasonal treats in the community café and hall."
+        confidence: "high"
+      - id: "family/on-the-hill#9949672e21"
+        sourceId: "family/on-the-hill"
+        title: "Quiz Night On The Hill"
+        occurrence:
+          kind: "single"
+          date: "2026-12-10"
+          startTime: "19:00"
+          endTime: "22:00"
+        status: "scheduled"
+        url: "https://www.onthehillbristol.co.uk/whats-on/quiz-night-on-the-hill-december"
+        tags:
+          - "quiz"
+          - "community"
+        raw: "**QUIZ NIGHT ON THE HILL** — Thursday 10 December 2026, 19:00–22:00
+
+
+          It's the ever popular Quiz Night On The Hill!\n"
+        summary: "The café's regular monthly pub quiz."
+        confidence: "high"
+      - id: "family/on-the-hill#c73cbbddc3"
+        sourceId: "family/on-the-hill"
+        title: "Christmas Drag Prosecco with Alyssa Van Delle"
+        occurrence:
+          kind: "single"
+          date: "2026-12-11"
+          startTime: "19:00"
+          endTime: "23:00"
+        status: "scheduled"
+        url: "https://www.onthehillbristol.co.uk/whats-on/christmas-drag-prosecco-with-alyssa-van-delle"
+        tags:
+          - "christmas"
+          - "drag"
+          - "cabaret"
+          - "18-plus"
+        raw: "**CHRISTMAS DRAG PROSECCO WITH ALYSSA VAN DELLE** — Friday 11 December 2026, 19:00–23:00
+
+
+          Christmas is getting fabulous! Join international drag sensation Alyssa Van Delle for a spectacular festive night packed with outrageous drag, bottomless Prosecco, Christmas classics and plenty of laughs.\n"
+        summary: "An adults' festive drag night with Alyssa Van Delle, Christmas songs and bottomless Prosecco."
+        confidence: "medium"
+      - id: "family/on-the-hill#4984b8a111"
+        sourceId: "family/on-the-hill"
+        title: "Investigate Art with Agent Kahlo"
+        occurrence:
+          kind: "single"
+          date: "2026-12-15"
+          startTime: "19:00"
+          endTime: "20:00"
+        status: "scheduled"
+        url: "https://www.onthehillbristol.co.uk/whats-on/investigate-art-with-agent-kahlo-6zdbf"
+        tags:
+          - "talk"
+          - "interactive"
+        raw: "**INVESTIGATE ART WITH AGENT KAHLO** — Tuesday 15 December 2026, 19:00–20:00
+
+
+          Discover your inner art detective with Agent Kahlo, ADHD Art Detective for the People! Agent Kahlo is from the [Company of International Artists](https://www.companyofinternationalartists.com/), a top secret art detective agency that is proudly reclaiming the art world in all its forms as something for everyone.\n"
+        summary: "A playful art session in which \"Agent Kahlo\" leads the audience through artworks as art detectives."
+        confidence: "high"
+      - id: "family/on-the-hill#e66b3bf0e9"
+        sourceId: "family/on-the-hill"
+        title: "Christmas Winter Wonderland"
+        occurrence:
+          kind: "single"
+          date: "2026-12-18"
+          startTime: "17:00"
+          endTime: "23:00"
+        status: "scheduled"
+        url: "https://www.onthehillbristol.co.uk/whats-on/christmas-winter-wonderland"
+        tags:
+          - "christmas"
+          - "party"
+          - "family"
+        raw: "**CHRISTMAS WINTER WONDERLAND** — Friday 18 December 2026, 17:00–23:00
+
+
+          Celebrate the start of Christmas at our Winter Wonderland Party! Bring the whole family along for a festive afternoon packed with Christmas activities, singalongs, games, food and plenty of seasonal cheer. The bar stays open late for the grown-ups. Come along in your best Christmas jumpers.\n"
+        summary: "A family Christmas party with festive activities, singalongs, games and food; the bar stays open late for adults."
+        confidence: "high"
+      - id: "family/on-the-hill#e75b5d0014"
+        sourceId: "family/on-the-hill"
+        title: "D&D: The Yuletide Enigma"
+        occurrence:
+          kind: "single"
+          date: "2026-12-18"
+          startTime: "19:15"
+          endTime: "22:30"
+        status: "scheduled"
+        url: "https://www.onthehillbristol.co.uk/whats-on/dd-the-yuletide-enigma"
+        tags:
+          - "christmas"
+          - "games"
+        raw: "**D&D: THE YULETIDE ENIGMA** — Friday 18 December 2026, 19:15–22:30
+
+
+          An evening of Table Top Role Playing Game in the form of a festive extravaganza! - Dungeons & Dragons 5th Edition.\n"
+        summary: "A festive one-shot evening of Dungeons & Dragons, 5th edition."
+        confidence: "high"
+      - id: "family/on-the-hill#ed06663b8e"
+        sourceId: "family/on-the-hill"
+        title: "Christmas Family Disco"
+        occurrence:
+          kind: "single"
+          date: "2026-12-20"
+          startTime: "11:00"
+          endTime: "12:00"
+        status: "scheduled"
+        url: "https://www.onthehillbristol.co.uk/whats-on/christmas-family-disco"
+        tags:
+          - "christmas"
+          - "kids"
+          - "dance"
+          - "family"
+        raw: "**CHRISTMAS FAMILY DISCO** — Sunday 20 December 2026, 11:00–12:00
+
+
+          A festive edition of our lively dance party where kids follow simple routines to upbeat songs. They copy the moves, build confidence, and enjoy dancing together.\n"
+        summary: "A festive kids' dance party with simple routines to upbeat songs. Earlier family discos were £5 per child, with adults free."
+        confidence: "high"
+    notes: "Squarespace calendar. Upcoming events run to 20 December, with nothing yet listed for January. The two-day Christmas Market appears as two entries (christmas-market, christmas-market-2) and is recorded once, as a run. Bristol Family Blog says the market has a Santa's Grotto (recorded there) and dates the Christmas Family Disco 19 December; this page says Sunday 20 December, which is recorded. Weekly café groups further down the page are not recorded. Past events on the page are not recorded either."
+  - sourceId: "family/bristol-family-blog"
+    fetch:
+      ok: true
+      url: "https://bristolfamilyblog.com/bristol-christmas-events"
+      status: 200
+    events:
+      - id: "family/bristol-family-blog#cf7803410b"
+        sourceId: "family/bristol-family-blog"
+        title: "Sky Dragon: A Dragon Drone Light Show"
+        occurrence:
+          kind: "run"
+          start: "2026-12-19"
+          end: "2026-12-20"
+        status: "scheduled"
+        venue:
+          name: "Seat Unique Stadium (Gloucestershire County Cricket Ground)"
+          area: "Bishopston"
+        url: "https://feverup.com/m/459019?cp_landing=cta_experience&cp_landing_term=cta_experience&cp_landing_source=wilddroneshow&utm_source=bing&thm=6438&utm_medium=organic"
+        tags:
+          - "christmas"
+          - "outdoor"
+          - "booking-required"
+        raw: "**SKY DRAGON: A DRAGON DRONE LIGHT SHOW** — An outdoor dragon themed drone light show at Seat Unique Stadium (Glos Cricket Stadium BS7). Hundreds of synchronised drones will create magical creatures and glowing formations choreographed to music. Runs 19 & 20 December [Book tickets](https://feverup.com/m/459019)\n"
+        summary: "An outdoor drone light show at the county cricket ground: hundreds of synchronised drones forming dragons and other creatures, set to music."
+        confidence: "medium"
+      - id: "family/bristol-family-blog#043cd46588"
+        sourceId: "family/bristol-family-blog"
+        title: "Christmas in the Caves"
+        occurrence:
+          kind: "run"
+          start: "2026-12-04"
+          end: "2026-12-24"
+        status: "scheduled"
+        venue:
+          name: "Redcliffe Caves"
+          area: "Redcliffe"
+        url: "https://www.eventbrite.com/e/christmas-in-the-caves-tickets-1986203006660?aff=ebdsoporgprofile&_gl=1*14tojzj*_up*MQ..*_ga*MjU1MTUzMjY4LjE3OTIyNjA1MDU.*_ga_TQVES5V6SH*czE3OTIyNjA1MDMkbzEkZzAkdDE3OTIyNjA1MDMkajYwJGwwJGgwJGRQNWROQk9pVUlZRXBrTWxKYzVHQWNCVW56TlZtMkJFckVn"
+        tags:
+          - "christmas"
+          - "kids"
+          - "booking-required"
+        raw: "**Christmas in the Caves** Visit Santa and his polar bear at Redcliffe Caves 4 – 24 Dec More info & booking\n"
+        summary: "A Santa's grotto underground in the Redcliffe Caves, where Santa is joined by a polar bear."
+        confidence: "medium"
+      - id: "family/bristol-family-blog#0bff2f6db9"
+        sourceId: "family/bristol-family-blog"
+        title: "Christmas Grotto Experience"
+        occurrence:
+          kind: "run"
+          start: "2026-11-28"
+          end: "2026-12-24"
+        status: "scheduled"
+        venue:
+          name: "Almondsbury Garden Centre"
+          area: "Almondsbury"
+        url: "https://almondsbury.co.uk/pages/almondsbury-christmas-grotto"
+        tags:
+          - "christmas"
+          - "kids"
+          - "booking-required"
+          - "accessible"
+        raw: "**Almondsbury Garden Centre** Christmas Grotto Experience 28 Nov – 24 Dec More info & booking ⭐SEN Sessions\n"
+        summary: "A garden-centre Christmas grotto experience north of the city, with SEN sessions available."
+        confidence: "medium"
+      - id: "family/bristol-family-blog#5485fd42a3"
+        sourceId: "family/bristol-family-blog"
+        title: "Breakfast With Santa"
+        occurrence:
+          kind: "run"
+          start: "2026-12-12"
+          end: "2026-12-20"
+        status: "scheduled"
+        timesText: "12, 19 & 20 December"
+        venue:
+          name: "The Ashton"
+          area: "Ashton"
+        url: "https://www.theashtonbristol.co.uk/brunch-with-santa#/"
+        tags:
+          - "christmas"
+          - "kids"
+          - "food-drink"
+          - "booking-required"
+        raw: "**The Ashton** Breakfast With Santa 12, 19 & 20 Dec More info & booking\n"
+        summary: "Breakfast at The Ashton pub with a visit from Santa."
+        confidence: "medium"
+      - id: "family/bristol-family-blog#56ce642e52"
+        sourceId: "family/bristol-family-blog"
+        title: "Santa's Grotto"
+        occurrence:
+          kind: "run"
+          start: "2026-12-06"
+          end: "2026-12-20"
+        status: "scheduled"
+        timesText: "6, 13 & 20 December"
+        venue:
+          name: "Born in Bristol"
+        url: "https://www.borninbristol.uk/collections/santa-s-grotto"
+        tags:
+          - "christmas"
+          - "kids"
+          - "booking-required"
+        raw: "**Born in Bristol** Santa's Grotto 6, 13 & 20 Dec More info & booking\n"
+        summary: "A bookable Santa's grotto run by Born in Bristol on three December Sundays."
+        confidence: "medium"
+      - id: "family/bristol-family-blog#80b3a63280"
+        sourceId: "family/bristol-family-blog"
+        title: "Visit with Santa"
+        occurrence:
+          kind: "run"
+          start: "2026-12-19"
+          end: "2026-12-20"
+        status: "scheduled"
+        venue:
+          name: "Willsbridge Mill"
+          area: "Willsbridge"
+        url: "https://www.eventbrite.com/e/visit-with-santa-tickets-2003700441960?aff=oddtdtcreator"
+        tags:
+          - "christmas"
+          - "kids"
+          - "booking-required"
+        raw: "**Willsbridge Mill** Visit with Santa 19 & 20 Dec More info & booking\n"
+        summary: "Santa visits at Willsbridge Mill nature reserve on the last weekend before Christmas."
+        confidence: "medium"
+      - id: "family/bristol-family-blog#03e73ed8e0"
+        sourceId: "family/bristol-family-blog"
+        title: "Breakfast with Santa"
+        occurrence:
+          kind: "run"
+          start: "2026-11-28"
+          end: "2026-12-20"
+        status: "scheduled"
+        venue:
+          name: "IKEA Bristol"
+        url: "https://www.ikea.com/gb/en/stores/events/ikea-bristol/breakfast-with-santa-event--3f16f3ed-14be-4fa7-91c6-9de34088ff80/"
+        tags:
+          - "christmas"
+          - "kids"
+          - "food-drink"
+          - "booking-required"
+        raw: "**IKEA** Breakfast with Santa 28 Nov – 20 Dec More info & booking\n"
+        summary: "Breakfast with Santa in the IKEA Bristol restaurant on selected dates up to 20 December."
+        confidence: "medium"
+      - id: "family/bristol-family-blog#e8d3fcac35"
+        sourceId: "family/bristol-family-blog"
+        title: "Christmas Market Santa's Grotto"
+        occurrence:
+          kind: "run"
+          start: "2026-12-05"
+          end: "2026-12-06"
+        status: "scheduled"
+        venue:
+          sourceId: "family/on-the-hill"
+        url: "https://www.onthehillbristol.co.uk/whats-on"
+        tags:
+          - "christmas"
+          - "kids"
+        raw: "**On The Hill (formerly Zion)** Christmas Market Santa’s Grotto 5 & 6 December More info & booking\n"
+        summary: "A Santa's grotto at On The Hill's two-day Christmas Market. It is not on the venue's own calendar."
+        confidence: "medium"
+      - id: "family/bristol-family-blog#cdd67d22a7"
+        sourceId: "family/bristol-family-blog"
+        title: "Santa's Grotto and Breakfast with Santa/Grinch"
+        occurrence:
+          kind: "run"
+          start: "2026-12-19"
+          end: "2026-12-20"
+        status: "scheduled"
+        timesText: "Grotto 19 Dec; Breakfast with Santa/Grinch 20 Dec"
+        venue:
+          name: "The Play Shed"
+        url: "https://www.theplayshedbristol.co.uk/"
+        tags:
+          - "christmas"
+          - "kids"
+          - "booking-required"
+        raw: "**The Play Shed** Santa’s Grotto 19 Dec & Breakfast with Santa/Grinch 20 Dec More info & booking\n"
+        summary: "A soft-play café's Christmas weekend: a Santa's grotto on Saturday, then breakfast with Santa or the Grinch on Sunday."
+        confidence: "medium"
+      - id: "family/bristol-family-blog#f5aaa13c37"
+        sourceId: "family/bristol-family-blog"
+        title: "Ashton Court Miniature Railway Santa Special"
+        occurrence:
+          kind: "single"
+          date: "2026-12-06"
+        status: "sold-out"
+        venue:
+          name: "Ashton Court Miniature Railway"
+          area: "Ashton Court"
+        tags:
+          - "christmas"
+          - "heritage"
+          - "kids"
+        raw: "**Ashton Court Miniature Railway** Santa Special 6 Dec SOLD OUT. Tickets go on sale in July, keep an eye on their socials for next year if you’re keen!\n"
+        summary: "A Santa Special on the Ashton Court miniature railway. Sold out; tickets for next year go on sale in July."
+        confidence: "medium"
+      - id: "family/bristol-family-blog#2be7d51224"
+        sourceId: "family/bristol-family-blog"
+        title: "The Great Pud Off"
+        occurrence:
+          kind: "run"
+          start: "2026-11-14"
+          end: "2027-01-04"
+        status: "scheduled"
+        venue:
+          name: "Wake The Tiger"
+        url: "https://www.wakethetiger.com/retro-mega-mas/"
+        tags:
+          - "christmas"
+          - "immersive"
+        raw: "**THE GREAT PUD OFF AT WAKE THE TIGER** — 14 November – 4 January | Vote for the nation’s favourite Christmas Pud at Wake The Tiger this Christmas\n"
+        summary: "The Christmas season at the immersive Wake The Tiger \"amazement park\", where visitors vote for the nation's favourite Christmas pudding."
+        confidence: "medium"
+      - id: "family/bristol-family-blog#af3fbeebb5"
+        sourceId: "family/bristol-family-blog"
+        title: "Christmas at Elm Tree Farm"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+        status: "scheduled"
+        venue:
+          name: "Elm Tree Farm"
+        url: "https://www.facebook.com/ElmTreeFarmBristol"
+        tags:
+          - "christmas"
+          - "family"
+          - "crafts"
+          - "food-drink"
+        raw: "**CHRISTMAS AT ELM TREE FARM** — 5 Dec | Festive family fun day with games & activities, crafts, christmas trees, wreaths, food and seasonal treats, and more.\n"
+        summary: "A festive family day at Elm Tree Farm with games, crafts, Christmas trees and wreaths, and seasonal food."
+        confidence: "medium"
+      - id: "family/bristol-family-blog#c2037bf59d"
+        sourceId: "family/bristol-family-blog"
+        title: "Illuminated Boat Parade"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+        status: "scheduled"
+        venue:
+          name: "Bristol Harbour"
+        url: "https://www.cabotcruisingclub.co.uk/get-your-lights-ready-join-the-2026-illuminated-boat-parade/"
+        tags:
+          - "christmas"
+          - "free-entry"
+          - "outdoor"
+        raw: "**ILLUMINATED BOAT PARADE** — 5 December | Following last years debut event, the Illuminated Boat Parade is back in Bristol Harbour! Set to be even bigger than last year, this is a lovely free event for families to enjoy on a winter evening. Underfall Yard has a music & food event the same evening\n"
+        summary: "Boats strung with lights parade around Bristol Harbour on a winter evening. Free to watch from the quaysides."
+        confidence: "medium"
+      - id: "family/bristol-family-blog#a9b674fcc1"
+        sourceId: "family/bristol-family-blog"
+        title: "Santas on a Bike"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+        status: "scheduled"
+        venue:
+          name: "Bristol city centre to Charlton Farm"
+        url: "https://www.santasonabike.org.uk/bristol/"
+        tags:
+          - "christmas"
+          - "fundraiser"
+          - "free-entry"
+          - "outdoor"
+        raw: "**SANTAS ON A BIKE** — 5 December | Charity ride to the children’s hospice at Charlton Farm via Bristol city centre. Free but raising money for charity\n"
+        summary: "A charity motorbike ride of riders dressed as Santa, through the city centre to the children's hospice at Charlton Farm. Free to watch."
+        confidence: "medium"
+      - id: "family/bristol-family-blog#f62ba2c59b"
+        sourceId: "family/bristol-family-blog"
+        title: "Mini Cinema"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every weekday at 3.45 PM"
+          startTime: "15:45"
+        status: "scheduled"
+        venue:
+          sourceId: "family/windmill-hill-city-farm"
+        tags:
+          - "screening"
+          - "kids"
+          - "free-entry"
+        raw: "**MINI CINEMA AT WINDMILL HILL CITY FARM** — Every weekday at 3.45 PM, the City Farm Cafe will be showing seasonal kids movies! Previous titles have included: The Gruffalo, Tiddler, Room on the Broom and The Highway Rat.\n"
+        summary: "Seasonal children's films shown in the City Farm café every weekday afternoon, listed by the blog among its free activities."
+        confidence: "medium"
+      - id: "family/bristol-family-blog#744abbcb70"
+        sourceId: "family/bristol-family-blog"
+        title: "Yuletide Little Folk Gig"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+          startTime: "14:00"
+        status: "scheduled"
+        venue:
+          sourceId: "family/windmill-hill-city-farm"
+        url: "https://windmillhillcityfarm.org.uk/products/yuletide-little-folk-gig?start=2026-12-01T00:00&select=2026-12-05T14:00"
+        tags:
+          - "christmas"
+          - "folk"
+          - "kids"
+          - "live-music"
+        raw: "**YULETIDE LITTLE FOLK GIG AT WINDMILL HILL CITY FARM** — 5 Dec | Family Book tickets\n"
+        summary: "A festive folk gig for young children and their families at the city farm."
+        confidence: "medium"
+      - id: "family/bristol-family-blog#b0c79504a4"
+        sourceId: "family/bristol-family-blog"
+        title: "The Nutcracker and the Mouse King"
+        occurrence:
+          kind: "single"
+          date: "2026-12-12"
+          startTime: "14:00"
+        status: "scheduled"
+        venue:
+          sourceId: "family/windmill-hill-city-farm"
+        url: "https://windmillhillcityfarm.org.uk/products/the-nutcracker-and-the-mouse-king?start=2026-12-01T00:00&select=2026-12-12T14:00"
+        tags:
+          - "christmas"
+          - "theatre"
+          - "family"
+        raw: "**THE NUTCRACKER AND THE MOUSE KING AT WINDMILL HILL CITY FARM** — 12 Dec | All ages Book tickets\n"
+        summary: "A family Christmas show of The Nutcracker and the Mouse King at the city farm, for all ages."
+        confidence: "medium"
+      - id: "family/bristol-family-blog#bbef8e867b"
+        sourceId: "family/bristol-family-blog"
+        title: "Kids' Bucket Drumming Workshop"
+        occurrence:
+          kind: "single"
+          date: "2026-12-13"
+          startTime: "13:30"
+        status: "scheduled"
+        venue:
+          sourceId: "family/windmill-hill-city-farm"
+        url: "https://windmillhillcityfarm.org.uk/products/kids-bucket-drumming-workshop-ages-10-14?start=2026-12-01T00:00&select=2026-12-13T13:30"
+        ageRestriction: "Ages 10-14"
+        tags:
+          - "workshop"
+          - "kids"
+          - "young-people"
+        raw: "13 December | Kids’ Bucket Drumming Workshop at Windmill Hill City Farm More info & booking\n"
+        summary: "A bucket drumming workshop for children aged 10 to 14 at the city farm."
+        confidence: "medium"
+      - id: "family/bristol-family-blog#830a787cfb"
+        sourceId: "family/bristol-family-blog"
+        title: "Nativity!"
+        occurrence:
+          kind: "single"
+          date: "2026-12-06"
+        status: "scheduled"
+        venue:
+          name: "Central Church"
+        url: "https://centralchurchbristol.org/christmas/nativity"
+        tags:
+          - "christmas"
+          - "family"
+          - "performance"
+        raw: "6 December | Nativity! at Central Church More info\n"
+        summary: "A family nativity at Central Church."
+        confidence: "medium"
+      - id: "family/bristol-family-blog#a13c7b2f0a"
+        sourceId: "family/bristol-family-blog"
+        title: "Family Carols by Candlelight"
+        occurrence:
+          kind: "single"
+          date: "2026-12-13"
+        status: "scheduled"
+        venue:
+          name: "Central Church"
+        url: "https://central.churchsuite.com/events/yhw9j1s8"
+        tags:
+          - "christmas"
+          - "family"
+          - "live-music"
+        raw: "13 December | Family Carols by Candlelight at Central Church More info\n"
+        summary: "A candlelit family carol service at Central Church."
+        confidence: "medium"
+      - id: "family/bristol-family-blog#c36eb71cf9"
+        sourceId: "family/bristol-family-blog"
+        title: "Afternoon Tea with the Elves"
+        occurrence:
+          kind: "single"
+          date: "2026-12-06"
+        status: "scheduled"
+        venue:
+          name: "Emersons Green Village Hall"
+          area: "Emersons Green"
+        url: "https://www.eventbrite.co.uk/e/afternoon-tea-with-the-elves-tickets-2001575006726"
+        tags:
+          - "christmas"
+          - "kids"
+          - "food-drink"
+          - "booking-required"
+        raw: "6 December | Afternoon Tea with the Elves at Emersons Green Village Hall More info & booking\n"
+        summary: "A Christmas afternoon tea for children, hosted by elves, at Emersons Green Village Hall."
+        confidence: "medium"
+      - id: "family/bristol-family-blog#5686ec5aba"
+        sourceId: "family/bristol-family-blog"
+        title: "Elves Workshop"
+        occurrence:
+          kind: "single"
+          date: "2026-12-22"
+        status: "scheduled"
+        venue:
+          name: "Emersons Green Village Hall"
+          area: "Emersons Green"
+        url: "https://www.eventbrite.co.uk/e/elves-workshop-tickets-2004232682907"
+        tags:
+          - "christmas"
+          - "kids"
+          - "crafts"
+          - "school-holidays"
+        raw: "22 December | Elves Workshop at Emersons Green Village Hall More info & booking\n"
+        summary: "A Christmas craft workshop for children in the school holidays, run as an elves' workshop."
+        confidence: "medium"
+      - id: "family/bristol-family-blog#a821c453d9"
+        sourceId: "family/bristol-family-blog"
+        title: "Party Peeps New Year's Eve Family Rave 2026"
+        occurrence:
+          kind: "single"
+          date: "2026-12-31"
+        status: "scheduled"
+        venue:
+          name: "Emersons Green Village Hall"
+          area: "Emersons Green"
+        url: "https://www.fatsoma.com/e/f1xe14iv/party-peeps-new-year-s-eve-family-rave-2026?fbclid=IwY2xjawVlq1ZleHRuA2FlbQIxMABwZG9mBWJyaWQRMWQ0SUhnUDFlUVRwUDJYZWJzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfiif0yrhaRIhGSfVw-UrgEAF7BRgVzgXdKY2x9S8yw_x_cvel49NVax-lmpg_aem_O000Q8epwjZTnafbIH8Ykg"
+        tags:
+          - "new-year"
+          - "party"
+          - "family"
+          - "booking-required"
+        raw: "**NEW YEARS EVE** — Party Peeps New Year’s Eve Family Rave 2026 at Emersons Green Village Hall 31 Dec More info & tickets\n"
+        summary: "A New Year's Eve family rave for children and parents at Emersons Green Village Hall."
+        confidence: "medium"
+      - id: "family/bristol-family-blog#274a5f1f46"
+        sourceId: "family/bristol-family-blog"
+        title: "Family Friendly New Year's Eve Party!"
+        occurrence:
+          kind: "single"
+          date: "2026-12-31"
+        status: "scheduled"
+        venue:
+          name: "Lyde Green Community Association"
+          area: "Lyde Green"
+        url: "https://lydegreenca.org/events/3/details"
+        tags:
+          - "new-year"
+          - "party"
+          - "family"
+        raw: "Family Friendly New Year’s Eve Party! at Lyde Green Community Association 31 Dec More info & tickets\n"
+        summary: "A family-friendly New Year's Eve party at the Lyde Green community centre."
+        confidence: "medium"
+      - id: "family/bristol-family-blog#506ba52dac"
+        sourceId: "family/bristol-family-blog"
+        title: "Family Friendly Christmas Party!"
+        occurrence:
+          kind: "single"
+          date: "2026-12-19"
+        status: "scheduled"
+        venue:
+          name: "Lyde Green Community Association"
+          area: "Lyde Green"
+        url: "https://lydegreenca.org/events/12/details"
+        tags:
+          - "christmas"
+          - "party"
+          - "family"
+        raw: "19 December | Family Friendly Christmas Party! at Lyde Green Community Association More info & booking\n"
+        summary: "A family Christmas party at the Lyde Green community centre."
+        confidence: "medium"
+      - id: "family/bristol-family-blog#1cd6435b51"
+        sourceId: "family/bristol-family-blog"
+        title: "Goldilocks and the Three Bears"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+        status: "scheduled"
+        venue:
+          name: "Lyde Green Community Association"
+          area: "Lyde Green"
+        url: "https://lydegreenca.org/events/4/details"
+        tags:
+          - "christmas"
+          - "panto"
+          - "family"
+        raw: "**GOLDILOCKS AND THE THREE BEARS AT LYDE GREEN COMMUNITY ASSOCIATION** — 5 Dec | All ages Book Tickets\n"
+        summary: "A community Christmas show of Goldilocks and the Three Bears, for all ages."
+        confidence: "medium"
+      - id: "family/bristol-family-blog#190074e0b4"
+        sourceId: "family/bristol-family-blog"
+        title: "Nearly New Year's Eve"
+        occurrence:
+          kind: "single"
+          date: "2026-12-31"
+        status: "scheduled"
+        venue:
+          name: "Be Weird Be Wild Be Wonderful"
+        url: "https://www.beweirdbewildbewonderful.com/event-details/nearly-new-years-eve-4"
+        tags:
+          - "new-year"
+          - "kids"
+          - "party"
+        raw: "Nearly New Years Eve at Be Weird Be Wild Be Wonderful. 31 December More info & booking\n"
+        summary: "An early-evening New Year's Eve party for pre-schoolers at the play hub."
+        confidence: "medium"
+      - id: "family/bristol-family-blog#cefeca49ba"
+        sourceId: "family/bristol-family-blog"
+        title: "Festive Light Rave"
+        occurrence:
+          kind: "single"
+          date: "2026-12-13"
+        status: "scheduled"
+        venue:
+          name: "Be Weird Be Wild Be Wonderful"
+        url: "https://www.beweirdbewildbewonderful.com/event-details/festive-light-rave"
+        tags:
+          - "christmas"
+          - "kids"
+          - "party"
+        raw: "Festive Light Rave at Be Weird Be Wild Be Wonderful. 13 December More info & booking\n"
+        summary: "A festive light rave for young children at the play hub."
+        confidence: "medium"
+      - id: "family/bristol-family-blog#745b9dace1"
+        sourceId: "family/bristol-family-blog"
+        title: "The Red Shoes — Early Years Christmas Panto"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+        status: "scheduled"
+        venue:
+          name: "Bean Tree Cafe"
+        url: "https://www.eventbrite.co.uk/e/bean-tree-early-years-christmas-panto-the-red-shoes-tickets-2004229352947?utm_id=97758_v0_s00_e0_tv2&fbclid=IwY2xjawVhwoZleHRuA2FlbQIxMABwZG9mBWJyaWQRMVNtbHBUMXZvNEN0N1ZzeDJzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfptMPnUAHDannj1XKDlzGmOBfL_oxiVBypSdTtSBpYHk5LpoMHeGXXAqXrIs_aem_qStPH4Lh7H43kdcmEWPGZg"
+        tags:
+          - "christmas"
+          - "panto"
+          - "kids"
+        raw: "**THE RED SHOES AT BEAN TREE CAFE** — 5 Dec | All ages Book Tickets\n"
+        summary: "A Christmas panto for the early years at the Bean Tree café."
+        confidence: "medium"
+      - id: "family/bristol-family-blog#2388215649"
+        sourceId: "family/bristol-family-blog"
+        title: "Little Folk Music: Midwinter"
+        occurrence:
+          kind: "single"
+          date: "2026-12-12"
+        status: "scheduled"
+        venue:
+          name: "Bean Tree Cafe"
+        url: "https://www.eventbrite.co.uk/e/little-folk-music-midwinter-tickets-1734016984479?utm-campaign=social&utm-content=attendeeshare&utm-medium=discovery&utm-term=listing&utm-source=cp&aff=ebdsshcopyurl"
+        tags:
+          - "christmas"
+          - "folk"
+          - "kids"
+          - "live-music"
+        raw: "**LITTLE FOLK MUSIC AT BEAN TREE CAFE** — 12 Dec | All ages Book Tickets\n"
+        summary: "A midwinter folk music session for little ones at the Bean Tree café."
+        confidence: "medium"
+      - id: "family/bristol-family-blog#bd172a21ab"
+        sourceId: "family/bristol-family-blog"
+        title: "The Orchard's Curse"
+        occurrence:
+          kind: "run"
+          start: "2026-12-12"
+          end: "2026-12-13"
+        status: "scheduled"
+        venue:
+          name: "Hillfields Park Community Centre"
+          area: "Hillfields"
+        url: "https://www.trybooking.com/uk/event/122570"
+        tags:
+          - "christmas"
+          - "theatre"
+          - "family"
+        raw: "**THE ORCHARD’S CURSE AT HILLFIELDS PARK COMMUNITY CENTRE** — 12 & 13 Dec | All ages Book Tickets\n"
+        summary: "A community family show at Hillfields Park Community Centre, for all ages."
+        confidence: "medium"
+      - id: "family/bristol-family-blog#888ec85b4a"
+        sourceId: "family/bristol-family-blog"
+        title: "Oh What Fun"
+        occurrence:
+          kind: "run"
+          start: "2026-12-17"
+          end: "2026-12-19"
+        status: "scheduled"
+        venue:
+          name: "1532 Performing Arts Centre"
+        url: "https://www.1532bristol.co.uk/events/oh-what-fun"
+        tags:
+          - "christmas"
+          - "performance"
+          - "family"
+        raw: "**OH WHAT FUN AT 1532 PERFORMING ARTS CENTRE** — 17 – 19 Dec | All ages Book tickets\n"
+        summary: "A Christmas show at the 1532 Performing Arts Centre, for all ages."
+        confidence: "medium"
+      - id: "family/bristol-family-blog#3adb9cf8b2"
+        sourceId: "family/bristol-family-blog"
+        title: "Music & Magic on Ice"
+        occurrence:
+          kind: "single"
+          date: "2026-12-12"
+        status: "scheduled"
+        venue:
+          name: "Planet Ice"
+          area: "Cribbs Causeway"
+        url: "https://iceaccount.co.uk/musicandmagiconice/event/?event_id=8500"
+        tags:
+          - "christmas"
+          - "performance"
+          - "family"
+        raw: "**MUSIC & MAGIC ON ICE AT PLANET ICE** — 12 Dec | Family Book tickets\n"
+        summary: "A family ice show with music and magic at the Planet Ice rink at Cribbs Causeway."
+        confidence: "medium"
+      - id: "family/bristol-family-blog#69e84211e9"
+        sourceId: "family/bristol-family-blog"
+        title: "Lantern Making for Bedminster Winter Lantern Parade"
+        occurrence:
+          kind: "single"
+          date: "2026-12-06"
+        status: "scheduled"
+        url: "https://www.eventbrite.co.uk/e/lantern-making-for-bedmister-winter-lantern-parade-tickets-2004883958891?aff=erelpanelorg"
+        ageRestriction: "Ages 7+"
+        tags:
+          - "workshop"
+          - "crafts"
+          - "kids"
+          - "booking-required"
+        raw: "6 December | Lantern Making for Bedmister Winter Lantern Parade Ages 7+ More info & booking\n"
+        summary: "A lantern-making workshop for children aged 7 and over, ahead of the Bedminster Winter Lantern Parade."
+        confidence: "medium"
+      - id: "family/bristol-family-blog#a6630f29d0"
+        sourceId: "family/bristol-family-blog"
+        title: "Biscuit Decorating for Kids & Parents"
+        occurrence:
+          kind: "run"
+          start: "2026-12-11"
+          end: "2026-12-17"
+        status: "scheduled"
+        timesText: "11 & 17 December (earlier dates 18 & 26 Nov, 3 Dec have passed)"
+        venue:
+          name: "Boujon Bakery"
+        url: "https://boujonbakery.co.uk/products/biscuit-decorating-for-kids-parents?variant=54955621810519"
+        tags:
+          - "christmas"
+          - "kids"
+          - "workshop"
+          - "booking-required"
+        raw: "18 & 26 November, 3, 11 & 17 December | Boujon Bakery Biscuit Decorating for Kids & Parents More info & booking\n"
+        summary: "A biscuit decorating session for children and parents at Boujon Bakery. Later December date: 17 December."
+        confidence: "medium"
+      - id: "family/bristol-family-blog#3457ed18e8"
+        sourceId: "family/bristol-family-blog"
+        title: "Gingerbread Architecture & Showstopper Bake"
+        occurrence:
+          kind: "single"
+          date: "2026-12-21"
+        status: "scheduled"
+        venue:
+          name: "Cooking It"
+        url: "https://cookingit.co.uk/classes/the-gingerbread-architecture-showstopper-bake"
+        ageRestriction: "Ages 7-14"
+        tags:
+          - "christmas"
+          - "workshop"
+          - "young-people"
+          - "school-holidays"
+        raw: "21 December | The Gingerbread Architecture & Showstopper Bake at Cooking It. Ages 7-14 More info & booking\n"
+        summary: "A children's cookery class building gingerbread showpieces, for ages 7 to 14."
+        confidence: "medium"
+      - id: "family/bristol-family-blog#56b50cafe5"
+        sourceId: "family/bristol-family-blog"
+        title: "Santa's Edible Gift Workshop"
+        occurrence:
+          kind: "single"
+          date: "2026-12-23"
+        status: "scheduled"
+        venue:
+          name: "Cooking It"
+        url: "https://cookingit.co.uk/classes/santa-s-edible-gift-workshop"
+        ageRestriction: "Ages 7-14"
+        tags:
+          - "christmas"
+          - "workshop"
+          - "young-people"
+          - "school-holidays"
+        raw: "23 December | Santa’s Edible Gift Workshop at Cooking It. Ages 7-14 More info & booking\n"
+        summary: "A children's cookery class making edible Christmas gifts, for ages 7 to 14."
+        confidence: "medium"
+      - id: "family/bristol-family-blog#cde0855e36"
+        sourceId: "family/bristol-family-blog"
+        title: "Winter Market & Festive Disco"
+        occurrence:
+          kind: "single"
+          date: "2026-12-04"
+        status: "scheduled"
+        venue:
+          name: "St Werburghs Community Centre"
+          area: "St Werburghs"
+        url: "https://stwerburghs.org.uk/whats-on/winter-market-2026/"
+        tags:
+          - "christmas"
+          - "market"
+          - "dance"
+          - "community"
+        raw: "Winter Market & Festive Disco at St Werburghs Community Centre 4 December More info\n"
+        summary: "A community winter market followed by a festive disco at St Werburghs Community Centre."
+        confidence: "medium"
+      - id: "family/bristol-family-blog#35f12176d7"
+        sourceId: "family/bristol-family-blog"
+        title: "Hanham Christmas Fayre"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+        status: "scheduled"
+        venue:
+          name: "Hanham"
+          area: "Hanham"
+        url: "https://www.facebook.com/events/1964675654213493/?acontext=%7B%22event_action_history%22%3A[%7B%22mechanism%22%3A%22discovery_top_tab%22%2C%22surface%22%3A%22bookmark%22%7D]%2C%22ref_notif_type%22%3Anull%7D"
+        tags:
+          - "christmas"
+          - "market"
+          - "community"
+        raw: "Hanham Christmas Fayre 5 December More info\n"
+        summary: "A Christmas fayre in Hanham."
+        confidence: "medium"
+      - id: "family/bristol-family-blog#71f0393ce1"
+        sourceId: "family/bristol-family-blog"
+        title: "Festive Market"
+        occurrence:
+          kind: "single"
+          date: "2026-12-06"
+        status: "scheduled"
+        venue:
+          name: "Penny Brohn UK"
+          area: "Pill"
+        url: "https://pennybrohn.org.uk/sessions/22047-festive-market-2026/"
+        tags:
+          - "christmas"
+          - "market"
+        raw: "Festive Market at Penny Brohn 6 December More info\n"
+        summary: "A festive market at the Penny Brohn cancer charity's centre at Pill."
+        confidence: "medium"
+      - id: "family/bristol-family-blog#5aaed43eee"
+        sourceId: "family/bristol-family-blog"
+        title: "Westbury Wildlife Park Christmas Fayre"
+        occurrence:
+          kind: "single"
+          date: "2026-12-17"
+        status: "scheduled"
+        venue:
+          name: "Westbury Wildlife Park"
+          area: "Westbury-on-Trym"
+        url: "https://wwpf.uk/whats-on"
+        tags:
+          - "christmas"
+          - "market"
+          - "community"
+          - "outdoor"
+        raw: "Westbury Wildlife Park Christmas Fayre 17 December More info\n"
+        summary: "A Christmas fayre in Westbury Wildlife Park, a community park and nature space in Westbury-on-Trym."
+        confidence: "medium"
+    notes: "Truncated: a very large Christmas & winter guide (several hundred items). Kept are 41 items in the Bristol radius, December–January, at venues that are not themselves catalogued. Dropped: (1) everything outside the radius — Bath, Wells, Longleat, Westonbirt, Stourhead, Sudeley, Bute Park, Painswick, Cheddar, Wookey Hole, Weston-super-Mare, Lacock, Puxton, Clevedon, Old Down, Tortworth, Cotswold/Cattle Country farm parks, Dyrham, Yate, the Somerset carnivals and the \"further away\" section; (2) items at catalogued sources, which their own harvests cover — this run's family sources (Bristol Zoo Wild Lights, Avon Valley, Noah's Ark, Cabot Circus, Avon Valley Railway, On The Hill events) and other categories (Luminate, Bristol on Ice, SS Great Britain Sailing the Stars, Arnos Vale, We The Curious, Bristol Aquarium, Bristol Museum grotto, Tyntesfield, Red Lodge, St Mary Redcliffe Treefest, Bristol Cathedral carols, Bristol Film Festival screenings, Redcatch Community Garden, Sparks, Winterbourne Barn, Lost and Grounded, Made in Bristol Gift Fair, Mon Pote, Tobacco Factory market, St Nicholas and Broadmead Christmas markets, Estate of the Arts, Discover Clifton, and the theatre/music venues: Bristol Old Vic, Tobacco Factory Theatres, Hippodrome, Redgrave, Wardrobe, Spiegeltent, Beacon, St George's, Mount Without, Lakota for Raver Tots NYE via Headfirst); (3) items already past, Facebook-only links with no event page, and garden-centre displays, ice rinks and Christmas tree sellers. Windmill Hill City Farm items carry that farm as venue: the farm's own calendar gives no dates, so these blog links are the only dated source. Dates carry no weekday on the page and the year comes from the guide's title (\"…2026\"), so every row is confidence: medium. Where the blog and a venue disagree (On The Hill family disco 19 vs 20 Dec; Avon Valley Railway Santa Specials \"22 Nov\" vs the railway's 5 Dec start), the venue's own page is recorded under that venue. Where one booking link covers several dates (Breakfast With Santa 12/19/20 Dec, Born in Bristol grotto 6/13/20 Dec, Boujon 11/17 Dec), the row is a run across those dates, with the exact days in timesText."

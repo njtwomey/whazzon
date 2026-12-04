@@ -1,0 +1,369 @@
+schema: "whazzon.harvest/1"
+locationId: "gb-bristol"
+date: "2026-12-04"
+category: "markets"
+harvestedAt: "2026-12-04T17:55:00Z"
+prompt:
+  name: "stage2-harvest"
+  version: "5"
+model: "claude-opus-5-5"
+observations:
+  - sourceId: "markets/st-nicholas-market"
+    fetch:
+      ok: true
+      url: "https://www.bristol.gov.uk/st-nicholas-markets"
+      status: 200
+    events:
+      - id: "markets/st-nicholas-market#cbfa178b02"
+        sourceId: "markets/st-nicholas-market"
+        title: "St Nick's at Christmas: extended trading hours"
+        subcategory: "Christmas"
+        occurrence:
+          kind: "run"
+          start: "2026-11-20"
+          end: "2026-12-24"
+        status: "scheduled"
+        timesText: "Monday to Friday: 9.30am to 5pm; Saturday: 9.30am to 6pm; Sunday: 10am to 4pm; Christmas Eve: 9.30am to 3pm"
+        url: "https://www.bristol.gov.uk/st-nicholas-markets"
+        image: "https://www.bristol.gov.uk/images/Subsites/St%20Nicks%20Market/Homepage/St-Nicks-Christmas-Market-banner-2026.jpg"
+        price:
+          free: true
+        tags:
+          - "christmas"
+          - "market"
+          - "late-opening"
+          - "free-entry"
+        raw: "**Welcome to St Nicholas Markets this Christmas** — \"St Nick's is proud to be part of the Christmas shopping experience in Bristol. … St Nick's is the place to soak up the festive atmosphere while ticking off your Christmas list.\"
+
+
+          \"Explore St Nick's expanded offer and trading hours from Friday 20 November until Christmas Eve: Monday to Friday: 9.30am to 5pm; Saturday: 9.30am to 6pm; Sunday: 10am to 4pm; Christmas Eve: 9.30am to 3pm\""
+        summary: "St Nick's opens seven days a week in the run-up to Christmas, with late Saturdays until 6pm and Sunday trading. It closes at 3pm on Christmas Eve."
+        confidence: "high"
+      - id: "markets/st-nicholas-market#5de64842fd"
+        sourceId: "markets/st-nicholas-market"
+        title: "St Nicholas Indoor Market"
+        subcategory: "Our markets"
+        occurrence:
+          kind: "recurring"
+          pattern: "Monday to Saturday: 9.30am to 5pm"
+          startTime: "09:30"
+        status: "scheduled"
+        url: "https://www.bristol.gov.uk/st-nicholas-markets/about/our-markets/st-nicholas-indoor-market"
+        price:
+          free: true
+        tags:
+          - "market"
+          - "crafts"
+          - "street-food"
+          - "free-entry"
+        raw: "**St Nicholas Indoor market** — Monday to Saturday: 9.30am to 5pm."
+        summary: "The Georgian covered market at the heart of the Old City: dozens of independent stalls across the Exchange Hall, Covered Market and Glass Arcade food counters."
+        confidence: "high"
+      - id: "markets/st-nicholas-market#bff137f946"
+        sourceId: "markets/st-nicholas-market"
+        title: "Street Food Market"
+        subcategory: "Our markets"
+        occurrence:
+          kind: "recurring"
+          pattern: "first Friday of the month, 11am to 2.30pm"
+          startTime: "11:00"
+        status: "scheduled"
+        url: "https://www.bristol.gov.uk/st-nicholas-markets/about/our-markets/street-food-market"
+        image: "https://www.bristol.gov.uk/images/Subsites/St%20Nicks%20Market/Our%20markets/Street%20food%20market/The_Momo_Bar_large.jpg"
+        price:
+          free: true
+        tags:
+          - "market"
+          - "street-food"
+          - "outdoor"
+          - "free-entry"
+        raw: "**Street Food Market** — homepage: \"Friday of the month: 11am to 2.30pm\". Market page: \"The street food market is on first Friday of the month, 11am to 2.30pm on Wine Street.\" \"Trading days and times are subject to change.\""
+        summary: "A monthly lunchtime street-food market on Wine Street beside St Nick's. Traders vary, and each line-up is announced on social media first."
+        confidence: "medium"
+      - id: "markets/st-nicholas-market#5afe97920c"
+        sourceId: "markets/st-nicholas-market"
+        title: "Bristol Indies' Market"
+        subcategory: "Our markets"
+        occurrence:
+          kind: "recurring"
+          pattern: "Monday to Saturday: 10am to 5pm"
+          startTime: "10:00"
+        status: "scheduled"
+        url: "https://www.bristol.gov.uk/st-nicholas-markets/about/our-markets/bristol-indies-market"
+        image: "https://www.bristol.gov.uk/images/Subsites/St%20Nicks%20Market/Our%20markets/Bristol%20Indies%20market/Bristol_Indies_Market_2.jpg"
+        price:
+          free: true
+        tags:
+          - "market"
+          - "crafts"
+          - "outdoor"
+          - "free-entry"
+        raw: "**Bristol Indies' Market** — Monday to Saturday: 10am to 5pm. \"Trading days and times for outdoor markets are subject to change.\""
+        summary: "Outdoor stalls of independent makers and traders around St Nick's, open six days a week."
+        confidence: "medium"
+    notes: "The homepage now leads with Christmas: a 2026 Christmas Market banner and extended trading hours from Fri 20 Nov to Christmas Eve. Also read: /about/our-markets, /street-food-market and /bristol-indies-market. The outdoor St Nick's Christmas Market (Corn St / Wine St chalets) from the catalogue sweep's lead is not described anywhere on these pages. Only the banner image name refers to it, so it was not recorded as its own event, and its dates and hours would need another source. The homepage line for the Street Food Market has lost the word \"First\" (\"Friday of the month\"), and the market's own page still says first Friday. Both outdoor markets are flagged \"subject to change\", hence confidence medium. The indoor market line (Mon-Sat 9.30-5) is now superseded by the Christmas hours until 24 Dec."
+  - sourceId: "markets/tobacco-factory-market"
+    fetch:
+      ok: true
+      url: "https://www.tobaccofactory.com/whats-on?format=json&category=Market"
+      status: 200
+    events:
+      - id: "markets/tobacco-factory-market#fb17ced04d"
+        sourceId: "markets/tobacco-factory-market"
+        title: "Sunday Market"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Sunday, 10am - 2.30pm"
+          startTime: "10:00"
+        status: "scheduled"
+        url: "https://www.tobaccofactory.com/sunday-market"
+        image: "https://images.squarespace-cdn.com/content/v1/6a393f2dd1270b592ba89270/9e1bc6cf-e283-4402-8f13-655e4c6664bb/Sunday+Market.jpg"
+        price:
+          free: true
+        tags:
+          - "market"
+          - "weekly"
+          - "crafts"
+          - "street-food"
+          - "free-entry"
+        raw: "**Sunday Market** — \"Our bustling Sunday Market (10am - 2.30pm) is the perfect spot to meet with friends, relax with family and discover exceptional food, crafts and produce, made and grown in the local area. There are around 60 stalls to explore each week…\""
+        summary: "About sixty stalls of local food, crafts and produce on Raleigh Road every Sunday morning, with street-food traders and brunch in the Cafe Bar."
+        confidence: "high"
+      - id: "markets/tobacco-factory-market#f530ed7089"
+        sourceId: "markets/tobacco-factory-market"
+        title: "Festive Markets 2026: Carols, Crafts & Christmas Trees"
+        subcategory: "Christmas"
+        occurrence:
+          kind: "single"
+          date: "2026-12-06"
+          startTime: "10:00"
+          endTime: "14:30"
+        status: "scheduled"
+        timesText: "10AM - 2.30PM"
+        url: "https://www.tobaccofactory.com/whats-on/festive-markets-2026-dec-6th"
+        image: "https://images.squarespace-cdn.com/content/v1/6a393f2dd1270b592ba89270/1794311365272-QN46KWGPWRWW7S7X3WIY/TF+Xmas+market.JPG"
+        price:
+          free: true
+        tags:
+          - "christmas"
+          - "market"
+          - "family"
+          - "crafts"
+        raw: "**Festive Markets 2026** — Date: Sunday 6th December, 10AM - 2.30PM. *Carols, Crafts & Christmas Trees*: Christmas market specials running Sundays | 29 November, 6, 13 & 20 December 2026.
+
+
+          \"Our much-loved Sunday Market is getting a festive makeover! … This Christmas, we're turning up the festive cheer with four special editions, packed with thoughtful gifts, seasonal treats and plenty of Christmas spirit.\"
+
+
+          What's on: independent stalls, gifts and delicious food; Al & Joe's Christmas trees, KidsCre8 workshops on The Terrace (11am-2pm, donation based) and live choirs on Raleigh Road 11-11.20am."
+        summary: "Independent stalls and gifts, Al & Joe's Christmas trees, kids' craft workshops on The Terrace and a short choir set on Raleigh Road."
+        confidence: "high"
+      - id: "markets/tobacco-factory-market#4df6f31242"
+        sourceId: "markets/tobacco-factory-market"
+        title: "Festive Markets 2026: Festive Finds & Family Fun"
+        subcategory: "Christmas"
+        occurrence:
+          kind: "single"
+          date: "2026-12-13"
+          startTime: "10:00"
+          endTime: "14:30"
+        status: "scheduled"
+        timesText: "10AM - 2.30PM"
+        url: "https://www.tobaccofactory.com/whats-on/festive-markets-2026-dec-13th"
+        image: "https://images.squarespace-cdn.com/content/v1/6a393f2dd1270b592ba89270/1794311365272-QN46KWGPWRWW7S7X3WIY/TF+Xmas+market.JPG"
+        price:
+          free: true
+        tags:
+          - "christmas"
+          - "market"
+          - "family"
+          - "crafts"
+        raw: "**Festive Markets 2026** — Date: Sunday 13th December, 10AM - 2.30PM. *Festive Finds & Family Fun*: Christmas market specials running Sundays | 29 November, 6, 13 & 20 December 2026.
+
+
+          \"Our much-loved Sunday Market is getting a festive makeover! … This Christmas, we're turning up the festive cheer with four special editions, packed with thoughtful gifts, seasonal treats and plenty of Christmas spirit.\"
+
+
+          What's on: independent stalls, gifts and delicious food; Al & Joe's Christmas trees, KidsCre8 workshops on The Terrace (11am-2pm, donation based) and live choirs on Raleigh Road 11-11.30am."
+        summary: "The third festive Sunday: stalls and gifts, Christmas trees, KidsCre8 workshops for children and live choirs on Raleigh Road."
+        confidence: "high"
+      - id: "markets/tobacco-factory-market#4e556820bc"
+        sourceId: "markets/tobacco-factory-market"
+        title: "Festive Markets 2026: The Last-Minute Christmas Shop"
+        subcategory: "Christmas"
+        occurrence:
+          kind: "single"
+          date: "2026-12-20"
+          startTime: "10:00"
+          endTime: "14:30"
+        status: "scheduled"
+        timesText: "10AM - 2.30PM"
+        url: "https://www.tobaccofactory.com/whats-on/festive-markets-2026-dec-20th"
+        image: "https://images.squarespace-cdn.com/content/v1/6a393f2dd1270b592ba89270/1794311365272-QN46KWGPWRWW7S7X3WIY/TF+Xmas+market.JPG"
+        price:
+          free: true
+        tags:
+          - "christmas"
+          - "market"
+          - "family"
+          - "crafts"
+        raw: "**Festive Markets 2026** — Date: Sunday 20th December, 10AM - 2.30PM. *The Last-Minute Christmas Shop*: Christmas market specials running Sundays | 29 November, 6, 13 & 20 December 2026.
+
+
+          \"Our much-loved Sunday Market is getting a festive makeover! … This Christmas, we're turning up the festive cheer with four special editions, packed with thoughtful gifts, seasonal treats and plenty of Christmas spirit.\"
+
+
+          What's on: independent stalls, gifts and delicious food; Colourful Minds kids' arts and crafts workshops on The Terrace (11am-2pm, donation based)."
+        summary: "The last festive market of the season, five days before Christmas: last-minute gifts, food, and kids' craft workshops with Colourful Minds."
+        confidence: "high"
+    notes: "The catalogued /whats-on/sunday-market/ redirects to /whats-on/whats-on/sunday-market, an old 2023 event page. The market's own page is now https://www.tobaccofactory.com/sunday-market. The site is a Squarespace rebuild whose /whats-on listings render in JavaScript, so it was read through the Squarespace JSON route (?format=json&category=Market, plus &category=Christmas), which may be worth a catalogue route. The festive markets are confirmed as 29 Nov and 6, 13 and 20 Dec 2026, 10am-2.30pm, at /whats-on/festive-markets-2026-<date>. 29 Nov has passed and was not recorded. The weekly Sunday Market items in the feed run only to 22 Nov 2026, but the market page still says every Sunday. Other Christmas-category items in the feed (wreath workshop, Mrs Claus storytime, Festive Saturdays, tree sales) are dated 2023-2025 and were not recorded."
+  - sourceId: "markets/bristol-farmers-market"
+    fetch:
+      ok: true
+      url: "https://bristololdcity.co.uk/where-to-go/bristol-farmers%E2%80%99-and-producers%E2%80%99-market"
+      status: 200
+    events:
+      - id: "markets/bristol-farmers-market#11b6d3df2f"
+        sourceId: "markets/bristol-farmers-market"
+        title: "Bristol Farmers' and Producers' Market"
+        occurrence:
+          kind: "recurring"
+          pattern: "every Wednesday, from 8:00am to 2:30pm"
+          startTime: "08:00"
+        status: "scheduled"
+        url: "https://bristololdcity.co.uk/where-to-go/bristol-farmers%E2%80%99-and-producers%E2%80%99-market"
+        image: "https://bristololdcity.co.uk/sites/default/files/styles/large/public/locations/media/0c161e297b5ebe73e4920b725dbbb3f2.jpg?itok=zQquvMn1"
+        price:
+          free: true
+        tags:
+          - "market"
+          - "farmers"
+          - "weekly"
+          - "outdoor"
+        raw: "**Bristol Farmers' and Producers' Market** — \"held every Wednesday, (from 7th June 2017) from 8:00am to 2:30pm. in Old City's Corn Street and Wine Street, around the historic four Nails on which Bristolians traditionally sealed their dealings. The award winning weekly market offers customers the opportunity to buy fresh pro[duce]…\""
+        summary: "A weekly Wednesday farmers' and producers' market on Corn Street and Wine Street, round the Four Nails."
+        confidence: "medium"
+    notes: "Unchanged from previous runs. This is a third-party (Bristol Old City BID) page and the start time is contested elsewhere, so confidence is medium as the hint asks. The page mentions no Christmas trading or closures."
+  - sourceId: "markets/harbourside-market"
+    fetch:
+      ok: true
+      url: "https://visitbristol.co.uk/things-to-do/shopping/markets/"
+      status: 200
+    events:
+      - id: "markets/harbourside-market#733ea849d5"
+        sourceId: "markets/harbourside-market"
+        title: "The Harbourside Street Food Market"
+        occurrence:
+          kind: "recurring"
+          pattern: "Wednesday & Thursday, 12pm - 2:30pm, plus Saturday 11:30am - 8:30pm, and Sunday 11:30 - 4pm"
+        status: "scheduled"
+        price:
+          free: true
+        tags:
+          - "market"
+          - "street-food"
+          - "outdoor"
+          - "dj"
+        raw: "**The Harbourside Street Food Market** — (Wednesday & Thursday, 12pm - 2:30pm, plus Saturday 11:30am - 8:30pm, and Sunday 11:30 - 4pm)
+
+
+          \"Amazing street-food traders descend on Broad Quay in Bristol city centre throughout the week. Expect food from around the world, as well as local baked goods, vegan options, a bar and DJs.\""
+        summary: "Street-food traders from around the world on Broad Quay, with a bar and DJs. Weekday lunchtimes, and late on Saturdays until 8.30pm."
+        confidence: "medium"
+    notes: "The hours on the round-up have changed since August. They were Wednesday to Friday 12-2.30 and Sat-Sun 11.30-4. Now they are Wed & Thu 12-2.30, Sat 11.30-8.30 and Sun 11.30-4, so there is no Friday and a later Saturday. No Christmas hours are given. The earlier curation points still stand: the market trades as The Harbourside Street Food Market on Broad Quay, and the round-up also lists Temple Quay (Tue & Thu 12-2), Whiteladies Road (Sat 8.30-2) and Bristol Flea Market (Sat 10-5), which are not catalogued."
+  - sourceId: "markets/finzels-reach-market"
+    fetch:
+      ok: true
+      url: "https://finzelsreachmarket.co.uk/"
+      status: 200
+    events:
+      - id: "markets/finzels-reach-market#7a3014d617"
+        sourceId: "markets/finzels-reach-market"
+        title: "Finzels Reach Market"
+        occurrence:
+          kind: "recurring"
+          pattern: "open all year round on Wednesday and Friday from 11am - 2pm; closed at Christmas, New Year and on Good Friday"
+          startTime: "11:00"
+        status: "scheduled"
+        url: "https://finzelsreachmarket.co.uk/"
+        price:
+          free: true
+        tags:
+          - "market"
+          - "street-food"
+          - "outdoor"
+        raw: "**Finzels Reach Market** — \"Open every Wednesday and Friday lunchtime, discover street food from around the world.\" FAQ: \"The market is open all year round on Wednesday and Friday from 11am - 2pm. We are closed at Christmas, New Year and on Good Friday. Please check our socials for the most up to date information…\" Old Temple Street, Bristol BS1 6BX."
+        summary: "A twice-weekly lunchtime street-food market opposite Castle Park, with traders rotating every session. Closed over Christmas and New Year."
+        confidence: "high"
+    notes: "Unchanged. The exact Christmas and New Year closure dates are not printed, only \"closed at Christmas, New Year\"."
+  - sourceId: "markets/bristol-christmas-market"
+    fetch:
+      ok: true
+      url: "https://www.bristolchristmasmarket.com/"
+      status: 200
+    events:
+      - id: "markets/bristol-christmas-market#47835515a2"
+        sourceId: "markets/bristol-christmas-market"
+        title: "Bristol Christmas Market"
+        occurrence:
+          kind: "run"
+          start: "2026-11-06"
+          end: "2026-12-23"
+        status: "scheduled"
+        timesText: "Stalls: 10am-7pm | Food & Bars: 10am-10pm"
+        url: "https://www.bristolchristmasmarket.com/"
+        price:
+          free: true
+        tags:
+          - "christmas"
+          - "market"
+          - "outdoor"
+          - "food-drink"
+        raw: "**Experience Christmas in Bristol** — \"6 November - 23 December 2026\". \"Stalls: 10am-7pm | Food & Bars: 10am-10pm\"."
+        summary: "The Broadmead Christmas market, with stalls until 7pm and food and bars until 10pm every day to 23 December. The catalogue sweep adds 40+ stalls, a ferris wheel and the Jager Barn Bar."
+        confidence: "medium"
+    notes: "curl with a browser user-agent got a 403 \"Checking your request\" JavaScript challenge, so the site wants a JS-capable fetcher. WebFetch got the page (200), but its extraction was truncated before any address or attractions list, so only the dates and hours are taken from this fetch. Venue details come from the catalogue. Bookable \"experiences\" were not recorded, per the hint. Free entry is set from the catalogue's free tag and the open-street format, not from a printed price, hence confidence medium. Worth a hint that this site needs WebFetch, not curl."
+  - sourceId: "markets/bs4-makers-market"
+    fetch:
+      ok: true
+      url: "https://thesetwohands.co.uk/pages/bs4-makers-market"
+      status: 200
+    events:
+      - id: "markets/bs4-makers-market#2e716e4d51"
+        sourceId: "markets/bs4-makers-market"
+        title: "BS4 Makers Market"
+        occurrence:
+          kind: "recurring"
+          pattern: "first Saturday of every month from 10am to 3pm"
+          startTime: "10:00"
+        status: "scheduled"
+        venue:
+          name: "St Cuthbert's Church Hall"
+          area: "Brislington"
+        url: "https://thesetwohands.co.uk/pages/bs4-makers-market"
+        tags:
+          - "market"
+          - "crafts"
+          - "community"
+        raw: "**BS4 Makers Market** — \"A monthly BS4 Makers Market at the lovely St Cuthbert's Church Hall on the first Saturday of every month from 10am to 3pm.\""
+        summary: "A monthly makers' market of local crafts and gifts in St Cuthbert's Church Hall, Brislington, on the first Saturday of each month."
+        confidence: "high"
+      - id: "markets/bs4-makers-market#5b13004065"
+        sourceId: "markets/bs4-makers-market"
+        title: "BS4 Makers Market Christmas special"
+        occurrence:
+          kind: "single"
+          date: "2026-12-13"
+          startTime: "13:00"
+          endTime: "18:30"
+        status: "scheduled"
+        url: "https://thesetwohands.co.uk/pages/bs4-makers-market"
+        tags:
+          - "christmas"
+          - "market"
+          - "crafts"
+          - "late-opening"
+        raw: "**BS4 Makers Market** — \"The Christmas special is on Sunday 13th December from 1pm to 6.30pm.\""
+        summary: "The BS4 makers' Christmas special, an afternoon-into-evening edition for handmade Christmas gifts."
+        confidence: "high"
+    notes: "curl with a browser user-agent got a 403 \"Verifying your connection\" challenge (Shopify). WebFetch read the page (200) and quoted the schedule verbatim. The page names no venue for the Christmas special, so venue is left off that row (presumably the same hall). The first-Saturday pattern means a market tomorrow, Sat 5 Dec, but that date is not printed and was not recorded as a single."

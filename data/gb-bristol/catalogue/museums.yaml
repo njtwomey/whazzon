@@ -223,3 +223,113 @@ sources:
     address:
       lat: 51.450875
       lon: -2.599203
+
+  - id: museums/tyntesfield
+    name: Tyntesfield (National Trust)
+    category: museums
+    kind: venue
+    status: provisional
+    url: https://www.nationaltrust.org.uk/visit/bath-bristol/tyntesfield/events
+    area: Wraxall
+    tags:
+      - heritage
+      - national-trust
+      - historic-house
+      - gardens
+      - ticketed
+      - christmas
+    cadence: monthly
+    hints: |
+      nationaltrust.org.uk sits behind a Radware JavaScript challenge. It mostly
+      returns a "Radware Page" interstitial with status 200, to curl with a
+      browser UA and to WebFetch alike. A 200 here is not evidence of content:
+      skip the source rather than record an empty observation. In December the
+      seasonal page /tyntesfield/christmas-at-tyntesfield holds the Christmas
+      programme (house and gardens as one run, plus wreath workshops and chapel
+      concerts).
+    notes: "Partly verified 2026-12-04. One curl with a browser UA got through to /tyntesfield/christmas-at-tyntesfield (\"Christmas 2026 | Tyntesfield | Bristol | National Trust\"): \"You can enjoy Christmas 2026 at Tyntesfield from Monday 30 November to Sunday 3 January\", a Nutcracker theme, wreath-making workshops, and chapel concerts (sold out). That page links to /tyntesfield/events as the events listing, which is why that URL is used. Every later fetch of /events, /whats-on and the homepage hit the Radware page, so the listing's content is unverified. WebFetch returned 404 for /tyntesfield/whats-on. About 8.5 km west, inside the radius. No address on the page I read."
+    addedAt: 2026-12-04
+
+  - id: museums/arnos-vale
+    name: Arnos Vale Cemetery
+    category: museums
+    kind: venue
+    status: provisional
+    url: https://arnosvale.org.uk/events/
+    area: Arnos Vale
+    address:
+      street: West Lodge, Arnos Vale Cemetery, Bath Road
+      city: Bristol
+      postcode: BS4 3EW
+    tags:
+      - heritage
+      - cemetery
+      - tours
+      - talks
+      - markets
+      - exhibitions
+    cadence: monthly
+    hints: |
+      Each item shows a WordPress post date ("June 4, 2025") before its real run
+      ("from 26 November to 28 December 2026"). Use the run, not the post date.
+      The Saturday classic tour is a long-running recurring item, not weekly
+      singles. Some talks are online only; say so rather than giving them a
+      location.
+    notes: "Verified 2026-12-04: title \"What's On - Arnos Vale\" (\"family events, workshops, talks and tours\"). It lists Christmas events at Arnos Vale (26 November-28 December 2026), the Christmas Market (5-6 December, 10am-3pm, \"our biggest community event of the year\"), a Carol Concert on 13 December, Ronald Hutton's History of Christmas talk on 16 December, and the Michel Campeau Darkroom exhibition (with the Martin Parr Foundation) to 20 December. The address is the Arnos Vale Cemetery Trust's footer address (charity 1120210)."
+    addedAt: 2026-12-04
+
+  - id: museums/underfall-yard
+    name: Underfall Yard
+    category: museums
+    kind: venue
+    status: provisional
+    url: https://underfallyard.co.uk/visit/events-26/
+    area: Harbourside
+    address:
+      street: Cumberland Road
+      city: Bristol
+      postcode: BS1 6XG
+    tags:
+      - heritage
+      - maritime
+      - boatyard
+      - free
+      - family
+    cadence: monthly
+    hints: |
+      The events page's slug carries the year (/visit/events-26/) and has a
+      second page (/page/2/). Expect it to become /events-27/ in 2027. Follow
+      the Visit > Events menu rather than trusting the old slug. This page also
+      publicises the Cabot Cruising Club's Illuminated Boat Parade. Record that
+      once, with the parade route in a note, not as an Underfall event.
+    notes: 'Verified 2026-12-04: title "Events 2026 - Underfall Yard". It lists "Slipway Sessions Christmas Edition – 5th Dec" (from 11am, free, with "a front-row seat to the start of the Illuminated Boat Parade"). /visit/location-and-opening-hours/ gives Underfall Yard, Cumberland Road, Bristol BS1 6XG.'
+    addedAt: 2026-12-04
+
+  - id: museums/ashton-court-mansion
+    name: Ashton Court Mansion
+    category: museums
+    kind: venue
+    status: provisional
+    url: https://ashtoncourtmansion.org/whats-on
+    area: Ashton Court
+    address:
+      street: Ashton Court Estate
+      locality: Long Ashton
+      city: Bristol
+      postcode: BS41 9JN
+    tags:
+      - heritage
+      - historic-house
+      - community
+      - markets
+      - parties
+    cadence: monthly
+    hints: |
+      Each item gives a date and a tag ("Community", "ACMT"). Christmas parties
+      sold as private hire, or by email enquiry with no public ticket, are not
+      public events. Leave out the "November – December" party-package listing
+      and keep the shared party night only if it is open to the public. This is
+      the Ashton Court diary that outdoors/ashton-court's council page does not
+      have.
+    notes: "Verified 2026-12-04: title \"What's On | Ashton Court Mansion\", \"Events, open days & activities at the mansion\". Dated items: Shared Christmas Party 12 December 2026, Haunted Mansion, a Yuletide Market 13 December, Little Nest Winter Christmas Special 19 December, The Beehive Christmas day party 19 December, and a Christmas harmonica & sing-along workshop 20 December. Footer gives Ashton Court Estate, Long Ashton, Bristol, BS41 9JN and \"Ashton Court Mansion Trust\" (FCA Mutuals Register 9862). The outdoors/ashton-court notes call the operator Bristol Historic Buildings Trust; the site's own name is Ashton Court Mansion Trust."
+    addedAt: 2026-12-04

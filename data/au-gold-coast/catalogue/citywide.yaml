@@ -1,0 +1,594 @@
+schema: whazzon.catalogue/1
+category: citywide
+label: Citywide
+description: >-
+  The safety net for a city with no centre: the council's own events calendar and its libraries and outdoor programmes, the tourist board, the Australian ticketing platforms' Gold Coast pages, local what's-on guides and blogs, the universities, and the cross-border and hinterland listings that reach Tweed Heads and Tamborine Mountain.
+sources:
+  - id: citywide/whats-on-gold-coast
+    name: What's On Gold Coast (City of Gold Coast)
+    category: citywide
+    kind: listing
+    status: provisional
+    url: https://www.whatsongoldcoast.au/All-events
+    homepage: https://www.whatsongoldcoast.au/Home
+    tags: [ council, free, family, community, markets, major-events ]
+    cadence: daily
+    hints: |
+      The council's own events calendar, and the single most important civic
+      source: council-run events, community events, markets, school holidays,
+      major events and fundraisers, each tagged with a suburb. Some entries are
+      imported from Eventbrite and ATDW (the page offers both as filter
+      categories), so expect overlap with citywide/eventbrite; prefer the
+      Eventbrite row's detail URL where they match.
+      Repeating entries show as "05 Dec 2026, 21 more dates" (Burleigh Market is
+      one) and should be read as recurring, not as 22 events.
+      A smaller curated subset lives at https://www.whatsongoldcoast.au/Major-events
+      (12 entries, 6 Dec 2026 to 12 Feb 2027) and is the cheap first read.
+      Summer 2026-27 on it: Cooly Carols 13 Dec (Coolangatta), Spilt Milk 13 Dec
+      (Carrara), Tszyu v Lara 13 Dec (Cbus Super Stadium, Robina), Coomera
+      Christmas Flicks & Fireworks 18-19 Dec, Christmas in Broadbeach 14-20 Dec,
+      Surfers Paradise Christmas Flicks & Fireworks, New Year's Eve fireworks at
+      Surfers Paradise and Coolangatta (8pm and midnight), Broadbeach (Kurrawa)
+      and Paradise Point (9pm), the Magic Millions Carnival from 6 Jan 2027 and
+      Gold Raceday 9 Jan, and Big Brass Barbeque 23 Jan 2027 (Surfers Paradise).
+      The council's round-up of free Christmas events is at
+      https://www.goldcoast.qld.gov.au/Council/City-news/Free-Gold-Coast-Christmas-events.
+      Results are filtered with OpenCities query strings; the listing reports
+      a result count ("166 Result(s) found") — check you have read them all.
+    notes: |
+      Verified 2026-12-04: /All-events is titled "All events | What's On Gold
+      Coast", reports 166 results from 5 Dec 2026 (Burleigh Market, Santa
+      Breakfast Cruise, Cowboys and Country at Mount Nathan). Linked as "What's
+      on" from the goldcoast.qld.gov.au homepage. /Major-events lists 12 dated
+      major events from 6 Dec 2026 to 12 Feb 2027. The older
+      goldcoast.qld.gov.au/Things-to-do/Events path is a 404.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: citywide/experience-gold-coast
+    name: Experience Gold Coast
+    category: citywide
+    kind: aggregator
+    status: provisional
+    url: https://experiencegoldcoast.com/events/all
+    homepage: https://experiencegoldcoast.com/events
+    tags: [ tourism, major-events, arts, music, food-drink ]
+    cadence: daily
+    hints: |
+      The tourist board, formerly Destination Gold Coast (destinationgoldcoast.com
+      now redirects here). Paginated with ?page=N; the /events landing page shows
+      "+ 216 View More", so expect several pages. Entries carry date ranges
+      ("04 Dec 2026 - 24 Dec 2026") — long runs like exhibitions are run
+      occurrences, not daily events. Category pages exist at /events/music,
+      /events/arts-and-culture, /events/food-and-drink, /events/sports.
+      Summer 2026-27 on it: Wild Christmas at Currumbin Wildlife Sanctuary 4-24
+      Dec, Christmas at HOTA to 25 Dec, Brickman Wonders of the World at HOTA
+      5 Dec 2026 to May 2027, Ministry of Sound Summer Dance Festival 4 Dec
+      (HOTA). Its summer round-up is at
+      https://experiencegoldcoast.com/blog/your-ultimate-guide-to-summer-events-on-the-gold-coast
+      and its Christmas one at
+      https://experiencegoldcoast.com/blog/christmas-markets-carols-and-festive-fun.
+      The summer guide gives Spilt Milk at Cbus Super Stadium, Robina, where the
+      council's calendar says Carrara; take the venue from the ticketing page.
+    notes: |
+      Verified 2026-12-04: destinationgoldcoast.com/events redirects to
+      experiencegoldcoast.com/events, titled "Gold Coast Events | What's On
+      Guide". /events/all lists dated events from 4 Dec 2026 into 2027 with
+      ?page=2..6 pagination links.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+    address:
+      lat: -27.981236
+      lon: 153.410376
+
+  - id: citywide/gold-coast-libraries
+    name: City of Gold Coast Libraries
+    category: citywide
+    kind: listing
+    status: provisional
+    url: https://www.goldcoast.qld.gov.au/libraries/Whats-on
+    homepage: https://www.goldcoast.qld.gov.au/libraries/Home
+    tags: [ library, free, council, family, talks, workshops ]
+    cadence: weekly
+    hints: |
+      One calendar for every branch (Broadbeach, Burleigh Heads, Burleigh
+      Waters, Coolangatta, Elanora, Helensvale, Nerang, Ormeau, Robina, Runaway
+      Bay, Southport, Upper Coomera and the kiosks). Each entry names its branch
+      with a street address — set the venue from it. Heavy with weekly drop-in
+      sessions (LEGO Saturdays at each branch, "50 more dates"): record those
+      as recurring, one per branch, and spend the effort on the author talks,
+      writers' workshops and school-holiday programme. Reports a result count
+      ("149 Result(s) Found"). Many bookings go through Eventbrite.
+    notes: |
+      Verified 2026-12-04: the council's /Things-to-do/Libraries-events
+      redirects here; titled "What's on | City of Gold Coast Libraries", 149
+      results from 5 Dec 2026, filterable by library and category (Authors &
+      speakers, Kids & families, Writers workshops...).
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: citywide/active-and-healthy
+    name: City of Gold Coast Active & Healthy calendar
+    category: citywide
+    kind: listing
+    status: provisional
+    url: https://www.goldcoast.qld.gov.au/Things-to-do/Active-Healthy-program/Active-Healthy-calendar
+    tags: [ council, free, fitness, outdoor, wellbeing ]
+    cadence: weekly
+    hints: |
+      Very high volume (445 results) and almost all weekly classes — bootcamps,
+      yoga, qigong, line dancing — in parks and community halls. Record each as
+      a recurring occurrence, never one event per session. Entries give a venue
+      with street address. Summer holiday sessions are tagged "Kids and school
+      holidays".
+    notes: |
+      Verified 2026-12-04: titled "Active & Healthy calendar | City of Gold
+      Coast", 445 results from 5 Dec 2026 (Bootcamp Ormeau, qigong at Harley
+      Park Labrador, yoga at Fradgley Hall Burleigh Heads).
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: citywide/gold-coast-bulletin
+    name: Gold Coast Bulletin
+    category: citywide
+    kind: aggregator
+    status: provisional
+    url: https://www.goldcoastbulletin.com.au/entertainment
+    homepage: https://www.goldcoastbulletin.com.au/
+    tags: [ news, media ]
+    cadence: weekly
+    hints: |
+      The city's daily paper (News Corp). Expect "what's on this weekend"
+      round-up articles rather than a structured calendar, and a paywall on many
+      stories; take event facts only from what is visible and set the venue on
+      each.
+    notes: |
+      Not verified 2026-12-04: the host returns "Access Denied" (403) to curl
+      with a browser user-agent, and WebFetch refuses the domain outright. The
+      /entertainment path is a best guess from News Corp's site structure, not
+      confirmed; the homepage URL is the only part known to exist.
+    addedAt: "2026-12-04"
+    address:
+      lat: -28.030471
+      lon: 153.429692
+
+  - id: citywide/ticketek
+    name: Ticketek (Gold Coast search)
+    category: citywide
+    kind: aggregator
+    status: provisional
+    url: https://premier.ticketek.com.au/search/SearchResults.aspx?k=gold+coast
+    tags: [ ticketing, concerts, sport, theatre ]
+    cadence: daily
+    hints: |
+      Australia's largest ticketing platform; sells The Star Gold Coast, the
+      stadiums (Cbus Super Stadium, People First Stadium Carrara) and the Gold
+      Coast 500. A keyword search, so it matches "Gold Coast" in titles and
+      venue names and misses events whose listing never says Gold Coast; results
+      are paged with &page=N. Set the venue on every row.
+    notes: |
+      Not verified 2026-12-04: premier.ticketek.com.au returns 403 to curl with
+      a browser user-agent and times out to WebFetch (bot wall). The search URL
+      form is taken from search-engine results for this query, not fetched.
+    addedAt: "2026-12-04"
+
+  - id: citywide/ticketmaster
+    name: Ticketmaster (Gold Coast search)
+    category: citywide
+    kind: aggregator
+    status: provisional
+    url: https://www.ticketmaster.com.au/search?q=gold%20coast
+    tags: [ ticketing, concerts, sport ]
+    cadence: daily
+    hints: |
+      Keyword search; matches venue or city text, so the convention centre,
+      HOTA, the Star and the stadiums come through. Paginated (&page=N). Each row
+      gives a venue and date. Summer 2026-27 rows include Deck the Halls (12 Dec,
+      Gold Coast Convention and Exhibition Centre) and Tszyu v Lara (13 Dec,
+      Cbus Super Stadium). The /discover/gold-coast path is a 404.
+    notes: |
+      Verified 2026-12-04: titled "Search results for gold coast | Tickets &
+      Events | Ticketmaster AU", "Events 29 results" from 12 Dec 2026 to
+      10 Mar 2027.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: citywide/oztix
+    name: Oztix (Gold Coast search)
+    category: citywide
+    kind: aggregator
+    status: provisional
+    url: https://www.oztix.com.au/search?q=gold%20coast
+    homepage: https://www.oztix.com.au/
+    tags: [ ticketing, live-music, grassroots ]
+    cadence: daily
+    hints: |
+      The ticketing platform most Gold Coast pubs, surf clubs and independent
+      rooms use for gigs, so this matters more than its emptiness to a fetcher
+      suggests. The page is a client-side app: the HTML is a 5 KB shell and the
+      results load by JavaScript. If no listings come back, record the fetch as
+      empty rather than "nothing on", and say so in notes.
+    notes: |
+      Partly verified 2026-12-04: the search URL answers 200 and the site's own
+      schema.org SearchAction declares https://www.oztix.com.au/search?q={search_term_string},
+      so the URL form is real; but both curl and WebFetch receive only the app
+      shell ("Oztix · Built on partnerships") with no events, so the listing
+      itself was not seen. No API route proposed.
+    addedAt: "2026-12-04"
+
+  - id: citywide/moshtix
+    name: Moshtix (Gold Coast search)
+    category: citywide
+    kind: aggregator
+    status: provisional
+    url: https://www.moshtix.com.au/v2/search?query=gold+coast
+    tags: [ ticketing, live-music, festivals, club-nights ]
+    cadence: daily
+    hints: |
+      Keyword search on "gold coast": catches events whose title or venue says
+      Gold Coast (Spilt Milk, Elsewhere Surfers Paradise, Tugun Bowls Club drag
+      bingo) and misses those that only name the suburb. Each row gives venue
+      and date. Includes NYE parties.
+    notes: |
+      Verified 2026-12-04: titled "Moshtix Search Results - gold coast",
+      "Your search returned 16 results. Page 1 of 1", from Spilt Milk (13 Dec
+      2026, Gold Coast Sports Precinct) and Marten Lou at Elsewhere (20 Dec) to
+      the Gold Coast Rodeo (29 May 2027).
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: citywide/humanitix
+    name: Humanitix (Gold Coast)
+    category: citywide
+    kind: aggregator
+    status: provisional
+    url: https://humanitix.com/au/events/au--qld--gold-coast
+    tags: [ ticketing, community, grassroots ]
+    cadence: daily
+    hints: |
+      Strong on community, charity and small-promoter events. Accepts ?page=N.
+      Rows give suburb and date; venue names are often missing, so set venue
+      only when the row names one. Summer rows include a Dawnbreak dawn party at
+      Surfers Paradise Beach on 23 Jan 2027.
+    notes: |
+      Verified 2026-12-04: titled "Best things to do in Gold Coast, Australia",
+      listing events from 12 Dec 2026 (Mermaid Beach) to 4 Feb 2027 (Surfers
+      Paradise). events.humanitix.com is a different thing (a per-event host).
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: citywide/eventbrite
+    name: Eventbrite (Gold Coast)
+    category: citywide
+    kind: aggregator
+    status: provisional
+    url: https://www.eventbrite.com.au/d/australia--gold-coast/events/
+    tags: [ ticketing, community, workshops ]
+    cadence: daily
+    hints: |
+      The visible page is rendered by JavaScript, but the HTML carries a JSON-LD
+      block with each event's name and startDate — read that. High volume and
+      noisy (online webinars, business networking, hampers for sale): drop
+      anything online-only or not an event. The council's libraries and many
+      What's On Gold Coast entries book through Eventbrite, so expect overlap.
+      Subsections exist for /christmas/ and suburbs (australia--burleigh-heads).
+    notes: |
+      Verified 2026-12-04: titled "Gold Coast, Australia Events, Calendar &
+      Tickets | Eventbrite"; the JSON-LD lists events from 8 Dec 2026 to NYE
+      2026 (a Mermaid Beach NYE party, Christmas hampers at The Star).
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: citywide/eventfinda
+    name: Eventfinda (Gold Coast)
+    category: citywide
+    kind: aggregator
+    status: provisional
+    url: https://www.eventfinda.com.au/whatson/events/gold-coast
+    tags: [ aggregator, community, music, comedy ]
+    cadence: daily
+    hints: |
+      Long-standing Australian/NZ listings site; covers bowls clubs, comedy
+      nights and small gigs that never reach the ticketing majors. Sub-pages
+      exist per category (/concerts-gig-guide/events/gold-coast,
+      /comedy/events/gold-coast) and per suburb
+      (/whatson/events/surfers-paradise, /whatson/events/burleigh-heads).
+      Search snippets show some stale entries; check each date is still ahead.
+    notes: |
+      Not verified 2026-12-04: curl gets 202 with an empty body (a bot
+      challenge) and WebFetch gets 403, both for this URL and for
+      goldcoast.eventfinda.com.au. The URL is the one search engines index for
+      Gold Coast events on Eventfinda.
+    addedAt: "2026-12-04"
+
+  - id: citywide/songkick
+    name: Songkick (Gold Coast metro)
+    category: citywide
+    kind: aggregator
+    status: provisional
+    url: https://www.songkick.com/metro-areas/26785-australia-gold-coast
+    tags: [ concerts, live-music, touring ]
+    cadence: weekly
+    hints: |
+      Touring concerts only, about 50 per page with a second page. The metro
+      area reaches into Northern NSW (Byron Bay, Brunswick Heads): drop anything
+      outside the radius, and note Tweed and Byron are on NSW daylight time in
+      summer. NYE 2026 rows include nimino at Burleigh Pavilion and The Filthy
+      Animals at Sopo, Southport. Returns 406 to curl; WebFetch reads it.
+    notes: |
+      Verified 2026-12-04 via WebFetch: "Concerts in Gold Coast", "Currently
+      there are 93 upcoming events", visible from 5 Dec 2026 to 29 Jan 2027
+      (Spilt Milk 13 Dec, Tenacity at The Star 15 Dec, The Cat Empire at HOTA
+      23 Jan 2027). Note the id 26785; 26791 is not this metro.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: citywide/allevents
+    name: AllEvents (Gold Coast)
+    category: citywide
+    kind: aggregator
+    status: provisional
+    url: https://allevents.in/gold-coast/all
+    tags: [ aggregator, community ]
+    cadence: weekly
+    hints: |
+      Scraped from Facebook events and ticketing sites, so wide but noisy, with
+      "Featured" paid placements repeated at the top. Times are sometimes wrong
+      (a 9am and a 7pm for the same event); prefer the organiser's own page
+      where one exists. Separate city pages exist for Coolangatta
+      (allevents.in/coolangatta/all), Broadbeach and Surfers Paradise. NYE rows
+      include a drone show at North Burleigh Surf Life Saving Club.
+    notes: |
+      Verified 2026-12-04: titled "All Events in Gold Coast, Today and Upcoming
+      Events in Gold Coast", listing events from 12 Dec 2026 (Spilt Milk 13 Dec,
+      Surfers Paradise Christmas Twilight Markets) to NYE 2026.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: citywide/weekend-edition-gold-coast
+    name: The Weekend Edition Gold Coast
+    category: citywide
+    kind: aggregator
+    status: provisional
+    url: https://www.indailyqld.com.au/theweekendedition-goldcoast/events
+    homepage: https://www.indailyqld.com.au/theweekendedition-goldcoast
+    tags: [ media, food-drink, culture ]
+    cadence: weekly
+    hints: |
+      Now part of InDaily Queensland (theweekendedition.com.au redirects into
+      indailyqld.com.au). The events page shows a few "Highlights" in HTML and
+      loads the upcoming list by JavaScript; also read the latest weekend
+      round-up articles on the homepage, which are its real what's-on.
+    notes: |
+      Verified 2026-12-04: titled "What's On Archives - The Weekend Edition Gold
+      Coast"; three highlights visible (Queen: It's a Kinda Magic 30-31 Dec,
+      Jones & Co festive nights to 10 Dec); the upcoming list did not render to
+      a fetcher.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: citywide/must-do-gold-coast
+    name: Must Do Gold Coast
+    category: citywide
+    kind: aggregator
+    status: provisional
+    url: https://www.mustdogoldcoast.com/whats-on
+    homepage: https://www.mustdogoldcoast.com/
+    tags: [ tourism, guide ]
+    cadence: weekly
+    hints: |
+      A visitor guide whose what's-on mixes real events with accommodation
+      packages and restaurant promotions ("Spring into Paradise Resort until Sep
+      2027") — skip the offers. Paginated ?page=0, 1, 2... It also lists some
+      Brisbane events; drop those.
+    notes: |
+      Verified 2026-12-04: titled "Whats On At The Gold Coast | Must Do Gold
+      Coast", listing Brickman's Wonders of the World at HOTA (5 Dec 2026 - 3 May
+      2027) and Deck The Halls at the convention centre (12 Dec).
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: citywide/gold-coast-spots
+    name: Gold Coast Spots
+    category: citywide
+    kind: aggregator
+    status: provisional
+    url: https://goldcoastspots.com/events
+    tags: [ aggregator, community, grassroots ]
+    cadence: weekly
+    hints: |
+      Dense day-by-day list ("On this day Saturday 5 December") of small and
+      community events, many apparently imported from ticketing platforms — a
+      good net for gyms, board-game nights and club parties. Some rows say only
+      "Gold Coast, Queensland" with no venue; leave venue unset there. Expect
+      some private parties ("Nurse Nikki's 40th") that are not public events:
+      skip them.
+    notes: |
+      Verified 2026-12-04: titled "What's On in Gold Coast — Upcoming Events |
+      Gold Coast Spots", listing events daily from 5 Dec 2026 to 21 Mar 2027.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: citywide/gold-coast-point
+    name: Gold Coast Point
+    category: citywide
+    kind: aggregator
+    status: provisional
+    url: https://www.goldcoastpoint.com.au/events/
+    tags: [ guide, major-events, seasonal ]
+    cadence: monthly
+    hints: |
+      An editorial guide to the big and seasonal events — carols, Christmas
+      lights, Movie World's White Christmas (from 11 Dec), Magic Millions — with
+      date ranges, not a full calendar. Several entries are umbrella topics
+      ("Christmas Carols by Candlelight, multiple locations, 28 Nov - 20 Dec");
+      follow them to the individual carols rather than recording the umbrella as
+      an event.
+    notes: |
+      Verified 2026-12-04: titled "Gold Coast Events 2026 & 2027 | Festivals,
+      Sport & What's On", entries from 21 Nov 2026 to 6 Feb 2027.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+    address:
+      lat: -28.027087
+      lon: 153.425988
+
+  - id: citywide/broadbeach-gold-coast-guide
+    name: Broadbeach Gold Coast (events guide)
+    category: citywide
+    kind: aggregator
+    status: provisional
+    url: https://broadbeachgoldcoast.com.au/broadbeach-events-2026/
+    homepage: https://broadbeachgoldcoast.com.au/
+    area: Broadbeach
+    tags: [ guide, major-events, seasonal ]
+    cadence: monthly
+    hints: |
+      An independent visitor guide to Broadbeach, not the Broadbeach Alliance.
+      A single annual article with a table of the year's big Broadbeach events
+      (Blues on Broadbeach 13-16 May 2027, Gold Coast Marathon 3-4 July 2027,
+      the Coastal Markets at Kurrawa Park 1st and 3rd Sundays) and a section on
+      Christmas and NYE (two free fireworks displays off Kurrawa Park, 8pm and
+      midnight). The slug carries the year; look for a 2027 edition early in the
+      year. A companion page is /broadbeach-christmas-new-years-eve/.
+    notes: |
+      Verified 2026-12-04: titled "What's On in Broadbeach: Events Calendar
+      2026". Included because the Broadbeach Alliance's own domain
+      (broadbeachqld.com.au) does not resolve (ENOTFOUND from both curl and
+      WebFetch), leaving this as the only Broadbeach-specific listing found.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: citywide/griffith-university
+    name: Griffith University events calendar
+    category: citywide
+    kind: listing
+    status: provisional
+    url: https://events-calendar.griffith.edu.au/
+    area: Southport
+    tags: [ university, talks, free ]
+    cadence: weekly
+    hints: |
+      One calendar for every Griffith campus; most entries are at Nathan or
+      South Bank in Brisbane. Keep only those whose location ends "(Gold Coast)"
+      — the Southport campus — or that are online and public. Much of it is
+      internal (student awards, staff training); keep public lectures,
+      exhibitions and open days. The search form has a campus field
+      (event-campus) for filtering. Quiet over the summer break.
+    notes: |
+      Verified 2026-12-04: griffith.edu.au/events redirects to
+      events-calendar.griffith.edu.au, titled "Events Calendar | Home page |
+      Griffith University"; the front page shows a 5 Dec 2026 event at Nathan
+      and no Gold Coast entries on that page.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: citywide/bond-university
+    name: Bond University events
+    category: citywide
+    kind: listing
+    status: provisional
+    url: https://bond.edu.au/news-and-events/events
+    area: Robina
+    tags: [ university, talks, film ]
+    cadence: weekly
+    hints: |
+      Mostly prospective-student sessions and internal events; keep the public
+      ones — Centrescreen film nights at the Basil Sellers Theatre (10 Dec 2026),
+      lectures, exhibitions. Drop information sessions and student pop-ups.
+    notes: |
+      Verified 2026-12-04: bond.edu.au/events redirects here, titled "Events |
+      Bond University | Australia", listing events from 23 Nov 2026 to March
+      2027 (Centrescreen 10 Dec, Parents Welcome Lunch 12 Jan 2027).
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: citywide/southern-cross-university
+    name: Southern Cross University events
+    category: citywide
+    kind: listing
+    status: provisional
+    url: https://www.scu.edu.au/engage/events/
+    area: Bilinga
+    tags: [ university, talks ]
+    cadence: monthly
+    hints: |
+      All campuses on one page with a "Gold Coast" section; read only that
+      section and public online events. Mostly academic workshops; the Gold
+      Coast section's next entry was May 2027 (Pitch for Impact) when checked.
+    notes: |
+      Verified 2026-12-04: scu.edu.au/events redirects here, titled "Upcoming
+      Events - Southern Cross University", with an online section (9 Dec 2026
+      to 21 Jan 2027) and a Gold Coast section.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: citywide/mccgc
+    name: Multicultural Communities Council Gold Coast
+    category: citywide
+    kind: organiser
+    status: provisional
+    url: https://www.mccgc.org.au/events/
+    homepage: https://www.mccgc.org.au/
+    tags: [ multicultural, community, free ]
+    cadence: monthly
+    hints: |
+      Runs multicultural community events (youth prom night, cultural
+      festivals) into other people's venues, written up as prose posts with a
+      "Date: / Time: / Location:" block. A separate community calendar is at
+      /news/calendar/ but showed no dated entries when checked.
+    notes: |
+      Verified 2026-12-04: mccgc.com.au redirects to mccgc.org.au; /events/
+      shows one event, Thread Count: Global on 6 Nov 2026 at Griffith
+      University Southport (now past). Low volume; included as the city's main
+      multicultural organiser.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: citywide/whats-on-tweed
+    name: What's On Tweed
+    category: citywide
+    kind: aggregator
+    status: provisional
+    url: https://whatsontweed.com.au/
+    homepage: https://visitthetweed.com.au/whats-on/
+    area: Tweed Heads
+    tags: [ aggregator, nsw, cross-border ]
+    cadence: weekly
+    hints: |
+      The Tweed Shire's events calendar, across the border in NSW; Visit The
+      Tweed's "All events" links here. Keep Tweed Heads, Banora Point and the
+      Tweed Coast (Kingscliff, Cabarita) within the radius and drop
+      Murwillumbah and the valley if beyond it. NSW is on daylight saving from
+      October to April, an hour ahead of Queensland: record times as stated and
+      note the timezone. Category pages exist, e.g. /category/community-family.
+    notes: |
+      Not verified 2026-12-04: curl and WebFetch both get 202 with an empty
+      body (a bot challenge). The URL is the one linked from
+      visitthetweed.com.au/whats-on/ and from the Tweed Shire Council's event
+      hub. Visit The Tweed's own /whats-on/major-events/ page is stale (2024-25
+      dates only) and its /gig-guide/ renders nothing, so neither is catalogued.
+    addedAt: "2026-12-04"
+
+  - id: citywide/visit-scenic-rim
+    name: Visit Scenic Rim events
+    category: citywide
+    kind: listing
+    status: provisional
+    url: https://www.visitscenicrim.com.au/whats-on/events/
+    area: Tamborine Mountain
+    tags: [ tourism, hinterland, markets ]
+    cadence: monthly
+    hints: |
+      The Scenic Rim council's tourism listing. Tamborine Mountain and Tamborine
+      are inside the radius; Beaudesert, Boonah and the western Scenic Rim are
+      not — drop those. Light volume; markets are monthly recurring (Tamborine
+      Community Country Markets, third Sunday).
+    notes: |
+      Verified 2026-12-04: visitscenicrim.com.au/events redirects here, titled
+      "Events - Scenic Rim", showing Tamborine Community Country Markets on
+      17 Jan 2027. The council's own scenicrim.qld.gov.au/events returns Access
+      Denied. escapetotamborinemountain.com.au/events-calendar/ was checked and
+      left out: its dated entries stop in March 2025.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"

@@ -1,0 +1,273 @@
+schema: whazzon.catalogue/1
+category: comedy
+label: Comedy
+description: >-
+  Stand-up on the Gold Coast: the weekly rooms run by local promoters at HOTA, the casino, breweries and bars, the March GC Laughs festival, touring comedians at HOTA, the pubs and the Tweed Heads club showroom, the national festival roadshows, and the ticketing guides that carry the small rooms.
+sources:
+  - id: comedy/based-comedy
+    name: Based Comedy
+    category: comedy
+    kind: organiser
+    status: provisional
+    url: https://basedcomedy.com.au/
+    tags: [ stand-up, weekly, showcase, free ]
+    cadence: weekly
+    hints: |
+      The Gold Coast's main comedy promoter, with several weekly rooms on one dated list:
+      - Comedy Underground Saturday Showcase - Saturdays 7pm, The Basement at HOTA
+        (set venue.sourceId comedy/hota).
+      - Sunday Night Comedy - Sundays 6.30pm, Atrium Bar at The Star Gold Coast,
+        free and walk-in.
+      - Friday Night Comedy - Fridays, Madocke Beer Brewing Co, Ashmore (also
+        catalogued as comedy/madocke-beer-brewing; this source is the better dated
+        list). Paused over Christmas; listed again from Fri 15 Jan 2027 at 5.30pm.
+      Each weekly room is a recurring occurrence, not one event per week, unless a
+      date carries a named headliner. The Avenue (Surfers) Wednesday room has gone
+      - its show page now returns 403 and The Avenue's site has expired.
+    notes: |
+      Verified 2026-12-04: homepage lists Comedy Underground (Sat 5, 12, 19, 26 Dec 2026),
+      Atrium Bar Sunday Night Comedy (Sun 6, 13, 20, 27 Dec) and Madocke Friday
+      Night Comedy from 15 Jan 2027.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: comedy/hota
+    name: HOTA, Home of the Arts - comedy
+    category: comedy
+    kind: venue
+    status: provisional
+    url: https://hota.com.au/events?category=comedy
+    homepage: https://hota.com.au/
+    area: Bundall
+    address:
+      street: 135 Bundall Rd
+      city: Surfers Paradise
+      postcode: "4217"
+      country: Australia
+      lat: -28.001226
+      lon: 153.416691
+    tags: [ major, touring, arts-centre ]
+    cadence: weekly
+    hints: |
+      Touring stand-up and festival roadshows in HOTA's theatres. The comedy filter is
+      paginated ("10 of 12"); read page 2. Theatre items tagged comedy (Christmas
+      Carol Goes Wrong, Murder She Didn't Write) belong to theatre/hota; skip them.
+      The weekly Comedy Underground Saturday Showcase here is a long run (to 1 Jan
+      2027 as currently listed); comedy/based-comedy is the better source for it.
+      Christmas: Christmas Comedy Gala Fri 18 Dec 2026 (presented by GC Laughs).
+      2027: Toni and Ryan live podcast 31 Jan; Thomas Green 27 Feb; MICF Roadshow
+      1 May; Guy Montgomery 7 May; Urzila Carlson 6 Jun.
+    notes: |
+      Verified 2026-12-04: /events?category=comedy lists 12 items from 5 Dec 2026 to
+      19 Jun 2027 (10 shown on page 1). Address from the hota.com.au footer.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: comedy/gc-laughs
+    name: GC Laughs Festival
+    category: comedy
+    kind: festival
+    status: provisional
+    url: https://gclaughs.com.au/
+    area: Bundall
+    tags: [ festival, stand-up, touring ]
+    cadence: monthly
+    hints: |
+      The Gold Coast's own comedy festival, held in March, mostly at HOTA. The site
+      keeps the past year's programme visible alongside new dates; take only dates
+      after the harvest date. Between festivals it promotes one-off galas -
+      Christmas Comedy Gala, Fri 18 Dec 2026, 8pm, HOTA. The 2027 programme should
+      appear in early 2027.
+    notes: |
+      Verified 2026-12-04: homepage lists the Christmas Comedy Gala (18 Dec 2026, HOTA) above
+      the 2026 festival programme (13-22 Mar 2026: Lizzy Hoo, Luke Heggie, Zoe
+      Coombs Marr and others).
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: comedy/gold-coast-comedy-club
+    name: Gold Coast Comedy Club
+    category: comedy
+    kind: organiser
+    status: provisional
+    url: https://www.trybooking.com/au/event/1653783
+    area: Surfers Paradise
+    tags: [ stand-up, weekly, showcase ]
+    cadence: weekly
+    hints: |
+      Thursday-night showcase (national headliners plus local comics, MC Sean
+      "Flan" Flanagan) in the Illusions Magic Theatre, Cavill Lane - set
+      venue.sourceId theatre/illusions-magic-theatre. The TryBooking page is one
+      event with a date picker, run 1 Oct - 17 Dec 2026; record it as recurring. A
+      2027 run will probably be a new TryBooking event id, so if this page has
+      ended, say so in notes rather than reporting the club closed.
+    notes: |
+      Verified 2026-12-04: TryBooking page "GOLD COAST COMEDY CLUB" gives Thursday 1 October -
+      Thursday 17 December 2026 at Illusions Magic Theatre, Level 1, 3113 Surfers
+      Paradise Blvd. No website of its own found.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: comedy/mr-pps-comedy-club
+    name: Mr PP's Comedy Club
+    category: comedy
+    kind: venue
+    status: provisional
+    url: https://www.mrpps.com/
+    area: Southport
+    address:
+      street: 43 Nerang Street
+      city: Southport
+      postcode: "4215"
+      country: Australia
+      lat: -27.967612
+      lon: 153.413432
+    tags: [ stand-up, monthly, afternoon ]
+    cadence: monthly
+    hints: |
+      Monthly Sunday-afternoon comedy (12-3pm) at a rooftop and laneway bar, with a
+      different host each month. The What's On block on the homepage links to
+      /event-details/<slug> pages; tickets also on Eventbrite. Last show of 2026:
+      Sun 27 Dec, hosted by Andrew Roper, $15 including a drink. /events is a 404.
+    notes: |
+      Verified 2026-12-04: homepage What's On lists "Mr PP's Comedy Club - December, hosted
+      by Andrew Roper", Sunday 27 December 2026. Address from the page footer.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: comedy/next-stop-comedy
+    name: Next Stop Comedy (Burleigh Heads & Surfers)
+    category: comedy
+    kind: organiser
+    status: provisional
+    url: https://www.nextstopcomedy.com/comedy/burleigh-heads-qld
+    tags: [ stand-up, touring, pub ]
+    cadence: weekly
+    hints: |
+      National touring-showcase promoter with Gold Coast dates at Mo's Desert
+      Clubhouse (6/36 Central Dr, Burleigh Heads), Pink Monkey (1712 Gold Coast Hwy,
+      Burleigh) and Waxy's Irish Pub (Surfers Paradise). The Burleigh page has a
+      "Comedy Near Burleigh Heads" block holding the Surfers dates. NYE: Pink Monkey,
+      Thu 31 Dec 2026, 6pm.
+    notes: |
+      Verified 2026-12-04: page lists Pink Monkey 31 Dec 2026, Mo's Desert Clubhouse 9 Jan and
+      13 Feb 2027, and Waxy's Irish Pub 22 Jan and 19 Mar 2027.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: comedy/kings-of-comedy-surfers-paradise
+    name: Kings of Comedy's Gold Coast Comedy Club
+    category: comedy
+    kind: organiser
+    status: provisional
+    url: https://www.eventbrite.com.au/e/kings-of-comedys-gold-coast-comedy-club-tickets-512739446487
+    area: Surfers Paradise
+    tags: [ stand-up, adults-only ]
+    cadence: monthly
+    hints: |
+      An 18+ showcase at the Oaks Gold Coast Hotel, 2801 Gold Coast Hwy. One
+      Eventbrite listing with "multiple dates" in a date picker that a plain fetch
+      does not show. If no current dates can be read, record nothing and say so.
+    notes: |
+      Partly verified 2026-12-04: the Eventbrite page answers 200 and describes the room and
+      venue, but neither curl nor WebFetch could see whether any dates fall after
+      4 Dec 2026. Search results suggested dates ran into early 2026, so it may have
+      lapsed.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: comedy/mermaid-waters-hotel
+    name: Mermaid Waters Hotel
+    category: comedy
+    kind: venue
+    status: provisional
+    url: https://www.mermaidwatershotel.com.au/whats-on/
+    area: Mermaid Waters
+    tags: [ pub, touring, stand-up ]
+    cadence: monthly
+    hints: |
+      Pub that books touring comedians into its function room. The page needs
+      JavaScript and showed no events to a fetcher; the events block is on the home
+      page (/#home-whats-on-section). Known: Troy Kinne and Monty Franklin, Sat
+      12 Dec 2026, 7.30pm.
+    notes: |
+      Partly verified 2026-12-04: /whats-on/ and the homepage answer 200 but render their
+      events in JavaScript. The Troy Kinne and Monty Franklin date is confirmed by the
+      council's whatsongoldcoast.au listing. Isaac Butterfield played here
+      19-20 Sept 2026 (per Bandsintown).
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: comedy/brisbane-comedy-festival
+    name: Brisbane Comedy Festival (Gold Coast roadshow)
+    category: comedy
+    kind: festival
+    status: provisional
+    url: https://www.brisbanecomedyfestival.com/
+    tags: [ festival, touring, stand-up ]
+    cadence: quarterly
+    hints: |
+      A Brisbane festival, catalogued for its first regional leg: the 2027 programme
+      includes The Star Gold Coast as a venue (the Roadshow, 21-22 Apr 2027, with the
+      Gold Coast night reported as 22 Apr). Use the venue filter "The Star Gold
+      Coast" and take only those dates; the main festival (19 Apr - 23 May 2027) is
+      in Brisbane and out of scope. The full lineup is due in February 2027.
+    notes: |
+      Verified 2026-12-04: homepage venue filter includes "The Star Gold Coast" and lists the
+      Brisbane Comedy Festival Roadshow on 21-22 Apr. Tickets on sale from 4 Dec 2026.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: comedy/micf-roadshow
+    name: Melbourne International Comedy Festival Roadshow
+    category: comedy
+    kind: festival
+    status: provisional
+    url: https://www.comedyfestival.com.au/roadshow/
+    tags: [ festival, touring, stand-up ]
+    cadence: quarterly
+    hints: |
+      The national roadshow; its Gold Coast date is at HOTA - Sat 1 May 2027. Only
+      record the Gold Coast (and Tweed Heads) stops. RAW Comedy heats for the Gold
+      Coast are also run under this festival in early 2027.
+    notes: |
+      Verified 2026-12-04: /roadshow/ answers 200 with the roadshow description; the 1 May
+      2027 HOTA date was read off HOTA's comedy listing, not this page.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: comedy/festlio-gold-coast-comedy
+    name: Festlio - Gold Coast comedy
+    category: comedy
+    kind: aggregator
+    status: provisional
+    url: https://festlio.com/city/gold-coast/comedy
+    tags: [ aggregator ]
+    cadence: weekly
+    hints: |
+      A third-party guide with 33 comedy listings. It also files theatre comedies
+      (Christmas Carol Goes Wrong) under comedy; leave those to theatre.
+    notes: |
+      Verified 2026-12-04: page reads "Comedy in Gold Coast ... 33 events".
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: comedy/eventbrite-gold-coast-comedy
+    name: Eventbrite - Gold Coast comedy
+    category: comedy
+    kind: aggregator
+    status: provisional
+    url: https://www.eventbrite.com.au/d/australia--gold-coast/comedy/
+    tags: [ aggregator, ticketing, independent ]
+    cadence: weekly
+    hints: |
+      Where the small rooms sell tickets: Mr PP's, the December GC Comedy Showcase at
+      SPEC bar & tapas in Miami (Fri 11 Dec 2026), Day Off Comedy's Brazilian nights
+      and others. The "Gold Coast" search area includes Brisbane (Good Chat Comedy
+      Club at Petrie Terrace, Red Hot Comedy Club, Big Fork Theatre); read the suburb
+      on each card and drop anything outside the radius.
+    notes: |
+      Verified 2026-12-04: page lists the December GC Comedy Showcase (SPEC bar & tapas,
+      Miami, 11 Dec) and Mr PP's Comedy Club (27 Dec) among many Brisbane events.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"

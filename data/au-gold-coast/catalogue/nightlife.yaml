@@ -1,0 +1,791 @@
+schema: whazzon.catalogue/1
+category: nightlife
+label: Nightlife
+description: >-
+  Clubs, DJ nights, rooftop and beach-club sessions, late bars with a programme, queer nights and the club-night promoters, from the Orchid Avenue strip in Surfers Paradise down through Broadbeach, Mermaid and Burleigh to Kirra. Live bands in pubs and band rooms are in music; cabaret dinner shows are in theatre.
+sources:
+  # --- Surfers Paradise: Orchid Avenue and Cavill Avenue ---------------------
+  - id: nightlife/the-bedroom
+    name: The Bedroom
+    category: nightlife
+    kind: venue
+    status: provisional
+    url: https://bedroomgc.au/events/
+    homepage: https://bedroomgc.au/
+    area: Surfers Paradise
+    address:
+      street: 26 Orchid Avenue
+      city: Surfers Paradise
+      postcode: "4217"
+      lat: -27.999999
+      lon: 153.429341
+    tags: [ nightclub, commercial, orchid-avenue, artesian-hospitality ]
+    cadence: weekly
+    hints: |
+      The strip's biggest commercial club, run by Artesian Hospitality (same
+      group as Tempo, Havana and Cali Beach). /events/ mixes one-off events with
+      undated weekly nights (Mondays, Tuesdays, Wednesdays, Thursday "Uni
+      Night", Fridays, Saturdays, Hospo Nights): record those as recurring, not
+      one event per week.
+      One-offs as of December 2026: Spilt Milk official after-party (Spilt Milk
+      Gold Coast is Sun 13 Dec 2026), "Class Dismissed", and a New Year's Eve
+      party. Event cards often carry no date on the listing page; open the
+      event page for it.
+    notes: |
+      Verified 2026-12-04: /events/ is titled "What's On | The Bedroom Nightclub
+      Gold Coast" and lists Spilt Milk Official After Party, New Year's Eve,
+      Class Dismissed and the weekly nights. Address from the operator's venue
+      page (artesiancorp.com/venues/bedroom/), not the club's own site.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: nightlife/tempo
+    name: TEMPO Nightclub
+    category: nightlife
+    kind: venue
+    status: provisional
+    url:
+      - role: listings
+        url: https://tempoclub.au/events/
+      - role: feed
+        url: https://tempoclub.au/events/feed/
+        note: WordPress RSS of the event posts; titles and links only, no event dates
+    homepage: https://tempoclub.au/
+    area: Surfers Paradise
+    address:
+      street: 3173 Surfers Paradise Boulevard
+      city: Surfers Paradise
+      postcode: "4217"
+      lat: -27.999698
+      lon: 153.428855
+    tags: [ nightclub, techno, house, electronic, late, artesian-hospitality ]
+    cadence: weekly
+    hints: |
+      Bills itself as "Gold Coast's home of techno". Weekly FRIDAY and SATURDAY
+      ("Nexus", techno/hard techno) run 10pm to 6–7am: record as recurring.
+      Headliners and specials appear as separate event posts. Ticketed events
+      link out to Moshtix — the NYE event is "Nexus NYE 12 Hours Rave",
+      Thursday 31 December 2026; take the date from the Moshtix page if the
+      venue page omits it.
+    notes: |
+      Verified 2026-12-04: /events/ lists NEW YEAR'S EVENT (Thursday 31st
+      December), FRIDAY and SATURDAY, with address 3173 Surfers Paradise Blvd
+      and hours Fri 10pm–6am, Sat 10pm–7am. /events/feed/ answers with RSS.
+      The old Sin City domain (sincitynightclub.com.au) now redirects to
+      tempoclub.au, so Sin City is not catalogued separately.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: nightlife/havana-rnb
+    name: Havana RnB Nightclub
+    category: nightlife
+    kind: venue
+    status: provisional
+    url: https://havanarnb.com.au/events/
+    homepage: https://havanarnb.com.au/
+    area: Surfers Paradise
+    tags: [ nightclub, rnb, hip-hop, artesian-hospitality ]
+    cadence: weekly
+    hints: |
+      RnB and hip-hop club. Weekly Fridays and Saturdays (9pm–3am): record as
+      recurring. One-offs as of December 2026: New Year's Eve at Havana and the
+      Spilt Milk official after-party (13 Dec 2026). The listing page does not
+      print dates for one-offs; open each event page.
+    notes: |
+      Verified 2026-12-04: /events/ lists New Year's Eve at HAVANA, Spilt Milk
+      Official After Party, Fridays and Saturdays. No street address on the
+      fetched pages; left out.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+    address:
+      lat: -27.999999
+      lon: 153.429341
+
+  - id: nightlife/mamacita
+    name: MAMACITA Nightclub
+    category: nightlife
+    kind: venue
+    status: provisional
+    url: https://mamacitanightclub.com/
+    area: Surfers Paradise
+    address:
+      street: 3–15 Orchid Avenue
+      city: Surfers Paradise
+      postcode: "4217"
+      lat: -28.001102
+      lon: 153.429997
+    tags: [ nightclub, latin, reggaeton, afrobeats, orchid-avenue ]
+    cadence: weekly
+    hints: |
+      Jungle, Afro, Spanish and reggaeton club; open Fri–Sun 9pm–3am per the
+      site's JSON-LD. The site is a client-rendered single-page app: a plain
+      fetch returns an empty shell with only the JSON-LD block. If no events are
+      readable, record a fetch with no events rather than guessing.
+    notes: |
+      Verified 2026-12-04: the homepage answers 200, titled "MAMACITA Nightclub
+      – Surfers Paradise", describing itself as "Gold Coast's newest
+      nightclub". The body is JS-rendered, so no programme was visible. Address
+      is from the page's own JSON-LD. The same address (3–15 Orchid Ave) is
+      given for Retro's in third-party listings, so the two may share a building.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: nightlife/elsewhere
+    name: elsewhere
+    category: nightlife
+    kind: venue
+    status: provisional
+    url:
+      - role: listings
+        url: https://www.elsewherebar.com/events
+      - role: feed
+        url: https://www.elsewherebar.com/events?format=rss
+        note: Squarespace RSS of the events collection
+    homepage: https://www.elsewherebar.com/
+    area: Surfers Paradise
+    tags: [ club, electronic, house, techno, independent, cavill-avenue ]
+    cadence: weekly
+    hints: |
+      The strip's independent electronic room, above Cavill Avenue. A
+      Squarespace events collection with start and end times (doors 9pm, close
+      3:30am). Mostly touring and local DJs; also occasional under-18 nights
+      ("secondspace u18") and early "parents night" sessions — keep those, but
+      the u18 nights are not 18+ club nights.
+      NYE as of December 2026: "nye 2027 – drinks 'till 5am". Also lists
+      DUSKY (signals tour) and Louis The Child (USA). The /nights page carries
+      only a featured subset plus resident DJ bios; use /events.
+    notes: |
+      Verified 2026-12-04: /events lists dated nights from Sat 5 Dec 2026
+      (sixten, secondspace u18 10 Dec, RTK Tarantino 11 Dec, Torren Foot 12
+      Dec, parents night 18 Dec, hasvat informant, marten lou) and the RSS feed
+      at ?format=rss returns the same items plus NYE 2027, DUSKY, John Course
+      and Louis The Child. ?format=ical does not answer with iCalendar, so no
+      ics route.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: nightlife/cali-beach
+    name: Cali Beach Club
+    category: nightlife
+    kind: venue
+    status: provisional
+    url: https://www.calibeach.com.au/cali-beach-club/events/
+    homepage: https://www.calibeach.com.au/
+    area: Surfers Paradise
+    address:
+      street: 21a Elkhorn Avenue
+      city: Surfers Paradise
+      lat: -27.9987
+      lon: 153.427426
+    tags: [ beach-club, rooftop, day-club, pool-party, artesian-hospitality ]
+    cadence: weekly
+    hints: |
+      Rooftop pool and beach club. The events page lists each dated instance of
+      its weekly sessions ("Cali After Dark" Fri/Sat, "Cali Day Club" Sat,
+      "Sunday Sesh") several weeks ahead — collapse these into recurring
+      occurrences rather than one event per date.
+      New Year's Eve 2026 white party (Thu 31 Dec, from 7pm, DJs all night,
+      tickets $59–$179) has its own page at /event/new-years-eve-2026/.
+      The /events/ path without the cali-beach-club segment is the winter
+      ("Wintersun") programme, empty until it returns.
+    notes: |
+      Verified 2026-12-04: /cali-beach-club/events/ lists dated sessions from
+      Fri 4 Dec 2026 (Cali After Dark, Cali Day Club, Sunday Sesh) through late
+      December. Address from the site footer of /events/ (21a Elkhorn Ave,
+      Surfers Paradise).
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: nightlife/lulu-rooftop
+    name: Lulu Rooftop & Bar
+    category: nightlife
+    kind: venue
+    status: provisional
+    url: https://lulurooftopbar.com.au/whats-on/
+    homepage: https://lulurooftopbar.com.au/
+    area: Surfers Paradise
+    address:
+      street: Level 2, 4 Orchid Avenue
+      city: Surfers Paradise
+      postcode: "4217"
+      lat: -28.001762
+      lon: 153.429462
+    tags: [ rooftop, dj, orchid-avenue ]
+    cadence: weekly
+    hints: |
+      Rooftop bar that turns into a club. DJs Wed–Thu from 6pm, Fri–Sat from
+      2pm, Sun 1–4pm and 6pm till late; weekly strands (RnB Fridays, Throwback
+      Thursdays, Sunset Soul Wednesdays, Saturday Rooftop Sessions) are
+      recurring. Skip food and booking promos (bottomless brunch, "No Set Spend
+      on Sundays"), which are offers rather than events.
+      Upcoming as of December 2026: Christmas Eve Throwbacks (Thu 24 Dec),
+      Friendsmas Bottomless Brunch (Sun 27 Dec), Hottest 100 Listening Party
+      (Sat 23 Jan 2027). NYE has its own page at /new-years-eve/.
+    notes: |
+      Verified 2026-12-04: /whats-on/ shows the weekly DJ schedule and
+      "Upcoming events" (Schoolies HQ to 6 Dec, Christmas Eve Throwbacks 24 Dec,
+      Friendsmas 27 Dec, Hottest 100 party 23 Jan). Address from the page.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: nightlife/the-island-rooftop
+    name: The Island Rooftop
+    category: nightlife
+    kind: venue
+    status: provisional
+    url: https://theislandgoldcoast.com.au/whats-on/
+    homepage: https://theislandgoldcoast.com.au/the-island-rooftop/
+    area: Surfers Paradise
+    tags: [ rooftop, dj, latin, hotel-bar ]
+    cadence: weekly
+    hints: |
+      What's On covers the whole hotel: The Island Rooftop and Goldie's sports
+      bar. Nightlife here is the rooftop: Salsa City (live Latin trio with DJ
+      Richie, every Thursday), Margs & Margs Fridays with resident DJs, and
+      Sunday rooftop sessions. Leave out sport screenings, lunch deals and
+      competitions. Entries are cards with no dates on the index; open each.
+      NYE 2026 runs three parties across three levels (Island Rooftop, Island
+      Penthouse, Laneway Lights) from 8pm, Thu 31 Dec.
+    notes: |
+      Verified 2026-12-04: /whats-on/ lists New Year's Eve, Duelling Pianos,
+      Salsa City, Margs & Margs Friday, Christmas Day Lunch and sports items.
+      Address not shown on the fetched page; omitted.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+    address:
+      lat: -28.002982
+      lon: 153.428476
+
+  - id: nightlife/stingray-lounge
+    name: Stingray Lounge (QT Gold Coast)
+    category: nightlife
+    kind: venue
+    status: provisional
+    url: https://www.qthotels.com/gold-coast/venues/stingray-lounge/
+    area: Surfers Paradise
+    tags: [ lounge-bar, dj, hotel-bar ]
+    cadence: monthly
+    hints: |
+      Hotel lounge bar with a dance floor. The QT page is a venue description,
+      not a calendar: expect few or no dated events. Third-party guides say a
+      resident DJ plays Fri and Sat from 6pm — record that only if the page
+      itself says so. NYE 2026 is billed "House of Indulgence" (Thu 31 Dec,
+      from 7pm, $40–$179) per Urban List; look for it on the QT site.
+    notes: |
+      Verified 2026-12-04: the page answers 200 and describes Stingray Lounge
+      ("a famed Gold Coast Lounge Bar … seven lounge-style booths … dance
+      floor") but lists no events.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: nightlife/the-cavill-hotel
+    name: The Cavill Hotel
+    category: nightlife
+    kind: venue
+    status: provisional
+    url: https://thecavillhotel.com.au/whats-on/
+    homepage: https://thecavillhotel.com.au/
+    area: Surfers Paradise
+    address:
+      street: 46 Cavill Avenue
+      city: Surfers Paradise
+      postcode: "4217"
+      lat: -28.001791
+      lon: 153.427105
+    tags: [ pub, late, cavill-avenue ]
+    cadence: weekly
+    hints: |
+      Late pub on Cavill Avenue (trades 11am–late). The what's-on page is mostly
+      weekly specials (pool comp, music bingo, poker): record the entertainment
+      nights as recurring and leave out food deals. Promoters hire it for
+      after-parties sold on Eventbrite (e.g. "Baile Rave after party", Sat 5 Dec
+      2026; a Christmas Eve game show, Thu 24 Dec) that do not appear on the
+      venue's own page — the Eventbrite aggregator source catches those.
+    notes: |
+      Verified 2026-12-04: /whats-on/ answers with "Weekly Specials" (Free Pool,
+      Monday Pool Comp, Wednesday Music Bingo, Thursday Poker) and the address
+      46 Cavill Ave, Surfers Paradise QLD 4217.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: nightlife/cocktails-nightclub
+    name: Cocktails Nightclub
+    category: nightlife
+    kind: venue
+    status: provisional
+    url: https://www.facebook.com/Cocktails.Surfers
+    area: Surfers Paradise
+    tags: [ nightclub, commercial, orchid-avenue ]
+    cadence: monthly
+    hints: |
+      Facebook page only; usually unreadable to a fetcher. Record a failed fetch
+      rather than inventing a programme.
+    notes: |
+      Not verified 2026-12-04: cocktailsnightclub.com.au redirects to this
+      Facebook page, which returned an error to the fetcher. Guides call it the
+      strip's longest-running club (since 1989), but whether it still trades
+      could not be confirmed. Candidate for status review.
+    addedAt: "2026-12-04"
+    address:
+      lat: -28.000826
+      lon: 153.429714
+
+  # --- Main Beach ------------------------------------------------------------
+  - id: nightlife/yot-club
+    name: YOT Club (Gold Coast)
+    category: nightlife
+    kind: venue
+    status: provisional
+    url:
+      - role: listings
+        url: https://yotclub.com.au/events/
+      - role: api
+        url: https://yotclub.com.au/wp-json/tribe/events/v1/events
+        note: The Events Calendar REST API; covers Brisbane and Gold Coast, filter on venue "YOT Club Gold Coast"
+      - role: ics
+        url: https://yotclub.com.au/events/?ical=1
+    homepage: https://yotclub.com.au/
+    area: Main Beach
+    tags: [ boat-party, club-night, day-club, rnb ]
+    cadence: weekly
+    hints: |
+      A floating club: party cruises on the Broadwater. The calendar mixes the
+      Brisbane river boat and the Gold Coast boat; keep only events whose venue
+      is "YOT Club Gold Coast" (Brisbane is out of area).
+      Gold Coast strands: R&B Nights (Fri), YOT Beach Club (Sat day),
+      YOT Night Club (Sat night), Sunday Spritz. Specials as of December 2026:
+      NYE White & Shimmer 2026 (Thu 31 Dec, 8:30pm) and the Cowboy Cruise
+      (Sat 23 Jan 2027).
+    notes: |
+      Verified 2026-12-04: /events/ is titled "Events from December 5 – January
+      8, 2027"; the tribe API returned dated events including R&B Nights | Gold
+      Coast (11 Dec), YOT Night Club | Gold Coast (12 Dec), Sunday Spritz |
+      Gold Coast (27 Dec) and NYE White & Shimmer 2026 | GOLD COAST (31 Dec);
+      ?ical=1 returned a VCALENDAR with 30 events. Departure point not read off
+      the venue's own page, so no address.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  # --- Broadbeach --------------------------------------------------------------
+  - id: nightlife/the-star-gold-coast-bars
+    name: The Star Gold Coast — bars (Atrium Bar, Garden Kitchen & Bar)
+    category: nightlife
+    kind: venue
+    status: provisional
+    url: https://www.star.com.au/goldcoast/bars
+    homepage: https://www.star.com.au/goldcoast/whats-on
+    area: Broadbeach
+    tags: [ casino, bar, dj, late ]
+    cadence: weekly
+    hints: |
+      Casino bars: Atrium Bar (DJs at weekends) and Garden Kitchen & Bar
+      (open-air DJ sessions). Both /bars and /whats-on are client-rendered and a
+      plain fetch sees only the page title; try a browser user-agent or the
+      rendered page. Concerts at The Star's event centre belong in music.
+      As of December 2026: NYE booths and lounges at Atrium Bar (Thu 31 Dec,
+      from 8pm), "Not So Silent Night" Christmas ball, and NYE Bingo Loco at
+      The Star Event Centre (Eventbrite).
+    notes: |
+      Partly verified 2026-12-04: /goldcoast/bars answers 200, titled "Bars and
+      Nightlife Broadbeach | The Star Gold Coast", but the content is
+      JS-rendered and nothing beyond the title was readable. Programme details
+      above are from Urban List and Experience Gold Coast.
+    addedAt: "2026-12-04"
+
+  - id: nightlife/niecon-plaza-nightlife
+    name: Niecon Plaza nightlife (Love Nightlife, Amnesiia, The Envy Hotel)
+    category: nightlife
+    kind: listing
+    status: provisional
+    url: https://nieconplaza.com.au/niecon-nightlife/
+    area: Broadbeach
+    tags: [ nightclub, commercial ]
+    cadence: monthly
+    hints: |
+      Broadbeach's club cluster in one building off the Broadbeach Mall: Love
+      Nightlife (basement), Amnesiia and The Envy Hotel. The centre's page names
+      them but carries no dates; Love Nightlife posts only on Facebook
+      (facebook.com/LoveNightlifeBroadbeach). Expect this source to yield few
+      dated events — it is here so the clubs are not forgotten.
+      The host resets HTTP/2 connections; fetch with HTTP/1.1 or a browser.
+    notes: |
+      Verified 2026-12-04 (via WebFetch; curl got an HTTP/2 reset): the page
+      lists Love Nightlife – Broadbeach, Amnesiia ("Australia's Premier
+      Nightclub") and The Envy Hotel, with no event dates.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: nightlife/gennari-group
+    name: Gennari Group (The Loose Moose, Roosevelt Lounge, La Luna Beach Club)
+    category: nightlife
+    kind: organiser
+    status: provisional
+    url: https://gennarigroup.com.au/whats-on
+    homepage: https://gennarigroup.com.au/
+    area: Broadbeach
+    tags: [ bar, dj, beach-club, hospitality-group ]
+    cadence: weekly
+    hints: |
+      One what's-on page for the group's venues: The Loose Moose (Broadbeach;
+      Saturday DJ sessions 9pm–late, Sunday live music), Roosevelt Lounge
+      (DJs Fri and Sat from 8pm), La Luna Beach Club (Marina Mirage, Main
+      Beach; DJs and live music Fri–Sun), plus restaurants Koi Broadbeach,
+      Maggie Choo and MARE. Set the venue from each card. Leave out set-menu
+      and lunch offers; keep DJ and party nights, as recurring where weekly.
+      Card dates are publish dates, not event dates.
+      NYE 2026: La Luna Beach Club poolside party with Yolanda Be Cool (from
+      8pm), plus NYE at Roosevelt Lounge, The Loose Moose, Koi and Maggie Choo.
+    notes: |
+      Verified 2026-12-04: /whats-on lists Loose Moose Saturday Session ("Live
+      DJ sessions"), Roosevelt Lounge "Live DJ Friday + Saturday", La Luna
+      Beach Club "DJs & Live Music Line Up", and New Year's Eve entries for
+      Koi, Maggie Choo, Roosevelt Lounge and The Loose Moose.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  # --- Mermaid Beach -----------------------------------------------------------
+  - id: nightlife/hairy-marys
+    name: Hairy Mary's
+    category: nightlife
+    kind: venue
+    status: provisional
+    url: https://www.hairymarys.com.au/whats-on
+    homepage: https://www.hairymarys.com.au/
+    area: Mermaid Beach
+    tags: [ lgbtq, queer, drag, dj, bar ]
+    cadence: weekly
+    hints: |
+      Queer-owned café and bar, and the city's main LGBTQIA+ venue. Weekly
+      line-up is recurring: Wednesday trivia, Thursday open stage for queer
+      performers, Friday and Saturday DJs and shows from 7pm, Sunday markets and
+      a monthly comedy afternoon. Special events sit in a Squarespace events
+      list below ("Events List"), each with its own page under /events-list/.
+      As of December 2026: Christmas Markets, Sun 13 Dec 2026, 12–5pm.
+      /whats-on-events (seen in search results) is a 404; use /whats-on.
+    notes: |
+      Verified 2026-12-04: /whats-on shows the weekly line-up and an events list
+      with CHRISTMAS Markets on 13 December 2026. A search snippet mentioned
+      the address 7 Surfers Avenue; not seen on the fetched page, so omitted.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: nightlife/friends-of-friends
+    name: Friends of Friends (Sueño, Norté, Rick Shores)
+    category: nightlife
+    kind: organiser
+    status: provisional
+    url: https://www.friendsof.com.au/whats-on
+    homepage: https://www.friendsof.com.au/
+    area: Mermaid Beach
+    tags: [ rooftop, dj, hospitality-group ]
+    cadence: weekly
+    hints: |
+      Hospitality group whose Gold Coast venues include Sueño (rooftop bar
+      above Norté, Mermaid Beach) and Rick Shores (Burleigh Heads); it also runs
+      Brisbane venues (Central, Marlowe, Southside), which are out of area —
+      keep only Gold Coast venues. Nightlife here means Sueño rooftop DJ
+      parties; leave out dinners and set menus.
+      NYE 2026: "Noche de Sueño" rooftop party (from 8:30pm, DJs) and Rick
+      Shores' DJ cocktail party.
+    notes: |
+      Verified 2026-12-04: /whats-on answers 200, titled "What's On | Brisbane &
+      Gold Coast Events & Happenings"; the venue menu lists Central, Marlowe,
+      Norté, Rick Shores, Southside and Sueño. The norte.restaurant/sueno-home
+      URL given in directories redirects into this site.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  # --- Burleigh Heads ----------------------------------------------------------
+  - id: nightlife/burleigh-pavilion
+    name: Burleigh Pavilion (The Pav)
+    category: nightlife
+    kind: venue
+    status: provisional
+    url: https://www.thepavburleigh.com/whats-on
+    homepage: https://www.thepavburleigh.com/
+    area: Burleigh Heads
+    tags: [ beach-bar, dj, sunset-sessions ]
+    cadence: weekly
+    hints: |
+      Beachfront pavilion with The Tropic upstairs. Its big programme is
+      summer DJ sets. PAVFEST runs Wed 30 Dec 2026 – Sun 3 Jan 2027, one
+      headline DJ a day: Winston Surfshirt (30 Dec), Nimino (NYE, Thu 31 Dec,
+      ticketed), Barney Cools (1 Jan), Caleb Jackson (Sat 2 Jan), Alex Hayes
+      (Sun 3 Jan). Record PAVFEST as a run and each set as its own single.
+      The old burleighpavilion.com domain redirects here.
+    notes: |
+      Verified 2026-12-04: /whats-on (Webflow) lists PAV FEST "30th Dec – 3rd
+      Jan", Burleigh Pavilion NYE 2026 with Nimino, and the four other DJ sets.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: nightlife/naami
+    name: Naami
+    category: nightlife
+    kind: venue
+    status: provisional
+    url: https://www.naami.com.au/
+    area: Burleigh Heads
+    address:
+      street: 47 James Street
+      city: Burleigh Heads
+      lat: -28.089319
+      lon: 153.450744
+    tags: [ cocktail-bar, dj, small-bar, james-street ]
+    cadence: monthly
+    hints: |
+      Small cocktail bar that turns into a party: Fri–Sat, cocktails from 6pm,
+      DJs from 9pm, walk-ins only. The site has no events calendar; record the
+      Friday/Saturday DJ nights as recurring and expect nothing else.
+    notes: |
+      Verified 2026-12-04: homepage gives "47 James St, Burleigh Heads", "Open
+      Fri-Sat, 6pm-late", "Cocktails from 6pm, DJs from 9pm". No event listing.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: nightlife/justin-lane
+    name: Justin Lane
+    category: nightlife
+    kind: venue
+    status: provisional
+    url: https://justinlane.com.au/whats-on/
+    homepage: https://justinlane.com.au/home/
+    area: Burleigh Heads
+    address:
+      street: 1708–1710 Gold Coast Highway
+      city: Burleigh Heads
+      postcode: "4220"
+      lat: -28.088764
+      lon: 153.451542
+    tags: [ rooftop, dj, bar ]
+    cadence: weekly
+    hints: |
+      Multi-level pizzeria, bar and rooftop. Weekly rooftop "#pizzaparty" with
+      a DJ is recurring. What's On is a list of cards with no dates; open each
+      card's page for the date. Leave out dinners and long lunches unless they
+      are parties. A "New Year's Eve 2026" card exists.
+      The host resets HTTP/2 connections from curl; use WebFetch or HTTP/1.1.
+    notes: |
+      Verified 2026-12-04 via WebFetch (curl got an HTTP/2 stream reset): home
+      page gives the address and weekly rooftop DJ pizza party; /whats-on/
+      lists 8 undated cards including New Year's Eve 2026.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: nightlife/burleigh-block-party
+    name: Burleigh Block Party (Sunny Side Up)
+    category: nightlife
+    kind: festival
+    status: provisional
+    url: https://tickets.oztix.com.au/outlet/event/88080101-c0d6-4b2b-9727-679d4578be64
+    area: West Burleigh
+    tags: [ day-party, dj, electronic, summer ]
+    cadence: quarterly
+    hints: |
+      Annual post-Christmas day party at Burleigh Town Hotel, promoted by
+      Sunny Side Up. 2026 edition: Sunday 27 December 2026, 4pm, 18+, The
+      Jungle Giants (DJ set), Bag Raiders, Josh Butler (UK), Switch Disco (UK)
+      and locals. The URL is this year's Oztix event page and will go stale
+      after 27 Dec; no standing website for the event or promoter was found,
+      so look for next year's edition on Oztix or the Burleigh Town Hotel's
+      "Ticketed Shows" page.
+    notes: |
+      Verified 2026-12-04: the Oztix page is titled "BURLEIGH BLOCK PARTY feat.
+      Jungle Giants (DJ Set) + Bag Raiders Tickets at Burleigh Town Hotel (West
+      Burleigh, QLD)", Sunday 27 December 2026 4:00pm, 18+. The link came from
+      a Gold Coast Magazine article (10 Nov 2026).
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  # --- Coolangatta / Kirra -------------------------------------------------------
+  - id: nightlife/kirra-beach-house
+    name: Kirra Beach House
+    category: nightlife
+    kind: venue
+    status: provisional
+    url: https://www.eventbrite.com/o/kirra-beach-house-111005006611
+    area: Kirra
+    tags: [ beach-bar, dj, nye ]
+    cadence: monthly
+    hints: |
+      Oceanfront venue at Kirra that sells its parties on Eventbrite. As of
+      December 2026: Annual NYE White Party, Thu 31 Dec 2026 (cocktail session
+      6–8pm, general admission 8pm–2am, DJs from 8pm). Past years have had a
+      New Year's Day event too.
+    notes: |
+      Verified 2026-12-04 via WebFetch: the Eventbrite organiser page lists the
+      Annual NYE White Party on Thursday 31 December 2026. The venue's own
+      domain (kirrabeachhouse.com.au) failed with a TLS certificate mismatch
+      from both curl and WebFetch, so the organiser page is used instead.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  # --- Organisers and promoters --------------------------------------------------
+  - id: nightlife/artesian-hospitality
+    name: Artesian Hospitality
+    category: nightlife
+    kind: organiser
+    status: provisional
+    url: https://artesiancorp.com/venues/
+    homepage: https://artesiancorp.com/
+    tags: [ hospitality-group, nightclub ]
+    cadence: monthly
+    hints: |
+      Operator of much of the Surfers strip: The Bedroom, Havana, TEMPO, Cali
+      Beach and Fig 'n' Fox (plus TAMA, The Gatsby and The Tax Office in
+      Brisbane, which are out of area). Each Gold Coast venue is catalogued
+      separately; this source is for spotting new openings and group-wide
+      events (news at /news-events/). Do not duplicate events already taken
+      from the venue sources.
+    notes: |
+      Verified 2026-12-04: /venues/ lists the nightlife venues above. Venue
+      pages give addresses (e.g. Bedroom, 26 Orchid Ave).
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: nightlife/popperz
+    name: Popperz
+    category: nightlife
+    kind: organiser
+    status: provisional
+    url: https://www.instagram.com/popperznightclub/
+    tags: [ lgbtq, queer, club-night, drag ]
+    cadence: monthly
+    hints: |
+      The Gold Coast's main gay club night, roughly monthly, moving between
+      Surfers clubs (reported at Beverly, Asylum and Tempo) with drag acts and
+      guest DJs; ran official Gold Coast Pride parties. Instagram only, which a
+      fetcher cannot read; dates are more likely to surface via Eventbrite,
+      Moshtix or Hairy Mary's.
+    notes: |
+      Not verified 2026-12-04: the Instagram URL returns only the login shell.
+      Details come from search snippets (Travel Gay, Star Observer) and are not
+      dated; whether it still runs in late 2026 is unconfirmed.
+    addedAt: "2026-12-04"
+
+  - id: nightlife/ministry-of-sound-summer-dance-festival
+    name: Ministry of Sound Summer Dance Festival (Gold Coast)
+    category: nightlife
+    kind: festival
+    status: provisional
+    url: https://mosfestival.com.au/gold-coast/
+    area: Surfers Paradise
+    tags: [ dance, electronic, outdoor, summer ]
+    cadence: quarterly
+    hints: |
+      Annual early-summer dance festival at HOTA. 2026 edition was Friday
+      4 December 2026, 4–10pm, three stages across the HOTA precinct
+      (CLASSICAL with the Ministry of Sound Orchestra, Roger Sanchez, Seb
+      Fontaine and others). Check for the 2027 date from mid-year.
+    notes: |
+      Verified 2026-12-04 via WebFetch (curl could not connect): the page
+      describes the MOS Summer Dance Festival, Fri 4 Dec 2026, 4pm–10pm, HOTA,
+      "a Queensland exclusive with three stages". Could equally sit in
+      festivals or music.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  # --- Aggregators and listings ----------------------------------------------------
+  - id: nightlife/resident-advisor-gold-coast
+    name: Resident Advisor — Gold Coast
+    category: nightlife
+    kind: aggregator
+    status: provisional
+    url: https://ra.co/events/au/goldcoast
+    tags: [ electronic, club-night, ticketing ]
+    cadence: weekly
+    hints: |
+      The electronic-music listings platform. Bot-walled: answers 403 with a
+      JavaScript challenge to curl and WebFetch alike. If it stays unreadable,
+      record a failed fetch. Venue directory at ra.co/clubs/au/goldcoast.
+    notes: |
+      Not verified 2026-12-04: 403 "Please enable JS and disable any ad blocker"
+      to curl and WebFetch. URL is RA's standard area path and appears in search
+      results; kept because it is the main listing for club nights.
+    addedAt: "2026-12-04"
+
+  - id: nightlife/eventbrite-gold-coast-nightlife
+    name: Eventbrite — Gold Coast nightlife
+    category: nightlife
+    kind: aggregator
+    status: provisional
+    url: https://www.eventbrite.com.au/d/australia--gold-coast/nightlife--events/
+    tags: [ ticketing, club-night, party ]
+    cadence: weekly
+    hints: |
+      Nightlife category for Gold Coast. Noisy: mixes in game shows, bingo,
+      corporate parties and touring tribute acts; keep club nights, DJ parties,
+      queer nights and NYE parties. Set the venue on each event and match it to
+      catalogued sources where possible. Results are paginated.
+    notes: |
+      Verified 2026-12-04: lists R&B Nights | Gold Coast (Main Beach, Fri 11
+      Dec), Baile Rave after party at The Cavill Hotel (Sat 5 Dec), Kirra Beach
+      House NYE White Party (31 Dec), YARDCHELLA at Precinct Brewing (19 Dec),
+      NYE Bingo Loco at The Star (31 Dec).
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: nightlife/experience-gold-coast-entertainment
+    name: Experience Gold Coast — entertainment events
+    category: nightlife
+    kind: listing
+    status: provisional
+    url: https://experiencegoldcoast.com/events/entertainment
+    homepage: https://experiencegoldcoast.com/events
+    tags: [ tourism-board ]
+    cadence: weekly
+    hints: |
+      The tourist board's (Destination Gold Coast) events listing, filtered to
+      entertainment. Paginated with ?page=2 to ?page=5. Broad: Christmas
+      shows, theme-park events and HOTA comedy sit alongside nightlife (Koi
+      Sundown Sessions, Not So Silent Night Christmas Ball at The Star, rooftop
+      Sunday sessions). Keep nightlife only; other categories have their own
+      sources.
+    notes: |
+      Verified 2026-12-04: /events/entertainment answers 200 with event links
+      (Not So Silent Night Christmas Ball at The Star Gold Coast, Comedy
+      Underground, The Greatest Christmas Show) and pages 2–5. /whats-on is a 404.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: nightlife/urban-list-gold-coast-nye
+    name: Urban List Gold Coast — New Year's Eve guide
+    category: nightlife
+    kind: aggregator
+    status: provisional
+    url: https://www.theurbanlist.com/goldcoast/a-list/best-nye-parties-on-the-gold-coast
+    tags: [ local-media, nye, seasonal ]
+    cadence: monthly
+    hints: |
+      A seasonal guide rewritten each December at the same URL (now "...To Ring
+      In 2027", 3 Dec 2026). About 30 NYE parties, dinners and fireworks with
+      address, time and price — Burleigh Pavilion, Kirra Beach House, La Luna
+      Beach Club, Cali Beach, Stingray, Atrium Bar, Sueño, The Island,
+      Dracula's. Parts of the copy are carried over from last year: check each
+      entry's weekday against the date (some say "Wednesday 31 December",
+      which is 2025). Leave out the Byron Bay entries (out of area) and the
+      dinners.
+    notes: |
+      Verified 2026-12-04: page titled "30 Of The Gold Coast's Hottest New
+      Year's Eve Events To Ring In 2027", dated 3rd Dec 2026.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: nightlife/gcvip
+    name: gcVIP — upcoming events
+    category: nightlife
+    kind: aggregator
+    status: provisional
+    url: https://www.gcvip.com.au/upcoming-events/
+    homepage: https://www.gcvip.com.au/
+    tags: [ local-media, society ]
+    cadence: weekly
+    hints: |
+      Social-scene site: launches, galas, venue openings. Few listings and not
+      many of them nightlife; its "Scoop" articles report new nightclubs. The
+      host resets HTTP/2 from curl; use WebFetch or HTTP/1.1.
+    notes: |
+      Verified 2026-12-04 via WebFetch: /upcoming-events/ lists five items
+      including the Gold Coast's first NYE drone show at Sandfire (31 Dec 2026).
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"

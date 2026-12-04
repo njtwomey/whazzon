@@ -1,0 +1,436 @@
+schema: whazzon.catalogue/1
+category: theatre
+label: Theatre
+description: >-
+  Theatre, musicals, dance, cabaret and circus on the Gold Coast: the HOTA arts precinct, the casino theatre, resident dinner-and-cabaret shows, a strong community-theatre circuit from Southport to Tamborine Mountain and over the border in Tweed Heads, touring big-top circuses, and the guides that list them.
+sources:
+  - id: theatre/hota
+    name: HOTA, Home of the Arts
+    category: theatre
+    kind: venue
+    status: provisional
+    url: https://hota.com.au/events?category=theatre
+    homepage: https://hota.com.au/
+    area: Bundall
+    address:
+      street: 135 Bundall Rd
+      city: Surfers Paradise
+      postcode: "4217"
+      country: Australia
+      lat: -28.001226
+      lon: 153.416691
+    tags: [ major, arts-centre, touring, musicals, dance, cabaret, family ]
+    cadence: weekly
+    hints: |
+      The city's main performing arts precinct and the most important source in this
+      category. The category=theatre filter is server-rendered and lists every
+      theatre item with its date range; dance has its own filter at
+      /events?category=dance (December: Dance Nation "Novera & Superstars" 14-15 Dec),
+      and the all-events page /events carries about 90 items including cabaret and
+      circus. Read both theatre and dance; skip comedy (catalogued as comedy/hota),
+      cinema and visual arts.
+      Venues inside the precinct (Lawn, Lyric Theatre, Theatre 1, Basement, Fane)
+      are named on each item; read the venue off the item.
+      Christmas 2026: Christmas Carol Goes Wrong runs 1-12 Dec; An Audience with Sir
+      Tony Robinson 16 Dec; a "Christmas at HOTA" carols-and-aerial variety show is
+      reported for 17 Dec. Summer: Abracadabra (family magic) 20 Jan 2027. Bernie
+      Dieter's Club Kabarett is reported for 4 Mar - 4 Apr 2027. Books into mid-2027;
+      capture the full forward horizon.
+      HOTA also runs BLEACH festival (theatre/bleach-festival) - leave those to that source.
+    notes: |
+      Verified 2026-12-04: /events?category=theatre lists 8 theatre items from Christmas
+      Carol Goes Wrong (1-12 Dec 2026) to The Messy Magic Adventure (2-3 Jul 2027),
+      including Faulty Towers The Dining Experience (4-9 May 2027). The address is
+      from the footer of hota.com.au. /events?category=dance listed 4 items.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: theatre/the-star-gold-coast
+    name: The Star Gold Coast
+    category: theatre
+    kind: venue
+    status: provisional
+    url: https://www.star.com.au/goldcoast/whats-on
+    area: Broadbeach
+    tags: [ casino, major, touring, musicals, cabaret ]
+    cadence: weekly
+    hints: |
+      The casino's What's On page is rendered by JavaScript, so the visible text is
+      empty. The static HTML carries a JSON-LD ItemList (@id ...#itemlist) naming
+      every promoted item with its URL - read that. Most items are dining, pool
+      parties and gaming promotions; only take staged shows. The Star Theatre itself
+      is not listed as a page of its own: touring productions there appear under
+      /goldcoast/whats-on/entertainment/live-concerts (also JS-rendered).
+      Christmas 2026: The Christmas Spectacular plays The Star Theatre on Tue 22 Dec
+      (2pm and 6.30pm), per the touring show's own site thechristmasspectacular.com.au.
+      The free Sunday comedy in the Atrium Bar belongs to comedy/based-comedy, and the
+      Brisbane Comedy Festival roadshow date here (Apr 2027) to comedy/brisbane-comedy-festival.
+    notes: |
+      Verified 2026-12-04: page answers 200 and its JSON-LD ItemList names New Year's Eve,
+      Christmas, Comedy Club Sundays and "Live Concerts & Shows" entries; the
+      rendered listing itself needs JavaScript, and WebFetch also saw no listings.
+      Address not shown in the fetched HTML, so left out.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+    address:
+      lat: -28.032395
+      lon: 153.428672
+
+  - id: theatre/draculas-cabaret
+    name: Dracula's Cabaret Restaurant
+    category: theatre
+    kind: venue
+    status: provisional
+    url: https://draculas.com.au/gold-coast
+    homepage: https://draculas.com.au/
+    area: Broadbeach
+    tags: [ cabaret, dinner-show, resident, adults-only ]
+    cadence: monthly
+    hints: |
+      Dinner-and-show cabaret (ghost train, three courses, live rock, comedy and
+      aerial acts), running Tuesday to Saturday from 7pm. One resident production at
+      a time, which runs for many months: record it as a run or recurring
+      occurrence, not one event per night. The current production is ABYSS. The
+      site also promotes touring Dracula's shows in other cities - ignore those.
+    notes: |
+      Verified 2026-12-04: /gold-coast is headed "Dinner & Show Gold Coast" and says "NOW
+      SHOWING: ABYSS". Gold Coast Media's shows page gives the address as 1 Hooker
+      Blvd, Broadbeach, Tue-Sat from 7pm (not read off Dracula's own page, so not
+      filled in). The homepage also mentions an earlier show, Menagerie.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: theatre/illusions-magic-theatre
+    name: Illusions Magic Theatre
+    category: theatre
+    kind: venue
+    status: provisional
+    url: https://www.illusionshow.com.au/
+    area: Surfers Paradise
+    address:
+      street: Level 1, 3113 Surfers Paradise Blvd (Cavill Lane)
+      city: Surfers Paradise
+      country: Australia
+    tags: [ magic, family, resident, cabaret ]
+    cadence: monthly
+    hints: |
+      Purpose-built magic theatre under the Hilton in Cavill Lane, with Matt Hollywood's
+      resident Illusions Magic Show. Dates are sold through magic.flicket.io and are
+      not printed on the homepage; record the show as recurring unless dated
+      performances can be read. The Thursday comedy night in this room is
+      catalogued separately as comedy/gold-coast-comedy-club.
+    notes: |
+      Verified 2026-12-04: homepage describes the resident show with ticket prices and gives
+      "Illusions Magic Theatre Level 1, 3113 Surfers Paradise Blvd, Surfers Paradise".
+      No dated performances on the page itself.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: theatre/pink-flamingo-spiegelclub
+    name: The Pink Flamingo Spiegelclub
+    category: theatre
+    kind: venue
+    status: provisional
+    url: https://www.ticketmaster.com.au/pink-flamingo-spiegelclub-tickets-broadbeach/venue/304572
+    area: Broadbeach
+    tags: [ cabaret, burlesque, drag, circus, adults-only ]
+    cadence: monthly
+    hints: |
+      Spiegeltent-style cabaret club with resident shows (Disco Disco, Ripped, and
+      others mixing cabaret, burlesque, comedy, acrobatics and drag). Its own website
+      could not be found; the Ticketmaster venue page is the only confirmed URL and
+      listed nothing on 2026-12-04. If the harvest finds the venue's own site, report it
+      in notes for the catalogue rather than switching URL.
+    notes: |
+      Partly verified 2026-12-04: the Ticketmaster venue page answers 200, gives "Entry via Main
+      Place Lane, 88 Surf Parade, Broadbeach" (not filled in as it is not the venue's
+      own page) and shows "No Upcoming Events". Experience Gold Coast listings for
+      Disco Disco and Ripped (30 Jul - 17 Nov 2026) now return 404. Six guessed
+      domains for its own site did not resolve. May be between seasons or closed -
+      a human should check before promoting.
+    addedAt: "2026-12-04"
+
+  - id: theatre/australian-outback-spectacular
+    name: Australian Outback Spectacular
+    category: theatre
+    kind: venue
+    status: provisional
+    url: https://www.outbackspectacular.com.au/
+    area: Oxenford
+    tags: [ dinner-show, family, tourist, resident ]
+    cadence: monthly
+    hints: |
+      Dinner show with horses and stunt riding beside the theme parks. The site sits
+      behind a Cloudflare JavaScript challenge. One resident production at a time;
+      record as recurring rather than nightly events.
+    notes: |
+      Unverified 2026-12-04: both curl and WebFetch got a 403 Cloudflare "Just a moment..."
+      challenge, so neither the current show nor whether it is still operating could
+      be confirmed. Kept because the host is live behind the challenge.
+    addedAt: "2026-12-04"
+    address:
+      lat: -27.912415
+      lon: 153.315538
+
+  - id: theatre/gold-coast-little-theatre
+    name: Gold Coast Little Theatre
+    category: theatre
+    kind: venue
+    status: provisional
+    url: https://gclt.com.au/
+    area: Southport
+    tags: [ community, amateur, musicals, plays ]
+    cadence: weekly
+    hints: |
+      The city's longest-running community theatre (founding member of the Gold Coast
+      Theatre Alliance), five productions a year. The homepage's What's On section
+      links to one page per production (e.g. /juliet/) carrying the full list of
+      performances; follow those links. Tickets via gclt.sales.ticketsearch.com,
+      which sits behind a Queue-Fair JS wall - do not rely on it.
+      The host resets HTTP/2 connections from curl; force HTTP/1.1 or use WebFetch.
+      2027: auditions are reported open for Jesus Christ Superstar, 29 Jan - 20 Feb
+      2027 - expect it to replace &Juliet on the homepage.
+    notes: |
+      Verified 2026-12-04 via WebFetch (curl failed with an HTTP/2 PROTOCOL_ERROR): homepage
+      links to /juliet/, which lists 13 performances of &Juliet from 13 Nov to
+      5 Dec 2026. Address not on the pages fetched; the contact page was not read.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+    address:
+      lat: -27.971627
+      lon: 153.41626
+
+  - id: theatre/spotlight-theatre
+    name: Spotlight Theatre
+    category: theatre
+    kind: venue
+    status: provisional
+    url: https://www.spotlighttheatre.com.au/events
+    homepage: https://www.spotlighttheatre.com.au/
+    area: Benowa
+    address:
+      street: 185-187 Ashmore Road
+      city: Benowa
+      country: Australia
+      lat: -27.999156
+      lon: 153.379983
+    tags: [ community, musicals, youth, cabaret ]
+    cadence: weekly
+    hints: |
+      Community musical theatre company with its own two-room venue (Halpin
+      Auditorium and the Basement Theatre) next to Benowa Gardens. /events carries
+      main-stage shows, cabaret nights and Spotlight Youth Theatre showcases;
+      /2026-season has the season overview. Tickets via spotlight.sales.ticketsearch.com.
+      Christmas 2026: The Goldtones 4-6 Dec; Spotlight on Christmas 19-20 Dec.
+      2027: The Addams Family, 29 Apr - 22 May 2027 in the Halpin Auditorium.
+    notes: |
+      Verified 2026-12-04: /events lists The Goldtones (4-6 Dec, Halpin Auditorium) and
+      Spotlight on Christmas (19-20 Dec) and announces The Addams Family for
+      29 Apr - 22 May 2027. Address from the site's Getting Here section.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: theatre/javeenbah-theatre
+    name: Javeenbah Theatre Company
+    category: theatre
+    kind: venue
+    status: provisional
+    url: https://www.javeenbah.org.au/whats-on
+    homepage: https://www.javeenbah.org.au/
+    area: Nerang
+    address:
+      street: Cnr Stevens & Ferry Streets
+      city: Nerang
+      country: Australia
+    tags: [ community, plays, intimate ]
+    cadence: monthly
+    hints: |
+      100-seat community theatre, running since 1980. /whats-on prints the current and
+      next season's playbill with date ranges, so one fetch covers a year ahead.
+      Current: Nineteen, 28 Nov - 19 Dec 2026. The 2027 season runs from Nerdy
+      Prudes Must Die (13-27 Feb 2027) to an adults-only pantomime A Christmas Carol
+      (4-18 Dec 2027). Record each production as a run.
+    notes: |
+      Verified 2026-12-04: /whats-on lists the 2026 season (Rent through Nineteen) and the
+      full 2027 playbill with dates. Address from the page footer.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: theatre/tugun-theatre-company
+    name: Tugun Theatre Company
+    category: theatre
+    kind: venue
+    status: provisional
+    url: https://www.tuguntheatre.org/2026-productions
+    homepage: https://www.tuguntheatre.org/
+    area: Tugun
+    address:
+      street: Tugun Village Community Centre, 414 Coolangatta Road
+      city: Tugun
+      postcode: "4224"
+      country: Australia
+      lat: -28.150223
+      lon: 153.499622
+    tags: [ community, plays ]
+    cadence: monthly
+    hints: |
+      Four productions a year, each a run of Friday/Saturday evenings plus Saturday
+      matinees. The season page is named by year: when 2027 is announced expect
+      /2027-productions; the homepage banner names the next production.
+    notes: |
+      Verified 2026-12-04: /2026-productions lists Bell, Book and Candle (Feb), Around the
+      World in 80 Days (May), Harvey (Aug) and Arsenic & Old Lace (6-28 Nov 2026).
+      No 2027 production announced yet. Address from the /visit page.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: theatre/tamborine-mountain-little-theatre
+    name: Tamborine Mountain Little Theatre (Zamia Theatre)
+    category: theatre
+    kind: venue
+    status: provisional
+    url: https://www.tmlittletheatre.com.au/plays
+    homepage: https://www.tmlittletheatre.com.au/
+    area: Tamborine Mountain
+    address:
+      street: 22 Main Street
+      city: North Tamborine
+      postcode: "4272"
+      country: Australia
+    tags: [ community, plays, hinterland, historic ]
+    cadence: monthly
+    hints: |
+      Runs the 103-year-old Zamia Theatre: about three plays a year, plus films,
+      concerts and visiting acts. /plays has the productions; there is also an
+      /events page and a calendar for the other live events. Leave the film
+      screenings to the cinema category. Wix site; content is in the HTML.
+    notes: |
+      Verified 2026-12-04: /plays lists the upcoming O Woe is Me (a Shakespeare adaptation),
+      with tickets through TryBooking. Address from the Zamia Theatre page. The
+      guessed domain tmlt.org.au does not resolve.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: theatre/tweed-theatre-company
+    name: Tweed Theatre Company
+    category: theatre
+    kind: venue
+    status: provisional
+    url: https://tweedtheatre.com.au/
+    area: Tweed Heads
+    address:
+      street: Brett Street
+      city: Tweed Heads
+      postcode: "2485"
+      country: Australia
+      lat: -28.177909
+      lon: 153.543836
+    tags: [ community, plays, musicals, nsw ]
+    cadence: monthly
+    hints: |
+      Across the border in New South Wales: from October to April NSW is on daylight
+      saving, an hour ahead of Queensland, so performance times here are NSW times.
+      Next show "Sing On!" runs 6-21 Mar 2027, then a June-July 2027 production.
+    notes: |
+      Verified 2026-12-04: homepage says the next show is "SING ON!" March 6 - 21, 2027 and
+      gives "Brett Street, Tweed Heads New South Wales 2485". A member of the Gold
+      Coast Theatre Alliance.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: theatre/great-moscow-circus
+    name: The Great Moscow Circus
+    category: theatre
+    kind: organiser
+    status: provisional
+    url: https://greatmoscowcircus.com.au/upcoming/
+    homepage: https://greatmoscowcircus.com.au/
+    tags: [ circus, touring, family, big-top ]
+    cadence: monthly
+    hints: |
+      Touring big-top circus that pitches in Gold Coast parks. /upcoming/ shows only
+      the next stop with every performance time. Only record stops inside the
+      location (Labrador, Southport, Coomera and so on); ignore the rest of the tour.
+    notes: |
+      Verified 2026-12-04: /upcoming/ lists Labrador (Cos Zantiotis Park, Jacob Dr), 20-29
+      Nov 2026, with 29 Nov marked "Final Performance of 2026". The next Gold Coast
+      visit is not announced. Silvers Circus, Circus Royale (now in Victoria) and
+      Circus Challenge showed no Gold Coast dates.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: theatre/gold-coast-theatre-alliance
+    name: Gold Coast Theatre Alliance
+    category: theatre
+    kind: aggregator
+    status: provisional
+    url: https://www.goldcoasttheatre.com.au/
+    tags: [ community, aggregator, amateur, choirs ]
+    cadence: weekly
+    hints: |
+      Umbrella body for about 36 community companies on the Gold Coast and in the
+      Northern Rivers. The homepage's "What's on the G.C." block lists members'
+      productions with their opening date; it also lists rehearsals and choir or
+      orchestra concerts - keep only staged shows. Where an entry belongs to a
+      catalogued company (Gold Coast Little Theatre, Javeenbah, Tugun, Tamborine
+      Mountain Little Theatre, Tweed Theatre Company) set venue.sourceId. It also
+      carries Ballina and Murwillumbah companies, which are outside the radius - drop
+      those.
+    notes: |
+      Verified 2026-12-04: homepage lists &Juliet (GCLT, from 13 Nov), Nineteen (Javeenbah,
+      from 28 Nov), Rocky Horror (Ballina Players) and Christmas concerts on 5 Dec.
+      Wix site, about 1.7 MB of HTML.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: theatre/gold-coast-media-shows
+    name: Gold Coast Media - Shows
+    category: theatre
+    kind: aggregator
+    status: provisional
+    url: https://www.goldcoast.media/shows
+    tags: [ aggregator, cabaret, comedy, weekly-guide ]
+    cadence: monthly
+    hints: |
+      A short, curated "now showing" list of recurring shows (dinner cabaret, weekly
+      comedy nights) with day, time and address. Useful as a cross-check. Comedy
+      rooms on it belong to the comedy category.
+    notes: |
+      Verified 2026-12-04: /shows lists Dracula's (Tue-Sat), Madocke Friday comedy, Comedy
+      Underground (Saturdays, HOTA Basement) and the Sunday Atrium Bar comedy.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: theatre/festlio-gold-coast-shows
+    name: Festlio - Gold Coast shows
+    category: theatre
+    kind: aggregator
+    status: provisional
+    url: https://festlio.com/city/gold-coast/shows
+    tags: [ aggregator ]
+    cadence: weekly
+    hints: |
+      Third-party guide; it lists 15 shows. Sibling page /city/gold-coast/comedy is
+      catalogued as comedy/festlio-gold-coast-comedy.
+    notes: |
+      Verified 2026-12-04: page reads "Shows in Gold Coast ... 15 events".
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: theatre/eventbrite-gold-coast-performing-arts
+    name: Eventbrite - Gold Coast performing arts
+    category: theatre
+    kind: aggregator
+    status: provisional
+    url: https://www.eventbrite.com.au/d/australia--gold-coast/performing-arts/
+    tags: [ aggregator, ticketing, independent ]
+    cadence: weekly
+    hints: |
+      Eventbrite's "Gold Coast" search includes Brisbane events (Fortitude Valley,
+      Petrie Terrace); read the suburb on each card and drop those outside the radius.
+    notes: |
+      Verified 2026-12-04: the page answers 200 with event cards. Ticketek blocked the
+      fetcher (403 bot wall) and Eventfinda served a JS CAPTCHA, so neither is
+      catalogued.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"

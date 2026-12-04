@@ -1,0 +1,457 @@
+schema: whazzon.catalogue/1
+category: art
+label: Art
+description: >-
+  Public, commercial and artist-run galleries, museums and heritage collections, First Nations (Yugambeh and Kombumerri) cultural centres, the beach sculpture festival and art prizes, plus the council and tourism listings that carry the small shows nobody else does. HOTA is the anchor; the independent scene sits in Mermaid Beach, Burleigh and Currumbin.
+sources:
+  - id: art/hota-gallery
+    name: "HOTA Gallery"
+    category: art
+    kind: venue
+    status: provisional
+    url: https://hota.com.au/events?category=exhibitions
+    homepage: https://hota.com.au/gallery
+    area: "Bundall"
+    address:
+      street: "135 Bundall Road"
+      locality: "Surfers Paradise"
+      city: "Gold Coast"
+      postcode: "4217"
+      country: "Australia"
+      lat: -28.001226
+      lon: 153.416691
+    tags: [ public, contemporary, major, first-nations ]
+    cadence: weekly
+    hints: |
+      The city's public gallery (formerly Gold Coast City Gallery), five exhibition spaces on the HOTA precinct. The exhibitions filter returns six current shows with full date ranges; most are long runs (record as kind: run). Workshops and family sessions tied to the gallery (Art Explorers, ArtLab) are under /events?category=visual-arts — read that too.
+      Summer 2026-27: Brickman Wonders of the World (5 Dec 2026 - 2 May 2027, ticketed, family), Minna Gilligan: True Colours (children's gallery, to 28 Feb 2027), HOTA Collects: Alchemy (to 4 Apr 2027), Energies 26 (to 11 Apr 2027), Josephine Ulrick and Win Schubert Photography Award 2026 (to 7 Mar 2027), and ArtLab Festive Edition on 12 Dec.
+      The same /events listing carries performance, cinema and dining — keep only gallery and visual-arts items here; the cinema strand is catalogued separately as cinema/hota-cinema.
+    notes: |
+      Verified 2026-12-04: /events?category=exhibitions lists 6 exhibitions (Brickman 5 Dec 2026 - 2 May 2027, HOTA Collects: Alchemy 24 Oct 2026 - 4 Apr 2027, Energies 26, Minna Gilligan, Josephine Ulrick and Win Schubert Photography Award). Address from the HOTA page footer.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: art/gallery-one
+    name: "Gallery One"
+    category: art
+    kind: venue
+    status: provisional
+    url: https://gallery-one.com.au/exhibitions/
+    homepage: https://gallery-one.com.au/
+    area: "Southport"
+    address:
+      street: "Shop 16.02, The Brickworks, 107 Ferry Road"
+      locality: "Southport"
+      city: "Gold Coast"
+      postcode: "4215"
+      country: "Australia"
+    tags: [ commercial, contemporary, fine-art ]
+    cadence: monthly
+    hints: |
+      Commercial gallery of established Australian painters (Ken Done, Craig Parnaby). The exhibitions archive is an undated list of titles — open each exhibition page for dates. December 2026 / January 2027: a Summer Exhibition for the Christmas season and a Summer Feature on Kathrin Longhurst.
+    notes: |
+      Verified 2026-12-04: /exhibitions/ lists "Summer Exhibition for the Christmas Season" and "Summer Feature: KATHRIN LONGHURST December 2026 / January 2027", Ken Done "Through the decades" on now. Address from the page footer.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: art/anthea-polson-art
+    name: "Anthea Polson Art"
+    category: art
+    kind: venue
+    status: provisional
+    url: https://antheapolsonart.com.au/
+    area: "Main Beach"
+    address:
+      street: "29 Tedder Avenue"
+      locality: "Main Beach"
+      city: "Gold Coast"
+      postcode: "4217"
+      country: "Australia"
+      lat: -27.978352
+      lon: 153.425271
+    tags: [ commercial, contemporary, sculpture ]
+    cadence: monthly
+    hints: |
+      Monthly exhibition programme of contemporary Australian painting and sculpture; the current show and its opening are on the homepage slider (repeated three times — one show, not three). Melissa Egan "Otherworldliness" runs 5-19 Dec 2026, opening Sat 5 Dec 4-6pm. The menu has Current / Upcoming / Past exhibition pages, but /exhibitions/upcoming/ 404s, so follow the menu links rather than guessing paths.
+    notes: |
+      Verified 2026-12-04: homepage shows Melissa Egan, Otherworldliness, 5-19 December 2026, and the address 29 Tedder Avenue, Main Beach QLD 4217.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: art/david-hart-galleries
+    name: "David Hart Galleries"
+    category: art
+    kind: venue
+    status: provisional
+    url: https://davidhart.com.au/
+    area: "Main Beach"
+    tags: [ commercial, single-artist ]
+    cadence: monthly
+    hints: |
+      Shows David Hart and his late father Pro Hart only. Cloudflare challenge to fetchers; may need a browser user-agent or may not be harvestable at all.
+    notes: |
+      NOT verified: davidhart.com.au returns a Cloudflare "Just a moment" 403 to both curl and WebFetch. A web search result (gallery's own marketing) says a Main Beach gallery opened in early 2026 on Tedder Avenue; address not read off the venue's own page, so omitted. Low event volume — a candidate to drop if it never lists exhibitions.
+    addedAt: "2026-12-04"
+
+  - id: art/19-karen
+    name: "19 Karen"
+    category: art
+    kind: venue
+    status: provisional
+    url: https://www.19karen.com.au/
+    area: "Mermaid Beach"
+    tags: [ commercial, contemporary, pop-art, international ]
+    cadence: monthly
+    hints: |
+      Large commercial gallery, six rooms, local and international artists. Shows are announced on the homepage ("NOW SHOWING", "COMING SOON"); the menu has a Current & Upcoming page and an Events page — follow the menu links (the guessed /current-upcoming/ path 404s).
+      December 2026: Brian Cirmo "Easily Amused" now showing; "Stripes" (curated by Amber Kingi) from 10 Dec, no opening event; Ryuzo Kojima in Gallery 2. Part of the Mermaid Beach "Creative Salon: Summer Edition" art trail on Sun 13 Dec 2026.
+      Most of the homepage is a shop of artworks for sale — ignore those.
+    notes: |
+      Verified 2026-12-04: homepage lists Brian Cirmo "Easily Amused" now showing and the Stripes exhibition from 10 December. Address (19 Karen Avenue, Mermaid Beach, per the name and press) was not read off a contact page, so omitted.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+    address:
+      lat: -28.040188
+      lon: 153.432651
+
+  - id: art/alow-gallery
+    name: "ALOW Gallery"
+    category: art
+    kind: venue
+    status: provisional
+    url: https://www.alowgallery.com.au/exhibitions-1
+    homepage: https://www.alowgallery.com.au/
+    area: "Mermaid Beach"
+    address:
+      street: "2/53-55 Cronulla Avenue"
+      locality: "Mermaid Beach"
+      city: "Gold Coast"
+      country: "Australia"
+    tags: [ artist-led, contemporary, prints ]
+    cadence: monthly
+    hints: |
+      "Art Lives On Walls", the artist-led gallery from the owners of We Sell Prints. Squarespace events calendar with per-event ICS links. The newest exhibition on the page was Nov 2025 when checked, so it may list little; it is a stop on the Mermaid Beach Creative Salon art trail.
+    notes: |
+      Verified 2026-12-04: /exhibitions-1 loads, gives the address 2/53-55 Cronulla Ave Mermaid Beach QLD, but its newest listed exhibition is "HOME" (1-14 Nov 2025). Possibly dormant as an exhibition space; still selling work.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: art/mint-art-house
+    name: "Mint Art House"
+    category: art
+    kind: venue
+    status: provisional
+    url: https://www.mintarthouse.com/events
+    homepage: https://www.mintarthouse.com/
+    area: "Burleigh Heads"
+    address:
+      street: "5/87 West Burleigh Road"
+      locality: "Burleigh Heads"
+      city: "Gold Coast"
+      country: "Australia"
+      lat: -28.090252
+      lon: 153.44797
+    tags: [ artist-run, studios, emerging, poetry ]
+    cadence: weekly
+    hints: |
+      Artist-run gallery and studios (about 14 resident artists). Squarespace events list with a Google Calendar and ICS link per event. Also hosts a monthly poetry night and life drawing — keep those, they are part of the programme.
+      December 2026: ELSEWHERE/HERE group show opens Sat 5 Dec 5-9pm (open Sat 12 and 19 Dec 10am-2pm); Christmas Art Market / open studios Sat 12 Dec 12-4pm with neighbours The Craft Parlour and Dirty Hands. Next poetry night Thu 4 Feb 2027.
+    notes: |
+      Verified 2026-12-04: /events lists ELSEWHERE/HERE (5 Dec 2026), Christmas Art Market (12 Dec 2026) and Poetry Night (4 Feb 2027), address 5/87 West Burleigh Rd, Burleigh Heads.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: art/the-hive-art-gallery
+    name: "The Hive Art Gallery and Studio"
+    category: art
+    kind: venue
+    status: provisional
+    url: https://www.thehiveartgallery.com.au/exhibitions
+    homepage: https://www.thehiveartgallery.com.au/
+    area: "Currumbin"
+    tags: [ artist-run, studio, workshops, local ]
+    cadence: monthly
+    hints: |
+      Artist-run studio and gallery led by Joanne Ellings. Now in the Headworx Currumbin Innovation Centre (it was in Burleigh — older guides still say Burleigh). Exhibitions are blog posts; dates are in the body text, not the post date. Also runs pop-ups at St James Church Hall, Kingscliff (NSW) — set venue on those. Paint-and-sip classes are commercial workshops; include only if dated and public.
+    notes: |
+      Verified 2026-12-04: /exhibitions lists posts through 7 Nov 2026 ("Inspired By Nature, Kingscliff, NSW", "Living on the Gold Coast"). The homepage says the gallery is in the Headworx Currumbin Innovation Centre; no street address printed, so omitted.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: art/dust-temple
+    name: "Dust Temple"
+    category: art
+    kind: venue
+    status: provisional
+    url: https://www.dusttemple.com.au/whats-on
+    homepage: https://dusttemple.com.au/
+    area: "Currumbin Waters"
+    tags: [ gallery, cafe, multi-arts, independent ]
+    cadence: weekly
+    hints: |
+      Warehouse café, gallery and event space in the Currumbin industrial estate. The What's On page is a JavaScript app ("Loading events…") and returns no events to a plain fetch; tickets go through Humanitix and Eventbrite, so search those for "Dust Temple" if the page yields nothing.
+      Programme is mixed: exhibitions, life drawing, open mic, poetry slam, comedy (Next Stop Comedy), music (Temple Sounds) and the Dusty Rummage vintage market (2nd and last Sunday monthly). Keep the art and exhibitions here; the comedy and music nights belong to those categories.
+    notes: |
+      Verified 2026-12-04: /whats-on/ (redirects to /whats-on) answers 200 but its calendar is client-rendered — no event data in the HTML. Older dusttemple.com does not resolve; the live domain is .com.au.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: art/rqas-gold-coast
+    name: "Royal Queensland Art Society Gold Coast"
+    category: art
+    kind: venue
+    status: provisional
+    url: https://rqasgoldcoast.com/whats-on/
+    homepage: https://rqasgoldcoast.com/
+    area: "Broadbeach"
+    address:
+      street: "25 Broadbeach Boulevard"
+      locality: "Broadbeach"
+      city: "Gold Coast"
+      postcode: "4218"
+      country: "Australia"
+      lat: -28.021782
+      lon: 153.433434
+    tags: [ community, art-society, classes, exhibitions ]
+    cadence: monthly
+    hints: |
+      Art society gallery beside Broadbeach SLSC. A themed members' exhibition changes monthly — the themes and change-over dates for the year are a table at /monthly-exhibits/ (December 2026 theme "Where We Live – from the Gold Coast to the Scenic Rim"; February 2027 non-theme, March "Colour"). Art in the Park is quarterly: 14 Feb, 9 May, 8 Aug, 14 Nov 2027. Classes run daily — do not list each class.
+    notes: |
+      Verified 2026-12-04: /whats-on/ lists Art in the Park dates for 2027 and workshops; /monthly-exhibits/ lists monthly themes for 2027. Address from the site footer.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: art/kirra-hill-community-cultural-centre
+    name: "Kirra Hill Community & Cultural Centre"
+    category: art
+    kind: venue
+    status: provisional
+    url: https://www.goldcoast.qld.gov.au/Services/Venues-facilities/Community-centres/Kirra-Hill-Community-Cultural-Centre
+    area: "Coolangatta"
+    address:
+      street: "1 Garrick Street"
+      locality: "Coolangatta"
+      city: "Gold Coast"
+      postcode: "4225"
+      country: "Australia"
+    tags: [ council, community, local-artists ]
+    cadence: monthly
+    hints: |
+      Council community centre with a gallery that hosts two-week exhibitions by local artists and groups. The council page does not list the shows; its "What's on at Kirra Hill" link is a PDF brochure. Individual shows are more often posted to What's On Gold Coast (art/whats-on-gold-coast-arts-culture) — match on venue.
+    notes: |
+      Verified 2026-12-04: council page confirms the gallery and the address 1 Garrick Street, Coolangatta 4225, and links a What's On PDF. Low-yield source; candidate to fold into the council listing if it never produces events directly.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: art/tweed-regional-gallery
+    name: "Tweed Regional Gallery & Margaret Olley Art Centre"
+    category: art
+    kind: venue
+    status: provisional
+    url: https://gallery.tweed.nsw.gov.au/whats-on/exhibitions
+    homepage: https://gallery.tweed.nsw.gov.au/
+    area: "Murwillumbah"
+    address:
+      street: "2 Mistral Road (corner Tweed Valley Way)"
+      locality: "Murwillumbah South"
+      city: "Murwillumbah"
+      postcode: "2484"
+      country: "Australia"
+      lat: -28.34891
+      lon: 153.400237
+    tags: [ public, regional, nsw, major ]
+    cadence: monthly
+    hints: |
+      Major regional public gallery over the border in NSW (daylight saving: an hour ahead of Queensland Oct-Apr). Akamai bot wall returns 403 to curl; WebFetch gets through. Activities and events are on a separate page: https://gallery.tweed.nsw.gov.au/whats-on/activities-events.
+      Summer 2026-27: Sharing the National Collection and Margaret Olley: Shapes of Stillness both run 18 Sep 2026 - 7 Mar 2027; Mirror-view: Artists by Artists closes 6 Dec 2026.
+    notes: |
+      Verified 2026-12-04 via WebFetch (curl gets 403 Access Denied): homepage lists the three exhibitions above and the address. Murwillumbah is roughly at the edge of the 32 km radius; included as the region's main public gallery.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: art/tweed-regional-museum
+    name: "Tweed Regional Museum"
+    category: art
+    kind: venue
+    status: provisional
+    url: https://museum.tweed.nsw.gov.au/whats-on
+    homepage: https://museum.tweed.nsw.gov.au/
+    area: "Murwillumbah"
+    address:
+      street: "2 Queensland Road"
+      city: "Murwillumbah"
+      postcode: "2484"
+      country: "Australia"
+      lat: -28.321267
+      lon: 153.393564
+    tags: [ museum, heritage, regional, nsw ]
+    cadence: monthly
+    hints: |
+      Exhibitions at /whats-on/exhibitions and events at /whats-on/events-workshops-activities. Akamai 403 to curl; WebFetch works. NSW time (an hour ahead of Queensland in summer).
+      Closed 22 Nov - 14 Dec 2026 for changeover; BIRDS opens 15 Dec 2026 and runs to 15 May 2027. Also runs "Museum on Wheels" pop-ups and a Tweed Heads learning site — set venue on those.
+    notes: |
+      Verified 2026-12-04 via WebFetch (curl gets 403): what's-on pages listed, Ritual (to 21 Nov 2026), closure, BIRDS (15 Dec 2026 - 15 May 2027).
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: art/surf-world-gold-coast
+    name: "Surf World Gold Coast"
+    category: art
+    kind: venue
+    status: provisional
+    url: https://surfworldgoldcoast.com.au/events
+    homepage: https://surfworldgoldcoast.com.au/
+    area: "Currumbin"
+    tags: [ museum, surf-heritage ]
+    cadence: monthly
+    hints: |
+      The museum of surfing at Currumbin Beach — boards, photography, film. Events page is a news-style list and is sparse (newest entry 30 May 2026, before that 2023). Closed Sundays, Christmas Day and Boxing Day. Shows up at boardriders' festivals with single-fin displays — set venue on those.
+    notes: |
+      Verified 2026-12-04: surfworldgoldcoast.com.au answers with opening hours and admission; /events newest item "Kirra Eagle Event" 30 May 2026. The old domain surfworld.org.au is now an unrelated surf blog — do not use it.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: art/gold-coast-hinterland-heritage-museum
+    name: "Gold Coast Hinterland Heritage Museum"
+    category: art
+    kind: venue
+    status: provisional
+    url: https://gchheritagemuseum.org.au/
+    area: "Mudgeeraba"
+    tags: [ museum, heritage, volunteer ]
+    cadence: quarterly
+    hints: |
+      Volunteer heritage museum, open Sundays 10am-2pm. The site is an old frameset; the content is in https://gchheritagemuseum.org.au/main.html. Expect little or no dated programme — record the Sunday opening as recurring if anything.
+    notes: |
+      Verified 2026-12-04: main.html says open Sundays 10am-2pm with admission prices; no events listed. Address not shown on the fetched frames (a search result gives Cnr Scullin St, Mudgeeraba — not confirmed on the site, so omitted).
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+    address:
+      lat: -28.071267
+      lon: 153.356626
+
+  - id: art/jellurgal-aboriginal-cultural-centre
+    name: "Jellurgal Aboriginal Cultural Centre"
+    category: art
+    kind: venue
+    status: provisional
+    url: https://www.jellurgal.com.au/
+    area: "Burleigh Heads"
+    address:
+      street: "1711 Gold Coast Highway"
+      locality: "Burleigh Heads"
+      city: "Gold Coast"
+      postcode: "4220"
+      country: "Australia"
+      lat: -28.096583
+      lon: 153.455211
+    tags: [ first-nations, yugambeh, kombumerri, gallery, tours ]
+    cadence: monthly
+    hints: |
+      The Gold Coast's only dedicated Aboriginal cultural centre, community-owned (Kalwun Development Corporation), at the foot of Burleigh headland (Jellurgal). Art gallery of local Aboriginal artists at /centre/art-gallery. The programme is mostly bookable tours that run on a schedule (Jellurgal Walkabout, Cruise with Culture, Little Explorers) plus "Unity in Community" on Friday mornings — record as recurring, not one event per day. /events/ 404s; there is no event calendar.
+    notes: |
+      Verified 2026-12-04: homepage lists tours, programs and the gallery; address from footer. No dated events page found. Could equally sit in an outdoors/tours category.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: art/yugambeh-museum
+    name: "Yugambeh Museum Language & Research Centre"
+    category: art
+    kind: venue
+    status: provisional
+    url: https://www.yugambeh.com/
+    area: "Beenleigh"
+    address:
+      street: "Cnr Plantation Rd & Martens Street"
+      locality: "Beenleigh"
+      postcode: "4207"
+      country: "Australia"
+    tags: [ first-nations, yugambeh, language, museum ]
+    cadence: monthly
+    hints: |
+      Kombumerri Aboriginal Corporation for Culture, trading as Yugambeh Museum. Weekly Yugambeh language workshops on Mondays (bookings required, not public holidays) — one recurring event. Most of the rest is cultural-awareness training for organisations, not public events. /whats-on 404s.
+    notes: |
+      Verified 2026-12-04: homepage lists weekly Monday language workshops and the Beenleigh address. Beenleigh is just outside the northern edge of the radius but this is the Yugambeh language centre for the whole Gold Coast.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: art/swell-sculpture-festival
+    name: "SWELL Sculpture Festival"
+    category: art
+    kind: festival
+    status: provisional
+    url: https://www.swellsculpture.com.au/
+    area: "Currumbin"
+    tags: [ festival, sculpture, public-art, outdoor, free ]
+    cadence: quarterly
+    hints: |
+      80+ large-scale sculptures on the beach from Currumbin to Flat Rock, Tugun, each September, with pop-up exhibitions across the city and a SWELL at M|Arts (Murwillumbah) strand. Off-season (now) the site only has SWELL 2027 artist applications. Dates for 2027 are usually published mid-year.
+    notes: |
+      Verified 2026-12-04: homepage shows SWELL 2026 overview and SWELL 2027 artist applications open; no 2027 dates yet.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: art/doyles-art-award
+    name: "The Doyles Art Award"
+    category: art
+    kind: festival
+    status: provisional
+    url: https://thedoylesaward.com.au/
+    area: "Mudgeeraba"
+    tags: [ art-prize, exhibition, representational, annual ]
+    cadence: quarterly
+    hints: |
+      Annual representational art award (landscape, still life, figurative, all abilities, juniors) with a finalist exhibition at Mudgeeraba Community Centre, Somerset Drive, usually in July. 2027 entry dates not yet released.
+    notes: |
+      Verified 2026-12-04: homepage gives the venue and says 2027 entry dates are not yet released.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: art/whats-on-gold-coast-arts-culture
+    name: "What's On Gold Coast — Arts & culture"
+    category: art
+    kind: listing
+    status: provisional
+    url: https://www.whatsongoldcoast.au/Arts-culture
+    homepage: https://www.whatsongoldcoast.au/
+    tags: [ council, aggregator, free, community ]
+    cadence: weekly
+    hints: |
+      City of Gold Coast's events site (Granicus OpenCities). The Arts & culture page is paginated (3 pages when checked); each card links to a detail page with date, time and suburb. Mixed in: comedy, theatre and carols tagged "Arts & culture" — keep exhibitions, workshops, art trails and festivals.
+      Catches small shows nothing else lists: Voices of Canvases (Hinze Dam, 5 Dec 2026), Edge of the Ocean by Richard Harvey (Currumbin Waters), Creative Salon: Summer Edition art trail in Mermaid Beach (Sun 13 Dec 2026 — 19 Karen, David Smouha Studio, Claudio Kirac Studio, Better Days Studio, We Sell Prints and others).
+      Set venue.sourceId where an event is at a catalogued gallery.
+    notes: |
+      Verified 2026-12-04: /Arts-culture lists dated events from 5 Dec 2026 across 3 pages.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: art/experience-gold-coast-arts
+    name: "Experience Gold Coast — Arts & Culture events"
+    category: art
+    kind: aggregator
+    status: provisional
+    url: https://experiencegoldcoast.com/events/arts-and-culture
+    homepage: https://experiencegoldcoast.com/events
+    tags: [ tourism, aggregator ]
+    cadence: weekly
+    hints: |
+      Destination Gold Coast's events guide. The Arts & Culture listing mixes in hotel packages, dining deals and Brisbane exhibitions (GOMA's Jim Henson show) — drop anything outside the location or not an event. Lists Brickman at HOTA (5 Dec 2026 - 3 May 2027) and Christmas events.
+    notes: |
+      Verified 2026-12-04: /events/arts-and-culture answers 200 with dated cards (Palm Beach Christmas Boat Parade 19 Dec, Brickman at HOTA). The guessed /events/arts-culture 404s.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: art/art-at-the-glades
+    name: "Art at the Glades"
+    category: art
+    kind: venue
+    status: provisional
+    url: https://www.tamborinemountainglades.com.au/art-at-the-glades/
+    area: "Tamborine Mountain"
+    tags: [ gallery, hinterland ]
+    cadence: monthly
+    hints: |
+      Gallery at Tamborine Mountain Glades. Site sits behind a Cloudflare challenge.
+    notes: |
+      NOT verified: Cloudflare "Just a moment" 403 to curl. URL taken from a web search result. Tamborine Mountain is the hinterland's gallery cluster; this stands in for it until a better source is found.
+    addedAt: "2026-12-04"

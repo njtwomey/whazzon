@@ -1,0 +1,767 @@
+schema: whazzon.catalogue/1
+category: music
+label: Music
+description: >-
+  Live music on the Gold Coast: the dedicated rooms of the southern suburbs (Mo's, Miami Marketta, Vinnies Dive, Soundlounge), the pub and leagues-club band rooms that carry most of the week's gigs, Twin Towns and the Tweed clubs across the border, the casino and HOTA for touring shows, the big seasonal festivals, the chamber orchestra and choirs, and the gig guides and ticketing pages that list what the clubs' own sites do not.
+sources:
+  # --- Dedicated rooms and independents -------------------------------------
+
+  - id: music/mos-desert-clubhouse
+    name: Mo's Desert Clubhouse
+    category: music
+    kind: venue
+    status: provisional
+    url: https://www.mosdesertclubhouse.com/whatson
+    homepage: https://www.mosdesertclubhouse.com/
+    area: Burleigh Heads
+    tags: [ independent, grassroots, touring, indie, all-ages ]
+    cadence: weekly
+    hints: |
+      The Gold Coast's busiest independent touring room ("The Warehouse"), in
+      the Burleigh industrial estate. The /whatson page is a Wix site but the gig
+      list is in the served HTML: title, date (no year) and "BOOK NOW" per show.
+      Dates carry no year, so infer it — the list runs from early December into
+      January 2027 (Back On The Horse, Wed 6 Jan).
+      Some shows are all-ages afternoon sessions marked "(AA)" or "ALL AGES" in
+      the title; that is decoration, not part of the act's name.
+    notes: |
+      Verified 2026-12-04: /whatson lists Red Rockitz (Sat 05 Dec), Bullhorn
+      album launch (Sat 05 Dec), Large Mirage (Sun 06 Dec, all ages), Liquid Zoo
+      (Thu 10 Dec), Babe Rainbow (Fri 11 Dec), Laurel Hill presents Out Of
+      Office (Fri 18 Dec), Back On The Horse (Wed 06 Jan). Address not printed
+      on the page, so omitted.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: music/miami-marketta
+    name: Miami Marketta
+    category: music
+    kind: venue
+    status: provisional
+    url:
+      - role: listings
+        url: https://www.miamimarketta.com/ticketed-events
+      - role: booking
+        url: https://miamimarketta.oztix.com.au/
+        note: Oztix outlet; plain HTML list of every ticketed date with full year, the easiest read
+    homepage: https://www.miamimarketta.com/
+    area: Miami
+    address:
+      street: 23 Hillcrest Parade
+      city: Miami
+      postcode: "4220"
+      country: Australia
+      lat: -28.063814
+      lon: 153.435779
+    tags: [ independent, night-market, touring, tribute, free ]
+    cadence: weekly
+    hints: |
+      Night market and live-music laneway. Two strands: ticketed shows in the
+      warehouse (national and international touring acts, tribute nights) and
+      free sets on the Cargo Stage Wednesday to Saturday from 5pm — the latter is
+      a recurring occurrence, not one event per night.
+      The Squarespace /ticketed-events page shows a "just announced" strip
+      (The Saints 30 Jan, John Splithoff 18 Feb, Osees 27 Feb, Jet 6 Mar, Ben
+      Ottewell & Ian Ball 11 Mar, Sola Rosa 14 Mar — no years printed, all 2027)
+      above a JS-filtered list. The Oztix outlet carries every date with its
+      year and is the better route for December.
+      The Oztix outlet also lists non-music nights (drag bingo, school
+      graduation night) — skip those, and note entries prefixed "CANCELLED"
+      (Club Country 12 Dec, La Dolce Vita 13 Dec) as status cancelled.
+      Christmas: Disgraceland 3rd Annual Xmas Blowout (19 Dec), Comunidade do
+      Samba White Party (20 Dec).
+    notes: |
+      Verified 2026-12-04: Oztix outlet lists Royale With Cheese (5 Dec 2026),
+      Back To The Mac (6 Dec), GigSync Cargo Stage takeover (18 Dec),
+      Disgraceland Xmas Blowout (19 Dec), Comunidade do Samba (20 Dec). Address
+      is as printed on the venue's own Oztix outlet.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: music/vinnies-dive
+    name: Vinnies Dive
+    category: music
+    kind: venue
+    status: provisional
+    url:
+      - role: listings
+        url: https://www.vinniesdive.com.au/
+      - role: booking
+        url: https://vinniesdive.oztix.com.au/
+        note: Oztix outlet; the gigs are plain HTML here, unlike the venue site's JS widget
+    area: Southport
+    address:
+      street: 44A Nerang Street
+      city: Southport
+      postcode: "4215"
+      country: Australia
+      lat: -27.967951
+      lon: 153.413741
+    tags: [ independent, grassroots, punk, metal, indie, dive-bar ]
+    cadence: weekly
+    hints: |
+      Southport's small alt/punk/metal room. "Open for shows only." The venue
+      homepage's gig list is an Oztix/Algolia JS widget and arrives empty to a
+      fetcher; read the Oztix outlet instead.
+      The outlet also carries non-gig nights (Vinnies Flea Market, film
+      screenings such as the NOFX doco, karaoke) — skip those unless music.
+      Books into late January 2027.
+    notes: |
+      Verified 2026-12-04: vinniesdive.oztix.com.au lists Flight To Dubai
+      (10 Dec 2026), HELP (11 Dec), The December Beatdown (12 Dec), Lagerstein
+      (12 Dec), Shock Value / The Spivs / Scrambler (18 Dec), Whose Reality
+      (19 Dec), Among The Restless (14 Jan 2027), Algor Mortis (24 Jan), Atticus
+      Chimps (29 Jan). Address from the venue homepage footer.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: music/soundlounge
+    name: Soundlounge
+    category: music
+    kind: venue
+    status: provisional
+    url: https://soundlounge.com.au/
+    area: Currumbin
+    tags: [ concert-room, seated, tribute, touring, rsl ]
+    cadence: weekly
+    hints: |
+      The ticketed concert room inside Currumbin RSL (the RSL site links to it).
+      The whole site's gig list is an Oztix/Algolia JS widget ({{EventUrl}}
+      templates in the served HTML) and is empty to a fetcher. soundlounge.oztix
+      does not exist (redirects to oztix.com.au). Fall back to the gig guides
+      (music/yelo-gold-coast-gig-guide lists "The SoundLounge, Currumbin") and
+      set venue.sourceId here from there.
+      Known December date: DREAMS, a Fleetwood Mac / Stevie Nicks tribute, Sat
+      19 Dec (from YELO).
+    notes: |
+      Fetched 2026-12-04: homepage answers 200 with "Upcoming Shows" heading but
+      no events in the HTML — listings could not be read, so not marked
+      verified. Address not printed on the page.
+    addedAt: "2026-12-04"
+
+  - id: music/den-devine
+    name: Den Devine Restaurant & Music Lounge
+    category: music
+    kind: venue
+    status: provisional
+    url: https://www.dendevine.com.au/whats-on
+    area: Broadbeach
+    tags: [ jazz, blues, restaurant, local, free ]
+    cadence: weekly
+    hints: |
+      Restaurant and music lounge, Tuesday to Sunday; named Gold Coast Live Music
+      Venue of the Year 2025 (per Inside Gold Coast). Publishes a monthly gig
+      guide, reportedly as a poster image; the Square Online page renders client
+      side. If the page reads empty, use musick (it lists "Hunter", 16 Dec) or
+      the venue's December poster: Christmas Eve dinner party with live music,
+      Boxing Day sets, and a New Year's Eve line-up.
+    notes: |
+      Fetched 2026-12-04: /whats-on answers 200 (title "Den Devine What's On |
+      Live Music Events & Gig Guides") but the body is JavaScript-rendered and
+      no events could be read. Not marked verified. Address (15 Victoria Avenue)
+      is from Inside Gold Coast, not the venue's page, so omitted.
+    addedAt: "2026-12-04"
+
+  # --- Pubs and hotels with band rooms --------------------------------------
+
+  - id: music/coolangatta-hotel
+    name: Coolangatta Hotel (The Cooly)
+    category: music
+    kind: venue
+    status: provisional
+    url:
+      - role: listings
+        url: https://www.thecoolyhotel.com.au/the-balcony/
+      - role: booking
+        url: https://coolyhotel.oztix.com.au/
+        note: Oztix outlet; plain HTML with full dates and the room for each show
+    homepage: https://www.thecoolyhotel.com.au/
+    area: Coolangatta
+    address:
+      street: Cnr Warner Street & Marine Parade
+      city: Coolangatta
+      postcode: "4225"
+      country: Australia
+    tags: [ pub, band-room, touring, rock, free ]
+    cadence: weekly
+    hints: |
+      The southern Gold Coast's big pub band room. Three rooms appear in
+      listings — The Balcony (the gig room upstairs), The Icon, and the Public
+      Bar — read the room off each entry. The venue's /the-balcony/ and
+      /whats-on/ pages are Algolia JS widgets and arrive empty; the Oztix outlet
+      has everything.
+      The outlet also sells boxing nights, trivia and a Fawlty Towers dining
+      show — skip non-music.
+      Christmas: Y2K Christmas Party (11 Dec, The Icon), Bad Santa Party (11 Dec,
+      free), Bourbon Street Christmas Party (17 Dec, Public Bar, free), Peach Fur
+      / Buttered / Loose Goose (18 Dec), Bad News Christmas Carols (20 Dec),
+      "A Bulletproof Christmas Eve" (24 Dec), NYE live in the Public Bar.
+    notes: |
+      Verified 2026-12-04: coolangattahotel.com.au redirects to
+      thecoolyhotel.com.au. Oztix outlet lists dated shows from 5 Dec 2026
+      through Christmas; the venue's /whats-on/ links show recurring nights and
+      the Christmas Eve and NYE pages. Address from the venue footer.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: music/burleigh-town-hotel
+    name: Burleigh Town Hotel
+    category: music
+    kind: venue
+    status: provisional
+    url: https://burleightownhotel.com.au/entertainment/
+    homepage: https://burleightownhotel.com.au/
+    area: Burleigh Heads
+    address:
+      street: Tsipura Drive
+      city: Burleigh Heads
+      postcode: "4219"
+      country: Australia
+      lat: -28.113908
+      lon: 153.439577
+    tags: [ pub, touring, electronic, dj, ticketed ]
+    cadence: weekly
+    hints: |
+      Big West Burleigh pub that takes national and international touring
+      acts and DJ shows, many promoted by Sunny Side Up Events
+      (music/sunny-side-up-events). The "Ticketed Shows" page is a JS slider and
+      the dates are not in the served HTML; cross-check the gig guides.
+      Known: Hermitude (5 Dec), Kylie Fisher (12 Dec), Lisa Hunt (19 Dec, free
+      RSVP), Jungle Giants DJ set (27 Dec — the Burleigh Block Party), Chicane
+      (24 Jan 2027), Paul Oakenfold (12 Mar 2027).
+    notes: |
+      Fetched 2026-12-04: /entertainment/ answers 200 but lists no shows in the
+      HTML; /whats-on/ is pub promotions. Dates above are from YELO, Sunny Side
+      Up and Lively50plus. Not marked verified because the venue's own listing
+      could not be read. Address from the venue footer.
+    addedAt: "2026-12-04"
+
+  - id: music/wallaby-hotel
+    name: Wallaby Hotel
+    category: music
+    kind: venue
+    status: provisional
+    url: https://wallabyhotel.com.au/whats-on/
+    homepage: https://wallabyhotel.com.au/
+    area: Mudgeeraba
+    address:
+      street: 43 Railway Street
+      city: Mudgeeraba
+      postcode: "4213"
+      country: Australia
+      lat: -28.076375
+      lon: 153.364616
+    tags: [ pub, band-room, local, originals, country ]
+    cadence: weekly
+    hints: |
+      Historic Mudgeeraba pub (since 1883) with bands every weekend and a
+      "Homegrown" local-originals night. The /whats-on/ page is mostly pub
+      specials in a JS slider; individual shows (Mick Thomas 5 Dec, Mark
+      Williams 12 Dec, HomeGrown Originals 17 Dec, .44 Hedge Light 18 Dec) were
+      found on YELO and musick rather than the venue's own page.
+      NYE at Wallaby (31 Dec) has its own event page.
+    notes: |
+      Verified 2026-12-04: /whats-on/ answers and lists Christmas Day lunch and
+      NYE at Wallaby; gig dates came from the gig guides. Address from the venue
+      footer (Inside Gold Coast gives 45 Railway Street; the venue says 43).
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: music/coomera-lodge-hotel
+    name: Coomera Lodge Hotel
+    category: music
+    kind: venue
+    status: provisional
+    url: https://coomeralodgehotel.com.au/live-entertainment/
+    homepage: https://coomeralodgehotel.com.au/
+    area: Oxenford
+    address:
+      street: 160 Maudsland Road
+      city: Oxenford
+      postcode: "4210"
+      country: Australia
+      lat: -27.914152
+      lon: 153.282477
+    tags: [ pub, covers, tribute, country, family ]
+    cadence: weekly
+    hints: |
+      The northern corridor's main pub stage, with a new outdoor space, "Top
+      Paddock". Upcoming slider: Top Paddock Grand Opening, Jake and the
+      Cadillacs (13 Dec), Montana (6 Dec, per musick), Hops & Harmony Christmas
+      sing-along (10 Dec), NYE line dancing. Ticketed shows go through Oztix.
+      Skip kids' discos, sport and trivia.
+    notes: |
+      Verified 2026-12-04: coomeralodge.com.au redirects to
+      coomeralodgehotel.com.au; /live-entertainment/ lists the items above.
+      Address from the venue footer.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: music/kirra-beach-hotel
+    name: Kirra Beach Hotel
+    category: music
+    kind: venue
+    status: provisional
+    url: https://www.kirrabeachhotel.com.au/whats-on
+    area: Kirra
+    tags: [ pub, beer-garden, free, local ]
+    cadence: monthly
+    hints: |
+      Free live music in the beer garden every Saturday night and Sunday
+      afternoon — record as one recurring occurrence. The page shows a monthly
+      "What's On" poster (last seen as November) rather than named acts.
+    notes: |
+      Verified 2026-12-04: /whats-on states the weekend live music pattern; the
+      monthly programme seen was still November's.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  # --- Clubs: RSLs, surf clubs, leagues and the Tweed -----------------------
+
+  - id: music/currumbin-rsl
+    name: Currumbin RSL
+    category: music
+    kind: venue
+    status: provisional
+    url: https://www.currumbinrsl.com.au/events/
+    homepage: https://www.currumbinrsl.com.au/
+    area: Currumbin
+    address:
+      street: 165 Duringan Street
+      city: Currumbin
+      postcode: "4223"
+      country: Australia
+      lat: -28.137407
+      lon: 153.473919
+    tags: [ rsl, club, free, covers ]
+    cadence: weekly
+    hints: |
+      Free live music Friday to Sunday, including on The Deck. The /events/
+      calendar is a WordPress "The Events Calendar" install (server-rendered,
+      list and month views); most entries are draws, bingo and promotions —
+      keep only those titled "... LIVE at Currumbin RSL".
+      Ticketed concerts are in the club's Soundlounge room (music/soundlounge).
+      The host refused curl outright on 2026-12-04 but answered WebFetch.
+    notes: |
+      Verified 2026-12-04 (via WebFetch): /events/ lists Devu LIVE (5 Dec),
+      One Sound LIVE (5 Dec), Ben Amor LIVE (6 Dec) among draws and bingo.
+      Address from the page.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: music/surfers-paradise-slsc
+    name: Surfers Paradise Surf Life Saving Club
+    category: music
+    kind: venue
+    status: provisional
+    url: https://surfersparadiseslsc.com.au/whats-on/
+    area: Surfers Paradise
+    address:
+      street: Cnr Hanlan St & The Esplanade
+      city: Surfers Paradise
+      postcode: "4217"
+      country: Australia
+      lat: -28.00305
+      lon: 153.430876
+    tags: [ surf-club, free, acoustic, local ]
+    cadence: weekly
+    hints: |
+      Free solo and duo sets every Friday, Saturday and Sunday (3pm or 7pm),
+      listed by name and date in plain HTML, about a month ahead. Closed
+      Christmas Day; back Boxing Day.
+    notes: |
+      Verified 2026-12-04: lists Alanah Stone (Fri 4 Dec), Rick Barron (5 Dec),
+      Cory Hargreaves (6 Dec) through Dan Newton (Sun 27 Dec). Address from the
+      page footer.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: music/southport-sharks
+    name: Southport Sharks
+    category: music
+    kind: venue
+    status: provisional
+    url: https://southportsharks.com.au/whats-on/
+    homepage: https://southportsharks.com.au/
+    area: Southport
+    tags: [ club, free, covers, tribute, ticketed ]
+    cadence: weekly
+    hints: |
+      Large AFL club with free bands every Friday and Saturday night, plus
+      ticketed tribute and touring shows in the Sharks Events Centre
+      (eventscentre.southportsharks.com.au — Blame It On The Boogie, Manpower
+      Australia 2027). The /whats-on/ list is dominated by food deals, raffles
+      and kids' nights; keep only music.
+      Christmas Day at Sharks and NYE at Sharks have their own pages.
+    notes: |
+      Verified 2026-12-04: /whats-on/ lists dated items week by week ("This
+      week: until 6 Dec 2026 (12 events)"), and the nav links the Events Centre
+      shows above. The weekend-entertainment page had no dated acts.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+    address:
+      lat: -27.955571
+      lon: 153.384947
+
+  - id: music/twin-towns
+    name: Twin Towns
+    category: music
+    kind: venue
+    status: provisional
+    url:
+      - role: listings
+        url: https://twintowns.com.au/showroom/
+        note: ticketed Showroom concerts, with date and price, into late January
+      - role: listings
+        url: https://twintowns.com.au/free-live-music/
+        note: free bands on The Stage and at Club Banora and Juniors, a week or two ahead
+    homepage: https://twintowns.com.au/
+    area: Tweed Heads
+    tags: [ club, showroom, tribute, touring, free, nsw ]
+    cadence: weekly
+    hints: |
+      Across the border in Tweed Heads (NSW). The site says Twin Towns runs on
+      Queensland time during daylight saving, but its sister venues Club Banora
+      and Juniors run on NSW time — an hour ahead October to April. Record times
+      as printed and note which venue.
+      Showroom December–January: Back To The Tivoli (8 Dec), One Voice (11 Dec),
+      Dusty & The Divas (15 Dec), Moonwalker (18 Dec), Ross Wilson & The
+      Peaceniks (19 Dec), Seasons Greetings From Graceland (20 Dec), Jackson
+      Aces (9 Jan), Rolling Thunder (16–17 Jan), Hindley Street Country Club
+      (29–30 Jan). The free-music page also lists ham raffles — skip them.
+    notes: |
+      Verified 2026-12-04: both pages list dated entries as above.
+      /whats-on/ticketed-shows/ is a 404; the nav's "Ticketed Shows" is
+      /showroom/, and /whats-on/free-live-music/ redirects to /free-live-music/.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: music/seagulls-club
+    name: Seagulls Club Tweed Heads
+    category: music
+    kind: venue
+    status: provisional
+    url: https://seagullsclub.com.au/whats-on/live-entertainment/
+    area: Tweed Heads
+    tags: [ club, free, covers, nsw ]
+    cadence: weekly
+    hints: |
+      NSW club (an hour ahead of Queensland in summer). "Saturday Nights Live"
+      free bands — Pink Zinc (5 Dec), The Jacks (12 Dec), Fat Albert (19 Dec) —
+      and "Boots, Buckles & Bubbles", a country New Year's Eve (31 Dec). The page
+      mixes in wine-of-the-month and dining promotions; skip those.
+    notes: |
+      Verified 2026-12-04: the live-entertainment page lists the dates above.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: music/club-tweed
+    name: Club Tweed
+    category: music
+    kind: venue
+    status: provisional
+    url: https://clubtweed.com.au/entertainment/
+    area: Tweed Heads
+    tags: [ club, free, covers, tribute, nsw ]
+    cadence: weekly
+    hints: |
+      NSW club; some entries carry "(AEDT)" in the time — keep the zone as
+      printed. Friday and Saturday bands, Sunday lounge acts and barefoot bowls
+      with live music. One entry was misdated "Sunday 6th November" among
+      December items; trust the weekday and the surrounding list.
+    notes: |
+      Verified 2026-12-04: /entertainment/ shows "16 events found" — The Hitmen
+      Band (4 Dec), ABBA/Bee Gees Show (5 Dec), Able Magwitch (11 Dec), That
+      Retro Band (12 Dec) and others. /whats-on/ is a 404.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: music/hota
+    name: HOTA, Home of the Arts
+    category: music
+    kind: venue
+    status: provisional
+    url: https://hota.com.au/events?category=performance
+    homepage: https://hota.com.au/
+    area: Bundall
+    tags: [ arts-centre, outdoor-stage, orchestral, touring, jazz ]
+    cadence: weekly
+    hints: |
+      The city's arts precinct: theatres, the Lakeside Room and the Outdoor
+      Stage. The performance filter mixes plays, comedy and music — keep only
+      concerts (touring bands on the Outdoor Stage, Queensland Symphony
+      Orchestra visits, the Gold Coast Jazz & Blues Club's shows in the Lakeside
+      Room). Theatre, cinema and exhibitions belong to other categories.
+      Featured for summer: Big Brass Barbeque (Sat 23 Jan 2027). "Christmas at
+      HOTA" runs 22 Oct to 25 Dec.
+      The listing is server-rendered with a calendar strip and
+      "Buy Tickets / More Info" per event.
+    notes: |
+      Verified 2026-12-04: /whats-on redirects to /events (90 dated entries);
+      ?category=performance gives 55, including Christmas Carol Goes Wrong
+      (1–12 Dec). Probably also catalogued under theatre.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: music/gccec
+    name: Gold Coast Convention and Exhibition Centre
+    category: music
+    kind: venue
+    status: provisional
+    url: https://www.gccec.com.au/whats-on/
+    area: Broadbeach
+    tags: [ arena, concerts, large ]
+    cadence: monthly
+    hints: |
+      Mostly conferences; concerts and big shows appear between them. Keep only
+      public music events. December: "Deck the Halls 2026" (12 Dec, a masquerade
+      party).
+    notes: |
+      Verified 2026-12-04: /whats-on/ lists Gold Coast Leaders Business
+      Breakfast (8 Dec), Deck the Halls (12 Dec), then 2027 conferences. Low
+      music yield; kept because touring arena shows land here.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  # --- Classical, choral and jazz -------------------------------------------
+
+  - id: music/gold-coast-chamber-orchestra
+    name: Gold Coast Chamber Orchestra
+    category: music
+    kind: organiser
+    status: provisional
+    url: https://www.gcco.com.au/events
+    homepage: https://www.gcco.com.au/
+    tags: [ classical, chamber, orchestral ]
+    cadence: monthly
+    hints: |
+      Plays mostly at Bond University (Robina) and St Peter's Anglican Church,
+      Southport — set the venue per concert. The /events page prints the whole
+      2027 season in one block: 20 Mar (Orava Quartet, Bond), 10 Jun (Winter
+      Reflections, St Peter's), 15 Aug (Death and the Maiden, Bond), 17 Oct
+      (Karin Schaupp, Bond), 12 Nov (Bond)… Tickets via TryBooking.
+      Season-subscription early-bird runs to 20 Dec 2026; that is not an event.
+    notes: |
+      Verified 2026-12-04: /events lists the 2027 season as above; 2026 concerts
+      have passed.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: music/gold-coast-city-choir
+    name: Gold Coast City Choir
+    category: music
+    kind: organiser
+    status: provisional
+    url:
+      - role: listings
+        url: https://www.goldcoastcitychoir.com/dbpage.php?pg=evlist
+      - role: feed
+        url: https://www.goldcoastcitychoir.com/dbaction.php?action=rss&dbase=events
+        note: RSS 2.0 of upcoming events, linked from the site
+    homepage: https://www.goldcoastcitychoir.com/
+    tags: [ choral, christmas, community ]
+    cadence: monthly
+    hints: |
+      Community choir on HarmonySite. Christmas: Elanora Uniting Church Cantata
+      (Sat 5 Dec, 2pm) and Christmas Cantata at Sacred Heart Church (Sat 12 Dec,
+      2pm). Set the venue per event.
+    notes: |
+      Verified 2026-12-04: the event list shows those two dates; the RSS feed
+      answers with the same items.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: music/gold-coast-jazz-and-blues-club
+    name: Gold Coast Jazz & Blues Club
+    category: music
+    kind: organiser
+    status: provisional
+    url: https://www.gcjazzandblues.org/upcoming-shows/
+    homepage: https://www.gcjazzandblues.org/
+    tags: [ jazz, blues, big-band, members ]
+    cadence: monthly
+    hints: |
+      Members-and-guests club presenting monthly shows, reported (via search
+      results, not fetched) as recently in the Lakeside Room at HOTA (Charlie Mitchell & The Project Swing Big Band
+      30 Sep, The Joe Cocker Express 10 Nov). The upcoming-shows page is a
+      single image ("2026-Gigs.png"), not text — read the image or fall back to
+      Experience Gold Coast, which lists the club's shows.
+      Members' Christmas Party, Sat 5 Dec 2026, Robina Events Centre (members).
+      The host refused curl but answered WebFetch.
+    notes: |
+      Verified 2026-12-04 (via WebFetch): homepage current, with the 5 Dec
+      Christmas party; the schedule is an image.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: music/groundwater-country-music-festival
+    name: Groundwater Country Music Festival
+    category: music
+    kind: festival
+    status: provisional
+    url: https://www.groundwatercmf.com.au/
+    area: Broadbeach
+    tags: [ festival, country, free, outdoor ]
+    cadence: quarterly
+    hints: |
+      Free country music festival in the Broadbeach streets, usually July.
+    notes: |
+      Unverified 2026-12-04: groundwatercmf.com.au returned Cloudflare error
+      1000 ("DNS points to prohibited IP") to curl and 403 to WebFetch —
+      possibly a broken DNS record, possibly a moved site.
+      groundwatercountrymusicfestival.com.au did not resolve. The URL is the
+      best known one. Web search ran out before the current address could be
+      confirmed; check-urls should flag it.
+    addedAt: "2026-12-04"
+
+  # --- Promoters ------------------------------------------------------------
+
+  - id: music/sunny-side-up-events
+    name: Sunny Side Up Events
+    category: music
+    kind: organiser
+    status: provisional
+    url: https://www.sunnysideupevents.com.au/
+    tags: [ promoter, electronic, dj, touring ]
+    cadence: weekly
+    hints: |
+      National dance-music promoter whose Gold Coast shows land at Burleigh Town
+      Hotel (set venue.sourceId music/burleigh-town-hotel). Lists Sydney,
+      Melbourne and Sunshine Coast dates too — keep only Gold Coast.
+      Summer: Jungle Giants DJ set / Burleigh Block Party (27 Dec 2026), Chicane
+      (24 Jan 2027).
+    notes: |
+      Verified 2026-12-04: homepage lists dated events with venue and city.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: music/candlelight-concerts-gold-coast
+    name: Candlelight Concerts (Fever), Gold Coast
+    category: music
+    kind: organiser
+    status: provisional
+    url: https://feverup.com/en/gold-coast/candlelight
+    tags: [ classical, string-quartet, tribute, candlelight ]
+    cadence: monthly
+    hints: |
+      Candlelit string and piano tribute concerts, currently at The Imperial
+      Hotel (Main Beach). Several sittings per date; record each date as one
+      event with the times in the note. December–January: Tribute to Michael
+      Jackson and Best of Hans Zimmer (18 Dec), Christmas Classics (19 Dec),
+      Tribute to TOOL and Coldplay & Imagine Dragons (23 Jan 2027).
+    notes: |
+      Verified 2026-12-04: Fever's Gold Coast Candlelight page lists the dates
+      above with prices.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  # --- Aggregators and listings ---------------------------------------------
+
+  - id: music/musick-gold-coast
+    name: musick.com.au — Gold Coast
+    category: music
+    kind: aggregator
+    status: provisional
+    url: https://musick.com.au/gold-coast/
+    tags: [ gig-guide, aggregator ]
+    cadence: daily
+    hints: |
+      National gig guide with a Gold Coast city page ("348 upcoming gigs, 45
+      venues"). Mixes in theatre, magic shows, kids' events and graduation
+      ceremonies at GCCEC — keep music. Also lists venues outside the radius
+      (Eagleby, Beenleigh, Fortitude Valley) — drop those. Has dedicated
+      Christmas, Candlelight and New Year's Eve filters this month.
+      Set venue.sourceId where the venue matches a catalogued source.
+    notes: |
+      Verified 2026-12-04: lists dated gigs day by day from 5 Dec (Mo's, Miami
+      Marketta, Wallaby, Burleigh Town Hotel, elsewhere, Vinnies, Coomera Lodge).
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: music/yelo-gold-coast-gig-guide
+    name: YELO Gold Coast Gig Guide
+    category: music
+    kind: aggregator
+    status: provisional
+    url: https://yelo.live/goldcoastgigs/
+    tags: [ gig-guide, aggregator, curated ]
+    cadence: weekly
+    hints: |
+      Curated Queensland music-media gig guide with Gold Coast areas (Surfers +
+      Broadbeach, Burleigh + Miami, Coolangatta + Southern GC, Southport + North
+      GC, Hinterland). Each entry gives venue, suburb, time, age rule and a
+      tickets link, in plain HTML. Strong on the independent circuit, and the
+      best fallback for venues whose own pages are JS-only (Soundlounge,
+      Burleigh Town Hotel, Wallaby). Lists carols too (Cooly Carols, 13 Dec,
+      Queen Elizabeth Park; Christmas Classical by Candlelight, St Augustine's
+      Coolangatta, 12 Dec).
+    notes: |
+      Verified 2026-12-04: lists gigs from 4 Dec through late December.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: music/whatslively-gold-coast
+    name: Whatslively — Gold Coast
+    category: music
+    kind: aggregator
+    status: provisional
+    url: https://whatslively.com/gig-guide/gold-coast-australia
+    tags: [ gig-guide, aggregator ]
+    cadence: weekly
+    notes: |
+      Verified 2026-12-04: page answers, "covers all 156 live music events
+      across Gold Coast". Contents not inspected in detail.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: music/lively50plus-gold-coast
+    name: Lively50plus Gig Guide — Gold Coast
+    category: music
+    kind: aggregator
+    status: provisional
+    url: https://www.lively50plus.com.au/gigguide/index.php?SelectedRegionID=5
+    tags: [ gig-guide, aggregator, dance, older-audience ]
+    cadence: monthly
+    hints: |
+      Self-listed gigs and dances aimed at an older audience: ballroom, swing,
+      rock-and-roll and club bands (Balboa Thursdays and ballroom dancing in
+      Mudgeeraba). Thin but reaches a crowd the other guides miss.
+    notes: |
+      Verified 2026-12-04: lists Paul Oakenfold at Burleigh Town Hotel
+      (12 Mar 2027) and recurring Mudgeeraba dance nights.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: music/experience-gold-coast-music
+    name: Experience Gold Coast — Music events
+    category: music
+    kind: listing
+    status: provisional
+    url: https://experiencegoldcoast.com/events/music
+    tags: [ tourist-board, aggregator ]
+    cadence: weekly
+    hints: |
+      Destination Gold Coast's events listing, music filter. The filter is loose
+      — it surfaced comedy nights on 2026-12-04 — so keep only music. Useful for
+      club-run series (Gold Coast Jazz & Blues Club) and free outdoor concerts.
+    notes: |
+      Verified 2026-12-04: /events/music answers with dated listings.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: music/eventbrite-gold-coast-music
+    name: Eventbrite — Gold Coast music
+    category: music
+    kind: aggregator
+    status: provisional
+    url: https://www.eventbrite.com.au/b/australia--gold-coast/music/
+    tags: [ ticketing, aggregator ]
+    cadence: weekly
+    hints: |
+      Redirects to /b/australia--gold-coast/music/. Heavy on party boats, beach
+      and nightclub events (YOT Club at Sea World Drive, Favela Boat Baile) —
+      keep music; club nights may belong to nightlife.
+    notes: |
+      Verified 2026-12-04: lists dated events from 5 Dec.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"

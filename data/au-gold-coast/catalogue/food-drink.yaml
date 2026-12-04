@@ -1,0 +1,634 @@
+schema: whazzon.catalogue/1
+category: food-drink
+label: Food & drink
+description: >-
+  Breweries in the Burleigh, Miami and Currumbin estates, distilleries, Tamborine Mountain wineries and producers, food and beer festivals, and the listings that carry tastings, dinners and seasonal feasts.
+sources:
+  - id: food-drink/burleigh-brewing
+    name: "Burleigh Brewing Company"
+    category: food-drink
+    kind: venue
+    status: provisional
+    url: https://burleighbrewing.com.au/pages/events
+    homepage: https://burleighbrewing.com.au/
+    area: "Burleigh Heads"
+    tags: [ brewery, taproom, craft-beer, trivia, tours ]
+    cadence: weekly
+    hints: |
+      The Burleigh Taphouse calendar. It mixes taproom events (trivia, "Backstage
+      with the Brewmaster" tours on selected Saturdays) with festivals elsewhere
+      that merely pour Burleigh beer. Only the taphouse events belong to this
+      source; for an outside festival set venue to where it happens, or skip it if
+      it is just a stand. Christmas-party function promos are hire offers, not events.
+      Shopify site; the listing sits below a long repeated navigation block.
+    notes: |
+      Verified 2026-12-04: /pages/events returns 200, titled "Events at Burleigh
+      Brewing", with "Coming up at the Taphouse" items (Christmas party bookings,
+      Trivia at Burleigh Brewing, Backstage with the Brewmaster on selected
+      Saturdays). No explicit dates were visible in the server-rendered text.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: food-drink/balter-brewing
+    name: "Balter Brewing Company"
+    category: food-drink
+    kind: venue
+    status: provisional
+    url: https://www.balter.com.au/tap-room/whats-on
+    homepage: https://www.balter.com.au/
+    area: "Currumbin Waters"
+    tags: [ brewery, taproom, craft-beer, trivia, live-music ]
+    cadence: weekly
+    hints: |
+      Weekly happenings at the Currumbin HQ taproom (Wednesday trivia from 6:30pm,
+      3-5pm "locals hour" schooner specials Wed-Fri). Record trivia as a recurring
+      occurrence, not one event per Wednesday; drink specials are not events.
+      One-off beer launches and "Balter-curated nights" appear on the same page.
+    notes: |
+      Verified 2026-12-04: /tap-room/whats-on returns 200, "What's On | Balter",
+      with a "Weekly Happenings" block (Wednesday trivia night, locals hour 3-5pm
+      Wed/Thu/Fri). Brewery tours and Beer School live at /tap-room/brewery-tours.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: food-drink/black-hops
+    name: "Black Hops Brewing"
+    category: food-drink
+    kind: venue
+    status: provisional
+    url: https://blackhops.com.au/blogs/news/tagged/events
+    homepage: https://blackhops.com.au/
+    area: "Burleigh Heads"
+    tags: [ brewery, taproom, craft-beer ]
+    cadence: monthly
+    hints: |
+      Events are blog posts tagged "events" on a Shopify site, not a calendar: read
+      each post for the date. Two taprooms (Burleigh Heads HQ and Biggera Waters,
+      "Black Hops II"); set the venue from the post. Black Hops was acquired by Tribe
+      Breweries in October 2026, so expect branding or site changes.
+    notes: |
+      Verified 2026-12-04: the events tag page returns 200 and lists "Shuck Yeah -
+      Fresh Oysters, Fine Wine & a Beer to Match" (first ever, at Black Hops). An
+      Atom feed link is advertised at /blogs/news/tagged/events.atom but was not
+      tested, so it is not proposed as a route. Ownership change reported by Inside
+      FMCG, 8 Oct 2026.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: food-drink/hound-and-stag
+    name: "Hound & Stag Brewing Co"
+    category: food-drink
+    kind: venue
+    status: provisional
+    url: https://www.houndnstag.com.au/events/
+    homepage: https://www.houndnstag.com.au/
+    area: "Arundel"
+    address:
+      street: "13 Wrights Pl"
+      locality: "Arundel"
+      postcode: "4214"
+      country: "AU"
+      lat: -27.934838
+      lon: 153.381483
+    tags: [ brewery, taproom, craft-beer, live-music, tribute-shows ]
+    cadence: weekly
+    hints: |
+      The Gold Coast's largest taproom, with ticketed tribute shows and free
+      family events. The Events page is a WordPress "The Events Calendar" (tribe)
+      list grouped by month; a separate /whats-on/ page carries the regular weekly
+      programme. Known upcoming: free Boxing Day family line dancing (26 Dec 2026,
+      12-5pm), Rose Carleo Band (23 Jan 2027), "Barnes Storm" Jimmy Barnes/Cold
+      Chisel tribute for Australia Day (26 Jan 2027), Blink-182/Green Day tribute
+      (6 Feb 2027). The host refuses curl but answers WebFetch.
+    notes: |
+      Verified 2026-12-04 via WebFetch: /events/ lists 4 events from 26 Dec 2026 to
+      6 Feb 2027; homepage gives 13 Wrights Pl, Arundel QLD 4214. The domain is
+      houndnstag.com.au — houndandstag.com.au is an unrelated "launching soon"
+      placeholder. The calendar offers iCal export, but no ICS URL was confirmed,
+      so no route is proposed. The tribute shows may belong in music as well.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: food-drink/madocke-beer
+    name: "Madocke Beer Brewing Company"
+    category: food-drink
+    kind: venue
+    status: provisional
+    url: https://www.madocke.com.au/whatson
+    homepage: https://www.madocke.com.au/
+    area: "Ashmore"
+    address:
+      street: "286 Southport Nerang Rd"
+      locality: "Ashmore"
+      postcode: "4214"
+      country: "AU"
+      lat: -27.977137
+      lon: 153.389011
+    tags: [ brewery, taproom, craft-beer, trivia, comedy ]
+    cadence: weekly
+    hints: |
+      Weekly programme: free trivia every Thursday 6:30pm (hosted by Questionable
+      Company) and Friday comedy nights. Both are recurring. Tickets for trivia and
+      comedy go through Eventbrite; the page links to the Eventbrite listings,
+      which carry the individual dates.
+    notes: |
+      Verified 2026-12-04: /whatson returns 200, "What's on at Madocke", showing
+      Thursday free trivia 6.30pm and Friday comedy nights, with Eventbrite links.
+      Address as printed in the page footer.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: food-drink/precinct-brewing
+    name: "Precinct Brewing Co"
+    category: food-drink
+    kind: venue
+    status: provisional
+    url: https://www.precinctbrewing.com.au/whats-on
+    homepage: https://www.precinctbrewing.com.au/
+    area: "Miami"
+    address:
+      street: "17 Christine Ave"
+      locality: "Miami"
+      country: "AU"
+      lat: -28.07673
+      lon: 153.443724
+    tags: [ brewery, taproom, craft-beer ]
+    cadence: weekly
+    hints: |
+      Squarespace site; /whats-on renders little server-side text (the page title is
+      the template's "About 1"), so read the rendered blocks or image captions. A
+      brewery tour page lives at /brewerytour.
+    notes: |
+      Verified 2026-12-04: /whats-on returns 200 but no dated listings were visible
+      in the static HTML. Address from the homepage contact block (17 Christine
+      Ave, Miami). Treat the listings URL as provisional until a harvest confirms
+      it carries events.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: food-drink/roji-cat
+    name: "RojiCat Beer Bar & Brewery"
+    category: food-drink
+    kind: venue
+    status: provisional
+    url: https://rojicat.com.au/blogs/news
+    homepage: https://rojicat.com.au/
+    area: "Miami"
+    tags: [ brewery, japanese, sake, karaoke ]
+    cadence: monthly
+    hints: |
+      Tokyo-alleyway style brewery and sake bar. The news blog is mostly features
+      (sake guides, bottomless brunch on Saturdays); pick out only posts that
+      announce a dated event, and treat the Saturday bottomless brunch as recurring.
+    notes: |
+      Verified 2026-12-04: /blogs/news returns 200 with posts dated 17 Jul to 2 Nov
+      2026, mostly editorial. Kept because it is the only place their events are
+      announced on the web; may prove low-yield.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: food-drink/four-pines-coolangatta
+    name: "4 Pines x Boardriders Coolangatta"
+    category: food-drink
+    kind: venue
+    status: provisional
+    url: https://4pinesbeer.com.au/venues/coolangatta
+    area: "Coolangatta"
+    address:
+      street: "28/72 Marine Parade"
+      locality: "Coolangatta"
+      postcode: "4225"
+      country: "AU"
+    tags: [ brewpub, craft-beer, beachfront, live-music ]
+    cadence: weekly
+    hints: |
+      Beachfront brewpub in The Strand. The venue page carries a small events strip
+      (an entry on Tuesday 5 Jan 2027, 7-9:30pm) plus weekly deals; deals are not
+      events.
+    notes: |
+      Verified 2026-12-04: the venue page returns 200 with address 28/72 Marine
+      Parade, Coolangatta QLD 4225 and one listed event on 5 Jan 2027.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: food-drink/the-brew-hub
+    name: "The Brew Hub (Aardvark & Arrow, Just Distillery)"
+    category: food-drink
+    kind: venue
+    status: provisional
+    url: https://thebrewhub.com.au/events
+    homepage: https://thebrewhub.com.au/
+    area: "Varsity Lakes"
+    tags: [ brewery, distillery, tastings, classes ]
+    cadence: monthly
+    hints: |
+      The merged home of Aardvark & Arrow Brewery, Just Distillery and Burleigh
+      Brewshop. The site mentions "monthly tasting nights" and brewing classes;
+      the events page is mostly private-hire copy, so only record dated public
+      tastings or classes.
+    notes: |
+      Verified 2026-12-04: aardvarkandarrow.com.au redirects to thebrewhub.com.au;
+      /events returns 200 ("Events & Private Hire"). No dated public events seen
+      yet.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: food-drink/fortitude-brewing
+    name: "Fortitude Brewing Co"
+    category: food-drink
+    kind: venue
+    status: provisional
+    url: https://fortitudebrewing.com.au/
+    area: "Tamborine Mountain"
+    address:
+      street: "165 Long Road"
+      locality: "Mount Tamborine"
+      postcode: "4271"
+      country: "AU"
+    tags: [ brewery, hinterland, live-music, tribute-nights ]
+    cadence: weekly
+    hints: |
+      No events page; the homepage says live music "every weekend" and an embedded
+      Instagram strip announces "Hops and Harmony" tribute nights (e.g. a Madonna
+      night, Thursdays). Record weekend live music as recurring; dated tribute
+      nights only when a date is stated.
+    notes: |
+      Verified 2026-12-04: homepage returns 200 with the address and trading hours;
+      /whats-on/ is a 404, so the homepage is the listing.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: food-drink/witches-falls-winery
+    name: "Witches Falls Winery"
+    category: food-drink
+    kind: venue
+    status: provisional
+    url: https://witchesfalls.com.au/pages/upcoming-events
+    homepage: https://witchesfalls.com.au/
+    area: "Tamborine Mountain"
+    tags: [ winery, cellar-door, hinterland, tastings ]
+    cadence: weekly
+    hints: |
+      Cellar-door events with bookings through NowBookIt (each event links to a
+      nowbookit URL carrying the date). December 2026 includes "Salty Saturday"
+      oyster nights (Sat 5 Dec 2-7pm) and further bookable events on 11 and 19
+      Dec. The same group runs Boxer Brewing Co's Kennel taproom
+      (food-drink/boxer-brewing-kennel); keep the two separate.
+    notes: |
+      Verified 2026-12-04: /pages/upcoming-events returns 200 with dated entries
+      from 05/12/2026 and NowBookIt links for 5, 11 and 19 Dec 2026.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: food-drink/boxer-brewing-kennel
+    name: "Boxer Brewing Co - The Kennel"
+    category: food-drink
+    kind: venue
+    status: provisional
+    url: https://boxerbrewing.com.au/whats-on-at-the-kennel
+    area: "Tamborine Mountain"
+    tags: [ brewery, taproom, hinterland, sport ]
+    cadence: monthly
+    hints: |
+      Taproom and sports bar from the Witches Falls team. Its "All Upcoming Events"
+      block was empty when checked; there is also a sports-screening schedule at
+      /whats-on-at-the-kennel/sports-schedule, which is not an event list for this
+      category.
+    notes: |
+      Verified 2026-12-04 via WebFetch (curl gets no response from this host): the
+      page returns with an empty "All Upcoming Events" block and trading hours.
+      The Witches Falls site links here. Low yield until they list something.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: food-drink/cauldron-distillery
+    name: "Cauldron Distillery"
+    category: food-drink
+    kind: venue
+    status: provisional
+    url: https://www.cauldrondistillery.com.au/pages/whats-on-at-cauldron
+    homepage: https://www.cauldrondistillery.com.au/
+    area: "Tamborine Mountain"
+    tags: [ distillery, hinterland, live-music, tastings, classes ]
+    cadence: weekly
+    hints: |
+      The mountain's busiest events venue among the producers. Weekend live music
+      Sat and Sun 1-4pm with named acts per date (5 Dec Brett Gannon, 6 Dec Johnny
+      Spitz, 12 Dec Nicky Covine, 13 Dec Greg Wall); free Christmas Carols at
+      Cauldron on Sunday 6 Dec 2026, 4-6pm. Also hosts the Tamborine Mountain
+      Scarecrow Festival (late Oct) and Grapes of Mirth (Nov). A second list of
+      announcements is at /blogs/news ("Upcoming Events").
+    notes: |
+      Verified 2026-12-04: whats-on page returns 200 with dated December entries;
+      /blogs/news returns 200 with posts from Feb to Dec 2026.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: food-drink/tamborine-mountain-distillery
+    name: "Tamborine Mountain Distillery"
+    category: food-drink
+    kind: venue
+    status: provisional
+    url: https://tamborinemountaindistillery.com/pages/upcoming-events
+    homepage: https://tamborinemountaindistillery.com/
+    area: "Tamborine Mountain"
+    tags: [ distillery, hinterland, tastings, classes ]
+    cadence: monthly
+    hints: |
+      Most listed "events" are the distillery appearing at markets elsewhere (e.g.
+      Distillery Road Markets Christmas, Eagleby, 12-13 Dec 2026). Eagleby is
+      outside this location's radius, so skip those. Record only tastings or
+      classes held at the distillery.
+    notes: |
+      Verified 2026-12-04: /pages/upcoming-events returns 200 with the DRM Christmas
+      market appearance on 12-13 Dec.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: food-drink/granddad-jacks
+    name: "Granddad Jack's Craft Distillery"
+    category: food-drink
+    kind: venue
+    status: provisional
+    url: https://www.granddadjacks.com/pages/distillery-tours
+    homepage: https://www.granddadjacks.com/
+    area: "Miami"
+    tags: [ distillery, tours, tastings, gin ]
+    cadence: monthly
+    hints: |
+      Bookable tours and experiences rather than dated events: the Queensland
+      Distillery Tour (reported Wed/Thu from 12pm, Fri from 1:30pm) and a weekly
+      make-your-own-gin evening. Record them as recurring. The site also covers a
+      Newcastle (NSW) bar; ignore anything there.
+    notes: |
+      Verified 2026-12-04: /pages/distillery-tours returns 200, "Distillery Tours
+      and Experiences". Session times are from third-party listings, not this page.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: food-drink/capricorn-distilling
+    name: "Capricorn Distilling Co"
+    category: food-drink
+    kind: venue
+    status: provisional
+    url: https://capricorndistilling.com/pages/events
+    homepage: https://capricorndistilling.com/
+    area: "Burleigh Heads"
+    tags: [ distillery, rum, gin, tours ]
+    cadence: monthly
+    hints: |
+      /pages/events is titled "Event Hire" and is mostly about private hire. A free
+      distillery tour is sold as a product (/products/free-distillery-tour). Record
+      public tastings or tour sessions only when dated.
+    notes: |
+      Verified 2026-12-04: capricorndistilling.com (the .com.au does not answer)
+      returns 200; the events page is venue hire. Kept for the cellar-door tours;
+      may prove low-yield.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: food-drink/panezski-distillery
+    name: "Panezski Artisan Distillery"
+    category: food-drink
+    kind: venue
+    status: provisional
+    url: https://www.panezski.com.au/pages/events
+    homepage: https://www.panezski.com.au/
+    area: "Upper Coomera"
+    tags: [ distillery, tastings, high-tea ]
+    cadence: monthly
+    hints: |
+      Moved from Molendinar to Upper Coomera. Testimonials mention high tea /
+      cocktail afternoons; the events page did not show dated entries in its static
+      HTML.
+    notes: |
+      Verified 2026-12-04: /pages/events returns 200, "Events - Panezski Artisan
+      Distillery", no dates visible in the server-rendered text.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: food-drink/husk-farm-distillery
+    name: "Husk Farm Distillery"
+    category: food-drink
+    kind: venue
+    status: provisional
+    url: https://www.huskdistillers.com/events
+    homepage: https://www.huskdistillers.com/
+    area: "North Tumbulgum (NSW)"
+    tags: [ distillery, rum, tweed, festival ]
+    cadence: monthly
+    hints: |
+      Across the border in NSW: clocks are an hour ahead of Queensland from October
+      to April, so state times as printed and note NSW time. The /events page is
+      about community ties; dated events are announced as posts under /husknews
+      (e.g. the Husk Rum Harvest Fest, held 17-18 Oct 2026, its fourth year, likely
+      to return in October 2027).
+    notes: |
+      Verified 2026-12-04: /events returns 200 ("Community Ties"); the 2026 Rum
+      Harvest Fest post at /husknews/2026/8/18/huskrumharvestfest2026 returns 200
+      with dates 17 & 18 Oct 2026.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: food-drink/oreillys-canungra-valley-vineyards
+    name: "O'Reilly's Canungra Valley Vineyards"
+    category: food-drink
+    kind: venue
+    status: provisional
+    url: https://oreillysvineyard.com.au/
+    area: "Canungra"
+    tags: [ winery, hinterland, lunch, markets ]
+    cadence: monthly
+    hints: |
+      The homepage carries a "Vineyard Events" strip (WordPress events, with a
+      past-events category). 2026 entries: Vintage & Country Brocante Markets
+      (1 Nov), Longest Lunch (7 Jun, Scenic Rim Eat Local Month), hot-air
+      ballooning + producers breakfast (13-14 Jun). Expect a summer wine launch
+      around December. Many items are past; filter by date.
+    notes: |
+      Verified 2026-12-04: homepage returns 200 with an events list from 2024 to
+      1 Nov 2026. Canungra sits near the western edge of the 32 km radius.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: food-drink/crafted-festival-gold-coast
+    name: "Crafted Festival Gold Coast"
+    category: food-drink
+    kind: festival
+    status: provisional
+    url: https://www.craftedfestival.com.au/goldy/
+    homepage: https://www.craftedfestival.com.au/
+    area: "Broadbeach"
+    tags: [ beer-festival, craft-beer, live-music, annual ]
+    cadence: quarterly
+    hints: |
+      Annual craft beer and cider festival at Kurrawa Park, Broadbeach, in September
+      (2026 edition: Sat 12 Sep, its tenth year). Tickets via Oztix. The site also
+      covers Newcastle and Melbourne editions; only the Gold Coast one belongs here.
+      Watch from about May for the 2027 date.
+    notes: |
+      Verified 2026-12-04: /goldy/ returns 200 describing the 12 Sep 2026 Kurrawa
+      Park edition, with Oztix ticket links. Organised by GC Music.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: food-drink/gold-coast-greek-festival
+    name: "Gold Coast Greek Festival"
+    category: food-drink
+    kind: festival
+    status: provisional
+    url: https://gcgreekfestival.com.au/
+    area: "Bundall"
+    tags: [ food-festival, greek, cultural, annual ]
+    cadence: quarterly
+    hints: |
+      Inaugural 2026 edition ran 31 Oct-1 Nov at HOTA (food, music, dance,
+      fireworks); the site says it returns next year. Expect a late-October 2027
+      date to appear.
+    notes: |
+      Verified 2026-12-04: homepage returns 200, titled "Gold Coast Greek Festival |
+      31 Oct & 1 Nov 2026 at HOTA Gold Coast", now thanking attendees.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: food-drink/viral-food-festival
+    name: "Viral Food Festival"
+    category: food-drink
+    kind: festival
+    status: provisional
+    url: https://www.hottomato.com.au/gold-coast-events/viral-food-festival/
+    area: "Bundall"
+    tags: [ food-festival, street-food, family ]
+    cadence: quarterly
+    hints: |
+      Touring "viral food" festival listed on the Hot Tomato (local radio) events
+      page. 2026 edition: 21-23 Aug at the Gold Coast Turf Club, Bundall. The page
+      is marked "Expired!" between editions; look for a new page or date.
+    notes: |
+      Verified 2026-12-04: the Hot Tomato page returns 200 with dates 21-23 Aug 2026
+      and the Turf Club address. No standalone festival site was found; the
+      organiser's own site is unverified.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: food-drink/grapes-of-mirth-tamborine
+    name: "Grapes of Mirth - Tamborine Mountain"
+    category: food-drink
+    kind: festival
+    status: provisional
+    url: https://grapesofmirth.com.au/events/tamborine-mountain/
+    homepage: https://grapesofmirth.com.au/
+    area: "Tamborine Mountain"
+    tags: [ wine, comedy, festival, hinterland ]
+    cadence: quarterly
+    hints: |
+      A touring comedy-and-wine day. The Tamborine Mountain edition ran Sat 14 Nov
+      2026, 12-6pm, at Cauldron Distillery (set venue to
+      food-drink/cauldron-distillery). Other cities on the same site are out of
+      scope.
+    notes: |
+      Verified 2026-12-04: the event page returns 200 with the 14 Nov 2026 date and
+      the Cauldron Distillery address. Could equally sit in comedy.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: food-drink/big-brass-barbeque
+    name: "Big Brass Barbeque"
+    category: food-drink
+    kind: festival
+    status: provisional
+    url: https://www.whatsongoldcoast.au/All-events/Big-Brass-Barbeque
+    area: "Bundall"
+    tags: [ bbq, food-festival, live-music, summer ]
+    cadence: quarterly
+    hints: |
+      Barbecue + brass-band evening on the HOTA Outdoor Stage, Saturday 23 January
+      2027, 5:15pm, $39-$180. Summer-holiday event worth catching in the first
+      harvest. No organiser site found; the council listing is the source.
+    notes: |
+      Verified 2026-12-04: the What's On Gold Coast page returns 200 with date,
+      price and "HOTA Outdoor Stage, 135 Bundall Road". It is probably programmed
+      by HOTA, so it may also turn up through a HOTA source in another category.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: food-drink/hop-on-brewery-tours
+    name: "Hop On Brewery Tours"
+    category: food-drink
+    kind: organiser
+    status: provisional
+    url: https://hoponbrewerytours.com.au/
+    area: "Gold Coast"
+    tags: [ brewery-tours, distillery-tours, tours ]
+    cadence: monthly
+    hints: |
+      Bookable brewery and distillery tours (e.g. a Gold Coast Distillery Tour) that
+      run on a schedule, not one-off events. Record as recurring where days are
+      stated; the site also covers Brisbane, which is out of scope.
+    notes: |
+      Verified 2026-12-04: homepage returns 200, "Queensland's Best Brewery Tours".
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: food-drink/whats-on-gold-coast-food-drink
+    name: "What's On Gold Coast - Food & drink"
+    category: food-drink
+    kind: aggregator
+    status: provisional
+    url: https://www.whatsongoldcoast.au/All-events?dlv_GC%20CL%20Events%20Listing%20Full%20Width%20Grid=(dd_OC%20Event%20Categories=Food%20%26%20drink)(dd_OC%20Composite%20Date=0d)
+    homepage: https://www.whatsongoldcoast.au/
+    area: "Gold Coast"
+    tags: [ aggregator, council, food-drink ]
+    cadence: daily
+    hints: |
+      City of Gold Coast's events site filtered to the "Food & drink" category,
+      paginated about ten to a page (23+ results), with "N more dates" for
+      recurring items. Each card has a location suburb and links to an
+      /All-events/<slug> detail page carrying the date, price and venue. Overlaps
+      heavily with venue sources here; set venue.sourceId where it matches.
+    notes: |
+      Verified 2026-12-04: the filtered URL returns 200 with dated items from 5 Dec
+      2026 (Burleigh Market, Pacific Pines Christmas Carols, Tugun Lights Up,
+      Christmas at Frascott, Dreamworld Night Market). The homepage also lists Big
+      Brass Barbeque 23 Jan 2027.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: food-drink/eventbrite-gold-coast-food-drink
+    name: "Eventbrite - Gold Coast food & drink"
+    category: food-drink
+    kind: aggregator
+    status: provisional
+    url: https://www.eventbrite.com.au/b/australia--gold-coast/food-and-drink/
+    area: "Gold Coast"
+    tags: [ aggregator, ticketing ]
+    cadence: weekly
+    hints: |
+      Eventbrite's Gold Coast food & drink browse page: dinners, classes, tastings,
+      Christmas Day buffets (e.g. The Island Gold Coast, 25 Dec). Lots of
+      low-signal entries (singles dinners, craft workshops); keep public food and
+      drink events with a stated venue in the radius.
+    notes: |
+      Verified 2026-12-04: /d/australia--gold-coast/food-and-drink--events/ redirects
+      here (200) with dated December 2026 entries.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: food-drink/queensland-food-drink-events
+    name: "Queensland.com - Food, wine and drink events"
+    category: food-drink
+    kind: aggregator
+    status: provisional
+    url: https://www.queensland.com/au/en/things-to-do/events/food-and-drink
+    area: "Queensland"
+    tags: [ aggregator, tourism, statewide ]
+    cadence: monthly
+    hints: |
+      State tourism body's food and drink event list, statewide. Filter to Gold
+      Coast and hinterland. Content is rendered client-side; the static HTML holds
+      little.
+    notes: |
+      Verified 2026-12-04: returns 200, "Queensland Food, Wine and Drinks Events",
+      but listings are not in the static HTML. Lowest priority of the aggregators.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"

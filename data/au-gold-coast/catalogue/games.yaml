@@ -1,0 +1,409 @@
+schema: whazzon.catalogue/1
+category: games
+label: Games
+description: >-
+  Chess clubs and tournaments, bridge clubs, board-game groups, game-store events and the gaming convention, plus the federations and aggregators that list what the clubs do not publish themselves.
+sources:
+  - id: games/gold-coast-chess-club
+    name: "Gold Coast Chess Club"
+    category: games
+    kind: organiser
+    status: provisional
+    url: https://www.goldcoastchessclub.com.au/events
+    homepage: https://www.goldcoastchessclub.com.au/
+    area: "Upper Coomera"
+    tags: [ chess, club, juniors, tournaments, weekly ]
+    cadence: weekly
+    hints: |
+      The city's main chess club, founded 1991, and it has no building of its own. Two regular
+      venues: Tuesdays at the Upper Coomera Centre (90 Reserve Road, Upper Coomera) and Fridays
+      at the Gold Coast Bridge Club (2883 Gold Coast Highway, Surfers Paradise). Set
+      `venue` on each event from the listing rather than assuming one place.
+      The junior club meets Tuesdays 5:00-6:30pm at Upper Coomera in 8-week terms ($100 a
+      term); write it as recurring, not one event per Tuesday. The term will not run over the
+      summer holidays, so check /junior-club for the 2027 term start.
+      /events (a Wix events widget) lists the club's own tournaments: the 2026 Mudgeeraba
+      Triple Crown Championship (Thursdays 29 Oct to 10 Dec 2026) and the 35th-anniversary
+      "Grand Reunion" social night on Thu 17 Dec 2026, both at Mudgeeraba Showgrounds, 115
+      Mudgeeraba Rd, Worongary. A third venue, so read the location off each event.
+      The site sits behind a bot check: curl gets a 403 "Checking Your Request", WebFetch
+      gets through.
+    notes: |
+      Verified 2026-12-04 via WebFetch (curl gets a 403 bot check): /events lists the Mudgeeraba
+      Triple Crown Championship (29 Oct to 10 Dec 2026) and the Grand Reunion (17 Dec 2026), and
+      /junior-club gives the Tuesday junior sessions. The Chess Association of Queensland's club
+      directory lists it as "Gold Coast Chess Club, Multiple Locations". Footer reads © 2022, but
+      the events are current.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: games/chess-association-of-queensland
+    name: "Chess Association of Queensland"
+    category: games
+    kind: listing
+    status: provisional
+    url: https://caq.org.au/
+    homepage: https://caq.org.au/
+    tags: [ chess, tournaments, statewide ]
+    cadence: monthly
+    hints: |
+      The state body. Its home page has the "Upcoming Tournaments" list for all of Queensland, each
+      with venue and organiser. Keep only events inside the Gold Coast radius; most are in
+      Brisbane. The Gold Coast Open (run by Gardiner Chess at Broadbeach Cultural Centre, 61
+      Sunshine Boulevard, Mermaid Waters) was 8-12 July 2026, so expect the 2027 edition around
+      July.
+      /clubs/ is the club directory. It lists only one Gold Coast club (Gold Coast Chess Club),
+      so it is the place to spot a new Gold Coast club, not a source of events.
+    notes: |
+      Verified 2026-12-04: the home page lists the Gold Coast Open (8-12 Jul 2026, Broadbeach
+      Cultural Centre, organiser Gardiner Chess) and the 2026 Christmas Special (12-13 Dec,
+      Rothwell, outside the area). /clubs/ answers 200 with the state directory. Found through
+      the Australian Chess Federation's member list (CAQ = caq.org.au). chessqld.com and similar
+      names do not resolve.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: games/gardiner-chess
+    name: "Gardiner Chess"
+    category: games
+    kind: organiser
+    status: provisional
+    url: https://gardinerchess.com.au/events/
+    homepage: https://gardinerchess.com.au/
+    tags: [ chess, juniors, holiday-programme, tournaments ]
+    cadence: weekly
+    hints: |
+      Gold Coast-based chess coaching business, running since 2002. Runs the Gold Coast Open
+      (July, Broadbeach) and the junior holiday programmes. /events/ mixes Brisbane and Gold
+      Coast, so keep only the Gold Coast ones.
+      Summer holidays: the Gold Coast Summer Holiday Program runs Mon 14 to Wed 16 Dec 2026,
+      8:30am-4pm at Somerset College, Somerset Drive, Mudgeeraba ($70 a day), and the Gold
+      Coast Summer Holiday Cup tournament is Thu 17 Dec 2026, 10am-4pm, same venue ($45, no
+      entries on the day). Expect a January 2027 programme too.
+    notes: |
+      Verified 2026-12-04: /events/ answers 200 and lists the 14-16 Dec 2026 Gold Coast Summer
+      Holiday Program and the 17 Dec Holiday Cup at Somerset College, Mudgeeraba. The home page
+      says it has been "based on the Gold Coast since 2002" and runs "the marquee Gold Coast Open
+      each year".
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+    address:
+      lat: -28.078265
+      lon: 153.364468
+
+  - id: games/gold-coast-board-games-club
+    name: "Gold Coast Board Games Club"
+    category: games
+    kind: organiser
+    status: provisional
+    url: https://www.meetup.com/gold-coast-board-games-club/events/
+    area: "Mudgeeraba"
+    tags: [ board-games, meetup, social, fortnightly ]
+    cadence: weekly
+    hints: |
+      A Meetup group of about 1,600 members. It runs "Saturday Board Games Night at The Old Post
+      Office, Mudgeeraba" every second Saturday at 6pm. That is the Gold Coast TechSpace
+      building, 57A Railway St, Mudgeeraba. Write it as recurring, not one event per date.
+      The page renders client-side and WebFetch sees "0 events". The dates are in the embedded
+      JSON (`"dateTime"`) when fetched with curl and a browser user-agent.
+      Upcoming: 5 Dec, 19 Dec 2026 and 2 Jan 2027.
+    notes: |
+      Verified 2026-12-04: curl of /events/ returns the embedded event data with dates 5 Dec, 19
+      Dec 2026 and 2 Jan 2027, 6pm, all titled "Saturday Board Games Night at The Old Post
+      Office, Mudgeeraba". Meetup's Gold Coast city page shows the same events.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: games/gold-coast-board-games-meetup
+    name: "Gold Coast Board Games Meetup"
+    category: games
+    kind: organiser
+    status: provisional
+    url: https://www.meetup.com/gold-coast-board-games-meetup/events/
+    tags: [ board-games, meetup, social, fortnightly ]
+    cadence: weekly
+    hints: |
+      A second, separate Meetup group (about 1,160 members). It runs "Saturday Afternoon Board
+      Games" every second Saturday at 12:30pm, alternating with the Gold Coast Board Games Club's
+      evening nights. The venue is not in the page data, so read it from the event detail page.
+      Do not mix this group up with gold-coast-board-games-club.
+      Renders client-side. Dates are in the embedded JSON when fetched with curl.
+    notes: |
+      Verified 2026-12-04: curl of /events/ returns dated events every two weeks back to
+      September 2026, the next on Sat 12 Dec 2026, 12:30pm. Venue not captured.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: games/gold-coast-bridge-club
+    name: "Gold Coast Bridge Club"
+    category: games
+    kind: venue
+    status: provisional
+    url: https://www.goldcoastbridgeclub.com/calendar
+    homepage: https://www.goldcoastbridgeclub.com/
+    area: "Surfers Paradise"
+    address:
+      street: "2883 Gold Coast Highway"
+      city: "Surfers Paradise"
+      postcode: "4217"
+      country: "Australia"
+      lat: -28.014312
+      lon: 153.430346
+    tags: [ bridge, cards, club, lessons ]
+    cadence: weekly
+    hints: |
+      A large duplicate-bridge club between Surfers Paradise and Broadbeach. Sessions run daily
+      Monday to Saturday plus Thursday night, with an improvers' lesson series on Wednesdays.
+      Write the regular sessions as recurring.
+      A Pianola site. /calendar is a JS widget. "Events requiring registration" (congresses,
+      teams events) and the news feed carry the dated items.
+      The Gold Coast Chess Club also meets here on Fridays. Those events belong to that source.
+    notes: |
+      Verified 2026-12-04: home page (Pianola) answers 200 and describes daily sessions and
+      improvers' lessons. /calendar answers 200, but its entries load client-side. Address from
+      the Queensland Bridge Association club page and the chess club's footer.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: games/surfers-paradise-bridge-club
+    name: "Surfers Paradise Bridge Club"
+    category: games
+    kind: venue
+    status: provisional
+    url: https://www.surfbdge.com/
+    area: "Benowa"
+    address:
+      street: "1 Carrara Street"
+      city: "Benowa"
+      postcode: "4217"
+      country: "Australia"
+      lat: -28.008632
+      lon: 153.394764
+    tags: [ bridge, cards, club, lessons ]
+    cadence: weekly
+    hints: |
+      About 400 members. Duplicate sessions six days a week, and a supervised learners' session
+      every Friday 9:00-11:30am (no partner needed). Write both as recurring.
+      The home page "COMING EVENTS" list gives dated items: 9 Dec 2026 Red Point X-Imp Pairs, 12
+      Dec Club Christmas Party, closed 25-26 Dec and 1 Jan, Red Point Eclectic 8 and 15 Jan 2027,
+      and GNOT heats 11, 18 and 25 Jan 2027.
+    notes: |
+      Verified 2026-12-04: the home page answers 200 with a "COMING EVENTS" list running into
+      January 2027, and gives the address as 1 Carrara Street, Benowa.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: games/broadwater-bridge-club
+    name: "Broadwater Bridge Club"
+    category: games
+    kind: venue
+    status: provisional
+    url: https://broadwater.bridgeaustralia.org/
+    area: "Upper Coomera"
+    tags: [ bridge, cards, club ]
+    cadence: monthly
+    hints: |
+      Plays at the Upper Coomera Community Centre, 90 Reserve Rd, Upper Coomera (postal address Hope Island). A Bridge Australia (Pianola) club site behind Cloudflare: both curl and WebFetch
+      got 403 on 2026-12-04. If it still refuses, record the failed fetch. Session times are in the
+      club's regular-sessions page when it can be read. Write them as recurring.
+    notes: |
+      Not verified: broadwater.bridgeaustralia.org returned 403 (Cloudflare) to both curl and WebFetch
+      on 2026-12-04. The club and its site address are confirmed on the Queensland Bridge
+      Association directory (https://qldbridge.com.au/clubs/broadwater-bridge-club), which did answer.
+    addedAt: "2026-12-04"
+
+  - id: games/helensvale-bridge-club
+    name: "Helensvale Bridge Club"
+    category: games
+    kind: venue
+    status: provisional
+    url: https://helensvale.bridgeaustralia.org/
+    area: "Helensvale"
+    tags: [ bridge, cards, club ]
+    cadence: monthly
+    hints: |
+      Plays at Helensvale Community Centre, 27 Discovery Drive, Helensvale. A Bridge Australia (Pianola) club site behind Cloudflare: both curl and WebFetch
+      got 403 on 2026-12-04. If it still refuses, record the failed fetch. Session times are in the
+      club's regular-sessions page when it can be read. Write them as recurring.
+    notes: |
+      Not verified: helensvale.bridgeaustralia.org returned 403 (Cloudflare) to both curl and WebFetch
+      on 2026-12-04. The club and its site address are confirmed on the Queensland Bridge
+      Association directory (https://qldbridge.com.au/clubs/helensvale-bridge-club), which did answer.
+    addedAt: "2026-12-04"
+
+  - id: games/mudgeeraba-bridge-club
+    name: "Mudgeeraba Bridge Club"
+    category: games
+    kind: venue
+    status: provisional
+    url: https://mudgeeraba.bridgeaustralia.org/
+    area: "Mudgeeraba"
+    tags: [ bridge, cards, club ]
+    cadence: monthly
+    hints: |
+      Plays at the Mudgeeraba Foundation Centre, corner of School St and Regency Pl. A Bridge Australia (Pianola) club site behind Cloudflare: both curl and WebFetch
+      got 403 on 2026-12-04. If it still refuses, record the failed fetch. Session times are in the
+      club's regular-sessions page when it can be read. Write them as recurring.
+    notes: |
+      Not verified: mudgeeraba.bridgeaustralia.org returned 403 (Cloudflare) to both curl and WebFetch
+      on 2026-12-04. The club and its site address are confirmed on the Queensland Bridge
+      Association directory (https://qldbridge.com.au/clubs/mudgeeraba-bridge-club), which did answer.
+    addedAt: "2026-12-04"
+
+  - id: games/sanctuary-cove-bridge-club
+    name: "Sanctuary Cove Bridge Club"
+    category: games
+    kind: venue
+    status: provisional
+    url: https://sanctuarycove.bridgeaustralia.org/
+    area: "Sanctuary Cove"
+    tags: [ bridge, cards, club ]
+    cadence: monthly
+    hints: |
+      Venue not given in the Queensland Bridge Association directory. A Bridge Australia (Pianola) club site behind Cloudflare: both curl and WebFetch
+      got 403 on 2026-12-04. If it still refuses, record the failed fetch. Session times are in the
+      club's regular-sessions page when it can be read. Write them as recurring.
+    notes: |
+      Not verified: sanctuarycove.bridgeaustralia.org returned 403 (Cloudflare) to both curl and WebFetch
+      on 2026-12-04. The club and its site address are confirmed on the Queensland Bridge
+      Association directory (https://qldbridge.com.au/clubs/sanctuary-cove-bridge-club), which did answer.
+    addedAt: "2026-12-04"
+
+  - id: games/tamborine-mountain-bridge-club
+    name: "Tamborine Mountain Bridge Club"
+    category: games
+    kind: venue
+    status: provisional
+    url: https://tamborine.bridgeaustralia.org/
+    area: "North Tamborine"
+    tags: [ bridge, cards, club ]
+    cadence: monthly
+    hints: |
+      Plays at the Sports Association, 400 Long Road, North Tamborine. A Bridge Australia (Pianola) club site behind Cloudflare: both curl and WebFetch
+      got 403 on 2026-12-04. If it still refuses, record the failed fetch. Session times are in the
+      club's regular-sessions page when it can be read. Write them as recurring.
+    notes: |
+      Not verified: tamborine.bridgeaustralia.org returned 403 (Cloudflare) to both curl and WebFetch
+      on 2026-12-04. The club and its site address are confirmed on the Queensland Bridge
+      Association directory (https://qldbridge.com.au/clubs/tamborine-mountain-bridge-club), which did answer.
+    addedAt: "2026-12-04"
+
+  - id: games/queensland-bridge-association
+    name: "Queensland Bridge Association"
+    category: games
+    kind: listing
+    status: provisional
+    url: https://qldbridge.com.au/
+    homepage: https://qldbridge.com.au/
+    tags: [ bridge, cards, tournaments, statewide ]
+    cadence: monthly
+    hints: |
+      The state body. Its "Coming Events" list includes Gold Coast fixtures; the home page shows
+      "Gold Coast Teams" on 3 Jan 2027. A 2027 calendar PDF is linked from the footer. Keep only
+      events inside the Gold Coast radius.
+      The Gold Coast Congress, long the city's biggest bridge event, was held for the 63rd and
+      last time in February 2025. Do not expect a 2026 or 2027 edition.
+      /clubs lists seven Gold Coast clubs, each with a page giving venue and site.
+    notes: |
+      Verified 2026-12-04: home page and /clubs answer 200. /gold-coast-congress says "The 63rd
+      (and last) Gold Coast Congress was be held from 1 to 8 February 2025", so the Congress is
+      not catalogued as a festival.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: games/good-games-robina
+    name: "Good Games Robina"
+    category: games
+    kind: venue
+    status: provisional
+    url: https://events.goodgames.com.au/events/
+    homepage: https://www.goodgames.com.au/
+    area: "Robina"
+    address:
+      street: "Shop 5059, Robina Town Centre"
+      city: "Robina"
+      postcode: "4226"
+      country: "Australia"
+      lat: -28.076196
+      lon: 153.385826
+    tags: [ tabletop, trading-card-games, game-store, tournaments ]
+    cadence: weekly
+    hints: |
+      A national game-store chain's events calendar covering every store. Keep only Good Games
+      Robina and the store listed as "Good Games Gold Coast", whose suburb the calendar does not
+      give; read it off any event that names one. Expect weekly Magic, Pokémon, Gundam,
+      One Piece and Warhammer nights and tournaments, and write the regular weekly ones as recurring.
+      goodgames.com.au sits behind a Cloudflare "Verifying your connection" check for curl.
+      events.goodgames.com.au did not resolve for curl here but WebFetch reached it.
+    notes: |
+      Verified 2026-12-04 via WebFetch: events.goodgames.com.au/events/ lists "Gundam - Constructed
+      - Saturday Gundam Tournaments" at Good Games Robina, Shop 5059 Robina Town Centre, on 5 Dec
+      2026, and has a "Good Games Gold Coast" store filter with no events shown.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: games/supanova-gold-coast
+    name: "Supanova Comic Con & Gaming, Gold Coast"
+    category: games
+    kind: festival
+    status: provisional
+    url: https://www.supanova.com.au/events/
+    homepage: https://www.supanova.com.au/
+    area: "Broadbeach"
+    tags: [ gaming, pop-culture, convention, annual ]
+    cadence: quarterly
+    hints: |
+      Annual pop-culture and gaming convention. Gold Coast 2027 is 10-11 April 2027 at the
+      Gold Coast Convention & Exhibition Centre, Broadbeach. Tickets were already on sale on
+      4 Dec 2026. One run event, not one per day.
+      /events/ lists every city, so keep only the Gold Coast one.
+    notes: |
+      Verified 2026-12-04: /events/ answers 200 and reads "Gold Coast April 10-11, 2027 Gold Coast
+      Convention & Exhibition Centre". /gold-coast/ redirects to a photo archive, so it is not
+      the URL.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: games/meetup-gold-coast-games
+    name: "Meetup — games events near Gold Coast"
+    category: games
+    kind: aggregator
+    status: provisional
+    url: https://www.meetup.com/en-AU/find/?location=au--gold-coast&source=EVENTS&keywords=board%20games
+    tags: [ board-games, meetup, social ]
+    cadence: weekly
+    hints: |
+      Meetup's event search, server-rendered (the GROUPS search is not: it comes back empty).
+      Board-game events from the two board-game groups, and "Social Fun: let's play Board
+      Games at Broadbeach Library" (Sat 12 Dec 2026, 12:30pm) from the Gold Coast Active and
+      Social Meetup Group. Set `venue.sourceId` to the two board-game group sources where they
+      match. Swap `keywords=` for chess, mahjong or dungeons to sweep for new groups. On
+      2026-12-04 none of those turned up a dedicated Gold Coast group.
+      Results include general social groups that match loosely, so skip anything that is not a
+      game.
+    notes: |
+      Verified 2026-12-04: the EVENTS search for "board games" lists Gold Coast Board Games Club,
+      Gold Coast Board Games Meetup and a Broadbeach Library board-games social, with dates into
+      January 2027. The same search for "chess" turned up no chess group on the Gold Coast.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: games/eventbrite-gold-coast-board-games
+    name: "Eventbrite — board games in Gold Coast"
+    category: games
+    kind: aggregator
+    status: provisional
+    url: https://www.eventbrite.com.au/d/australia--gold-coast/board-games/
+    tags: [ board-games, tabletop, ticketed ]
+    cadence: weekly
+    hints: |
+      Eventbrite's Gold Coast board-games search draws widely: on 2026-12-04 most results were in
+      Brisbane (Fortitude Valley, Woolloongabba, Jindalee) and Ipswich. Keep only events inside
+      the 32 km radius. The sibling /chess/, /tabletop-games/ and /dungeons-and-dragons/ searches
+      were also mostly Brisbane, plus Christmas noise.
+    notes: |
+      Verified 2026-12-04: answers 200 with server-rendered results. No Gold Coast board-game
+      event was among the first page that day, but it is the catch-all for a ticketed games night
+      that appears later.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"

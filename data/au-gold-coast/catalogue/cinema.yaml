@@ -1,0 +1,273 @@
+schema: whazzon.catalogue/1
+category: cinema
+label: Cinema
+description: >-
+  Multiplexes from Coomera to Robina, the discount Cineplex sites, HOTA's two-screen arthouse cinema, a heritage single-screen over the border, the Yatala drive-in, the council's free outdoor Movies Under the Stars, and the film festivals at HOTA (AACTA in February, the Gold Coast Film Festival in April-May).
+sources:
+  - id: cinema/hota-cinema
+    name: "HOTA Cinema"
+    category: cinema
+    kind: venue
+    status: provisional
+    url: https://hota.com.au/events?category=cinema
+    homepage: https://hota.com.au/
+    area: "Bundall"
+    address:
+      street: "135 Bundall Road"
+      locality: "Surfers Paradise"
+      city: "Gold Coast"
+      postcode: "4217"
+      country: "Australia"
+      lat: -28.001226
+      lon: 153.416691
+    tags: [ arthouse, independent, arts-centre, first-run ]
+    cadence: weekly
+    hints: |
+      Two screens (Cinema 1, Cinema 2) at HOTA programming arthouse, Australian and selected new releases, plus event screenings. Each film is one card with a date range and per-day session counts — record a film as a run between its first and last date. The listing also has a calendar of counts by day through early February.
+      Hosts the AACTA Festival (3-7 Feb 2027) and the Gold Coast Film Festival (late April-May 2027) — set those against their festival sources. When checked: Wild Horse Nine and Bitter Christmas (to 9 Dec), Behemoth (3-9 Dec), sparse screenings over Christmas (26 Dec, 1 Jan, 21 Jan).
+    notes: |
+      Verified 2026-12-04: /events?category=cinema lists 20 date-entries with films in CINEMA 1 and CINEMA 2. hota.com.au/cinema 404s; the category filter is the page.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: cinema/event-cinemas-pacific-fair
+    name: "Event Cinemas Pacific Fair"
+    category: cinema
+    kind: venue
+    status: provisional
+    url: https://www.eventcinemas.com.au/Cinema/Pacific-Fair
+    area: "Broadbeach"
+    address:
+      street: "Pacific Fair Shopping Centre, Hooker Boulevard"
+      locality: "Broadbeach"
+      city: "Gold Coast"
+      country: "Australia"
+      lat: -28.037502
+      lon: 153.427269
+    tags: [ multiplex, chain, first-run ]
+    cadence: daily
+    hints: |
+      Event Cinemas multiplex. Sessions move daily; capture what is showing over the next week as screenings, not every session time. School-holiday kids' sessions and Christmas/Boxing Day releases dominate December-January. Gold Class, Vmax and standard screens.
+    notes: |
+      Verified 2026-12-04: /Cinema page answers 200 and gives the location Pacific Fair Shopping Centre, Hooker Boulevard. Event Cinemas' own cinema list for QLD names Coomera, Pacific Fair and Robina on the Gold Coast — the old Australia Fair site is gone (its URL now redirects to the cinema list).
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: cinema/event-cinemas-robina
+    name: "Event Cinemas Robina"
+    category: cinema
+    kind: venue
+    status: provisional
+    url: https://www.eventcinemas.com.au/Cinema/Robina
+    area: "Robina"
+    address:
+      street: "Robina Town Centre, Cnr Collyer Quays & Lido Promenade"
+      locality: "Robina"
+      city: "Gold Coast"
+      country: "Australia"
+      lat: -28.075191
+      lon: 153.383954
+    tags: [ multiplex, chain, first-run ]
+    cadence: daily
+    hints: |
+      Event Cinemas multiplex. Sessions move daily; capture what is showing over the next week as screenings, not every session time. School-holiday kids' sessions and Christmas/Boxing Day releases dominate December-January. Gold Class and Vmax.
+    notes: |
+      Verified 2026-12-04: /Cinema page answers 200 and gives the location Robina Town Centre, Cnr Collyer Quays & Lido Promenade. Event Cinemas' own cinema list for QLD names Coomera, Pacific Fair and Robina on the Gold Coast — the old Australia Fair site is gone (its URL now redirects to the cinema list).
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: cinema/event-cinemas-coomera
+    name: "Event Cinemas Coomera"
+    category: cinema
+    kind: venue
+    status: provisional
+    url: https://www.eventcinemas.com.au/Cinema/Coomera
+    area: "Coomera"
+    address:
+      street: "Westfield Coomera, 109 Foxwell Road"
+      locality: "Coomera"
+      city: "Gold Coast"
+      postcode: "4209"
+      country: "Australia"
+    tags: [ multiplex, chain, first-run ]
+    cadence: daily
+    hints: |
+      Event Cinemas multiplex. Sessions move daily; capture what is showing over the next week as screenings, not every session time. School-holiday kids' sessions and Christmas/Boxing Day releases dominate December-January. Gold Class and Vmax; next to Coomera station.
+    notes: |
+      Verified 2026-12-04: /Cinema page answers 200 and gives the location Westfield Coomera, 109 Foxwell Road. Event Cinemas' own cinema list for QLD names Coomera, Pacific Fair and Robina on the Gold Coast — the old Australia Fair site is gone (its URL now redirects to the cinema list).
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: cinema/cineplex-southport
+    name: "Cineplex Southport (Australia Fair)"
+    category: cinema
+    kind: venue
+    status: provisional
+    url: https://www.cineplex.com.au/MovieSessions/Southport
+    homepage: https://www.cineplex.com.au/Cinemas/Southport
+    area: "Southport"
+    address:
+      street: "Level 1, Australia Fair Shopping Centre"
+      locality: "Southport"
+      city: "Gold Coast"
+      postcode: "4215"
+      country: "Australia"
+    tags: [ multiplex, budget, first-run ]
+    cadence: daily
+    hints: |
+      Discount multiplex chain (Queensland) in the former Event Cinemas space at Australia Fair. The session pages share a site-wide film list in the header — read the sessions for this cinema only. /MovieSessions/CompactSessions/Southport is a lighter variant.
+    notes: |
+      Verified 2026-12-04: Cineplex's cinema list gives Southport, Level 1 Australia Fair Shopping Centre, Southport QLD 4215; session page answers 200.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: cinema/cineplex-nerang
+    name: "Cineplex Nerang"
+    category: cinema
+    kind: venue
+    status: provisional
+    url: https://www.cineplex.com.au/MovieSessions/Nerang
+    homepage: https://www.cineplex.com.au/Cinemas/Nerang
+    area: "Nerang"
+    address:
+      street: "Earle Plaza, 52 Price Street"
+      locality: "Nerang"
+      city: "Gold Coast"
+      postcode: "4211"
+      country: "Australia"
+      lat: -27.992246
+      lon: 153.33535
+    tags: [ multiplex, budget, first-run ]
+    cadence: daily
+    hints: |
+      Discount multiplex. Same site layout as Cineplex Southport — read this cinema's sessions only; /MovieSessions/CompactSessions/Nerang is lighter.
+    notes: |
+      Verified 2026-12-04: Cineplex's cinema list gives Nerang, Earle Plaza 52 Price St Nerang QLD 4211; session page answers 200.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: cinema/reading-cinemas-harbour-town
+    name: "Reading Cinemas Harbour Town"
+    category: cinema
+    kind: venue
+    status: provisional
+    url: https://www.readingcinemas.com.au/harbour-town
+    area: "Biggera Waters"
+    tags: [ multiplex, chain, first-run, gold-class ]
+    cadence: daily
+    hints: |
+      Reading Cinemas at Harbour Town outlet centre, with a premium (Gold Lounge) hall. The page is a JavaScript app that returns nothing but "You need to enable JavaScript" to a plain fetch — needs a rendering fetch or Flicks (cinema/flicks-gold-coast) as a fallback.
+    notes: |
+      Verified 2026-12-04: URL answers 200 with the title "Movie Information | Tickets | Showtimes" but no content without JavaScript, so operation is inferred rather than read. Address not shown.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: cinema/hoyts-tweed-city
+    name: "Hoyts Tweed City"
+    category: cinema
+    kind: venue
+    status: provisional
+    url: https://www.hoyts.com.au/cinemas/tweed-city
+    area: "Tweed Heads South"
+    tags: [ multiplex, chain, first-run, nsw ]
+    cadence: daily
+    hints: |
+      Over the border in NSW (an hour ahead of Queensland Oct-Apr). Hoyts is behind Cloudflare.
+    notes: |
+      NOT verified: hoyts.com.au returns a Cloudflare 403 to curl and WebFetch. Its existence rests on a cinema directory (Kinoafisha) listing "Hoyts Tweed City" in a web search; the URL path is a guess following Hoyts' pattern. Check before harvesting.
+    addedAt: "2026-12-04"
+
+  - id: cinema/regent-cinema-murwillumbah
+    name: "The Regent Cinema"
+    category: cinema
+    kind: venue
+    status: provisional
+    url: https://theregentcinema.com.au/all-events?tag=Cinema
+    homepage: https://theregentcinema.com.au/
+    area: "Murwillumbah"
+    tags: [ independent, heritage, art-deco, arthouse, nsw ]
+    cadence: weekly
+    hints: |
+      1947 art-deco cinema, now run as a cultural venue within the M|Arts precinct — films plus gigs, techno nights, country afternoons and a monthly vintage market, all tagged "Cinema" as well as "Music"/"Events". Keep only actual screenings here; the gigs and parties belong to music/nightlife. /cinema has "Upcoming Screenings". NSW time (an hour ahead of Queensland in summer).
+      December 2026: Hinterland Hoedown (5 Dec), Legends of Country (6 Dec), Mood Spill (11 Dec), Techno Boudoir (12 Dec) — none are films.
+    notes: |
+      Verified 2026-12-04: /home and /cinema answer 200; upcoming items from 5 Dec 2026 are mostly live events. regentmurwillumbah.com.au does not resolve. Murwillumbah is at the edge of the radius. May belong partly in music.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: cinema/yatala-drive-in
+    name: "Yatala Drive-In"
+    category: cinema
+    kind: venue
+    status: provisional
+    url: https://www.yataladrivein.com.au/
+    area: "Yatala"
+    tags: [ drive-in, outdoor, independent, first-run ]
+    cadence: weekly
+    hints: |
+      One of the last drive-ins in Queensland, north of the city on the M1. Typically double features on weekend nights with more nights in school holidays (Dec-Jan).
+    notes: |
+      NOT verified: www.yataladrivein.com.au returns 403 Forbidden to curl and WebFetch. Listed in a 2022 Gold Coast cinema guide. Yatala is just inside the northern edge of the radius.
+    addedAt: "2026-12-04"
+
+  - id: cinema/gold-coast-film-festival
+    name: "Gold Coast Film Festival"
+    category: cinema
+    kind: festival
+    status: provisional
+    url: https://gcff.com.au/
+    tags: [ festival, film, annual, industry ]
+    cadence: quarterly
+    hints: |
+      Annual festival, screening mainly at HOTA and other city venues. 2027 dates on the festival's own site: 28 April - 9 May 2027 (Experience Gold Coast and Queensland.com say 21 April - 2 May — trust the festival site). The programme is published as a PDF (2026: /wp-content/uploads/2026/04/Gold-Coast-Film-Festival-Programme.pdf); expect the 2027 one in early April. Site resets HTTP/2 connections to curl; use HTTP/1.1.
+    notes: |
+      Verified 2026-12-04 via WebFetch: homepage shows "28 APRIL - 9 MAY 2027", links the 2026 programme PDF; no events page.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: cinema/aacta-festival
+    name: "AACTA Festival"
+    category: cinema
+    kind: festival
+    status: provisional
+    url: https://www.aactafestival.com/2027-program
+    homepage: https://www.aactafestival.com/
+    area: "Bundall"
+    tags: [ festival, film, television, industry, premieres ]
+    cadence: quarterly
+    hints: |
+      Australian Academy of Cinema and Television Arts festival and awards, 3-7 Feb 2027 at HOTA: industry gala Wed 3, industry day Thu 4, AACTA Awards Fri 5, Screen Careers Expo and public sessions Sat 6-Sun 7. The programme page has dozens of talks, premieres (FORTITUDE VALLEY world premiere, NEVER GET BUSTED! Queensland premiere) and Q&As — keep screenings and public sessions; skip industry-only events. Set venue to cinema/hota-cinema where held there.
+    notes: |
+      Verified 2026-12-04: WebFetch of the homepage gives 3-7 February 2027 at HOTA; curl of /2027-program returns the programme list (7 Feb sessions etc.). The homepage serves a bot check to curl.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: cinema/banff-mountain-film-festival
+    name: "Banff Mountain Film Festival World Tour (Australia)"
+    category: cinema
+    kind: organiser
+    status: provisional
+    url: https://banffaustralia.com.au/
+    tags: [ touring, festival, outdoor-adventure, documentary ]
+    cadence: quarterly
+    hints: |
+      Touring programme of adventure films; Gold Coast is one of the screening cities in its sign-up form. Tour usually reaches Queensland around March-May. Keep only Gold Coast sessions.
+    notes: |
+      Verified 2026-12-04: homepage answers 200 and lists Gold Coast among screening cities; no Gold Coast session dates seen yet.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: cinema/flicks-gold-coast
+    name: "Flicks — Gold Coast cinemas"
+    category: cinema
+    kind: aggregator
+    status: provisional
+    url: https://www.flicks.com.au/cinemas/gold-coast/
+    tags: [ aggregator, session-times ]
+    cadence: daily
+    hints: |
+      Session-time aggregator; says "There are 9 cinemas in Gold Coast". The cinema list is client-rendered and not in the HTML — useful mainly as a fallback for chains that block fetchers (Reading, Hoyts, Village). Region links: Northern Rivers NSW covers Tweed/Murwillumbah.
+    notes: |
+      Verified 2026-12-04: page answers 200, but neither curl nor WebFetch could read the nine cinema names from it.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"

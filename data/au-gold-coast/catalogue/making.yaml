@@ -1,0 +1,435 @@
+schema: whazzon.catalogue/1
+category: making
+label: Making
+description: >-
+  Crafting meetups and maker workshops: potters, woodturners, spinners and weavers, the makerspace, men's sheds, ticketed craft workshops and library craft sessions, plus the aggregators that carry one-off classes.
+sources:
+  - id: making/gold-coast-potters-association
+    name: "Gold Coast Potters Association"
+    category: making
+    kind: venue
+    status: provisional
+    url: https://goldcoastpotters.com/events/
+    homepage: https://goldcoastpotters.com/
+    area: "Benowa"
+    address:
+      street: "173 Ashmore Road"
+      city: "Benowa"
+      country: "Australia"
+      lat: -28.009411
+      lon: 153.394377
+    tags: [ pottery, ceramics, classes, workshops, markets, non-profit ]
+    cadence: weekly
+    hints: |
+      Non-profit potters' association, founded 1977 in the old Benowa Primary School, with a
+      second studio at 238 Mudgeeraba Rd, Mudgeeraba. Each event names its studio, so set
+      `venue` from that.
+      Two programmes. /events/ has one-off workshops (kiln firing, mould making, kids-and-parent
+      hand-building), artist talks, members' meetings (online) and the art and craft markets.
+      /classes/ has 5- and 10-week courses (wheel throwing, hand building, surface decoration),
+      each a run with a start and end date.
+      The 29 Nov 2026 Christmas Art and Craft Market was cancelled for weather. Record it as
+      cancelled, not dropped. Next listed: GCPA Members Meeting, 25 Feb 2027 (online).
+      Check /classes/ for Term 1 2027 enrolments.
+    notes: |
+      Verified 2026-12-04: /events/ lists workshops from September to November 2026, the cancelled
+      29 Nov Christmas market, and a 25 Feb 2027 members' meeting. /classes/ answers 200. The
+      contact page gives both studios: Benowa, 173 Ashmore Road, and Mudgeeraba, 238 Mudgeeraba
+      Rd. goldcoastpotters.com.au and .org.au do not resolve.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: making/gold-coast-techspace
+    name: "Gold Coast TechSpace"
+    category: making
+    kind: venue
+    status: provisional
+    url: https://gctechspace.org/
+    area: "Mudgeeraba"
+    address:
+      street: "57A Railway St"
+      city: "Mudgeeraba"
+      postcode: "4213"
+      country: "Australia"
+      lat: -28.078579
+      lon: 153.364616
+    tags: [ makerspace, hackerspace, electronics, 3d-printing, kids ]
+    cadence: weekly
+    hints: |
+      The Gold Coast's community makerspace/hackerspace, in "The Old Post Office", Mudgeeraba.
+      Member Night is every Wednesday at 6pm. Write it as recurring. It also runs "KidHack"
+      sessions for children, and tours are bookable.
+      The Gold Coast Board Games Club also meets in this building on alternate Saturday
+      evenings; that is a games source, not this one.
+      The home page is small, with a "Next event" block. www.gctechspace.org returns a
+      Cloudflare 522, so use the bare domain.
+    notes: |
+      Verified 2026-12-04: gctechspace.org answers 200, describing itself as "the MakerSpace,
+      HackerSpace and Education Centre, right here in the heart of Mudgeeraba", with "Next event
+      Every Wednesday at 6:00 PM Member Night @The Old Post Office 57A Railway St, Mudgeeraba".
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: making/gold-coast-woodturners
+    name: "Gold Coast Woodturners"
+    category: making
+    kind: venue
+    status: provisional
+    url: https://www.woodturnersgoldcoast.com.au/woodturners-news/
+    homepage: https://www.woodturnersgoldcoast.com.au/
+    area: "Mudgeeraba"
+    address:
+      street: "238 Mudgeeraba Rd"
+      city: "Mudgeeraba"
+      postcode: "4213"
+      country: "Australia"
+      lat: -28.070697
+      lon: 153.354371
+    tags: [ woodturning, woodwork, courses, pyrography, scroll-saw ]
+    cadence: monthly
+    hints: |
+      Founded 1983, about 100 members. One of Australia's largest woodturning clubs. It shares
+      238 Mudgeeraba Rd ("Woodturners Cottage") with the Gold Coast Potters' Mudgeeraba studio and
+      the Gold Coast & Hinterland Spinners & Weavers.
+      Open sessions are Mon 5:30-9pm, Tue 7:30-11:30am and 5:30-9pm, Wed 5:30-9pm, and Thu
+      7:30-11:30am and 5-8:30pm (/club-open-hours/). Write them as recurring.
+      The Woodturning 1 course runs four times a year ($250). The 2026 intakes started 9 Feb, 4
+      May, 27 Jul and 5 Oct, so look for the 2027 dates on /courses/. The club exhibits and
+      judges a woodturning section at the Mudgeeraba Show (June).
+      News is a WordPress blog (/woodturners-news/). A /feed/ link is in the page head but was
+      not checked for event content.
+    notes: |
+      Verified 2026-12-04: the home page answers 200 ("Gold Coast Woodturners Inc - Gold Coast
+      Woodturning Group"). /club-open-hours/ and /courses/ answer with the hours and 2026 course
+      dates. The address is from the site footer. Also listed in the Men's Shed Association
+      directory.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: making/gold-coast-hinterland-spinners-weavers
+    name: "Gold Coast and Hinterland Spinners & Weavers Group"
+    category: making
+    kind: organiser
+    status: provisional
+    url: https://www.qldspinners.org.au/spinning-groups-contact-information-and-camps/
+    area: "Mudgeeraba"
+    tags: [ spinning, weaving, fibre-arts, knitting, weekly ]
+    cadence: monthly
+    hints: |
+      An affiliated group of Queensland Spinners Weavers & Fibre Artists, meeting at the
+      Woodturners Cottage, 238 Mudgeeraba Road, Mudgeeraba: every Wednesday 9am-1pm, 1st and 3rd
+      Fridays 9am-2pm, and 2nd and 4th Saturdays 9am-1pm. Write these as recurring.
+      The group has no website of its own (contact goldspinner@outlook.com). The URL is QSWFA's
+      directory of spinning groups, so check it to see whether the meeting pattern has changed
+      and ignore the other groups on the page. QSWFA's own programme is at its Brisbane
+      headquarters and is out of area.
+    notes: |
+      Verified 2026-12-04: QSWFA's "Crafting Connections - contact information and camps" page
+      lists "Gold Coast and Hinterland Spinners & Weavers Group, Where: Woodturners_Cottage 238
+      Mudgeeraba Road Mudgeeraba QLD" with the meeting pattern above.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: making/nerang-mens-shed
+    name: "Nerang Men's Shed"
+    category: making
+    kind: venue
+    status: provisional
+    url: https://mensshed.org/sheds/nerang-mens-shed/
+    homepage: https://www.nerangmensshed.com/
+    area: "Nerang"
+    address:
+      street: "231 Nerang-Beaudesert Rd"
+      city: "Nerang"
+      postcode: "4211"
+      country: "Australia"
+      lat: -27.989141
+      lon: 152.997933
+    tags: [ mens-shed, woodwork, metalwork, community, free ]
+    cadence: monthly
+    hints: |
+      Open Mon, Wed, Fri & Sat - 7.00am - 12. Full metalwork and woodwork sheds.
+      Writing a recurring entry is the norm here: the shed's open sessions are the event. Dated
+      items (open days, Christmas break-up, markets, working bees) are rare and usually only on
+      Facebook.
+    notes: |
+      Verified 2026-12-04: the Australian Men's Shed Association directory page answers 200 with
+      opening hours "Mon, Wed, Fri & Sat - 7.00am - 12" and the address used below. The shed's own site, nerangmensshed.com, answers 200, but it is a One.com page with almost no text, so the AMSA page is used.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: making/burleigh-community-mens-shed
+    name: "Burleigh Community Men's Shed"
+    category: making
+    kind: venue
+    status: provisional
+    url: https://mensshed.org/sheds/burleigh-community-mens-shed/
+    area: "Miami"
+    address:
+      street: "80 Pacific Ave"
+      city: "Miami"
+      postcode: "4220"
+      country: "Australia"
+      lat: -28.061268
+      lon: 153.42975
+    tags: [ mens-shed, woodwork, metalwork, community, free ]
+    cadence: monthly
+    hints: |
+      Open Tuesdays and Thursdays 8:00am to 4:00pm; Wednesdays and Saturdays 8:00am to 12:00pm. Despite the name, the workshop is in Miami. Woodwork and community projects.
+      Writing a recurring entry is the norm here: the shed's open sessions are the event. Dated
+      items (open days, Christmas break-up, markets, working bees) are rare and usually only on
+      Facebook.
+    notes: |
+      Verified 2026-12-04: the Australian Men's Shed Association directory page answers 200 with
+      opening hours "Tuesdays and Thursdays 8:00am to 4:00pm; Wednesdays and Saturdays 8:00am to 12:00pm" and the address used below. Only a Facebook page besides this.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: making/mens-shed-labrador
+    name: "Men's Shed Labrador"
+    category: making
+    kind: venue
+    status: provisional
+    url: https://mensshed.org/sheds/mens-shed-labrador/
+    area: "Labrador"
+    address:
+      street: "57B Billington St"
+      city: "Labrador"
+      postcode: "4215"
+      country: "Australia"
+      lat: -27.938412
+      lon: 153.40248
+    tags: [ mens-shed, woodwork, metalwork, community, free ]
+    cadence: monthly
+    hints: |
+      Open Monday to Saturday 8.00am - 12 noon. 
+      Writing a recurring entry is the norm here: the shed's open sessions are the event. Dated
+      items (open days, Christmas break-up, markets, working bees) are rare and usually only on
+      Facebook.
+    notes: |
+      Verified 2026-12-04: the Australian Men's Shed Association directory page answers 200 with
+      opening hours "Monday to Saturday 8.00am - 12 noon" and the address used below. The listed site, mensshedlabrador.org.au, returns 404.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: making/pimpama-mens-shed
+    name: "Pimpama Men's Shed"
+    category: making
+    kind: venue
+    status: provisional
+    url: https://mensshed.org/sheds/pimpama-mens-shed-inc/
+    area: "Pimpama"
+    address:
+      street: "15 Clark Way"
+      city: "Pimpama"
+      postcode: "4209"
+      country: "Australia"
+      lat: -27.816942
+      lon: 153.279833
+    tags: [ mens-shed, woodwork, metalwork, community, free ]
+    cadence: monthly
+    hints: |
+      Open 8.00am to 12.00pm Monday, Thursday and Saturday. Established 2013, about 45 members, in a council-leased shed. Takes on small community jobs.
+      Writing a recurring entry is the norm here: the shed's open sessions are the event. Dated
+      items (open days, Christmas break-up, markets, working bees) are rare and usually only on
+      Facebook.
+    notes: |
+      Verified 2026-12-04: the Australian Men's Shed Association directory page answers 200 with
+      opening hours "8.00am to 12.00pm Monday, Thursday and Saturday" and the address used below. Only a Facebook page besides this.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: making/tamborine-mountain-mens-shed
+    name: "Tamborine Mountain Men's Shed"
+    category: making
+    kind: venue
+    status: provisional
+    url: https://mensshed.org/sheds/tamborine-mountain-community-mens-shed-assoc/
+    area: "Mount Tamborine"
+    address:
+      street: "88 Beacon Road"
+      city: "Mount Tamborine"
+      postcode: "4272"
+      country: "Australia"
+      lat: -27.924212
+      lon: 153.168408
+    tags: [ mens-shed, woodwork, metalwork, community, free ]
+    cadence: monthly
+    hints: |
+      Open Every Tuesday, Thursday and Saturday - 8:00am to 12.00pm. In the hinterland, in the Scenic Rim council area rather than City of Gold Coast.
+      Writing a recurring entry is the norm here: the shed's open sessions are the event. Dated
+      items (open days, Christmas break-up, markets, working bees) are rare and usually only on
+      Facebook.
+    notes: |
+      Verified 2026-12-04: the Australian Men's Shed Association directory page answers 200 with
+      opening hours "Every Tuesday, Thursday and Saturday - 8:00am to 12.00pm" and the address used below. The listed site, tmmensshed.com, did not resolve.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: making/tweed-heads-community-mens-shed
+    name: "Tweed Heads Community Men's Shed"
+    category: making
+    kind: venue
+    status: provisional
+    url: https://thcms.org.au/events.php
+    homepage: https://thcms.org.au/
+    area: "Tweed Heads"
+    tags: [ mens-shed, woodwork, metalwork, community, markets ]
+    cadence: monthly
+    hints: |
+      Across the border in NSW, so the clock is an hour ahead of Queensland from October to
+      April (AEDT). Open Monday to Thursday, 7:30am-noon. Write that as recurring.
+      It also runs a Sunday market with its own site, tweedheadsmarkets.thcms.org.au. That belongs
+      in markets.
+      /events.php lists dated social events. Christmas Party: Fri 18 Dec 2026, 5pm, Coolangatta
+      and Tweed Golf Club. That is a members' event, so list it only if it reads as public.
+    notes: |
+      Verified 2026-12-04: /events.php answers 200 with the 18 Dec 2026 Christmas Party. Hours come
+      from the AMSA directory page (mensshed.org/sheds/tweed-heads-community-mens-shed-inc/),
+      which links thcms.org.au.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: making/messy-moo
+    name: "Messy Moo"
+    category: making
+    kind: organiser
+    status: provisional
+    url: https://www.eventbrite.com.au/o/messy-moo-46327074273
+    area: "Burleigh Heads"
+    tags: [ workshops, pottery, ceramics, candles, ticketed ]
+    cadence: weekly
+    hints: |
+      A very prolific Burleigh Heads craft-workshop business, selling only through Eventbrite:
+      hand-built pottery (sushi sets, slab mugs, cups), hand-painted ceramics (48+ dates), soy
+      candles, Turkish mosaic lamps and burned felt hats. Many repeat-date sessions. Treat each
+      product line as one event with several dates rather than dozens of rows.
+      The Eventbrite organiser profile links themerakiconnection.com.au, which returns "SITE NOT
+      FOUND", and messymoo.com is a parked domain. Neither is the source.
+    notes: |
+      Verified 2026-12-04: the organiser page answers 200 with events from 5 Dec 2026, and
+      Eventbrite's Gold Coast craft search lists its workshops at "Burleigh Heads · Messy Moo".
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: making/noa-matcha-workshops
+    name: "NOA Matcha — craft workshops"
+    category: making
+    kind: organiser
+    status: provisional
+    url: https://www.eventbrite.com.au/o/noa-matcha-120813532012
+    homepage: http://www.noamatcha.com
+    area: "Mermaid Waters"
+    tags: [ workshops, ceramics, mosaic, ticketed ]
+    cadence: weekly
+    hints: |
+      A matcha business that runs ticketed craft workshops (Turkish mosaic lamps, matcha-bowl
+      ceramic painting) at Broadbeach Cultural Centre, 61 Sunshine Boulevard, Mermaid Waters.
+      Dates run at least to 31 Jan 2027. Keep only craft events, not tastings.
+      noamatcha.com sits behind a bot check, so use the Eventbrite organiser page.
+    notes: |
+      Verified 2026-12-04: the organiser page answers 200 with several sessions on 5 Dec 2026. The
+      event pages give Broadbeach Cultural Centre as the venue. Whether it is a Gold Coast
+      business or a touring one is not clear, so review after the first harvest.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: making/hot-sand-sewing-circle
+    name: "HOT SAND — sewing circle"
+    category: making
+    kind: organiser
+    status: provisional
+    url: https://www.eventbrite.com.au/o/hot-sand-119391745691
+    area: "Mermaid Waters"
+    tags: [ sewing, circle, social, ticketed ]
+    cadence: monthly
+    hints: |
+      A small organiser running a "Balaclava Sewing Circle" at Broadbeach Community Space, 89
+      Sunshine Boulevard, Mermaid Waters. Events on 6 Dec 2026 and 31 Jan 2027. No site of its
+      own beyond Instagram.
+    notes: |
+      Verified 2026-12-04: the organiser page answers 200 with events dated 6 Dec 2026 and 31 Jan
+      2027, and the event page gives Broadbeach Community Space as the venue. A new, small
+      organiser, so watch whether it lasts.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: making/kate-lardner-creative-club
+    name: "Creative Club with Kate Lardner"
+    category: making
+    kind: organiser
+    status: provisional
+    url: https://www.eventbrite.com.au/o/kate-lardner-36655272283
+    area: "Tallebudgera Valley"
+    tags: [ textiles, tapestry, creative-club, hinterland ]
+    cadence: monthly
+    hints: |
+      "Creative Club with Kate Lardner | The Living Tapestry", a term-based series at Tallebudgera
+      Valley Community Centre, 611 Tallebudgera Creek Road. Monday mornings (9:30am), with sessions
+      on 7 and 14 Dec 2026 in the Term 4 trial series. Write the series as a run or as recurring.
+    notes: |
+      Verified 2026-12-04: the organiser page answers 200 with sessions on 7 and 14 Dec 2026. The
+      event page gives Tallebudgera Valley Community Centre as the venue.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: making/classbento-gold-coast
+    name: "ClassBento — Gold Coast workshops"
+    category: making
+    kind: aggregator
+    status: provisional
+    url: https://classbento.com.au/workshops-gold-coast
+    tags: [ workshops, classes, ticketed ]
+    cadence: weekly
+    hints: |
+      A marketplace for small craft-class hosts (pottery, botanicals, preserved moss, watercolour
+      and the like). Many classes are "request a date" rather than scheduled. Record only those
+      with dates, and set `venue` from the host's suburb. Useful for finding studios to add as
+      sources in their own right.
+      /gold-coast redirects here.
+    notes: |
+      Verified 2026-12-04: /gold-coast redirects to /workshops-gold-coast, which answers 200 with a
+      long list of Gold Coast workshops.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: making/eventbrite-gold-coast-craft
+    name: "Eventbrite — craft events in Gold Coast"
+    category: making
+    kind: aggregator
+    status: provisional
+    url: https://www.eventbrite.com.au/d/australia--gold-coast/craft/
+    tags: [ craft, workshops, ticketed ]
+    cadence: weekly
+    hints: |
+      The catch-all for ticketed craft on the Gold Coast. On 2026-12-04 it held library holiday
+      crafts, Messy Moo, NOA Matcha, a Christmas wreath workshop in Mudgeeraba, kids' Christmas
+      crafts at Pimpama Tavern (20 Dec 2026) and a carers' Christmas craft party at Ormeau
+      Community Centre (12 Dec 2026). Set `venue.sourceId` where an event matches a catalogued
+      organiser.
+      Sibling searches (/pottery/, /knitting/, /crochet/, /sewing/, /embroidery/, /quilting/,
+      /workshops/) overlap heavily and pull in Brisbane and Logan. Keep only events inside the
+      32 km radius. Odd the Hook (crochet) and Trinket Trove (crochet) both turned up but teach in
+      Springwood and Indooroopilly, out of area.
+    notes: |
+      Verified 2026-12-04: answers 200 with server-rendered results, including the events named in
+      hints.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: making/eventbrite-gold-coast-pottery
+    name: "Eventbrite — pottery events in Gold Coast"
+    category: making
+    kind: aggregator
+    status: provisional
+    url: https://www.eventbrite.com.au/d/australia--gold-coast/pottery/
+    tags: [ pottery, ceramics, ticketed ]
+    cadence: weekly
+    hints: |
+      Pottery is the most active craft on the Gold Coast's Eventbrite, so it gets its own sweep
+      alongside the craft search. Expect heavy overlap with Messy Moo, so de-duplicate on the
+      event URL. Keep only events inside the 32 km radius.
+    notes: |
+      Verified 2026-12-04: answers 200 with server-rendered results for the Gold Coast.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"

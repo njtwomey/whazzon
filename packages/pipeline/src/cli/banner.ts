@@ -128,6 +128,9 @@ const COLOUR: Record<string, string> = {
   outdoors: "#37812a",
   festivals: "#c2255c",
   citywide: "#495057",
+  nightlife: "#3d2c8d",
+  surf: "#0b7285",
+  games: "#5c7cfa",
 };
 
 /** Drawn at r=14 inside a white ring, so they read at banner scale. */
@@ -157,6 +160,12 @@ const GLYPH: Record<string, string> = {
   outdoors: '<path d="M0-5.6 4.6 1.4H-4.6zM-.9 1.4h1.8V5.6H-.9z"/>',
   festivals: '<path d="M0-5.6 1.7-1.9 5.6-1.4 2.8 1.3 3.5 5.2 0 3.3-3.5 5.2-2.8 1.3-5.6-1.4-1.7-1.9z"/>',
   citywide: '<circle r="4.6" fill="none" stroke="#fff" stroke-width="1.8"/><circle r="1.4"/>',
+  /** A cocktail glass. */
+  nightlife: '<path d="M-5-5h10L.8.6V4h2.4v1.4h-6.4V4H-.8V.6z"/>',
+  /** A breaking wave, curling left. */
+  surf: '<path d="M-5.8 4.6C-5.8-1.4-1.9-5.4 2.6-5.4c2 0 3.2 1 3.2 2.3-1-.7-2.6-.7-3.6.2-1.2 1-1.2 3.1.4 3.9-2.9.6-4.4 2-4.9 3.6z"/>',
+  /** A chess pawn. */
+  games: '<circle cy="-3.4" r="2.1"/><path d="M-1.3-1.2h2.6L2.2 3h-4.4zM-4 3.4h8v2H-4z"/>',
 };
 
 const ROAD_M: Record<string, number> = {

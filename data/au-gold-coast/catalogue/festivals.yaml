@@ -1,0 +1,804 @@
+schema: whazzon.catalogue/1
+category: festivals
+label: Festivals
+description: >-
+  Annual and seasonal festivals on the Gold Coast and just over the border — the free street festivals in Broadbeach, the Broadwater Parklands and Doug Jennings Park line-ups, HOTA's arts and comedy festivals, the southern-suburb surf and sculpture festivals, hinterland shows on Tamborine Mountain and in Mudgeeraba, and the council's Christmas carols and New Year's Eve fireworks. Each entry's hints give its usual month.
+sources:
+  - id: festivals/whats-on-gold-coast-major-events
+    name: "What's On Gold Coast — Major events (City of Gold Coast)"
+    category: festivals
+    kind: listing
+    status: provisional
+    url: https://www.whatsongoldcoast.au/Major-events
+    area: "City-wide"
+    tags: [ council, free, civic, major-events ]
+    cadence: weekly
+    hints: |
+      The City of Gold Coast's official events calendar (Granicus "OpenCities" site). The Major events
+      view mixes festivals with sport (boxing, volleyball) — keep only festival-shaped
+      entries for this category and leave the rest for sport.
+      Each event links to /All-events/<Slug>, whose page gives the authoritative date,
+      time, price and "Where" line; read the detail page rather than the card.
+      Sibling filtered views worth knowing: /All-events (everything, ~166 results),
+      /Arts-culture, /Music, and the category filter "Exhibitions & festivals".
+      Summer 2026–27 on the list now: Spilt Milk (13 Dec, Carrara), Cooly Carols
+      (13 Dec, Queen Elizabeth Park), the New Year's Eve fireworks sites, and the TAB
+      Magic Millions Carnival (January).
+    notes: |
+      Verified 2026-12-04: /Major-events lists dated events from 6 Dec 2026, including Spilt Milk
+      (13 Dec), Cooly Carols (13 Dec), New Year's Eve in Broadbeach, Coolangatta,
+      Surfers Paradise and Paradise Point (31 Dec) and the Magic Millions Carnival.
+      Footer reads "City of Gold Coast ... Powered by Granicus". The old
+      goldcoast.qld.gov.au "Events-what-s-on" path 404s — this domain is the council's
+      current what's-on site.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: festivals/city-of-gold-coast-christmas
+    name: "City of Gold Coast — Christmas events"
+    category: festivals
+    kind: listing
+    status: provisional
+    url: https://www.whatsongoldcoast.au/christmas
+    area: "City-wide"
+    tags: [ council, christmas, carols, seasonal, free ]
+    cadence: weekly
+    hints: |
+      Seasonal landing page on the council's What's On site, live through December.
+      Harvest it weekly from late November to Christmas; out of season it may be empty.
+      Carols are the backbone — the council-run Mayor's Christmas Carols at HOTA
+      (28–29 Nov 2026, already past), Cooly Carols (13 Dec, Queen Elizabeth Park,
+      Coolangatta), plus suburb carols (Pacific Pines, City On A Hill, Christmas Under
+      the Stars, Carols on the Lawn at Sanctuary Cove), Tugun Lights Up, Surfers
+      Paradise Christmas Flicks and Fireworks, the Alicia Street Christmas Fair and
+      Mudgeeraba Twilight Christmas Markets. Many are single evenings: record each as
+      a single occurrence with its own detail page.
+    notes: |
+      Verified 2026-12-04: page titled "Christmas | What's On Gold Coast", 41 results, first entries
+      dated 5 Dec 2026 (Santa Breakfast Cruise, Mudgeeraba Twilight Christmas Markets,
+      Tugun Lights Up).
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: festivals/city-of-gold-coast-new-years-eve
+    name: "City of Gold Coast — New Year's Eve"
+    category: festivals
+    kind: listing
+    status: provisional
+    url: https://www.whatsongoldcoast.au/nye
+    area: "City-wide"
+    tags: [ council, new-years-eve, fireworks, seasonal, free ]
+    cadence: weekly
+    hints: |
+      Seasonal page for the council's New Year's Eve programme, all on 31 Dec 2026:
+      Surfers Paradise foreshore (fireworks 8pm and midnight, runs to 12:15am),
+      Broadbeach (Kurrawa Beach), Coolangatta, Paradise Point Parklands (9pm
+      fireworks), New Year's Eve by the Lake (Varsity Lakes), Coomera, and Miami
+      Twilight NYE at Thorn Park. One event per site; the detail page under
+      /All-events/ carries times. Harvest in December only.
+    notes: |
+      Verified 2026-12-04: /nye lists seven 31 Dec 2026 events (Miami, Paradise Point, Varsity
+      Lakes, Coomera, Broadbeach, Coolangatta, Surfers Paradise). The Surfers Paradise
+      detail page gives 31 Dec 2026 8:00pm – 1 Jan 2027 12:15am, free.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: festivals/experience-gold-coast-events
+    name: "Experience Gold Coast — Events"
+    category: festivals
+    kind: aggregator
+    status: provisional
+    url: https://experiencegoldcoast.com/events
+    homepage: https://experiencegoldcoast.com/
+    area: "City-wide"
+    tags: [ tourist-board, major-events, city-wide ]
+    cadence: daily
+    hints: |
+      The tourist board's events guide (Destination Gold Coast trades as Experience
+      Gold Coast). It also produces Blues on Broadbeach and Groundwater, so its
+      festival entries are first-hand. The "Upcoming Events" grid spans exhibitions,
+      festivals and shows — take festival-type entries for this category.
+      Summer content now: Christmas at HOTA (22 Oct – 25 Dec 2026), Wild Christmas at
+      Currumbin Wildlife Sanctuary (to 24 Dec), Koi Sundown Sessions (to 15 Jan 2027),
+      and news posts on Christmas carols, NYE and summer events.
+    notes: |
+      Verified 2026-12-04: /events titled "Gold Coast Events | What's On Guide | Experience Gold
+      Coast"; upcoming grid starts 4 Dec 2026 and runs into March 2027 ("+216 View
+      More"), so it paginates.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: festivals/queensland-com-gold-coast-events
+    name: "Queensland.com — Gold Coast events and festivals"
+    category: festivals
+    kind: aggregator
+    status: provisional
+    url: https://www.queensland.com/au/en/things-to-do/events/unmissable-gold-coast-events
+    area: "City-wide"
+    tags: [ tourist-board, state, major-events ]
+    cadence: monthly
+    hints: |
+      Tourism and Events Queensland's curated Gold Coast festivals page. Editorial and
+      slow-moving; useful as a safety net for the big annual dates (Gold Coast Open,
+      Magic Millions, Blues on Broadbeach). Content is rendered client-side — the
+      static HTML is thin, so a browser-rendering fetch may be needed.
+    notes: |
+      Verified 2026-12-04: responds 200 titled "Gold Coast Events and Festivals | Queensland",
+      but the static HTML is only ~16 KB with no event text; listings load by script.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: festivals/inside-gold-coast-whats-on
+    name: "Inside Gold Coast — What's On"
+    category: festivals
+    kind: aggregator
+    status: provisional
+    url: https://www.insidegoldcoast.com.au/whatson
+    area: "City-wide"
+    tags: [ local-media, guide ]
+    cadence: daily
+    hints: |
+      Local lifestyle title's events listing, high volume and heavy on hospitality
+      promotions; take only the festival entries here. Each card has Start/End or
+      "Next" dates.
+    notes: |
+      Verified 2026-12-04: /whatson lists events from 4 Dec 2026 (Christmas at The Strand,
+      Coolangatta 23 Nov – 21 Dec; Christmas Festive Feast at Gold Coast Turf Club).
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: festivals/in-surfers-paradise-events
+    name: "In Surfers Paradise — events all year round"
+    category: festivals
+    kind: listing
+    status: provisional
+    url: https://www.insurfersparadise.au/events-all-year-round
+    homepage: https://www.insurfersparadise.au/
+    area: "Surfers Paradise"
+    tags: [ precinct, surfers-paradise, seasonal ]
+    cadence: monthly
+    hints: |
+      Surfers Paradise precinct site's seasonal calendar: Carols on the Beach,
+      New Year's Eve, Chinese New Year, Water Lantern Festival (January), Pacific
+      Airshow, Gold Coast Film Festival. Many cards still carry 2024–2025 dates —
+      treat a card as current only if its date is in the future.
+    notes: |
+      Verified 2026-12-04: page loads and lists seasonal events, but several are stale
+      (Carols on the Beach dated 15 Dec 2024, NYE 2025); newest dated entries are
+      Pacific Airshow 14 Aug 2026. Worth a human check on whether it is still kept up.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: festivals/visit-the-tweed-whats-on
+    name: "Visit The Tweed — What's on"
+    category: festivals
+    kind: aggregator
+    status: provisional
+    url: https://www.visitthetweed.com.au/events
+    area: "Tweed Heads"
+    tags: [ tourist-board, nsw, cross-border ]
+    cadence: weekly
+    hints: |
+      Tweed Shire's tourism events listing, covering Tweed Heads and the Tweed Coast
+      across the NSW border. Tweed runs on NSW daylight saving (AEDT), an hour
+      ahead of Queensland from October to April — convert times carefully.
+    notes: |
+      Verified 2026-12-04: /events redirects to visitthetweed.wpenginepowered.com/whats-on/,
+      titled "What's on | The Tweed". The redirect target is a WP Engine host name,
+      so the www URL is kept here; a human may want to confirm the canonical path.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: festivals/visit-tamborine-mountain-festivals
+    name: "Visit Tamborine Mountain — Festivals & events"
+    category: festivals
+    kind: aggregator
+    status: provisional
+    url: https://visittamborinemountain.com.au/festivals-events-on-tamborine-mountain/
+    area: "Tamborine Mountain"
+    tags: [ hinterland, chamber-of-commerce ]
+    cadence: monthly
+    hints: |
+      Tamborine Mountain Chamber of Commerce's events page: Springtime on the Mountain
+      (open gardens, late September), the Scarecrow Festival and Trail (late
+      October) and smaller mountain events, ticketed via Humanitix. The host resets
+      HTTP/2 connections from curl; WebFetch reads it.
+    notes: |
+      Verified 2026-12-04 via WebFetch (curl gets an HTTP/2 stream reset): lists Springtime on the
+      Mountain 25–27 Sep 2026 and the Scarecrow Festival 31 Oct 2026; no Dec–Jan
+      events listed.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: festivals/blues-on-broadbeach
+    name: "Blues on Broadbeach"
+    category: festivals
+    kind: festival
+    status: provisional
+    url: https://bluesonbroadbeach.com/
+    area: "Broadbeach"
+    tags: [ music, blues, free, street-festival, may ]
+    cadence: quarterly
+    hints: |
+      Free four-day blues and roots festival through the Broadbeach streets and
+      Kurrawa Park, every May; produced by Experience Gold Coast. 2027 edition is
+      13–16 May 2027, with a separately ticketed Sunday Ticket show (Tash Sultana
+      and guests, 16 May 2027, on sale since 2 Dec 2026). The first 2027 lineup is
+      announced on the homepage; "2027 LineUp" in the menu carries the full list as it
+      grows. Mostly free stages: record the festival as a run, plus the Sunday Ticket
+      as its own single event.
+    notes: |
+      Verified 2026-12-04: homepage shows "SUNDAY TICKET 16 MAY 2027 TASH SULTANA AND SPECIAL GUESTS",
+      "General sale Wed 2 Dec" and a 2027 lineup teaser; footer "© 2026 Experience
+      Gold Coast". 2026 edition was its 25th.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: festivals/groundwater-country-music-festival
+    name: "Groundwater Country Music Festival"
+    category: festivals
+    kind: festival
+    status: provisional
+    url: https://groundwatercmf.com/
+    area: "Broadbeach"
+    tags: [ music, country, free, street-festival, october ]
+    cadence: quarterly
+    hints: |
+      Free three-day country music festival in the Broadbeach streets, produced by
+      Experience Gold Coast. Held mid-October (16–18 Oct 2026). Homepage currently
+      reads "returns October 2027" with no dates — nothing to harvest until the
+      2027 lineup lands, usually mid-year.
+    notes: |
+      Verified 2026-12-04: homepage titled "Groundwater Country Music Festival | 16 - 18 October, 2026"
+      and shows "GROUNDWATER COUNTRY MUSIC FESTIVAL RETURNS OCTOBER 2027!" with the
+      2026 lineup (Kasey Chambers, Kaylee Bell, The Wolfe Brothers).
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: festivals/cooly-rocks-on
+    name: "Cooly Rocks On"
+    category: festivals
+    kind: festival
+    status: provisional
+    url: https://www.coolyrockson.com/
+    area: "Coolangatta"
+    tags: [ music, rock-and-roll, retro, cars, free, june ]
+    cadence: quarterly
+    hints: |
+      Free 1950s–70s nostalgia festival — rock'n'roll, rockabilly, swing, hot rods and
+      retro markets along the Coolangatta and Tweed Heads beachfront — over a long
+      weekend in early June. Secondary listings give 9–13 June 2027. Events straddle
+      the QLD/NSW border; in June both sides are on AEST, so no clock difference.
+      The site sits behind a Cloudflare challenge that refuses non-browser fetches.
+    notes: |
+      Not verified 2026-12-04: curl and WebFetch both get a Cloudflare "Just a moment..." 403.
+      The domain is the one named by Tweed Holiday Parks and other listings; 2027
+      dates (9–13 June) come from search results, not the official site.
+    addedAt: "2026-12-04"
+
+  - id: festivals/swell-sculpture-festival
+    name: "SWELL Sculpture Festival"
+    category: festivals
+    kind: festival
+    status: provisional
+    url: https://www.swellsculpture.com.au/whats-on/
+    homepage: https://www.swellsculpture.com.au/
+    area: "Currumbin"
+    tags: [ art, sculpture, outdoor, free, september ]
+    cadence: quarterly
+    hints: |
+      Free ten-day outdoor sculpture festival on the beach from Currumbin to Flat Rock,
+      Tugun, every September (11–20 Sep 2026), with pop-up exhibitions elsewhere in
+      the city and a daily program of workshops and talks. The /whats-on/ page lists
+      the program with "Daily" items and dated workshops. 2027 artist applications
+      are open; dates not yet published.
+    notes: |
+      Verified 2026-12-04: /whats-on/ shows "Experience SWELL Sculpture Festival 2026, Currumbin Beach,
+      Daily 11 — 20 Sep" and dated program items (Kids Play With Clay 12–13 Sep).
+      Homepage advertises SWELL 2027 call for entries.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: festivals/bleach-festival
+    name: "BLEACH* Festival"
+    category: festivals
+    kind: festival
+    status: provisional
+    url: https://hota.com.au/bleach-festival
+    area: "Bundall"
+    tags: [ arts, contemporary, music, dance, october ]
+    cadence: quarterly
+    hints: |
+      The Gold Coast's contemporary arts festival, now run by HOTA and held across the
+      HOTA precinct over 11 days in early October (1–11 Oct 2026). The old
+      bleachfestival.com.au domain redirects here. The page has a filterable program
+      (category, venue, date) with each item linked to a hota.com.au/events/ page.
+      2027 dates not yet shown.
+    notes: |
+      Verified 2026-12-04: bleachfestival.com.au redirects to hota.com.au/bleach-festival, which
+      describes "BLEACH Festival 2026 ... 11 massive days" and lists program items
+      from Thu 1 Oct to Sun 11 Oct 2026 (BLEACH Opening Night, Lady Blackbird,
+      Club Peroxide).
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: festivals/gold-coast-film-festival
+    name: "Gold Coast Film Festival"
+    category: festivals
+    kind: festival
+    status: provisional
+    url: https://gcfilmfestival.com/
+    area: "Bundall"
+    tags: [ film, cinema, april ]
+    cadence: quarterly
+    hints: |
+      Annual film festival in late April / early May (22 Apr – 3 May 2026), centred on
+      HOTA with screenings elsewhere in the city. The site sits behind Cloudflare
+      and blocks non-browser fetches; HOTA's own /events listing carries the HOTA
+      sessions and is a fallback.
+    notes: |
+      Not verified 2026-12-04: curl and WebFetch both get a Cloudflare 403 ("Sorry, you have been
+      blocked"). The domain is the long-standing official one; 2026 dates are from
+      search results. Could equally sit in the cinema category.
+    addedAt: "2026-12-04"
+
+  - id: festivals/pacific-airshow-gold-coast
+    name: "Pacific Airshow Gold Coast"
+    category: festivals
+    kind: festival
+    status: provisional
+    url: https://pacificairshowaus.com/
+    area: "Surfers Paradise"
+    tags: [ airshow, beach, family, august ]
+    cadence: quarterly
+    hints: |
+      Three-day aerobatic airshow over Surfers Paradise beach in mid-August (14–16 Aug
+      2026), free from the beach with paid premium viewing. Confirmed for 2027 and
+      2028 but 2027 dates are not yet announced — the homepage countdown reads 0.
+    notes: |
+      Verified 2026-12-04: homepage titled "Pacific Airshow Gold Coast", newest news 8 July 2026,
+      "PA Insiders will be the first to know about 2027 dates".
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: festivals/gold-coast-show
+    name: "Gold Coast Show"
+    category: festivals
+    kind: festival
+    status: provisional
+    url: https://goldcoastshow.com.au/
+    area: "Southport"
+    tags: [ show, agricultural, family, fireworks, august ]
+    cadence: quarterly
+    hints: |
+      The Gold Coast Show Society's annual three-day show at Broadwater Parklands in
+      late August — rides, livestock, fireworks. 2027 dates: 27–29 August 2027.
+      Program pages are /show/whats-on/, /show/map/ and /show/entertainment/. The
+      host resets HTTP/2 connections from curl; WebFetch reads it.
+    notes: |
+      Verified 2026-12-04 via WebFetch (curl gets HTTP/2 stream reset, and a 520 once): homepage
+      gives 27–29 August 2027 at Broadwater Parklands, Marine Parade, Southport, and
+      "119 years". Some copy still carries 2025 dates.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: festivals/oktoberfest-in-the-gardens-gold-coast
+    name: "Oktoberfest in the Gardens — Gold Coast"
+    category: festivals
+    kind: festival
+    status: provisional
+    url: https://www.oktoberfestinthegardens.com.au/cities/gold-coast
+    area: "Southport"
+    tags: [ food-drink, beer, october, ticketed ]
+    cadence: quarterly
+    hints: |
+      One-day ticketed Oktoberfest on the Southern Lawn of Broadwater Parklands in
+      October (Sat 10 Oct 2026, 1–9pm), run by Nokturnl as part of a national tour.
+      2027 date not yet out.
+    notes: |
+      Verified 2026-12-04: /gold-coast redirects to /cities/gold-coast; page gives "BROADWATER
+      PARKLANDS - THE SOUTHERN LAWN, 1pm to 9pm Saturday, 10th October" 2026.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: festivals/spilt-milk-gold-coast
+    name: "Spilt Milk — Gold Coast"
+    category: festivals
+    kind: festival
+    status: provisional
+    url: https://spilt-milk.com.au/gold-coast/
+    area: "Carrara"
+    tags: [ music, festival, touring, ticketed, december ]
+    cadence: quarterly
+    hints: |
+      National touring music festival with a Gold Coast leg in December. 2026 edition:
+      Sun 13 Dec 2026, 11:30am–10:30pm, Gold Coast Sports Precinct, Carrara
+      (headliners Lewis Capaldi and RAYE). Tickets via Moshtix and Live Nation.
+      Use the hyphenated spilt-milk.com.au domain — spiltmilk.com.au is a different,
+      near-empty site.
+    notes: |
+      Verified 2026-12-04: /gold-coast/ gives "Sun 13 Dec 2026, Gold Coast Sports Precinct, Nerang
+      Broadbeach Rd, Carrara QLD 4211, 11:30am – 10:30pm"; copyright Kicks
+      Entertainment 2026.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: festivals/ultra-beach-gold-coast
+    name: "Ultra Beach Gold Coast"
+    category: festivals
+    kind: festival
+    status: provisional
+    url: https://ultraaustralia.com/tickets/gold-coast/
+    homepage: https://ultraaustralia.com/
+    area: "Main Beach"
+    tags: [ music, electronic, 18-plus, ticketed, april ]
+    cadence: quarterly
+    hints: |
+      Gold Coast leg of Ultra Australia, an 18+ electronic music festival. 2027 edition
+      is 18 April 2027 at Doug Jennings Park on The Spit (moved from Broadwater
+      Parklands, where 2026 was held). Lineup at /lineup/ultra-beach-gold-coast-lineup/.
+      The same site covers the Melbourne show on 17 April — keep only the Gold Coast.
+    notes: |
+      Verified 2026-12-04: /tickets/gold-coast/ titled "Tickets - Ultra Beach Gold Coast - Ultra
+      Australia April 17 & 18, 2027", naming "Doug Jennings Park, Gold Coast";
+      ages 18+.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+    address:
+      lat: -28.040895
+      lon: 153.43419
+
+  - id: festivals/sound-collective
+    name: "Sound Collective"
+    category: festivals
+    kind: festival
+    status: provisional
+    url: https://megatix.com.au/events/sound-collective
+    area: "Southport"
+    tags: [ music, reggae, roots, 18-plus, ticketed, february ]
+    cadence: quarterly
+    hints: |
+      New one-day roots, reggae and island-music festival, first edition Sat 20 Feb 2027
+      from 11am at Broadwater Parklands (Maoli, Stan Walker, Katchafire, Arrested
+      Development, SOJA). No official site found — the Megatix event page is the
+      primary listing. Recurrence beyond 2027 unknown.
+    notes: |
+      Verified 2026-12-04: Megatix page reads "Sound Collective 18+ 11:00am, Sat 20th Feb 2027
+      Broadwater Parklands" with the 2027 lineup, presented by Destroy All Lines,
+      Finders Keepers Group and Happen Group.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: festivals/overtone-festival
+    name: "Overtone Festival"
+    category: festivals
+    kind: festival
+    status: provisional
+    url: https://overtonefestival.com.au/
+    tags: [ music, ticketed ]
+    cadence: quarterly
+    hints: |
+      Music festival promoted by Bizarro. The site is a holding page collecting sign-ups
+      for 2027; no dates or lineup yet.
+    notes: |
+      Verified 2026-12-04: page titled "Overtone Festival 2026 — Musgrave Park, Gold Coast" and
+      says "We're already thinking about 2027". Area deliberately left blank: the
+      best-known Musgrave Park is in South Brisbane, and nothing on the page
+      confirms a Gold Coast site — a human should check it is in radius before
+      promoting this entry.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: festivals/magic-millions-carnival
+    name: "TAB Gold Coast Magic Millions Carnival"
+    category: festivals
+    kind: festival
+    status: provisional
+    url: https://www.magicmillions.com.au/2027carnival/
+    area: "Bundall"
+    tags: [ racing, carnival, january, summer ]
+    cadence: quarterly
+    hints: |
+      The January racing carnival: 6–18 January 2027. Includes the Magic Millions
+      Gold twilight raceday (9 Jan, Gold Coast Turf Club), Polo & Showjumping at
+      Doug Jennings Park (10 Jan), the Gold Coast Yearling Sale (12–17 Jan, Bundall
+      sales complex) and TAB Magic Millions Raceday (16 Jan). The 2027 page still
+      says "further details will be provided" — the per-day program may appear late.
+      The URL slug is year-specific (/2027carnival/); look for /2028carnival/ next
+      year. Overlaps the sport category — keep the carnival here, the races there.
+    notes: |
+      Verified 2026-12-04: /2027carnival/ reads "Magic Millions Carnival 2027 January 6 – 18 ...
+      Further details will be provided at a later date". Raceday dates are from the
+      Gold Coast Turf Club and council listings, not this page.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: festivals/gc-laughs
+    name: "GC Laughs Festival"
+    category: festivals
+    kind: festival
+    status: provisional
+    url: https://hota.com.au/events/gc-laughs-2026
+    area: "Bundall"
+    tags: [ comedy, hota, march ]
+    cadence: quarterly
+    hints: |
+      The Gold Coast's comedy festival, ten days at HOTA in March–April (31 Mar – 5 Apr
+      2026 per HOTA; other listings say 13–22 Mar), with the GC Laughs Gala as its
+      flagship. No standalone site — HOTA publishes a page per year, so the URL slug
+      changes (look for /events/gc-laughs-2027 on hota.com.au/events). HOTA also runs
+      a weekly "Comedy Underground Saturday Showcase" under its festivals series.
+    notes: |
+      Verified 2026-12-04: /events/gc-laughs-2026 titled "GC Laughs 2026 | HOTA Events", "31 March
+      - 5 April, 2026". No 2027 page found yet. Could sit in comedy instead.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: festivals/somerset-storyfest
+    name: "Somerset Storyfest"
+    category: festivals
+    kind: festival
+    status: provisional
+    url: https://www.storyfest.com.au/gold-coast/programme
+    homepage: https://www.storyfest.com.au/
+    area: "Mudgeeraba"
+    tags: [ literature, writers, children, march ]
+    cadence: quarterly
+    hints: |
+      The Gold Coast's writers' festival and Australia's largest children's literature
+      festival, at Somerset College, Mudgeeraba, in late March. 2027: 22–24 March
+      2027; the full festival guide is a downloadable PDF linked from the programme
+      page. Mostly school-day sessions plus public evening and weekend events.
+    notes: |
+      Verified 2026-12-04: /gold-coast/programme reads "Storyfest Gold Coast Returns 22 to 24 March
+      2027! The official Storyfest Gold Coast 2027 festival guide has landed!",
+      address line "Somerset Drive, Mudgeeraba, Queensland 4213".
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+    address:
+      lat: -28.124742
+      lon: 153.468595
+
+  - id: festivals/currumbin-crime-writers-festival
+    name: "Currumbin Crime Writers Festival"
+    category: festivals
+    kind: festival
+    status: provisional
+    url: https://www.currumbincrimewritersfestival.com.au/
+    area: "Currumbin"
+    tags: [ literature, crime-fiction, writers ]
+    cadence: quarterly
+    hints: |
+      Small crime and thriller writers' festival in Currumbin, first held 15–16 August
+      2025. The site says it returns in 2026 but shows no dates; the /festival page
+      still carries author bios. Expect a mid-year date.
+    notes: |
+      Verified 2026-12-04: homepage reads "Currumbin Crime Writers Festival is returning in 2026",
+      with early-bird tickets; no dates visible. Could sit in literature.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: festivals/flotsam-festival
+    name: "Flotsam Surf Film & Photography Festival"
+    category: festivals
+    kind: festival
+    status: provisional
+    url: https://flotsamfestival.com.au/events/
+    homepage: https://flotsamfestival.com.au/
+    area: "Kirra"
+    tags: [ film, surf, photography, may ]
+    cadence: quarterly
+    hints: |
+      Fifteen-day surf film and photography festival on the southern Gold Coast in
+      early May (1–15 May 2026), at Kirra Beach, Kirra Hill Community and Cultural
+      Centre, Greenmount Beach Surf Club, 4 Pines Coolangatta and The Pink Hotel.
+      /events/ shows a date picker and dated program; tickets via Humanitix
+      collections.
+    notes: |
+      Verified 2026-12-04: /events/ titled "Events - Flotsam Arts", "2026 Program" with 21 events
+      from Fri 1 May (Above/Below at Kirra Hill) to 24 May. No 2027 dates yet.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: festivals/tamborine-mountain-scarecrow-festival
+    name: "Tamborine Mountain Scarecrow Festival"
+    category: festivals
+    kind: festival
+    status: provisional
+    url: https://tamborinemountainscarecrowfestival.com.au/events/
+    homepage: https://tamborinemountainscarecrowfestival.com.au/
+    area: "Tamborine Mountain"
+    tags: [ community, hinterland, family, october ]
+    cadence: quarterly
+    hints: |
+      Community festival and free scarecrow trail across the mountain at the end of
+      October (trail 30 Oct – 1 Nov 2026; festival day Sat 31 Oct at Cauldron
+      Distillery). Tickets via Humanitix. The host resets HTTP/2 connections from
+      curl; WebFetch reads it.
+    notes: |
+      Verified 2026-12-04 via WebFetch (curl HTTP/2 reset): homepage gives trail 30 Oct – 1 Nov
+      2026 and festival day 31 Oct at Cauldron Distillery; 19th year.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: festivals/sxs-chamber-music-festival
+    name: "SXS Chamber Music Festival"
+    category: festivals
+    kind: festival
+    status: provisional
+    url: https://www.sxsfestival.com/
+    area: "Tamborine Mountain"
+    tags: [ music, classical, chamber, hinterland, august ]
+    cadence: quarterly
+    hints: |
+      Southern Cross Soloists' annual chamber music weekend at Shambala Estate,
+      Tamborine Mountain (22nd edition 14–16 Aug 2026). 23rd edition is 30 July – 1
+      August 2027, booking open via StickyTickets. Program at /festival-program.
+      The site runs a bot check that blocks curl; WebFetch reads it.
+    notes: |
+      Verified 2026-12-04 via WebFetch (curl gets a 403 "Checking Your Request" page): homepage
+      lists the 23rd festival for 30 July – 1 August 2027, early-bird tickets on
+      StickyTickets.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: festivals/mudgeeraba-show
+    name: "Mudgeeraba Show"
+    category: festivals
+    kind: festival
+    status: provisional
+    url: https://www.mudgeerabashow.org.au/
+    area: "Mudgeeraba"
+    tags: [ show, agricultural, family, june ]
+    cadence: quarterly
+    hints: |
+      Agricultural show at Mudgeeraba Showgrounds (Worongary) on the last weekend of
+      June. The 2026 show (27–28 June) was cancelled because of waterlogged grounds.
+      The homepage now counts down to the 96th show on 26–27 June 2027. The society
+      also hires the grounds to other events (Mudgeeraba Twilight Christmas Markets,
+      gem show) — those are not the show.
+    notes: |
+      Verified 2026-12-04: homepage reads "26 and 27 June 2027 Mudgeeraba Show 96th Agricultural
+      Show"; a 15 June 2026 post announced the 2026 cancellation.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: festivals/burleigh-heads-winter-solstice-festival
+    name: "Burleigh Heads Winter Solstice Festival"
+    category: festivals
+    kind: festival
+    status: provisional
+    url: https://burleighwintersolsticefestival.com.au/
+    area: "Burleigh Heads"
+    tags: [ community, free, street-festival, june ]
+    cadence: quarterly
+    hints: |
+      Free one-evening street festival on James Street, Burleigh Heads, around the
+      June solstice (Sat 20 June 2026, 3–8pm), presented by the local councillor.
+      Single occurrence each year. The host resets HTTP/2 connections from curl;
+      WebFetch reads it.
+    notes: |
+      Verified 2026-12-04 via WebFetch: homepage gives Saturday 20 June 2026, 3pm–8pm, James Street;
+      no 2027 date yet.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: festivals/gold-coast-whale-and-ocean-festival
+    name: "Gold Coast Whale & Ocean Festival"
+    category: festivals
+    kind: festival
+    status: provisional
+    url: https://goldcoastwhalefest.com.au/
+    area: "Burleigh Heads"
+    tags: [ community, ocean, whales, free, family, july ]
+    cadence: quarterly
+    hints: |
+      Free one-day festival at Justins Park, Burleigh Heads, early in whale season
+      (Sat 4 July 2026, 9:30am–3:30pm), organised by Humpbacks and Highrises. Lineup
+      is on the homepage (#lineup). Page headings mix 2025 and 2026 — use the body
+      date.
+    notes: |
+      Verified 2026-12-04 via WebFetch (curl HTTP/2 reset): homepage gives Saturday 4 July 2026,
+      Justins Park; no 2027 date yet.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: festivals/burleigh-single-fin-festival
+    name: "Burleigh Heads Single Fin Festival"
+    category: festivals
+    kind: festival
+    status: provisional
+    url: https://clubb.com.au/single-fin-festival/
+    area: "Burleigh Heads"
+    tags: [ surf, longboard, january, summer ]
+    cadence: quarterly
+    hints: |
+      Long-running single-fin longboard surf festival at Burleigh Point, based at Club
+      Burleigh, held in January — the 29th was posted 8 Jan 2026, so a 30th
+      edition in January 2027 is likely. The page is a Club Burleigh news post, so
+      check the club's What's On for the 2027 post. Overlaps the surf/sport category.
+    notes: |
+      Verified 2026-12-04: page titled "Burleigh Heads Single Fin Festival at Club Burleigh", post
+      dated January 8, 2026 announcing the 29th annual festival. No 2027 post yet.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: festivals/japan-and-friends-day
+    name: "Japan and Friends Day"
+    category: festivals
+    kind: festival
+    status: provisional
+    url: https://jsgc.org.au/japanandfriendsday/
+    area: "Mermaid Waters"
+    tags: [ cultural, japanese, free, family, september ]
+    cadence: quarterly
+    hints: |
+      Annual Japanese cultural festival run by the Japanese Society of Gold Coast at
+      Albert Waterways Park, Mermaid Waters, in September (Sun 20 Sep 2026,
+      10am–4:30pm). The society's /events/ page lists its other events.
+    notes: |
+      Verified 2026-12-04 via WebFetch: page gives Sunday 20 September 2026, Albert Waterways Park,
+      61 Sunshine Boulevard, Mermaid Waters; no 2027 date yet.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: festivals/gold-coast-pride-collective
+    name: "Gold Coast Pride Collective — Pride Fair Day"
+    category: festivals
+    kind: organiser
+    status: provisional
+    url: https://www.gcpridecollective.com/
+    area: "Bundall"
+    tags: [ lgbtqia, pride, community, june ]
+    cadence: quarterly
+    hints: |
+      Volunteer organisation behind the Gold Coast Pride Fair Day (held at HOTA on Sat
+      27 June 2026, with a Pride Month programme around it) and the Pride Formal
+      (Nov). Its /community-calendar carries other LGBTQIA+ events. A bot check
+      blocks curl; WebFetch reads the homepage.
+    notes: |
+      Verified 2026-12-04 via WebFetch: homepage says 2026 Pride Fair Day has taken place and 2027
+      planning is under way; links /community-calendar. The calendar itself returned
+      a bot-check page to curl and was not read.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: festivals/savour-the-tweed
+    name: "Savour The Tweed"
+    category: festivals
+    kind: festival
+    status: provisional
+    url: https://www.savourthetweed.com.au/
+    area: "Tweed Heads"
+    tags: [ food-drink, nsw, cross-border, october ]
+    cadence: quarterly
+    hints: |
+      Five-day food and drink festival across the Tweed Shire (NSW) in late October
+      (21–25 Oct 2026), 25+ events from coast to valley; /program lists them. The
+      Tweed is on NSW daylight saving in October — an hour ahead of Queensland.
+      Many events sit outside the 32 km radius (Murwillumbah, Tweed Valley); keep
+      those on the coast and near Tweed Heads.
+    notes: |
+      Verified 2026-12-04: homepage "Welcome to Savour The Tweed 21 to 25 October 2026 ... 25+ events
+      over five flavour-filled days". Third edition in 2026.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: festivals/gold-coast-eisteddfod
+    name: "Gold Coast Eisteddfod"
+    category: festivals
+    kind: festival
+    status: provisional
+    url: https://www.goldcoasteisteddfod.com.au/
+    tags: [ performing-arts, youth, competition, august ]
+    cadence: quarterly
+    hints: |
+      Large performing-arts competition for school and youth groups, running across
+      several weeks from early August at venues including HOTA. Most sessions are
+      public and ticketed. The site is behind a Cloudflare challenge.
+    notes: |
+      Not verified 2026-12-04: the host answers, but curl and WebFetch both get a
+      Cloudflare 403 challenge, so no content was read. The domain is consistent
+      with search mentions of the Gold Coast Eisteddfod in early August; confirm the
+      URL and programme by hand.
+    addedAt: "2026-12-04"

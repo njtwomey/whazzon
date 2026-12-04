@@ -1,0 +1,397 @@
+schema: whazzon.catalogue/1
+category: surf
+label: Surf
+description: >-
+  Surfing and the beach as an organised calendar: the WSL Championship Tour at Snapper Rocks, the Gold Coast Open at Burleigh, the World Club Championship and the Boardriders Battle final, boardriders' club rounds, surf life saving carnivals and state titles at North Kirra, the Coolangatta Gold, ocean swims and swimruns, and the surfing museum at Currumbin.
+sources:
+  - id: surf/wsl-gold-coast-pro
+    name: Bonsoy Gold Coast Pro (WSL Championship Tour)
+    category: surf
+    kind: festival
+    status: provisional
+    url: https://www.worldsurfleague.com/events/2027/ct?all=1
+    area: Coolangatta
+    tags: [ wsl, championship-tour, professional, snapper-rocks ]
+    cadence: quarterly
+    hints: |
+      The Gold Coast's Championship Tour stop at Snapper Rocks (Superbank),
+      listed as CT Event 02, 24 April - 4 May 2027 — a waiting period, with
+      competition days called each morning on conditions. Record the waiting
+      period as a run. The URL is the WSL 2027 CT schedule; take only the Gold
+      Coast entry. The event's own page link is injected by JS and was not
+      captured. A night-surfing exhibition at Snapper during the 2027 event
+      has been floated by council but was not confirmed. The full 2027 CT
+      schedule was due to be announced before 24 December 2026.
+    notes: |
+      Verified 2026-12-04: the 2027 CT schedule (?all=1) shows "Apr 24 - May 4
+      Bonsoy Gold Coast Pro, Gold Coast, Queensland, Australia, Championship
+      Tour Event 02, Upcoming". Snapper Rocks is contracted for 2025-2028.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: surf/gold-coast-open
+    name: Gold Coast Open (WSL Qualifying Series)
+    category: surf
+    kind: festival
+    status: provisional
+    url: https://surfingqueensland.org/2027goldcoastopen
+    area: Burleigh Heads
+    tags: [ wsl, qualifying-series, professional, burleigh ]
+    cadence: monthly
+    hints: |
+      QS 4,000 contest at Burleigh Heads point, 17-21 February 2027, run by
+      Surfing Queensland; billed by the tourist board as a free festival with
+      side programme (sunrise yoga, chill-out zone). The WSL 2027 QS schedule
+      (worldsurfleague.com/events/2027/qs?all=1) carries the dates if this page
+      is thin. Waiting period: record as a run.
+    notes: |
+      Verified 2026-12-04: the page answers 200 titled "2027 Gold Coast Open"
+      but its body is script-rendered; dates confirmed from the WSL 2027
+      Qualifying Series schedule ("Feb 17 - 21 Gold Coast Open, Burleigh
+      Heads, Queensland, Australia, QS 4,000, Upcoming"). Linked from
+      surfingqueensland.com.au's Events menu.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: surf/world-club-championship
+    name: World Club Championship (Snapper Rocks)
+    category: surf
+    kind: festival
+    status: provisional
+    url: https://worldclubchampionship.com.au/
+    area: Coolangatta
+    tags: [ boardriders, teams, snapper-rocks, summer ]
+    cadence: monthly
+    hints: |
+      Teams contest between boardriders clubs from around the world, hosted by
+      the Snapper Rocks Surfriders Club (it grew out of the Usher Cup), 12-14
+      February 2027 at Snapper Rocks. Free to watch; livestreamed.
+      ushercup.com redirects here.
+    notes: |
+      Verified 2026-12-04: homepage repeats "12th - 14th FEB, 2027 Snapper
+      Rocks, Gold Coast" and describes the 2026 edition and prize money.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: surf/australian-boardriders-battle
+    name: Australian Boardriders Battle Grand Final
+    category: surf
+    kind: festival
+    status: provisional
+    url: https://surfingaustralia.com/award-winning-nrma-insurance-australian-boardriders-battle-grand-final-returns-for-2027/
+    homepage: https://surfingaustralia.com/
+    area: Burleigh Heads
+    tags: [ boardriders, teams, surfing-australia, burleigh ]
+    cadence: quarterly
+    hints: |
+      The national club-surfing final, at Burleigh Heads on 13-14 March 2027,
+      and secured for Burleigh for 2027, 2028 and 2029. The URL is Surfing
+      Australia's announcement (published 9 Nov 2026); look on
+      surfingaustralia.com for a dedicated event page closer to the date. A
+      tourism listing gave 6-7 March — the organiser's 13-14 March is the one
+      to trust.
+    notes: |
+      Verified 2026-12-04: the article states the Grand Final "returns to
+      Burleigh Heads on the Gold Coast on 13–14 March 2027".
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: surf/surfing-queensland
+    name: Surfing Queensland events
+    category: surf
+    kind: organiser
+    status: provisional
+    url: https://surfingqueensland.com.au/events/
+    homepage: https://surfingqueensland.com.au/
+    tags: [ surfing, state-body, juniors, contests ]
+    cadence: monthly
+    hints: |
+      State body; runs or sanctions the Gold Coast Open, state titles, junior
+      and grommet series and corporate challenges. The events page is thin; the
+      live calendar is on Liveheats (liveheats.com/surfingqueensland/events, a
+      JS app) and a published Google Sheet "2026 Event Calendar" linked from
+      the menu. Many events are on the Sunshine Coast or further north — keep
+      only Gold Coast and Tweed breaks (Snapper, Kirra, Burleigh, Currumbin,
+      D'Bah). Cooee Grommet Pro was listed for 11-13 December 2026; check its
+      location.
+    notes: |
+      Verified 2026-12-04: /events/ answers 200 titled "Events | Surfing
+      Queensland", with menu links to 2027 Gold Coast Open, 2026 Event Calendar
+      (Google Sheet) and Liveheats. Liveheats returns only "You need to enable
+      JavaScript" to a fetcher.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: surf/burleigh-boardriders
+    name: Burleigh Boardriders
+    category: surf
+    kind: organiser
+    status: provisional
+    url: https://burleighboardriders.com.au/calendar/
+    homepage: https://burleighboardriders.com.au/
+    area: Burleigh Heads
+    tags: [ boardriders, club, burleigh, single-fin ]
+    cadence: monthly
+    hints: |
+      Club since 1965, contesting at Burleigh Point. Runs the Burleigh
+      Boardriders Single Fin Festival each January (retro single-fin boards made
+      before 1985) — the summer event to look for; it was not on the calendar
+      page at verification, so check the homepage and Instagram mentions too.
+      The calendar is a two-column DATE / DETAILS table with no year printed —
+      do not assume the current year; only record a row if the year can be
+      established.
+    notes: |
+      Verified 2026-12-04: /calendar/ answers 200 but its table looks stale (Feb
+      7 Charity Luncheon, club rounds March-August, "April 12-13th ABB",
+      "August 1st-3rd Kirra Teams Challenge", no year) — the ABB final moved
+      to 13-14 March, so these are probably 2025 dates. Single Fin Festival
+      confirmed from the World Club Championship club profile.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: surf/currumbin-alley-boardriders
+    name: Currumbin Alley Boardriders
+    category: surf
+    kind: organiser
+    status: provisional
+    url: https://liveheats.com.au/alleyboardriders
+    area: Currumbin
+    tags: [ boardriders, club, currumbin, juniors ]
+    cadence: monthly
+    hints: |
+      Family club at Currumbin Alley, the creek-mouth break. Club rounds and
+      the Currumbin Classic run through Liveheats, a JS app that returns
+      nothing to a plain fetcher. Club news is mostly on Facebook
+      (facebook.com/AlleyBoardriders), which cannot be harvested. Low yield;
+      kept so the club is not forgotten.
+    notes: |
+      Verified 2026-12-04 only as far as the Liveheats shell answering 200;
+      no event text is readable without JavaScript.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: surf/slsq-whats-on
+    name: Surf Life Saving Queensland — what's on
+    category: surf
+    kind: listing
+    status: provisional
+    url: https://lifesaving.com.au/whats-on
+    homepage: https://lifesaving.com.au/
+    tags: [ surf-life-saving, carnival, state-body ]
+    cadence: monthly
+    hints: |
+      State body's event pages. Gold Coast items for summer 2026/27: the
+      Queensland State Championships at North Kirra SLSC, 11-22 March 2027
+      (youth 11-14 Mar, senior/masters 19-21 Mar) at
+      /events/state-championships-2027; the 2026/27 Beach Competition series
+      (/events/2026-27-beach-competition); Queensland Surf Rescue
+      Championships on the Gold Coast late February 2027. The season calendar is
+      a PDF linked from /whats-on/surf-sports. Results run on Liveheats
+      (liveheats.com/slsqsport, JS only). Many carnivals are on the Sunshine
+      Coast — keep Gold Coast beaches only.
+    notes: |
+      Verified 2026-12-04: /whats-on lists State Championships 2027, 2026/27
+      Beach Competition and Interbranch Championships. The State Championships
+      page gives "Thursday 11 March 2027 - Sunday 22 March" at North Kirra
+      SLSC (it prints "2026" for the end year, a typo on the page).
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: surf/coolangatta-gold
+    name: Shaw and Partners Coolangatta Gold
+    category: surf
+    kind: festival
+    status: provisional
+    url: https://sls.com.au/coolangattagold/
+    area: Coolangatta
+    tags: [ surf-life-saving, endurance, ironman, ocean ]
+    cadence: quarterly
+    hints: |
+      Surf Life Saving Australia's endurance race off Coolangatta Beach, in
+      mid-October (2026: 17-18 Oct, now the "25.6" two-lap format, plus Sprint,
+      Dash and Youth Challenge). Nothing until October 2027. The host is behind
+      Cloudflare.
+    notes: |
+      NOT VERIFIED 2026-12-04: sls.com.au returns a Cloudflare 403 challenge to
+      curl and WebFetch. URL is from search results and the Kirra SLSC carnival
+      calendar confirms the event and 2026 date.
+    addedAt: "2026-12-04"
+
+  - id: surf/kirra-slsc
+    name: Kirra Surf Life Saving Club — carnivals
+    category: surf
+    kind: venue
+    status: provisional
+    url: https://www.kirrasurflifesavingclub.com.au/carnivals
+    area: Kirra
+    tags: [ surf-life-saving, carnival, nippers ]
+    cadence: monthly
+    hints: |
+      The clearest published surf-sport calendar for the southern (Point
+      Danger branch) clubs: a 2026/27 DATES list by month, e.g. Club Champs 6
+      Dec 2026; Combined Point Danger Branch Surf Rescue & Senior Champs at
+      Bilinga 22-23 Jan 2027; branch youth champs 12-14 Feb 2027; state
+      titles at North Kirra in March. Abbreviations: NKI = North Kirra, BIL =
+      Bilinga, PDB = Point Danger Branch. Many entries are members-only club
+      rounds — list branch and state carnivals, not internal club events.
+      Wix site; the homepage 403s to a fetcher but /carnivals answers.
+    notes: |
+      Verified 2026-12-04: /carnivals shows "2026/27 DATES" from October 2026
+      (17/18 Coolangatta Gold) through March 2027, with the caveat that dates
+      may change.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: surf/rainbow-bay-slsc
+    name: Rainbow Bay Surf Life Saving Club — carnivals
+    category: surf
+    kind: venue
+    status: provisional
+    url: https://www.rainbowbayslsc.com.au/surf-sports/carnivals/
+    homepage: https://www.rainbowbayslsc.com.au/
+    area: Rainbow Bay
+    tags: [ surf-life-saving, carnival ]
+    cadence: monthly
+    hints: |
+      The carnivals page links a "2026/2027 SLSQ Season Carnival Calendar"
+      (probably a PDF or image) rather than listing dates in HTML. Rainbow Bay
+      sits beside Snapper Rocks. The supporters club's bar and restaurant
+      entertainment is not this category.
+    notes: |
+      Verified 2026-12-04: /surf-sports/carnivals/ answers 200 with the heading
+      "Carnivals 2026/2027 SLSQ Season Carnival Calendar"; the calendar itself
+      was not opened.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: surf/kurrawa-slsc
+    name: Kurrawa Surf Life Saving Club
+    category: surf
+    kind: venue
+    status: provisional
+    url: https://www.kurrawasurf.com.au/
+    area: Broadbeach
+    address:
+      street: Old Burleigh Road
+      city: Broadbeach
+      postcode: "4218"
+      country: Australia
+      lat: -28.031786
+      lon: 153.434442
+    tags: [ surf-life-saving, carnival, nippers ]
+    cadence: monthly
+    hints: |
+      One of the country's strongest surf-sport clubs, and a frequent carnival
+      host at Kurrawa beach. The homepage splits into a social club (bistro,
+      bar, functions) and a surf life saving site; no events listing was
+      found. Surf-sport events are better caught through SLSQ and the branch
+      calendars. Social-club entertainment belongs to music or food-drink.
+    notes: |
+      Verified 2026-12-04: homepage answers 200 (Wix), titled "Kurrawa Surf
+      Club", giving "Old Burleigh Road, Broadbeach QLD 4218". No events page
+      found; URL is the homepage.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: surf/oceanswims-gold-coast
+    name: oceanswims.com — Gold Coast
+    category: surf
+    kind: aggregator
+    status: provisional
+    url: https://oceanswims.com/region/gold-coast/
+    tags: [ ocean-swim, swimrun, mass-participation ]
+    cadence: monthly
+    hints: |
+      The national ocean-swim calendar filtered to the Gold Coast. Each card
+      gives name, date and beach. Very short list (two upcoming at
+      verification); swims that ended in 2026 such as the Burleigh Ocean Swim
+      (22 Nov 2026) drop off and reappear when their next edition is posted.
+    notes: |
+      Verified 2026-12-04: "2 results" — Cooly Classic (Sun 16 May 2027,
+      Coolangatta) and Swimrun Australia: Gold Coast (Sat 4 Sep 2027, Miami).
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: surf/cooly-classic
+    name: Cooly Classic Ocean Swim Festival
+    category: surf
+    kind: festival
+    status: provisional
+    url: https://worldseriesswims.com.au/cooly-classic/
+    area: Coolangatta
+    tags: [ ocean-swim, mass-participation, snapper-rocks ]
+    cadence: quarterly
+    hints: |
+      World Series Swims event, 15-16 May 2027: 1-5km swims starting at
+      Snapper Rocks, the main 2km point-to-point toward Kirra; 5km capped at
+      200 swimmers. Two-day weekend — record the individual swims under one
+      run unless the page gives per-race start times.
+    notes: |
+      Verified 2026-12-04: "The Cooly Classic Ocean Swim Festival May 15-16,
+      2027 | Coolangatta, Gold Coast 2027 ENTRIES NOW OPEN!"
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: surf/swimrun-gold-coast
+    name: Swimrun Australia — Gold Coast
+    category: surf
+    kind: festival
+    status: provisional
+    url: https://swimrun.com.au/events/gold-coast/
+    area: Miami
+    tags: [ swimrun, ocean-swim, endurance ]
+    cadence: quarterly
+    hints: |
+      Ocean-swim and beach-run race between Miami and the southern beaches,
+      4 September 2027 (2026 was 12 September), with Discovery, Experience and
+      Enduro distances. The "Stroke 'n Stride" series at Miami appears in the
+      same menu — check whether it has summer dates.
+    notes: |
+      Verified 2026-12-04: event menu reads "GOLD COAST 4 SEP 2027"; page gives
+      age rules referenced to 31 Dec 2026 and results for 2023-2026.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: surf/sessions-surf-festival
+    name: Sessions Surf Festival — Gold Coast
+    category: surf
+    kind: festival
+    status: provisional
+    url: https://sessionssurffestival.com/gold-coast/overview
+    homepage: https://sessionssurffestival.com/
+    area: Burleigh Heads
+    tags: [ surf-culture, film, music, art, contest ]
+    cadence: quarterly
+    hints: |
+      Surf culture festival with film sessions, music, an art exhibit, a
+      filmmaking masterclass and a free community surf contest at Burleigh
+      Heads. 2026 ran 23-30 May; 2027 dates not yet announced at verification.
+      The site also covers an Encinitas (California) edition — ignore it.
+    notes: |
+      Verified 2026-12-04: the Gold Coast overview describes the Burleigh Heads
+      session on 30 May 2026; no 2027 dates published.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: surf/surf-world-gold-coast
+    name: Surf World Gold Coast
+    category: surf
+    kind: venue
+    status: provisional
+    url: https://www.surfworldgoldcoast.com.au/events
+    homepage: https://www.surfworldgoldcoast.com.au/
+    area: Currumbin
+    tags: [ museum, surf-history, film, talks ]
+    cadence: monthly
+    hints: |
+      Volunteer-run surfing museum and archive. The events page is a
+      news-style list of past and upcoming talks, film nights, exhibition
+      launches and meet-the-surfer evenings, newest first — many entries are
+      write-ups of things that already happened. Only record items with a
+      future date.
+    notes: |
+      Verified 2026-12-04: /events lists "30 May 2026 Kirra Eagle Event" as the
+      newest entry, then older items back to 2015. Nothing upcoming at
+      verification.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"

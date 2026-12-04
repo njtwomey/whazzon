@@ -1,0 +1,469 @@
+schema: whazzon.catalogue/1
+category: family
+label: Family
+description: >-
+  Theme parks and water parks in the northern corridor, wildlife sanctuaries, shopping-centre and council school-holiday programmes, libraries, the annual show, and the kids' guides that round up each holiday. Several of the big parks sit behind a bot wall, so the aggregators matter more than usual here.
+sources:
+  - id: family/dreamworld
+    name: Dreamworld
+    category: family
+    kind: venue
+    status: provisional
+    url: https://www.dreamworld.com.au/events/
+    homepage: https://www.dreamworld.com.au/
+    area: Coomera
+    tags: [ theme-park, wildlife, water-park, seasonal ]
+    cadence: weekly
+    hints: |
+      Australia's largest theme park; WhiteWater World water park is part of the
+      same site (/our-worlds/whitewater-world/) and its events appear here too.
+      /events/ is a card grid: each card has a title, a date line and a "Learn more"
+      detail page under /events/<slug>/. Past seasonal events stay on the grid as
+      "Returning <Month> 2027" (Street Food Festival, Winterfest, Christmas in July,
+      Country Fair, Happy Halloween, Fun Run) — those are announcements without
+      dates, record them as undated, not as events in that month.
+      December 2026: Christmas at Dreamworld Night Market on Fri–Sat 4–5, 11–12 and
+      18–19 Dec (from 5pm); The Wiggles Show Live, two shows on Fri 11 Dec.
+    notes: |
+      Verified 2026-12-04: dreamworld.com.au/whats-on redirects to /events/,
+      titled "Events | Dreamworld", listing Christmas at Dreamworld Night Market
+      (4–19 Dec 2026), The Wiggles Show Live (11 Dec 2026) and seven "Returning
+      2027" seasonal events. Plain curl with a browser user-agent works; no bot wall.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+    address:
+      lat: -27.861145
+      lon: 153.31627
+
+  - id: family/warner-bros-movie-world
+    name: Warner Bros. Movie World
+    category: family
+    kind: venue
+    status: provisional
+    url: https://movieworld.com.au/
+    area: Oxenford
+    tags: [ theme-park, seasonal, christmas ]
+    cadence: weekly
+    hints: |
+      Village Roadshow Theme Parks sites (movieworld.com.au, seaworld.com.au,
+      wetnwild.com.au, paradisecountry.com.au, outbackspectacular.com.au,
+      themeparks.com.au) all sit behind a Cloudflare JS challenge — curl with a
+      browser user-agent and WebFetch both got 403 "Just a moment..." on 2026-12-04.
+      If the harvest is walled too, fall back to the park's entries on
+      whatsongoldcoast.au or experiencegoldcoast.com/events and record the gap.
+      Its big December event has its own site, whitechristmas.com.au (also walled):
+      White Christmas, after-hours 5:30–8:30pm, reported for 11, 12, 13, 17, 18,
+      19, 20 and 23 Dec 2026. Halloween is "Fright Nights" in October.
+    notes: |
+      NOT verified: Cloudflare challenge (403) to both curl and WebFetch on
+      2026-12-04. URL is the park's own homepage, which search results confirm; the
+      listings path is unknown, so the homepage is used. White Christmas 2026 dates
+      come from search snippets (themeparks-au.com news, allevents), not the venue.
+    addedAt: "2026-12-04"
+    address:
+      lat: -27.907322
+      lon: 153.313116
+
+  - id: family/sea-world
+    name: Sea World
+    category: family
+    kind: venue
+    status: provisional
+    url: https://seaworld.com.au/park-info
+    homepage: https://seaworld.com.au/
+    area: Main Beach
+    tags: [ theme-park, marine, seasonal ]
+    cadence: weekly
+    hints: |
+      Village Roadshow Theme Parks sites (movieworld.com.au, seaworld.com.au,
+      wetnwild.com.au, paradisecountry.com.au, outbackspectacular.com.au,
+      themeparks.com.au) all sit behind a Cloudflare JS challenge — curl with a
+      browser user-agent and WebFetch both got 403 "Just a moment..." on 2026-12-04.
+      If the harvest is walled too, fall back to the park's entries on
+      whatsongoldcoast.au or experiencegoldcoast.com/events and record the gap.
+      Search snippets (2026-12-04) report "Exclusive Summer Nights" after hours on
+      27, 29 and 30 Dec 2026, and summer holiday hours 19 Dec 2026–26 Jan 2027;
+      closed 25 Dec. Seasonal events are Carnivale (autumn) and Spooky Nights
+      (October). Sea World Cruises and whale watching are a separate source in
+      outdoors.
+    notes: |
+      NOT verified: Cloudflare challenge (403) on 2026-12-04. /park-info is a
+      path seen in search results (the park-info / FAQ pages), not fetched; no events
+      index path was confirmed.
+    addedAt: "2026-12-04"
+    address:
+      lat: -27.958396
+      lon: 153.425306
+
+  - id: family/wet-n-wild
+    name: Wet'n'Wild Gold Coast
+    category: family
+    kind: venue
+    status: provisional
+    url: https://wetnwild.com.au/
+    area: Oxenford
+    tags: [ water-park, seasonal, summer ]
+    cadence: weekly
+    hints: |
+      Village Roadshow Theme Parks sites (movieworld.com.au, seaworld.com.au,
+      wetnwild.com.au, paradisecountry.com.au, outbackspectacular.com.au,
+      themeparks.com.au) all sit behind a Cloudflare JS challenge — curl with a
+      browser user-agent and WebFetch both got 403 "Just a moment..." on 2026-12-04.
+      If the harvest is walled too, fall back to the park's entries on
+      whatsongoldcoast.au or experiencegoldcoast.com/events and record the gap.
+      Dive'n'Movies (films on the big screen over the Giant Wave Pool, included in
+      entry) ran mid-January in 2026 (15–18 Jan); watch for January 2027 dates.
+      Extended summer hours late December to late January.
+    notes: |
+      NOT verified: Cloudflare challenge (403) on 2026-12-04. Homepage only; no
+      events path confirmed. Dive'n'Movies history from search results.
+    addedAt: "2026-12-04"
+    address:
+      lat: -27.914828
+      lon: 153.316706
+
+  - id: family/paradise-country
+    name: Paradise Country
+    category: family
+    kind: venue
+    status: provisional
+    url: https://paradisecountry.com.au/park-info/whats-on
+    homepage: https://paradisecountry.com.au/
+    area: Oxenford
+    tags: [ farm, animals, koalas, seasonal ]
+    cadence: monthly
+    hints: |
+      Village Roadshow Theme Parks sites (movieworld.com.au, seaworld.com.au,
+      wetnwild.com.au, paradisecountry.com.au, outbackspectacular.com.au,
+      themeparks.com.au) all sit behind a Cloudflare JS challenge — curl with a
+      browser user-agent and WebFetch both got 403 "Just a moment..." on 2026-12-04.
+      If the harvest is walled too, fall back to the park's entries on
+      whatsongoldcoast.au or experiencegoldcoast.com/events and record the gap.
+      Farm park with small seasonal events (Spring on the Farm, Festival on the
+      Farm, Valentine's/Mother's Day) and a recurring Sunday Koala Breakfast — write
+      that as recurring. A "New Year's Eve on the Farm 2026" was reported as
+      "details coming soon".
+    notes: |
+      NOT verified: Cloudflare challenge (403) on 2026-12-04. The
+      /park-info/whats-on path appeared in search results titled "What's On at
+      Paradise Country: Events & Live Music" but could not be fetched.
+    addedAt: "2026-12-04"
+    address:
+      lat: -27.989208
+      lon: 153.313874
+
+  - id: family/australian-outback-spectacular
+    name: Australian Outback Spectacular
+    category: family
+    kind: venue
+    status: provisional
+    url: https://outbackspectacular.com.au/
+    area: Oxenford
+    tags: [ dinner-show, horses ]
+    cadence: monthly
+    hints: |
+      Village Roadshow Theme Parks sites (movieworld.com.au, seaworld.com.au,
+      wetnwild.com.au, paradisecountry.com.au, outbackspectacular.com.au,
+      themeparks.com.au) all sit behind a Cloudflare JS challenge — curl with a
+      browser user-agent and WebFetch both got 403 "Just a moment..." on 2026-12-04.
+      If the harvest is walled too, fall back to the park's entries on
+      whatsongoldcoast.au or experiencegoldcoast.com/events and record the gap.
+      A nightly dinner show running one production for a long season — record the
+      show as a run, not one event per night. Usually a Christmas special in
+      December.
+    notes: |
+      NOT verified: Cloudflare challenge (403) on 2026-12-04. Homepage only.
+    addedAt: "2026-12-04"
+    address:
+      lat: -27.912415
+      lon: 153.315538
+
+  - id: family/currumbin-wildlife-sanctuary
+    name: Currumbin Wildlife Sanctuary
+    category: family
+    kind: venue
+    status: provisional
+    url: https://currumbinsanctuary.com.au/visit/see-and-do/whats-on/
+    homepage: https://currumbinsanctuary.com.au/
+    area: Currumbin
+    tags: [ wildlife, not-for-profit, night-experience, school-holidays ]
+    cadence: weekly
+    hints: |
+      Not-for-profit sanctuary (National Trust QLD) with the wildlife hospital
+      on site. The What's On page is a list of cards, each with a date range and a
+      "More Event Details" link; it mixes real events with promotions (buy-one-get-one,
+      "Gift Trees for Koalas" donation drive) — skip the promotions.
+      Astra Lumina is its ongoing night light walk; record as ongoing/recurring.
+      December 2026: Wild Christmas 1–24 Dec daily from 9am (photos with Blinky &
+      Nutsy, Blinky's Christmas Show, Letters to Santa); Christmas Illuminights
+      11–23 Dec, Wed/Fri/Sat from 6pm; Backyard Native Beekeeping Workshops 5 Dec;
+      "Meet Dippy the Galapagos Tortoise" from 18 Dec. Closed 25 Dec.
+      There is also a school holiday programme page under the Education menu.
+    notes: |
+      Verified 2026-12-04: /events/ redirects to /visit/see-and-do/whats-on/,
+      titled "What's On This Month | Currumbin Wildlife Sanctuary", listing Wild
+      Christmas (1–24 Dec), Christmas Illuminights (11–23 Dec), native bee workshops
+      (5 Dec) and more. /whats-on on its own is a 404.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: family/david-fleay-wildlife-park
+    name: David Fleay Wildlife Park
+    category: family
+    kind: venue
+    status: provisional
+    url: https://parks.qld.gov.au/parks/david-fleay
+    area: West Burleigh
+    tags: [ wildlife, government, native-animals ]
+    cadence: monthly
+    hints: |
+      Run by Queensland Parks and Wildlife Service, so the page is a park page,
+      not an events list: daily ranger talks and shows, park alerts (the nocturnal
+      house was under renovation in 2026), and occasional free-entry days in school
+      holidays. Record ranger shows as recurring; only list one-off days that the
+      page dates explicitly. parks.qld.gov.au is Cloudflare-walled to plain curl;
+      the parks.desi.qld.gov.au host answers and redirects into it.
+    notes: |
+      Verified 2026-12-04: fetched via https://parks.desi.qld.gov.au/parks/david-fleay
+      (direct parks.qld.gov.au gave a 403 JS challenge), titled "David Fleay
+      Wildlife Park | Parks and forests". No dated events on the page. The park has
+      no standalone website — davidfleaywildlifepark.com.au does not resolve.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+    address:
+      lat: -28.109585
+      lon: 153.444257
+
+  - id: family/westfield-coomera
+    name: Westfield Coomera
+    category: family
+    kind: venue
+    status: provisional
+    url: https://www.westfield.com.au/coomera/whats-happening
+    area: Coomera
+    tags: [ shopping-centre, free, school-holidays, christmas ]
+    cadence: weekly
+    hints: |
+      Shopping-centre what's-on. Mostly offers and store news — keep only the
+      "Events" filter, and of those the kids-and-family activities (school-holiday
+      activity stations, character visits, free workshops). Detail pages are
+      /coomera/event/<id>/<slug>. December 2026: Rudolph's Birthday party in The
+      Backyard on 17 Dec, free Christmas face painting, Christmas gift wrapping,
+      "What's on for kids this Christmas". Santa photos are bookings, not events.
+    notes: |
+      Verified 2026-12-04: /coomera/whats-happening is titled "What's on at
+      Westfield Coomera" with Any date / Today / Upcoming / Events filters;
+      /coomera/events and /coomera/whats-on are 404s.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: family/westfield-helensvale
+    name: Westfield Helensvale
+    category: family
+    kind: venue
+    status: provisional
+    url: https://www.westfield.com.au/helensvale/whats-happening
+    area: Helensvale
+    tags: [ shopping-centre, free, school-holidays, christmas ]
+    cadence: weekly
+    hints: |
+      Same Westfield platform as Coomera: keep events only, mostly free kids'
+      activities and school-holiday programmes; skip offers. December 2026 has a
+      "merry moments" Christmas programme.
+    notes: |
+      Verified 2026-12-04: /helensvale/whats-happening is titled "What's on at
+      Westfield Helensvale" with an events filter and a Christmas guide.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+    address:
+      lat: -27.927033
+      lon: 153.335759
+
+  - id: family/pacific-fair
+    name: Pacific Fair
+    category: family
+    kind: venue
+    status: provisional
+    url: https://www.pacificfair.com.au/christmas
+    homepage: https://www.pacificfair.com.au/
+    area: Broadbeach
+    tags: [ shopping-centre, christmas, seasonal ]
+    cadence: monthly
+    hints: |
+      The only listings page found is the seasonal /christmas page
+      (festive season 16 Oct–25 Dec 2026, Santa's Golden Palace photos). The site
+      has a "What's On & Offers" menu but /whats-on is a 404 — after Christmas, look
+      for that menu's real path from the homepage and report it in notes.
+    notes: |
+      Verified 2026-12-04: /christmas returns 200, "Your Home for Christmas",
+      16 Oct – 25 Dec 2026. /whats-on is 404. Low-yield source; kept because it is the
+      city's biggest centre and runs school-holiday activities.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+    address:
+      lat: -28.036535
+      lon: 153.427537
+
+  - id: family/city-of-gold-coast-school-holidays
+    name: City of Gold Coast — school holiday activities
+    category: family
+    kind: listing
+    status: provisional
+    url: https://www.goldcoast.qld.gov.au/Things-to-do/School-holiday-activities
+    tags: [ council, free, school-holidays, kids ]
+    cadence: weekly
+    hints: |
+      The council's school holiday activity search: a calendar widget plus a
+      list of cards (title, day and time, venue with full address and postcode,
+      date, "N more dates"). Collapse "more dates" series into one recurring
+      event. Paginated; walk the pages for the whole holiday window.
+      Summer holidays 2026–27 run roughly mid-December to late January.
+      The council's free Christmas programme is summarised in a news post,
+      https://www.goldcoast.qld.gov.au/Council/City-news/Free-Gold-Coast-Christmas-events
+      (Mayor's Christmas Carols, Surfers Paradise Christmas Flicks & Fireworks on
+      four Sunday evenings, Coomera Christmas Flicks & Fireworks on two evenings,
+      Christmas in Broadbeach gingerbread village, Cooly Carols 13 Dec) — use it to
+      cross-check, but the dated rows live on whatsongoldcoast.au.
+    notes: |
+      Verified 2026-12-04: page titled "School holiday activities | City of Gold
+      Coast" with a December 2026 calendar and dated entries (e.g. Line Dancing,
+      Burleigh Heads, 12 Dec 2026). The Christmas news post also returned 200.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: family/whats-on-gold-coast-family
+    name: What's On Gold Coast — family friendly
+    category: family
+    kind: aggregator
+    status: provisional
+    url: https://www.whatsongoldcoast.au/Family-friendly
+    homepage: https://www.whatsongoldcoast.au/Home
+    tags: [ council, aggregator, free, christmas ]
+    cadence: daily
+    hints: |
+      The City of Gold Coast's public events calendar, filtered to its
+      "Family friendly" category. Cards give date, "N more dates", suburb and
+      category tags; detail pages are /All-events/<Slug>. Many entries are third-party
+      (markets, cruises, community fundraisers) — set venue where the card names one.
+      The same site has a "School holidays" and a "Nature" category; the whole
+      calendar is probably catalogued under citywide, so expect overlap and let
+      compile de-duplicate on detail URL.
+      December 2026 on the front page: Cooly Carols 13 Dec (Coolangatta), Christmas
+      Under the Stars 6 Dec (Helensvale), Coomera Christmas Flicks & Fireworks,
+      Christmas in Broadbeach, Santa Breakfast Cruise (Sanctuary Cove), Spilt Milk
+      13 Dec (Carrara), Big Brass Barbeque at HOTA 23 Jan 2027.
+    notes: |
+      Verified 2026-12-04: /Family-friendly returns 200, titled "Family friendly
+      | What's On Gold Coast", listing Burleigh Market, Santa Breakfast Cruise,
+      Cowboys and Country and others from 5 Dec 2026. Linked from the council
+      homepage's events strip.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: family/kids-on-the-coast
+    name: Kids on the Coast
+    category: family
+    kind: aggregator
+    status: provisional
+    url: https://kidsonthecoast.com.au/events/
+    homepage: https://kidsonthecoast.com.au/gold-coast/
+    tags: [ aggregator, kids, school-holidays, magazine ]
+    cadence: weekly
+    hints: |
+      South-east Queensland kids' magazine. /events/ covers Brisbane, Gold Coast
+      and Sunshine Coast together — keep only Gold Coast and northern Tweed entries
+      (check the address line; much of it is at QAGOMA and State Library in
+      Brisbane). Long-running exhibitions are listed with their full date range.
+      The editorial guides under /gold-coast/ ("Our top picks of things to do this
+      Summer on the Gold Coast | School Holiday Guide 2026", "Christmas events for
+      kids and families on the Gold Coast: 2026") are the best summer round-ups;
+      read them for events the calendar lacks.
+    notes: |
+      Verified 2026-12-04: /events/ titled "Events | Kids in Brisbane, Gold
+      Coast, Sunshine Coast | KOTC" with dated entries (e.g. Minna Gilligan: True
+      Colours at HOTA, to 28 Feb 2027). /gold-coast/ lists the 2026 summer and
+      Christmas guides.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: family/mrs-lardeedah
+    name: Mrs Lardeedah
+    category: family
+    kind: aggregator
+    status: provisional
+    url: https://www.mrslardeedah.com/category/holiday-guide/
+    homepage: https://www.mrslardeedah.com/
+    tags: [ aggregator, blog, school-holidays, christmas ]
+    cadence: monthly
+    hints: |
+      Gold Coast family blog that publishes one long guide per school holiday.
+      The current one is "Your 2026 Gold Coast Christmas School Holidays guide"
+      (29 Nov 2026) at
+      https://www.mrslardeedah.com/your-2026-gold-coast-christmas-school-holidays-guide/
+      — a long article with dated items; read the newest guide on the category page,
+      not the category page itself. Many items are venue events already catalogued;
+      set venue/sourceId where they match.
+    notes: |
+      Verified 2026-12-04: category page and the 2026 Christmas guide both
+      returned 200; the guide is ~25k characters of event round-up.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: family/themeparks-au
+    name: Theme Parks AU
+    category: family
+    kind: aggregator
+    status: provisional
+    url: https://www.themeparks-au.com/events/
+    tags: [ aggregator, theme-park, fan-site ]
+    cadence: monthly
+    hints: |
+      Independent fan/news site covering Australian theme parks. Its events
+      index is sparse but is the only readable source for Village Roadshow park
+      events (Movie World, Sea World, Wet'n'Wild), whose own sites are walled. Keep
+      only Gold Coast parks (it also covers Victoria etc.). Treat as secondary:
+      cross-check dates against the park where possible and say so.
+    notes: |
+      Verified 2026-12-04: /events/ titled "Events | Theme Parks AU", month
+      index showing December 2026 (1) — White Christmas, Warner Bros. Movie World.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: family/gold-coast-show
+    name: Gold Coast Show
+    category: family
+    kind: festival
+    status: provisional
+    url: https://www.goldcoastshow.com.au/
+    area: Southport
+    tags: [ agricultural-show, fireworks, annual ]
+    cadence: quarterly
+    hints: |
+      Annual agricultural show at Broadwater Parklands, Southport, over three
+      days in late August, with nightly fireworks. Site answers WebFetch but returned
+      Cloudflare error 520 to curl — use WebFetch. Next show given as 27–29 Aug 2027.
+    notes: |
+      Verified 2026-12-04 via WebFetch (curl got HTTP 520): official site of the
+      Gold Coast Show Society, Broadwater Parklands, Marine Parade, Southport; next
+      show listed as August 27–29, 2027. Could equally live in festivals.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: family/naturallygc-junior-wild-defenders
+    name: NaturallyGC Junior Wild Defenders
+    category: family
+    kind: listing
+    status: provisional
+    url: https://www.goldcoast.qld.gov.au/Things-to-do/NaturallyGC-program/NaturallyGC-Junior-Wild-Defenders
+    tags: [ council, kids, nature, free, school-holidays ]
+    cadence: monthly
+    hints: |
+      The council's kids' nature programme page; describes the scheme
+      rather than listing dates. The dated sessions (guided bushwalks, wildlife
+      shows, rock-pool rambles) are in the NaturallyGC calendar catalogued under
+      outdoors — use this page only for programme-level changes.
+    notes: |
+      Verified 2026-12-04: page returns 200, titled "NaturallyGC Junior Wild
+      Defenders | City of Gold Coast"; no dated entries on it.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"

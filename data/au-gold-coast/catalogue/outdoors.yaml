@@ -1,0 +1,486 @@
+schema: whazzon.catalogue/1
+category: outdoors
+label: Outdoors
+description: >-
+  Hinterland national parks and their lodges, council nature and fitness programmes, the botanic gardens, parkrun, bushwalking and conservation groups, First Nations guided walks, and whale watching in season.
+sources:
+  - id: outdoors/naturallygc-calendar
+    name: NaturallyGC calendar (City of Gold Coast)
+    category: outdoors
+    kind: listing
+    status: provisional
+    url: https://www.goldcoast.qld.gov.au/Things-to-do/NaturallyGC-program/NaturallyGC-calendar
+    tags: [ council, free, nature, guided-walks, citizen-science, volunteering ]
+    cadence: weekly
+    hints: |
+      The council's free nature programme: guided bushwalks, wildlife shows,
+      rock-pool rambles, Botanic Gardens Glider rides, seagrass surveys, composting
+      and Landcare sessions. Cards give title, weekday and time, suburb and date,
+      with "N more dates" on repeating sessions — write those as recurring.
+      Paginated. Summer school holidays (mid-Dec 2026 to late Jan 2027) bring the
+      Junior Wild Defenders kids' sessions into this calendar.
+    notes: |
+      Verified 2026-12-04: titled "NaturallyGC calendar | City of Gold Coast",
+      December 2026 calendar with dated entries — Botanic Gardens Glider (Benowa,
+      8 Dec), Boat Seagrass Survey (Labrador, 9 Dec), Composting with Seed The
+      Ground (Currumbin, 10 Dec).
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: outdoors/gold-coast-regional-botanic-gardens
+    name: Gold Coast Regional Botanic Gardens
+    category: outdoors
+    kind: venue
+    status: provisional
+    url: https://www.goldcoast.qld.gov.au/Things-to-do/Parks-gardens-reserves/Park-Finder/Gold-Coast-Regional-Botanic-Gardens-Rosser-Park
+    area: Benowa
+    tags: [ botanic-gardens, council, guided-walks ]
+    cadence: monthly
+    hints: |
+      The council page describes the gardens (Rosser Park) and links to
+      pre-filtered views of the NaturallyGC, Active & Healthy and What's On
+      calendars for "botanic gardens" in Benowa — follow those for dated events;
+      the page itself has none. Guided walks and the electric Glider are run by the
+      Friends (separate source).
+    notes: |
+      Verified 2026-12-04: page returns 200 with the gardens' history and
+      links out to the Friends of the Gold Coast Regional Botanic Gardens and the
+      three filtered calendars. The guessed /Parks-gardens-reserves/Gold-Coast-Regional-Botanic-Gardens
+      path is a 404 — this Park Finder path is the right one.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: outdoors/friends-gcrbg
+    name: Friends of the Gold Coast Regional Botanic Gardens
+    category: outdoors
+    kind: organiser
+    status: provisional
+    url: https://friendsgcrbg.org.au/walks-and-tours/
+    homepage: https://friendsgcrbg.org.au/
+    area: Benowa
+    tags: [ botanic-gardens, volunteers, guided-walks, gardening ]
+    cadence: monthly
+    hints: |
+      Volunteer group that runs guided tours, the electric Glider and the
+      nursery at the Botanic Gardens. Its "What's On" menu item links to the
+      council's NaturallyGC calendar filtered to the gardens rather than to a page of
+      its own. Walks and tours are standing offers — record as recurring only where
+      a day and time are stated. Also has a /community-outreach-and-events/ page.
+    notes: |
+      Verified 2026-12-04: /walks-and-tours/ returns 200 ("Walks and Tours –
+      Friends of the Gold Coast Regional Botanic Gardens Inc."), describing the
+      self-guided Mangroves to Mountains Walk, guided tours and Glider rides; no
+      dated events on the page.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: outdoors/parkrun-gold-coast
+    name: parkrun — Gold Coast area
+    category: outdoors
+    kind: organiser
+    status: provisional
+    url:
+      - role: listings
+        url: https://www.parkrun.com.au/events/events/
+      - role: api
+        url: https://images.parkrun.com/events.json
+        note: GeoJSON of every parkrun worldwide with coordinates; no user-agent trick needed
+    tags: [ running, free, weekly, juniors ]
+    cadence: monthly
+    hints: |
+      Free timed 5k every Saturday at 7:00am (Queensland time) — one recurring
+      event per parkrun, never one per Saturday. Junior parkrun (2k) runs on
+      Sundays. Within the radius (from events.json, distance from Broadbeach):
+      Broadbeach Waters, Surfers Paradise (at HOTA), Bellevue Park junior,
+      Greenheart Robina Parklands, Varsity Lakes, Main Beach, Mudgeeraba, Paradise
+      Point, Kirra, Coomera, Tamborine Mountain, Gainsborough Parklands and
+      Kingscliff. Kingscliff is in NSW: in summer (Oct–Apr) its 7am is on
+      daylight-saving time, an hour ahead of Queensland — say so.
+      Course and start time per event: https://www.parkrun.com.au/<eventname>/.
+      Christmas Day and New Year's Day usually have special runs listed on each
+      event's news page — check them in December.
+    notes: |
+      Verified 2026-12-04: events.json downloaded; 13 events lie within 40 km
+      of Broadbeach (all within 32 km). /events/events/ returns 200 but draws its
+      list client-side. Event pages for surfersparadise, kirra, bellevuepark-juniors
+      and kingscliff all returned 200. The 7am start is from general knowledge of
+      Australian parkrun, not read off a page — confirm on harvest. Bristol and Cork
+      file parkrun under sport; it is here because this brief asked for it.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: outdoors/lamington-national-park
+    name: Lamington National Park (QPWS)
+    category: outdoors
+    kind: listing
+    status: provisional
+    url: https://parks.qld.gov.au/parks/lamington
+    area: Hinterland
+    tags: [ national-park, world-heritage, bushwalking, camping ]
+    cadence: monthly
+    hints: |
+      parks.qld.gov.au answers plain curl with a Cloudflare 403; the
+      parks.desi.qld.gov.au host answers and redirects into the same page, so fetch
+      via that if needed. A park page is not an events list: it carries park alerts
+      (track and campground closures with date ranges) and visitor information. Do
+      not turn closures into events; report any closure affecting the main walks
+      in notes for the human.
+      Green Mountains (O'Reilly's) and Binna Burra sections; both lodges are
+      separate sources and carry the actual programme. Alert seen: Woonoongoora
+      walkers' camp upgrade 29 Sep – 18 Dec 2026; severe-weather damage alert to
+      31 Dec 2026.
+    notes: |
+      Verified 2026-12-04 via parks.desi.qld.gov.au (redirects to
+      parks.qld.gov.au/parks/lamington, 200): park page with alerts; no events.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: outdoors/springbrook-national-park
+    name: Springbrook National Park (QPWS)
+    category: outdoors
+    kind: listing
+    status: provisional
+    url: https://parks.qld.gov.au/parks/springbrook
+    area: Springbrook
+    tags: [ national-park, world-heritage, bushwalking, glow-worms ]
+    cadence: monthly
+    hints: |
+      parks.qld.gov.au answers plain curl with a Cloudflare 403; the
+      parks.desi.qld.gov.au host answers and redirects into the same page, so fetch
+      via that if needed. A park page is not an events list: it carries park alerts
+      (track and campground closures with date ranges) and visitor information. Do
+      not turn closures into events; report any closure affecting the main walks
+      in notes for the human.
+      Alerts seen: Goomoolahra picnic area works 7–9 Dec 2026; Carricks Road works
+      9–18 Dec 2026; Purling Brook Falls circuit and Settlement day-use area works
+      30 Oct 2026 – 30 Sep 2027.
+    notes: |
+      Verified 2026-12-04 via parks.desi.qld.gov.au redirect: park page with
+      dated alerts; no events.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: outdoors/burleigh-head-national-park
+    name: Burleigh Head National Park (QPWS)
+    category: outdoors
+    kind: listing
+    status: provisional
+    url: https://parks.qld.gov.au/parks/burleigh-head
+    area: Burleigh Heads
+    tags: [ national-park, coastal, headland-walk ]
+    cadence: monthly
+    hints: |
+      parks.qld.gov.au answers plain curl with a Cloudflare 403; the
+      parks.desi.qld.gov.au host answers and redirects into the same page, so fetch
+      via that if needed. A park page is not an events list: it carries park alerts
+      (track and campground closures with date ranges) and visitor information. Do
+      not turn closures into events; report any closure affecting the main walks
+      in notes for the human.
+      Jellurgal Cultural Centre (separate source) runs the guided walks on the
+      headland.
+    notes: |
+      Verified 2026-12-04 via parks.desi.qld.gov.au redirect: park page, no
+      events or current alerts.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: outdoors/tamborine-national-park
+    name: Tamborine National Park (QPWS)
+    category: outdoors
+    kind: listing
+    status: provisional
+    url: https://parks.qld.gov.au/parks/tamborine
+    area: Tamborine Mountain
+    tags: [ national-park, bushwalking, waterfalls ]
+    cadence: monthly
+    hints: |
+      parks.qld.gov.au answers plain curl with a Cloudflare 403; the
+      parks.desi.qld.gov.au host answers and redirects into the same page, so fetch
+      via that if needed. A park page is not an events list: it carries park alerts
+      (track and campground closures with date ranges) and visitor information. Do
+      not turn closures into events; report any closure affecting the main walks
+      in notes for the human.
+      Alerts seen: severe-weather damage to 18 Dec 2026; limited parking at Cedar
+      Creek.
+    notes: |
+      Verified 2026-12-04 via parks.desi.qld.gov.au redirect: park page with
+      alerts; no events. QPWS has no events page — /whats-on and /events both 404.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: outdoors/oreillys-rainforest-retreat
+    name: O'Reilly's Rainforest Retreat
+    category: outdoors
+    kind: venue
+    status: provisional
+    url: https://oreillys.com.au/whats-on/
+    homepage: https://oreillys.com.au/
+    area: Lamington (Green Mountains)
+    tags: [ national-park, guided-walks, birdwatching, school-holidays, lodge ]
+    cadence: monthly
+    hints: |
+      Lodge inside Lamington National Park. /whats-on/ lists dated events
+      (retreat weekends, guided multi-day walks, Bird Week, Forest Weekend,
+      Christmas Lunch 25 Dec); prices are packages. Books well ahead — guided
+      Stinson Walk is listed for May 2027 — capture the full horizon.
+      Daily activities (Birds of Prey Show, glow-worm experience, treetop walk) are
+      on /activities/ and the Discovery Program — recurring, not events.
+      Summer 2026–27: Eco Rangers school holiday programme for kids starts 12 Dec,
+      daily activities on
+      https://oreillys.com.au/eco-rangers-school-holiday-program-oreillys/.
+    notes: |
+      Verified 2026-12-04: /whats-on/ titled "What's On | O'Reilly's Rainforest
+      Retreat" with Summer Wellness Weekend Retreat 11–13 Dec, Christmas Lunch 25 Dec,
+      Guided Stinson Walk 15–17 May 2027, Forest Weekend 5–7 Nov. Homepage shows
+      "STARTS DECEMBER 12th Eco Rangers School Holiday Program". Also fits family.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: outdoors/binna-burra-lodge
+    name: Binna Burra Lodge
+    category: outdoors
+    kind: venue
+    status: provisional
+    url: https://www.binnaburralodge.com.au/events/category/ans,events/
+    homepage: https://www.binnaburralodge.com.au/
+    area: Beechmont
+    address:
+      street: 1922 Beechmont Road
+      city: Beechmont
+      postcode: "4211"
+      lat: -28.114327
+      lon: 153.206759
+    tags: [ national-park, lodge, bushwalking ]
+    cadence: monthly
+    hints: |
+      Lodge at the Binna Burra end of Lamington. The events list is The Events
+      Calendar (WordPress) and was nearly empty on 2026-12-04 — it opened at
+      "Events from November 21, 2027" with only the lodge AGM. Guided walks and
+      activities are on /activities/ and /walking-tracks-in-lamington-national-park/
+      as standing offers. Expect low yield; an empty list here is not a fault.
+    notes: |
+      Verified 2026-12-04: events category page returns 200 (title "Events from
+      November 21, 2027 | Binna Burra Lodge"), listing the AGM on 21 Nov 2027 at
+      "1922 Beechmont Road, Beechmont 4211", which is the address above.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: outdoors/jellurgal-cultural-centre
+    name: Jellurgal Aboriginal Cultural Centre
+    category: outdoors
+    kind: venue
+    status: provisional
+    url: https://www.jellurgal.com.au/tours
+    homepage: https://www.jellurgal.com.au/
+    area: Burleigh Heads
+    tags: [ first-nations, guided-walks, cultural, school-holidays ]
+    cadence: monthly
+    hints: |
+      Guided cultural walks around Jellurgal (Burleigh Headland) and a
+      Broadwater cultural cruise from Marina Mirage. Tours are standing products
+      (Jellurgal Walkabout, Cruise with Culture, Journey Tours) — record as
+      recurring. "Jellurgal Little Explorers" (kids' art workshop and walk) runs in
+      school holiday periods: look for December 2026 / January 2027 dates. Also a
+      weekly "Unity in Community (Friday Mornings)" programme under /programs.
+    notes: |
+      Verified 2026-12-04: /tours returns 200, listing Cruise with Culture,
+      Jellurgal Walkabout, Little Explorers ("Runs during school holiday periods
+      and on other selected dates") and Journey Tours with prices; no dated events.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+    address:
+      lat: -28.096583
+      lon: 153.455211
+
+  - id: outdoors/gold-coast-bushwalkers
+    name: Gold Coast Bushwalkers Club
+    category: outdoors
+    kind: organiser
+    status: provisional
+    url: https://www.goldcoastbushwalkers.org.au/events
+    homepage: https://www.goldcoastbushwalkers.org.au/
+    tags: [ bushwalking, club, kayaking, cycling ]
+    cadence: weekly
+    hints: |
+      Club calendar (MemberJungle platform) of walks, paddles and rides. Titles
+      carry club grading codes ("DW S T3F3", "OT M T4 F4") — keep them in the
+      description, not the title. Visitors may attend but must complete a waiver
+      first — mention it. Detail pages are index.cfm?module=event&pagemode=indiv&page_id=N.
+      Weekly Monday-evening, Wednesday and Thursday-evening walks and the Monday
+      bike ride are recurring. December 2026: Bushies Christmas Party 6 Dec
+      (members' social — skip).
+    notes: |
+      Verified 2026-12-04: /events returns 200 with dated entries — Gwongoorool
+      Pool walk 5 Dec 2026, Christmas Party 6 Dec, Monday bike ride 7 Dec, Mt Bally
+      Loop 9 Dec.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: outdoors/watergum
+    name: Watergum
+    category: outdoors
+    kind: organiser
+    status: provisional
+    url:
+      - role: listings
+        url: https://watergum.org/events/
+      - role: api
+        url: https://watergum.org/wp-json/tribe/events/v1/events
+        note: The Events Calendar REST API; full descriptions and dates in one fetch
+    homepage: https://watergum.org/
+    tags: [ conservation, citizen-science, volunteering, cane-toads ]
+    cadence: weekly
+    hints: |
+      Gold Coast-based environmental charity. Runs community cane-toad busts,
+      koala monitoring and webinars across SE Queensland — keep Gold Coast and
+      Tweed events; Logan and online webinars are outside the radius unless online
+      (online is fine to keep, say so). Tickets via Eventbrite.
+      Summer: the national Great Cane Toad Bust runs mid-January 2027 (from
+      15 Jan); Gold Coast ToadTrack community busts on 18 Dec 2026 and 8 Jan 2027.
+    notes: |
+      Verified 2026-12-04: /events/ titled "Events from December 9 – March 13,
+      2027 – Watergum". The tribe REST route returned 200 with 52 KB of JSON event
+      data (webinars 9 and 10 Dec, Gold Coast ToadTrack Community Toad Bust 18 Dec
+      2026 at Eddie Kornhauser Recreational Reserve, a Tweed Shire bust).
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+    address:
+      lat: -27.96586
+      lon: 153.37449
+
+  - id: outdoors/gecko-environment-council
+    name: Gecko Environment Council
+    category: outdoors
+    kind: organiser
+    status: provisional
+    url: https://gecko.org.au/calendar-of-events/
+    homepage: https://gecko.org.au/
+    area: Currumbin
+    tags: [ conservation, environment, talks, school-holidays ]
+    cadence: monthly
+    hints: |
+      The Gold Coast's long-running environment council, based at Gecko House
+      (139 Duringan St, Currumbin per the calendar). The calendar mixes public
+      events (Gecko Talks, LearnScape Garden Club) with member meetings and AGMs —
+      skip the meetings. EcoDiscoverers school holiday programmes are at
+      /ecodiscoverers-holiday-programs/; that page said there were no September
+      programmes — check whether a summer 2026–27 programme has been posted.
+    notes: |
+      Verified 2026-12-04: /calendar-of-events/ titled "Events Calendar – Gecko
+      | Environment Council" listing Community LearnScape Garden Club (from 9 Dec,
+      Gecko House, 139 Duringan St) and past talks. Address not given here as a
+      postal address since only the street appeared.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: outdoors/wildlife-queensland-gold-coast
+    name: Wildlife Queensland — Gold Coast & Hinterland Branch
+    category: outdoors
+    kind: organiser
+    status: provisional
+    url: https://wildlife.org.au/about-us/our-branches/gold-coast-and-hinterland-branch/
+    homepage: https://wildlife.org.au/
+    tags: [ conservation, wildlife, volunteering ]
+    cadence: monthly
+    hints: |
+      Branch page of the Wildlife Preservation Society of Queensland. It carries
+      branch news rather than an events list; state-wide events are at
+      https://wildlife.org.au/get-involved/events/ — keep only Gold Coast and
+      hinterland ones. Low yield.
+    notes: |
+      Verified 2026-12-04: branch page returns 200 with branch news, no dated
+      events. The state events page returned 200 but listed nothing readable in the
+      static HTML.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: outdoors/humpbacks-and-highrises
+    name: Humpbacks & High-Rises
+    category: outdoors
+    kind: organiser
+    status: provisional
+    url: https://www.hhr.org.au/media/event-calendar/
+    homepage: https://www.hhr.org.au/
+    tags: [ whales, marine, research, citizen-science ]
+    cadence: monthly
+    hints: |
+      Gold Coast whale and dolphin research charity (volunteer research
+      expeditions, talks). The event calendar page rendered no events in static HTML
+      — probably a JS widget; if empty, try the homepage and newsletter, and report
+      the gap. Whale season is June to November; little expected in summer.
+    notes: |
+      Verified 2026-12-04: humpbacksandhighrises.org redirects to hhr.org.au;
+      /media/event-calendar/ returns 200 titled "Event Calendar –
+      humpbacksandhighrises" with no events visible to curl.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: outdoors/sea-world-cruises
+    name: Sea World Cruises
+    category: outdoors
+    kind: venue
+    status: provisional
+    url: https://seaworldcruises.com.au/
+    area: Main Beach
+    tags: [ whale-watching, cruises, broadwater, christmas ]
+    cadence: monthly
+    hints: |
+      Broadwater and offshore cruises from Main Beach, including the whale
+      watching run with Sea World (season roughly late May to early November) and
+      Whales in Paradise, which now code-shares with it. Event cruises listed on the
+      homepage: Santa Kids Cruise and Christmas Day Cruise (December 2026), New
+      Year's Eve Cruise, plus Mother's/Father's Day cruises. Daily scheduled cruises
+      are products, not events — only list the dated specials and the whale season
+      as a run.
+    notes: |
+      Verified 2026-12-04: seaworldcruises.com.au returns 200, "Gold Coast
+      Cruises | Whale Watching, Lunch & Dinner", with "Christmas Day Cruises From
+      $249", "Santa Kids Cruise From $49" and a New Years Eve Cruise. Not behind the
+      Village Roadshow Cloudflare wall. Santa Kids Cruise also fits family.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+    address:
+      lat: -27.960787
+      lon: 153.424309
+
+  - id: outdoors/whales-in-paradise
+    name: Whales in Paradise
+    category: outdoors
+    kind: venue
+    status: provisional
+    url: https://www.whalesinparadise.com.au/
+    area: Surfers Paradise
+    tags: [ whale-watching, cruises, seasonal ]
+    cadence: quarterly
+    hints: |
+      Whale-watching operator departing Surfers Paradise; the site states it
+      "now code shares with Sea World Whale Watching", so its dates will duplicate
+      Sea World Cruises. Season only (about June to November) — nothing expected
+      December to May. Record the season as a run.
+    notes: |
+      Verified 2026-12-04: homepage returns 200, "Whale Watching Gold Coast,
+      departs Surfers Paradise – Whales In Paradise", with the code-share notice.
+      Candidate for status dormant/merge with Sea World Cruises at review.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+    address:
+      lat: -28.001649
+      lon: 153.426249
+
+  - id: outdoors/spirit-of-gold-coast-whale-watching
+    name: Spirit of Gold Coast Whale Watching
+    category: outdoors
+    kind: venue
+    status: provisional
+    url: https://spiritwhalewatching.com.au/
+    tags: [ whale-watching, cruises, seasonal ]
+    cadence: quarterly
+    hints: |
+      Whale-watching operator; 2026 season reported as 31 May to 31 Oct.
+      Nothing expected outside the season.
+    notes: |
+      NOT verified: spiritwhalewatching.com.au did not resolve from this machine
+      on 2026-12-04 (curl exit 6, DNS) although search results list
+      https://spiritwhalewatching.com.au/whale-watching-gold-coast/. Could be a
+      local DNS issue or a lapsed domain — check-urls will tell.
+    addedAt: "2026-12-04"

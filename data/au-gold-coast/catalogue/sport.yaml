@@ -1,0 +1,451 @@
+schema: whazzon.catalogue/1
+category: sport
+label: Sport
+description: >-
+  Spectator and mass-participation sport across the strip and the border: the Suns at Carrara and the Titans at Robina, the stadiums that host them, the January Magic Millions racing carnival at Bundall, the Gold Coast 500 on the Surfers Paradise street circuit, the July marathon, the autumn triathlons and running festivals, and the council and tourist-board calendars that carry the rest. Surfing and surf life saving have their own category.
+sources:
+  - id: sport/people-first-stadium
+    name: People First Stadium
+    category: sport
+    kind: venue
+    status: provisional
+    url: https://peoplefirststadium.com.au/whats-on
+    homepage: https://peoplefirststadium.com.au/
+    area: Carrara
+    tags: [ stadium, afl, cricket, major-events ]
+    cadence: weekly
+    hints: |
+      The Carrara stadium (formerly Metricon / Heritage Bank Stadium), run by
+      Stadiums Queensland. Home ground of the Gold Coast SUNS (AFL and AFLW) and
+      historically a Brisbane Heat BBL venue, though no BBL fixtures were listed
+      on 2026-12-04. Also hosts stadium concerts (Bon Jovi, 7 Mar 2027) — those
+      belong to music, so take only sport here.
+      Each event card gives date, gates-open and start time, category and
+      "event series" (e.g. Toyota AFL Premiership). Gates are often "TBC" until
+      a few weeks out; record what is printed.
+    notes: |
+      Verified 2026-12-04: /whats-on lists Bon Jovi (Sun 7 Mar 2027), Gold
+      Coast SUNS v Richmond (Sat 27 Mar 2027), v North Melbourne (Sun 4 Apr
+      2027, 3:15pm), v Hawthorn, v Essendon (Sat 8 May 2027) and further AFL
+      rounds. The www. host redirects to the bare domain.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+    address:
+      lat: -28.007303
+      lon: 153.367443
+
+  - id: sport/cbus-super-stadium
+    name: Cbus Super Stadium
+    category: sport
+    kind: venue
+    status: provisional
+    url: https://cbussuperstadium.com.au/whats-on
+    homepage: https://cbussuperstadium.com.au/
+    area: Robina
+    tags: [ stadium, nrl, rugby-league, boxing, major-events ]
+    cadence: weekly
+    hints: |
+      The Robina rectangular stadium, run by Stadiums Queensland. Home of the
+      Gold Coast Titans (NRL and NRLW); also takes boxing, rugby union and
+      football one-offs. Event cards give date, gates, kick-off, category and
+      competition. December 2026: Tszyu v Lara WBA middleweight title fight, Sun
+      13 Dec 2026 (gates 9:30am, 10:00am start) — a daytime card timed for the
+      US broadcast.
+    notes: |
+      Verified 2026-12-04: /whats-on lists Tszyu vs. Lara (Sun 13 Dec 2026),
+      then Titans v Bulldogs (Sat 20 Mar 2027, 4:30pm), Titans v Broncos (Sat 3
+      Apr 2027), Titans v Raiders (Fri 23 Apr 2027, 6:00pm) and more NRL rounds.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+    address:
+      lat: -28.066697
+      lon: 153.378656
+
+  - id: sport/gold-coast-suns
+    name: Gold Coast SUNS
+    category: sport
+    kind: organiser
+    status: provisional
+    url: https://www.goldcoastfc.com.au/teams/afl/fixture
+    homepage: https://www.goldcoastfc.com.au/
+    area: Carrara
+    tags: [ afl, aflw, australian-rules ]
+    cadence: weekly
+    hints: |
+      AFL club. The fixture page is rendered client-side and returns no fixture
+      text to a plain fetcher; People First Stadium's /whats-on carries the
+      home games in readable form and is the better route for dates. Sibling
+      fixture pages: /teams/aflw/fixture (AFLW, roughly Aug-Nov) and
+      /teams/vfl/fixture. Only home games (People First Stadium, and any
+      AFLW/VFL games at smaller grounds) are events here — skip away rounds.
+      The AFL season runs March to September; nothing at home in December or
+      January apart from pre-season.
+    notes: |
+      Verified 2026-12-04: /teams/afl/fixture and /teams/aflw/fixture both
+      answer 200 with the club chrome but no fixture rows in the HTML (JS
+      widget). /fixture and /matches/fixture 404. The homepage links a "2027
+      Fixture Download".
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: sport/gold-coast-titans
+    name: Gold Coast Titans
+    category: sport
+    kind: organiser
+    status: provisional
+    url: https://www.titans.com.au/draw/
+    homepage: https://www.titans.com.au/
+    area: Robina
+    tags: [ nrl, nrlw, rugby-league ]
+    cadence: weekly
+    hints: |
+      NRL club. The draw page is a Vue widget; the HTML carries the page title
+      ("2027 Telstra Premiership") but no fixture rows. Cbus Super Stadium's
+      /whats-on lists the home games readably and is the better route. Home
+      games only. NRL season March to September.
+    notes: |
+      Verified 2026-12-04: /draw/ answers 200, titled "Draw, NRL Scores,
+      Results, 2027 Telstra Premiership", rows rendered client-side.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+    address:
+      lat: -28.066825
+      lon: 153.378802
+
+  - id: sport/gold-coast-turf-club
+    name: Aquis Gold Coast Turf Club
+    category: sport
+    kind: venue
+    status: provisional
+    url:
+      - role: listings
+        url: https://gctc.com.au/events/
+      - role: booking
+        url: https://gctc.flicket.io/
+        note: the club's ticketing on Flicket; JS-rendered
+    homepage: https://gctc.com.au/
+    area: Bundall
+    tags: [ horse-racing, thoroughbred, raceday ]
+    cadence: weekly
+    hints: |
+      Thoroughbred racecourse at Bundall, racing most Saturdays plus some
+      midweek meetings. The events page is a WordPress events calendar.
+      SUMMER: the TAB Gold Coast Magic Millions Carnival, 6-18 January 2027 —
+      Magic Millions Gold Raceday (twilight, Sat 9 Jan 2027, gates 11:30am) and
+      TAB Magic Millions Raceday (Sat 16 Jan 2027, $12.6m, ten races). There is
+      a /summer-carnival/ page. Upcoming meetings per Racing Queensland: Sat 5
+      Dec, Sat 12 Dec, Fri 18 Dec, Tue 29 Dec 2026, Tue 5 Jan 2027.
+      The host sits behind Cloudflare and returns 520 to curl even with a
+      browser user-agent, but WebFetch gets the page. Racing Queensland's club
+      page (sport/racing-queensland-gold-coast) is a fallback list of meetings.
+    notes: |
+      Verified 2026-12-04 via WebFetch only: /events/ answers 200, titled
+      "Events for December 5, 2026" (Aquis Gold Coast Turf Club). curl gets a
+      Cloudflare 520 on every path, so the body was not read directly.
+      gctc.flicket.io answers 200, titled "Gold Coast Turf Club - Flicket".
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: sport/racing-queensland-gold-coast
+    name: Racing Queensland — Gold Coast Turf Club meetings
+    category: sport
+    kind: listing
+    status: provisional
+    url: https://www.racingqueensland.com.au/racing/club-details/thoroughbred/gold-coast-turf-club
+    area: Bundall
+    tags: [ horse-racing, thoroughbred ]
+    cadence: weekly
+    hints: |
+      The state racing body's page for the Bundall club, with an "Upcoming
+      Meetings" block of dates (track named "TAB Park Gold Coast"). Plain
+      HTML. Use it for meeting dates; the page is mostly site-wide racing
+      chrome (results from other tracks) — ignore everything outside the
+      club's own upcoming-meetings list.
+      Featured-event pages exist for /racing/featured-events/magic-millions-raceday
+      and /racing/featured-events/magic-millions-gold-raceday.
+    notes: |
+      Verified 2026-12-04: lists upcoming meetings Sat 5 Dec, Sat 12 Dec, Fri
+      18 Dec, Tue 29 Dec 2026 and Tue 5 Jan 2027 at TAB Park Gold Coast.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: sport/magic-millions-carnival
+    name: TAB Gold Coast Magic Millions Carnival
+    category: sport
+    kind: festival
+    status: provisional
+    url: https://www.magicmillions.com.au/calendar/category/gold-coast-jan/
+    homepage: https://www.magicmillions.com.au/racedays/gold-coast/
+    area: Bundall
+    tags: [ horse-racing, carnival, summer ]
+    cadence: weekly
+    hints: |
+      The January racing and bloodstock carnival, 6-18 January 2027: the
+      Gold Coast Yearling Sale (12-17 Jan 2027), the public barrier draw at
+      the Surfers Paradise foreshore, Magic Millions Gold Raceday (Sat 9 Jan),
+      polo and showjumping, and TAB Magic Millions Raceday (Sat 16 Jan 2027) at
+      the Turf Club. The calendar is The Events Calendar (WordPress) — each
+      item has its own /calendar/<slug>/ page. Yearling sales are trade
+      auctions; list them only if presented as open to the public. Weekly
+      through December and January, then quarterly.
+    notes: |
+      Verified 2026-12-04: the category page is titled "Events from 8 January
+      - 18 January > TAB Gold Coast Magic Millions Carnival" and states "6 - 18
+      January 2027". /racedays/gold-coast/ describes TAB Magic Millions Raceday
+      on Saturday 16 January 2027 with $12.6m over ten races.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: sport/magic-millions-polo
+    name: Pacific Fair Magic Millions Polo & Showjumping
+    category: sport
+    kind: festival
+    status: provisional
+    url: https://www.magicmillionspolo.com.au/
+    tags: [ polo, showjumping, equestrian, summer ]
+    cadence: quarterly
+    hints: |
+      One day of polo and showjumping inside the January Magic Millions
+      carnival. The calendar entry is at
+      magicmillions.com.au/calendar/2027-pacific-fair-magic-millions-polo/
+      (8:00am-5:30pm). Read the date and ground off the site; it was not
+      captured at verification.
+    notes: |
+      Verified 2026-12-04: titled "Magic Millions Polo & Showjumping 2027 |
+      Gold Coast", with ticketing and 2027 showjumping (Queensland
+      Off-The-Track Cup) pages. The exact 2027 date was not in the text read.
+      magicmillions.com.au/polo/ is a 404 — use this domain.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: sport/gold-coast-500
+    name: Boost Mobile Gold Coast 500 (Supercars)
+    category: sport
+    kind: festival
+    status: provisional
+    url: https://www.supercars.com/events/2027-gold-coast
+    area: Surfers Paradise
+    tags: [ motor-sport, supercars, street-circuit, major-events ]
+    cadence: quarterly
+    hints: |
+      Supercars street race on the Surfers Paradise circuit, late October. The
+      2027 edition is 22-24 October 2027 and opens the Supercars finals series.
+      The URL is year-specific (/events/<year>-gold-coast); the 2026 page
+      (23-25 Oct 2026) is now results. Schedule at /schedule beneath the event
+      page once published.
+    notes: |
+      Verified 2026-12-04: /events/2027-gold-coast is titled "2027 Boost Mobile
+      Gold Coast 500 | 22-24 October | Supercars".
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: sport/gold-coast-marathon
+    name: Gold Coast Marathon
+    category: sport
+    kind: festival
+    status: provisional
+    url: https://goldcoastmarathon.com.au/
+    area: Southport
+    tags: [ running, marathon, mass-participation ]
+    cadence: quarterly
+    hints: |
+      The city's biggest participation event, first weekend of July, with the
+      marathon, half, 10km, 5km and junior dashes over the weekend from the
+      Southport Broadwater. The 2027 marathon is reported to be going to a
+      ballot. The site is behind a Cloudflare challenge.
+    notes: |
+      NOT VERIFIED 2026-12-04: the homepage returns a Cloudflare "Just a
+      moment..." 403 to both curl (browser user-agent) and WebFetch. The
+      domain is the long-standing official one. Check by hand.
+    addedAt: "2026-12-04"
+
+  - id: sport/gold-coast-t100
+    name: Gold Coast T100 Triathlon
+    category: sport
+    kind: festival
+    status: provisional
+    url: https://t100triathlon.com/gold-coast/
+    area: Southport
+    tags: [ triathlon, mass-participation, professional ]
+    cadence: quarterly
+    hints: |
+      Professional T100 world tour stop plus age-group racing, 20-21 March
+      2027 at the Broadwater Parklands, Southport: standard distance Saturday,
+      T100 distance and a 10km run Sunday. The AusTriathlon Club Grand Final
+      rides along in 2027. The URL redirects to /gold-coast/participate/.
+    notes: |
+      Verified 2026-12-04: titled "Gold Coast T100 Triathlon | 20-21 Mar 2027";
+      the upcoming-races list shows "Mar 20-21 Gold Coast, Register Now".
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: sport/the-event-crew
+    name: The Event Crew
+    category: sport
+    kind: organiser
+    status: provisional
+    url: https://www.theeventcrew.com.au/
+    tags: [ triathlon, running, mass-participation ]
+    cadence: monthly
+    hints: |
+      Gold Coast organiser of the Pho3nix Gold Coast Triathlon (10-11 April
+      2027, Mitchell Park, Southport — Sprint is the AusTriathlon national sprint
+      championship; kids' race Saturday), the Gold Coast Running Festival (Sun
+      18 April 2027: 3/4 marathon, half, 10km, 5km, 2.5km; 16th edition),
+      Triathlon Pink and the Queensland Tri Series. Event pages are
+      /event/gold-coast-triathlon/ and /event/gold-coast-running-festival/,
+      each with a distance-by-date table. SUMMER: Qld Tri Series Round 5 at
+      Robina, 10 January 2027. Queensland Tri Series rounds outside the radius
+      (Raby Bay etc.) and Triathlon Pink outside Queensland are not Gold Coast
+      events.
+    notes: |
+      Verified 2026-12-04: /event/gold-coast-triathlon/ ("Pho3nix Gold Coast
+      Triathlon 10 & 11 April 2027") and /event/gold-coast-running-festival/
+      ("Gold Coast Running Festival 18 April 2027") both answer 200. The root
+      lists all events by date, including Qld Tri Series Round 5, Robina, 10
+      Jan 2027.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: sport/pan-pacific-masters-games
+    name: Pan Pacific Masters Games
+    category: sport
+    kind: festival
+    status: provisional
+    url: https://mastersgames.com.au/
+    tags: [ multi-sport, masters, mass-participation ]
+    cadence: quarterly
+    hints: |
+      Biennial multi-sport games for over-30s/35s, about 40 sports at venues
+      across the city, in November of even years. The 2026 Games (6-15 Nov
+      2026) are over; the next is expected November 2028. Record only once the
+      2028 dates appear.
+    notes: |
+      Verified 2026-12-04: titled "Home | Pan Pac Masters Games 2026", with a
+      sports schedule for 6-15 Nov 2026 (softball at Coplick Family Sports
+      Park, padel 13-15 Nov, etc.).
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: sport/gold-coast-rollers
+    name: Gold Coast Rollers (NBL1 North)
+    category: sport
+    kind: organiser
+    status: provisional
+    url: https://goldcoastbasketball.com.au/performance/nbl1
+    homepage: https://goldcoastbasketball.com.au/
+    tags: [ basketball, nbl1 ]
+    cadence: monthly
+    hints: |
+      Gold Coast Basketball's men's and women's NBL1 North teams — the men won
+      the 2026 NBL1 national title. Home games at the Carrara indoor stadium
+      (Gold Coast Sports and Leisure Centre) and sometimes The Southport School.
+      The page carries rosters, not fixtures; dates come from nbl1.com.au game
+      pages or the club's game-day programme PDFs. Season roughly April-July;
+      nothing in December/January.
+    notes: |
+      Verified 2026-12-04: /performance/nbl1 is titled "Gold Coast Rollers ·
+      NBL1 — Gold Coast Basketball" and shows 2026 rosters; no fixture list.
+      No NBL (top-flight) or A-League club is based on the Gold Coast.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: sport/tweed-seagulls
+    name: Tweed Seagulls
+    category: sport
+    kind: organiser
+    status: provisional
+    url: https://www.tweedseagulls.com.au/game-day/
+    homepage: https://www.tweedseagulls.com.au/
+    area: Tweed Heads West
+    address:
+      street: Seagulls Sporting Complex, Carramar Drive
+      city: Tweed Heads West
+      postcode: "2485"
+      country: Australia
+      lat: -28.191832
+      lon: 153.499317
+    tags: [ rugby-league, hostplus-cup, state-league ]
+    cadence: monthly
+    hints: |
+      Hostplus Cup (Queensland state league) and BMD Premiership rugby league
+      club across the border in NSW — kick-off times on the club site are NSW
+      time, an hour ahead of Queensland from October to April. The game-day page
+      did not show a draw; the club links the QRL draw at
+      qrl.com.au/draw/?competition=114 (Hostplus Cup), which also covers the
+      Burleigh Bears' home games at Pizzey Park. Season March-September.
+    notes: |
+      Verified 2026-12-04: /game-day/ answers 200 but showed no fixtures in
+      the HTML; the footer gives the home ground as Seagulls Sporting Complex,
+      Carramar Drive, Tweed Heads West NSW 2485.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: sport/experience-gold-coast-sport
+    name: Experience Gold Coast — sports events
+    category: sport
+    kind: aggregator
+    status: provisional
+    url: https://experiencegoldcoast.com/events/sports
+    tags: [ tourist-board, major-events ]
+    cadence: weekly
+    hints: |
+      The tourist board's sport listing: major events, Hockey One finals,
+      boxing, triathlons, runs, surf contests. Each card gives a date range and
+      a "Visit Profile" link. Set venue.sourceId where the venue is catalogued.
+      Its blog carries seasonal round-ups — "Your Ultimate Guide To Summer
+      Events", "Celebrate New Year's Eve on the Gold Coast" — worth a look in
+      December. Surf events listed here belong to the surf category.
+    notes: |
+      Verified 2026-12-04: lists 2026 Hockey One Finals Series (to 6 Dec 2026,
+      Gold Coast Hockey Centre) and Tim Tszyu v Erislandy Lara (13 Dec 2026)
+      among others. The /events/gold-coast-pro profile now 404s.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: sport/whats-on-gold-coast-sport
+    name: What's On Gold Coast (City of Gold Coast) — Sport
+    category: sport
+    kind: listing
+    status: provisional
+    url: https://www.whatsongoldcoast.au/Sport
+    homepage: https://www.whatsongoldcoast.au/
+    tags: [ council, community, free ]
+    cadence: weekly
+    hints: |
+      The council's events site, sport section. Mixes major events (boxing at
+      Cbus, Hockey One finals) with school-holiday sport sessions and community
+      events at council venues (Carrara, Coomera). Each card has date, "N more
+      dates" for repeats, suburb and category tags. The grid filter for the
+      "Sports" category is a long query-string URL off /All-events if more
+      depth is needed. School-holiday sport programmes run through December and
+      January.
+    notes: |
+      Verified 2026-12-04: /Sport lists Hockey One Finals Series (5 Dec 2026, 1
+      more date), Tim Tszyu v Erislandy Lara (13 Dec 2026, Robina), a 15 Dec
+      2026 school-holiday session at Carrara, and more.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: sport/run-calendar-gold-coast
+    name: Run Calendar — Gold Coast
+    category: sport
+    kind: aggregator
+    status: provisional
+    url: https://runcalendar.com.au/goldcoast
+    tags: [ running, triathlon, mass-participation ]
+    cadence: monthly
+    hints: |
+      Gold Coast fun runs, races, triathlons and trail runs by month. Expect
+      the Twilight Relay (Fri 4 Dec 2026, Broadwater Parklands), the NYE
+      Resolution Run (31 Dec 2026, Carrara) and Fun Run Pink (21 Feb 2027,
+      Runaway Bay) among the summer entries. Many are small charity runs with
+      no site of their own — this is where they surface. Check the suburb is
+      inside the Gold Coast/Tweed area; the page also links Brisbane and
+      Sunshine Coast calendars.
+    notes: |
+      Verified 2026-12-04: titled "Gold Coast Running Calendar 2027: Fun Runs &
+      Races", with December 2026 and January 2027 sections.
+      runningcalendar.com.au (an alternative) returned 403 to curl.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"

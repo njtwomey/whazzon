@@ -1,0 +1,135 @@
+schema: whazzon.location/1
+
+id: au-gold-coast
+name: Gold Coast
+region: South East Queensland
+country: Australia
+# Queensland keeps no daylight saving. Over the border in Tweed Heads (NSW) the
+# clock is an hour ahead from October to April — see character below.
+timezone: Australia/Brisbane
+language: en-AU
+
+# Broadbeach, roughly the middle of the strip. The city is a 60 km ribbon of
+# coast with a hinterland behind it, so the radius is wide: it has to reach
+# Coomera and the theme parks to the north, Coolangatta and the border to the
+# south, and Tamborine Mountain and Springbrook inland.
+centre:
+  lat: -28.0320
+  lon: 153.4310
+radiusKm: 32
+
+# Lives at data/au-gold-coast/assets/region.svg. Dawn from Burleigh looking north:
+# the sun out of the Pacific, Surfers Paradise across the bay with Q1's spire, a
+# surfer on a right-hander, boards in the sand and a Norfolk pine on the foreshore.
+#
+# The page banner is a real map. The coast faces east, so:
+#
+#   npm run banner -- au-gold-coast --centre -28.0050,153.4080 --span 6000 --sea right
+#
+# The centre is moved off Broadbeach onto the window that holds the most geocoded
+# venues: Surfers Paradise's strip on the right, HOTA in the middle, the Nerang
+# River and the Bundall canals between.
+image: region.svg
+imageCredit: "Original illustration for whazzon: sunrise over the Gold Coast, Surfers Paradise from Burleigh"
+
+# This file's name must match `id:` above — configs/<id>.yaml.
+#
+# Free text handed to the stage 1 prompt. Describe the character of the place:
+# what it is known for, which neighbourhoods matter, what a local would expect
+# to see in a "what's on" list. This is the main lever for catalogue quality.
+character: |
+  Australia's sixth-largest city, and not shaped like a city at all: a ribbon of
+  beach suburbs sixty kilometres long between the Broadwater and the New South
+  Wales border, with canal estates behind it and subtropical rainforest
+  hinterland behind those. There is no single centre. "Going out" means a
+  particular strip — Surfers, Broadbeach, Burleigh, Miami, Coolangatta — and
+  each has its own crowd.
+
+  It is a tourist city with a large, young, increasingly settled local
+  population, and the two run side by side: the theme parks, the casino and
+  Surfers Paradise for visitors; a strong independent food, music and arts scene
+  in the southern beach suburbs for residents. A good "what's on" list serves
+  the second without missing the first.
+
+  What the Gold Coast is known for:
+
+  - **Surf and beach culture**, as an organised calendar rather than a backdrop.
+    Pro surfing at Snapper Rocks, surf life saving carnivals, boardriders' club
+    rounds, ocean swims, and beach events through the summer. This is the
+    city's equivalent of a local sport and deserves its own category.
+  - **Theme parks** at Coomera, Oxenford and Helensvale, with seasonal events,
+    late nights and holiday programmes; plus wildlife parks such as Currumbin.
+  - **A live music scene centred on the southern suburbs** — Miami, Burleigh,
+    Currumbin, Coolangatta — in beer gardens, surf clubs, RSLs, breweries and
+    a handful of dedicated rooms, plus large touring shows at the casino, the
+    convention centre and the stadiums. Australian gigs are sold through Oztix,
+    Moshtix, Ticketek, Ticketmaster and Humanitix rather than venue sites.
+  - **HOTA (Home of the Arts)** at Bundall: the city's main arts precinct —
+    theatres, a gallery, an outdoor stage and a cinema in one place — and the
+    single most important venue source. Community theatres and a small
+    independent art scene sit around it.
+  - **Food and drink**: breweries and distilleries in the Burleigh and Miami
+    industrial estates, night markets, food festivals, and a large café and
+    restaurant culture with events attached.
+  - **Professional sport**: AFL (Suns, Carrara), NRL (Titans, Robina), A-League
+    and NBL presence, thoroughbred racing at the Gold Coast Turf Club, and big
+    mass-participation events — the marathon in July, triathlons, ocean swims.
+  - **The outdoors**: national parks in the hinterland (Springbrook, Lamington,
+    Tamborine), headland walks, whale-watching season (June to November), and
+    a great deal of council-run outdoor programming.
+
+  Areas, north to south, each with its own scene:
+
+  - **Northern growth corridor** — Coomera, Ormeau, Pimpama, Helensvale,
+    Oxenford: the theme parks, family suburbs, newer venues.
+  - **Southport and the Broadwater** — the CBD, the Broadwater Parklands (a
+    major outdoor events site), Chinatown, the university hospital precinct.
+  - **Main Beach and The Spit** — marinas, Tedder Avenue.
+  - **Surfers Paradise** — the tourist core: Cavill Avenue and Orchid Avenue
+    nightlife, beachfront night markets, the big civic events and fireworks.
+  - **Bundall and Evandale** — HOTA, the racecourse.
+  - **Broadbeach** — the casino, the convention centre, Kurrawa Park, and the
+    big outdoor music festivals held in the streets.
+  - **Mermaid Beach, Nobby Beach, Miami** — restaurants, the night market and
+    live-music hub at Miami, brewery strip.
+  - **Burleigh Heads** — the most fashionable strip: beach bars, pavilion,
+    James Street, the headland national park, weekend markets.
+  - **Palm Beach, Currumbin, Tugun** — creek-side and surf-club culture, the
+    wildlife sanctuary, a sculpture festival on the beach.
+  - **Coolangatta and Kirra** — the southern end, pro surfing at Snapper Rocks,
+    a big pub band room, a rock-and-roll festival in winter. Twin Towns and
+    Tweed Heads are across the border in NSW; include them but note the
+    timezone difference in summer.
+  - **Inland** — Nerang, Robina (stadium, shopping centre, university), Carrara
+    (stadium, markets), Mudgeeraba, and the hinterland: Tamborine Mountain
+    (wineries, galleries), Springbrook, Currumbin Valley.
+
+  The calendar runs on the southern-hemisphere year. December and January are
+  high summer and the school holidays: Christmas carols and markets, New Year's
+  Eve fireworks along the beaches, theme-park and beach programmes, and the
+  racing carnival in January. Winter is the dry, mild festival season — blues,
+  country, rock and roll, the film festival, the marathon. Spring brings the
+  sculpture festival and the arts festival at HOTA. Schoolies week in late
+  November takes over Surfers Paradise and is not something to list.
+
+  Beyond venues, the catalogue should cover community meetups: chess clubs and
+  casual chess in cafés and parks, board-game nights, and crafting groups —
+  knitting and crochet circles, sewing and quilting guilds, makerspaces, men's
+  sheds, repair cafés and maker workshops. These meet weekly, are mostly free,
+  and are announced on club sites, Meetup, Facebook groups and library
+  calendars rather than anywhere a venue search would find.
+
+  A great deal is programmed by the City of Gold Coast itself (events, libraries,
+  community centres, parklands), by the surf clubs and RSLs, and by
+  Destination Gold Coast. These carry most of the free, family and outdoor
+  programme.
+
+# Sources that list events across the whole city rather than for one venue.
+# These are catalogued as kind: aggregator and are the safety net for the
+# "venue-less event" problem described above.
+aggregatorPolicy: |
+  Always include the council's events calendar, the tourist board, the local
+  news title's what's-on pages, and the Gold Coast pages of the Australian
+  ticketing platforms (Oztix, Moshtix, Ticketek, Ticketmaster, Humanitix,
+  Eventbrite). A spread-out city with no centre relies on these more than most:
+  much of its live music is in clubs and pubs whose own sites list nothing.

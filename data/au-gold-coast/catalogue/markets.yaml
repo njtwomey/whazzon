@@ -1,0 +1,421 @@
+schema: whazzon.catalogue/1
+category: markets
+label: Markets
+description: >-
+  Night markets, farmers markets, beachfront art-and-craft markets, makers markets, hinterland country markets and the Christmas markets, with the council listing that carries the one-offs.
+sources:
+  - id: markets/miami-marketta
+    name: "Miami Marketta"
+    category: markets
+    kind: venue
+    status: provisional
+    url: https://www.miamimarketta.com/
+    area: "Miami"
+    tags: [ night-market, street-food, live-music, pre-loved ]
+    cadence: weekly
+    hints: |
+      Street-food night market and live-music venue in a Miami warehouse. The
+      homepage holds a "What's on November + December" list: street food nights
+      (free entry, free local music from 5pm), Love Me Again pre-loved markets
+      (Sat 5 Dec 8am-12pm), one-off nights such as the Marketta Record Fair. Record
+      the street-food nights as recurring, not one event per night.
+      Ticketed gigs (/ticketed-events, e.g. Forró No Marketta Sun 20 Dec 4-10pm,
+      The Saints 30 Jan, Osees 27 Feb) belong in music; set them there if that
+      category has a Miami Marketta source.
+    notes: |
+      Verified 2026-12-04: homepage returns 200 with dated entries from Sat 5 Dec
+      2026; /ticketed-events returns 200 with gigs into March 2027. The
+      /arts-creative and /love-me-again paths cited by guides are 404.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+    address:
+      lat: -28.063814
+      lon: 153.435779
+
+  - id: markets/surfers-paradise-beachfront-markets
+    name: "Surfers Paradise Beachfront Markets"
+    category: markets
+    kind: venue
+    status: provisional
+    url: https://www.surfersparadisemarkets.com.au/
+    area: "Surfers Paradise"
+    tags: [ night-market, beachfront, crafts, street-food ]
+    cadence: weekly
+    hints: |
+      Every Wednesday, Friday and Saturday, 4-9pm, on The Foreshore/Esplanade.
+      Record as one recurring occurrence. December 2026 adds "Flicks and Fireworks"
+      markets every Sunday in December (6, 13, 20 Dec) alongside the council's
+      outdoor movies and fireworks; record those separately. Run by Goodwill
+      Projects, which also runs the HOTA and Coastal markets.
+    notes: |
+      Verified 2026-12-04: homepage returns 200 stating the Wed/Fri/Sat 4-9pm
+      schedule and "Flicks and Fireworks Markets Every Sunday in December".
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: markets/carrara-markets
+    name: "Carrara Markets"
+    category: markets
+    kind: venue
+    status: provisional
+    url: https://www.carraramarkets.com.au/
+    area: "Carrara"
+    tags: [ weekend-market, general, car-boot, family ]
+    cadence: monthly
+    hints: |
+      The Gold Coast's largest market, every Saturday and Sunday 8am-3pm, free entry,
+      with a car boot sale every Sunday morning. Recurring; one-off themed days
+      appear in the blog (a feed is advertised at /blog-feed.xml, untested).
+    notes: |
+      Verified 2026-12-04: homepage returns 200, "Open Every SATURDAY & SUNDAY 8am to
+      3pm", car boot sale every Sunday.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+    address:
+      lat: -28.031045
+      lon: 153.390402
+
+  - id: markets/burleigh-farmers-market
+    name: "Burleigh Market (Farmers Market)"
+    category: markets
+    kind: venue
+    status: provisional
+    url: https://www.burleighmarket.com.au/
+    area: "Burleigh Heads"
+    tags: [ farmers-market, produce, live-music, pre-loved ]
+    cadence: monthly
+    hints: |
+      Every Saturday 7am-12 noon, rain, hail or shine, in Burleigh Heads State School
+      grounds (corner Lower Gold Coast Hwy and West Burleigh Rd). Live music every
+      Saturday and pre-loved rack sales on the last Saturday of each month. Event
+      updates are on Facebook only. Not the same as The Village Markets (also at
+      the school oval, Sundays).
+    notes: |
+      Verified 2026-12-04: homepage returns 200 with the Saturday schedule and
+      location. Also listed on What's On Gold Coast with "21 more dates".
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: markets/palm-beach-farmers-market
+    name: "Palm Beach Farmers' Market"
+    category: markets
+    kind: venue
+    status: provisional
+    url: https://themarketcogc.com.au/markets/palm-beach-farmers-market/
+    homepage: https://themarketcogc.com.au/
+    area: "Palm Beach"
+    address:
+      street: "Palm Beach Currumbin State High School, Thrower Drive"
+      locality: "Palm Beach"
+      postcode: "4223"
+      country: "AU"
+      lat: -28.130747
+      lon: 153.47589
+    tags: [ farmers-market, produce ]
+    cadence: monthly
+    hints: |
+      Every Saturday 6-11:30am. Run by The Market Co. GC, which lists only this one
+      market. Recurring.
+    notes: |
+      Verified 2026-12-04: page returns 200 with schedule and address at Palm Beach
+      Currumbin State High School.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: markets/helensvale-farmers-market
+    name: "Helensvale Farmers Market"
+    category: markets
+    kind: venue
+    status: provisional
+    url: http://www.helensvalefarmersmarket.com.au/
+    area: "Helensvale"
+    tags: [ farmers-market, produce, live-music ]
+    cadence: monthly
+    hints: |
+      Every Saturday 6-11am at Helensvale State High School. The homepage carries a
+      small "Gig Guide" of the musician each week; that can be noted in the
+      recurring entry rather than minted as separate events.
+    notes: |
+      Verified 2026-12-04: homepage returns 200 with Saturday hours and a gig guide
+      for November 2026 (12th, 19th, 26th). Site is HTTP only.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: markets/hota-farmers-artisan-market
+    name: "HOTA Farmers & Artisan Market"
+    category: markets
+    kind: venue
+    status: provisional
+    url: https://goodwillprojects.com.au/markets/hota/
+    homepage: https://hotamarkets.com.au/
+    area: "Bundall"
+    address:
+      street: "135 Bundall Road"
+      locality: "Surfers Paradise"
+      country: "AU"
+      lat: -28.001226
+      lon: 153.416691
+    tags: [ farmers-market, artisan, produce, christmas ]
+    cadence: monthly
+    hints: |
+      Every Sunday 6-11:30am at the HOTA precinct. HOTA Christmas Twilight Market:
+      Saturday 19 December 2026, 4-9pm, rain, hail or shine. (Experience Gold Coast
+      says Sunday 20 Dec; trust this organiser page.) hotamarkets.com.au redirects
+      here. Also listed for a "HOTA Hawker Night Markets" in one guide; not seen on
+      this page.
+    notes: |
+      Verified 2026-12-04: page returns 200 with the Sunday schedule, address and the
+      19 Dec 2026 Christmas Twilight Market. Run by Goodwill Projects.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: markets/organic-gold-coast-farmers-market
+    name: "Organic Gold Coast Farmers Market"
+    category: markets
+    kind: venue
+    status: provisional
+    url: https://gcorganicmarket.com/
+    area: "Mermaid Waters"
+    tags: [ farmers-market, organic, produce ]
+    cadence: monthly
+    hints: |
+      Every Sunday 6-11:30am on the Merrimac State High School oval, certified-organic
+      growers only. Recurring; the homepage's Facebook feed carries seasonal notes,
+      not events. A WordPress feed is advertised at /feed/ (untested).
+    notes: |
+      Verified 2026-12-04: homepage returns 200 with "Sunday from 6:00AM - 1130AM
+      Merrimac State High school" and recent posts.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: markets/the-coastal-markets
+    name: "The Coastal Markets (Broadbeach, Burleigh, Coolangatta)"
+    category: markets
+    kind: organiser
+    status: provisional
+    url: https://thecoastalmarkets.com.au/
+    area: "Gold Coast"
+    tags: [ art-and-craft, beachfront, handmade, monthly ]
+    cadence: monthly
+    hints: |
+      Three beachfront handmade/artisan markets, 8am-2pm: Broadbeach (Kurrawa Park)
+      1st and 3rd Sunday; Coolangatta (Marine Parade beachfront opposite The Strand)
+      2nd Sunday, plus the 4th when a month has five Sundays; Burleigh Heads
+      (Justins Park, off The Esplanade) last Sunday. Record each as its own
+      recurring occurrence with its own location. Took over from Art and Craft on
+      the Coast (artandcraft.com.au), which shut down on 28 Feb 2026, and is run by
+      Goodwill Projects.
+    notes: |
+      Verified 2026-12-04: homepage returns 200 with all three schedules. Art and
+      Craft on the Coast is closed (its site says it shut down on 28 Feb 2026 and
+      sends people to Council or the new operator) and is not catalogued.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: markets/dreamworld-night-market
+    name: "Dreamworld Night Market"
+    category: markets
+    kind: venue
+    status: provisional
+    url: https://www.dreamworldnightmarket.com.au/
+    area: "Coomera"
+    tags: [ night-market, street-food, live-music, family ]
+    cadence: weekly
+    hints: |
+      Friday and Saturday 5-9pm inside Dreamworld; $2 entry, free for kids and
+      passholders, live music both nights. There are /what-s-on and
+      /upcoming-events pages for ticketed nights; the weekly market itself is
+      recurring.
+    notes: |
+      Verified 2026-12-04: homepage returns 200 with the Fri/Sat 5-9pm schedule and
+      links to /what-s-on and /upcoming-events (not fetched).
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: markets/sanctuary-markets
+    name: "Sanctuary Markets"
+    category: markets
+    kind: venue
+    status: provisional
+    url: https://www.marketsdownunder.com/sanctuary-markets
+    area: "Currumbin"
+    tags: [ night-market, street-food, crafts ]
+    cadence: monthly
+    hints: |
+      Fridays 4-9pm on the Village Green at Currumbin Wildlife Sanctuary (corner
+      Tomewin and Teemangum Streets). Recurring. Run by Markets Down Under, who also
+      run the Emerald Lakes market.
+    notes: |
+      Verified 2026-12-04: page returns 200 with the Friday 4-9pm schedule.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: markets/emerald-lakes-twilight-market
+    name: "Emerald Lakes Twilight Market"
+    category: markets
+    kind: venue
+    status: provisional
+    url: https://www.marketsdownunder.com/emerald-lakes-market
+    area: "Carrara"
+    tags: [ twilight-market, gourmet-food ]
+    cadence: monthly
+    hints: |
+      Thursdays 3-7pm on The Boulevard, Emerald Lakes, Carrara. Recurring.
+    notes: |
+      Verified 2026-12-04: page returns 200, "Emerald Lakes Twilight Market Of A
+      Thursday", Thursday 3-7pm.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: markets/the-village-markets-burleigh
+    name: "The Village Markets"
+    category: markets
+    kind: venue
+    status: provisional
+    url: https://thevillagemarkets.co/
+    area: "Burleigh Heads"
+    tags: [ makers-market, fashion, design ]
+    cadence: monthly
+    hints: |
+      Boutique fashion, design and lifestyle market on the Burleigh Heads State
+      School oval, reported as 1st and 3rd Sundays. Behind a Cloudflare wall: try
+      a browser user-agent; otherwise rely on What's On Gold Coast and Experience
+      Gold Coast for dates. Likely runs a Christmas edition in December.
+    notes: |
+      Not verified 2026-12-04: the host returns 403 (Cloudflare "Attention
+      Required") to both curl and WebFetch. Schedule and location are from
+      third-party guides only.
+    addedAt: "2026-12-04"
+    address:
+      lat: -28.086336
+      lon: 153.448439
+
+  - id: markets/tamborine-mountain-country-markets
+    name: "Tamborine Mountain Country Markets"
+    category: markets
+    kind: venue
+    status: provisional
+    url: https://tamborinemountainshowgrounds.com/
+    area: "Tamborine Mountain"
+    tags: [ country-market, produce, crafts, hinterland ]
+    cadence: monthly
+    hints: |
+      2nd Sunday of each month, about 7am-1pm (sources say 7:30-1:30), at the
+      Showgrounds, Main Western Road. Next: Sunday 13 Dec 2026. No dogs. The
+      showgrounds homepage has a markets section but no dated schedule page; the
+      showgrounds also hosts the June show.
+    notes: |
+      Verified 2026-12-04: showgrounds homepage returns 200 with a markets section;
+      schedule confirmed by the Visit Tamborine Mountain markets page. The URL
+      /tamborine-mountain-country-markets-2/ linked from that page is a 404.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: markets/visit-tamborine-mountain-markets
+    name: "Visit Tamborine Mountain - Markets"
+    category: markets
+    kind: listing
+    status: provisional
+    url: https://visittamborinemountain.com.au/markets-on-tamborine-mountain/
+    area: "Tamborine Mountain"
+    tags: [ listing, tourism, hinterland ]
+    cadence: monthly
+    hints: |
+      Visitor centre's list of the mountain's markets: the Local Producers' Market
+      at the Green Shed (every Sunday 8am-12pm, 67-87 Holt Road), the Country
+      Markets (2nd Sunday; catalogued separately as
+      markets/tamborine-mountain-country-markets) and the Tamborine Mountain State
+      School Markets (last Sunday, 7am-1pm, corner Curtis and Long Roads, site
+      tmssmarkets.com did not answer). Use it for the two that have no site of
+      their own.
+    notes: |
+      Verified 2026-12-04 via WebFetch (curl gets no response): page lists three
+      markets with schedules and locations.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: markets/christmas-markets-gc
+    name: "Christmas Markets GC"
+    category: markets
+    kind: festival
+    status: provisional
+    url: https://www.christmasmarketsgc.com.au/
+    area: "Southport"
+    tags: [ christmas, night-market, seasonal, broadwater ]
+    cadence: quarterly
+    hints: |
+      Annual Christmas market on the Great Lawn, Broadwater Parklands: 18-20 December
+      2026, 4-10pm. Also runs a giant Christmas raffle. One event across three
+      nights (a run).
+    notes: |
+      Verified 2026-12-04: homepage returns 200 with "Broadwater Parklands 4-10pm Dec
+      18-20".
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: markets/mudgeeraba-twilight-christmas-markets
+    name: "Mudgeeraba Twilight Christmas Markets"
+    category: markets
+    kind: festival
+    status: provisional
+    url: https://www.whatsongoldcoast.au/All-events/Mudgeeraba-Twilight-Christmas-Markets
+    area: "Mudgeeraba"
+    tags: [ christmas, twilight-market, community, seasonal ]
+    cadence: quarterly
+    hints: |
+      Volunteer-run annual Christmas market at Mudgeeraba Showground (115 Mudgeeraba
+      Road, listed under Worongary): Saturday 5 Dec 2026, 3-7pm, free. No organiser
+      site found, so the council listing is the source; re-check each November.
+      The showground also hosts a Saturday-morning farmers market with no site of
+      its own.
+    notes: |
+      Verified 2026-12-04: the What's On Gold Coast page returns 200 with date, time,
+      price and address.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: markets/whats-on-gold-coast-markets
+    name: "What's On Gold Coast - Markets"
+    category: markets
+    kind: aggregator
+    status: provisional
+    url: https://www.whatsongoldcoast.au/All-events?dlv_GC%20CL%20Events%20Listing%20Full%20Width%20Grid=(dd_OC%20Event%20Categories=Markets)(dd_OC%20Composite%20Date=0d)
+    homepage: https://www.whatsongoldcoast.au/
+    area: "Gold Coast"
+    tags: [ aggregator, council, markets ]
+    cadence: weekly
+    hints: |
+      City of Gold Coast's events site filtered to "Markets" (23 results when
+      checked, paginated). Recurring markets show "N more dates"; one-off Christmas
+      markets and community nights (Tugun Lights Up, Christmas at Frascott in
+      Varsity Lakes, Pacific Pines carols with stalls) appear here first. Set
+      venue.sourceId where a card matches a market catalogued here.
+    notes: |
+      Verified 2026-12-04: the filtered URL returns 200 with items dated from 5 Dec
+      2026, including Burleigh Market, Mudgeeraba Twilight Christmas Markets,
+      Surfers Paradise Beachfront Markets, Dreamworld Night Market, HOTA Farmers
+      and Artisan Market, Carrara Markets car boot sale.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"
+
+  - id: markets/big-volcano-markets
+    name: "Big Volcano - Northern Rivers & southern Gold Coast markets"
+    category: markets
+    kind: aggregator
+    status: provisional
+    url: https://www.bigvolcano.com.au/active/markets.htm
+    area: "Tweed and southern Gold Coast"
+    tags: [ aggregator, tweed, hinterland, country-market ]
+    cadence: monthly
+    hints: |
+      Long static list of markets from Byron to the southern Gold Coast and
+      Tamborine. Most entries are outside the 32 km radius (Byron, Ballina,
+      Lismore); keep Coolangatta, Tweed Heads, Kingscliff-edge, Currumbin Valley
+      and Tamborine items only. Tweed (NSW) markets run on NSW daylight time from
+      October to April. Entries give patterns ("3rd Saturday") rather than dates.
+    notes: |
+      Verified 2026-12-04: page returns 200, "updated on: 1 October, 2026".
+      Covers Tweed Heads markets (Men's Shed on Recreation St, Jack Evans Boat
+      Harbour) for which no dedicated site was found.
+    addedAt: "2026-12-04"
+    verifiedAt: "2026-12-04"

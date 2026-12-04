@@ -11,7 +11,7 @@ _Last updated: 2026-12-04_
 | --------------- | -------------------------- | ---------------------------------------------- | ------------ |
 | `gb-bristol`    | 18 categories, 235 sources | 5 runs, 671 observations, 11,422 events logged | 4,491 events |
 | `ie-cork`       | in progress                | in progress                                    | —            |
-| `au-gold-coast` | 16 categories, 340 sources | not yet harvested                              | —            |
+| `au-gold-coast` | 16 categories, 340 sources | 1 run, 340 observations, 2,742 events logged   | 2,307 events |
 
 Cork is the second location, and the point of it is that it required no code
 change: a config, a catalogue, an asset, and it appears on the landing page. Its

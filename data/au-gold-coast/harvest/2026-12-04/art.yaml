@@ -1,0 +1,1558 @@
+schema: "whazzon.harvest/1"
+locationId: "au-gold-coast"
+date: "2026-12-04"
+category: "art"
+harvestedAt: "2026-12-04T22:00:45Z"
+prompt:
+  name: "stage2-harvest"
+  version: "5"
+model: "claude-opus-5-5"
+observations:
+  - sourceId: "art/hota-gallery"
+    fetch:
+      ok: true
+      url: "https://hota.com.au/events?category=exhibitions"
+      status: 200
+    events:
+      - id: "art/hota-gallery#da7260d1ce"
+        sourceId: "art/hota-gallery"
+        title: "Brickman® Wonders of the World"
+        subcategory: "Exhibitions"
+        occurrence:
+          kind: "run"
+          start: "2026-12-05"
+          end: "2027-05-02"
+        status: "scheduled"
+        url: "https://hota.com.au/events/brickman-wonders-of-the-world"
+        image: "https://hota.com.au/api/img/05c92aac-03d1-0235-0767-bdf54020d78e/56e70dda-d239-496f-b118-b7eb895ea082/docs.jpg?v=6bb6cc572b1fbccdbf5e4fdc0b22285a&w=700&fm=webp"
+        tags:
+          - "exhibition"
+          - "family"
+          - "school-holidays"
+          - "booking-required"
+        raw: "**Brickman® Wonders of the World** — Sat, 5 Dec 2026 – Sun, 2 May 2027. EXHIBITIONS · FAMILY. [Buy Tickets](https://hota.com.au/events/brickman-wonders-of-the-world/tickets?performanceId=56028)"
+        summary: "Ticketed family exhibition of giant LEGO-brick models of world landmarks by the Brickman team, HOTA Gallery's summer blockbuster."
+        confidence: "high"
+      - id: "art/hota-gallery#c78f2ceebb"
+        sourceId: "art/hota-gallery"
+        title: "HOTA Collects: Alchemy"
+        subcategory: "Exhibitions"
+        occurrence:
+          kind: "run"
+          start: "2026-10-24"
+          end: "2027-04-04"
+        status: "scheduled"
+        url: "https://hota.com.au/events/hota-collects-alchemy"
+        image: "https://hota.com.au/api/img/05c92aac-03d1-0235-0767-bdf54020d78e/0688af93-70cd-4075-9f62-3e2aca9e6b50/docs.jpg?v=f0a01470038622cf75c85045e858882d&w=700&fm=webp"
+        tags:
+          - "exhibition"
+          - "permanent-collection"
+          - "contemporary"
+        raw: "**HOTA Collects: Alchemy** — Sat, 24 Oct 2026 – Sun, 4 Apr 2027. EXHIBITIONS."
+        summary: "An exhibition drawn from the HOTA Collection, gathered under the theme of alchemy."
+        confidence: "high"
+      - id: "art/hota-gallery#7855f17f40"
+        sourceId: "art/hota-gallery"
+        title: "Minna Gilligan: True Colours"
+        subcategory: "Exhibitions"
+        occurrence:
+          kind: "run"
+          start: "2026-11-20"
+          end: "2027-02-28"
+        status: "scheduled"
+        url: "https://hota.com.au/events/minna-gilligan"
+        image: "https://hota.com.au/api/img/05c92aac-03d1-0235-0767-bdf54020d78e/dc78ece5-a479-4a49-891b-dfc07f0e2b52/docs.jpg?v=82e446a2c1835f7b23437da661e4ae0e&w=700&fm=webp"
+        tags:
+          - "exhibition"
+          - "family"
+          - "kids"
+        raw: "**Minna Gilligan: True Colours** — Fri, 20 Nov 2026 – Sun, 28 Feb 2027. EXHIBITIONS · FAMILY."
+        summary: "Minna Gilligan's True Colours, a family exhibition in HOTA's children's gallery."
+        confidence: "high"
+      - id: "art/hota-gallery#85ce9d62e6"
+        sourceId: "art/hota-gallery"
+        title: "Energies 26"
+        subcategory: "Exhibitions"
+        occurrence:
+          kind: "run"
+          start: "2026-11-24"
+          end: "2027-04-11"
+        status: "scheduled"
+        url: "https://hota.com.au/events/energies-2026"
+        image: "https://hota.com.au/api/img/05c92aac-03d1-0235-0767-bdf54020d78e/1459d2ae-e07a-4c15-b6d4-df1ce6b62957/docs.jpg?v=419b0edebdfc0723a6fc29648d40ff6a&w=700&fm=webp"
+        tags:
+          - "exhibition"
+          - "young-people"
+        raw: "**Energies 26** — Tue, 24 Nov 2026 – Sun, 11 Apr 2027. EXHIBITIONS."
+        summary: "Annual showcase of work by senior secondary art students from Gold Coast schools."
+        confidence: "high"
+      - id: "art/hota-gallery#8e6b2b9f35"
+        sourceId: "art/hota-gallery"
+        title: "Josephine Ulrick and Win Schubert Photography Award 2026"
+        subcategory: "Exhibitions"
+        occurrence:
+          kind: "run"
+          start: "2026-11-28"
+          end: "2027-03-07"
+        status: "scheduled"
+        url: "https://hota.com.au/events/juwspa-2026"
+        image: "https://hota.com.au/api/img/05c92aac-03d1-0235-0767-bdf54020d78e/afb4075e-d085-4622-81a0-457bd42ef5d6/PREVIEW_HOTA_JUWSPA_20261127_jruckli_032_HR.jpg?v=10d98be8f4b4d3ea2f299348fe3a3822&w=700&fm=webp"
+        tags:
+          - "exhibition"
+          - "photography"
+          - "contemporary"
+        raw: "**Josephine Ulrick and Win Schubert Photography Award 2026** — Sat, 28 Nov 2026 – Sun, 7 Mar 2027. EXHIBITIONS."
+        summary: "Finalists' exhibition for Queensland's richest photography prize, with a public vote for the People's Choice award."
+        confidence: "high"
+      - id: "art/hota-gallery#3f297bd128"
+        sourceId: "art/hota-gallery"
+        title: "Quiet Hour"
+        subcategory: "Exhibitions / Workshops"
+        occurrence:
+          kind: "run"
+          start: "2026-01-03"
+          end: "2026-12-05"
+        status: "scheduled"
+        url: "https://hota.com.au/events/quiet-hour"
+        image: "https://hota.com.au/uploads/20210508Fullframe-0322V1.jpg"
+        tags:
+          - "accessible"
+          - "exhibition"
+        raw: "**Quiet Hour** — Sat, 3 Jan 2026 – Sat, 5 Dec 2026. EXHIBITIONS · WORKSHOPS. Proudly presented by Gold Coast Airport."
+        summary: "Low-sensory hour in HOTA Gallery for visitors who prefer a quieter visit; the listed series ends on 5 December."
+        confidence: "medium"
+      - id: "art/hota-gallery#e9527f75fb"
+        sourceId: "art/hota-gallery"
+        title: "Art Explorers"
+        subcategory: "Family / Workshops"
+        occurrence:
+          kind: "run"
+          start: "2026-06-12"
+          end: "2026-12-11"
+        status: "scheduled"
+        url: "https://hota.com.au/events/art-explorers-2026"
+        image: "https://hota.com.au/api/img/05c92aac-03d1-0235-0767-bdf54020d78e/4f035ae2-204c-4b48-a49d-36fac5938d82/docs.jpg?v=a019b9233e4a4e6696c6fda210af291d&w=700&fm=webp"
+        tags:
+          - "kids"
+          - "family"
+          - "workshop"
+          - "booking-required"
+        raw: "**Art Explorers** — Fri, 12 June 2026 – Fri, 11 Dec 2026. FAMILY · WORKSHOPS. [Register](https://hota.com.au/events/art-explorers-2026/tickets?performanceId=50573)"
+        summary: "Gallery sessions for young children and their carers using movement and storytelling; the series closes on 11 December."
+        confidence: "medium"
+      - id: "art/hota-gallery#864ff498e3"
+        sourceId: "art/hota-gallery"
+        title: "ArtLab Festive Edition – Bricks, Ink + Print"
+        subcategory: "HOTA Gallery Public Program"
+        occurrence:
+          kind: "single"
+          date: "2026-12-12"
+        status: "scheduled"
+        url: "https://hota.com.au/events/artlab-festive-edition-bricks-ink-print"
+        image: "https://hota.com.au/api/img/05c92aac-03d1-0235-0767-bdf54020d78e/76675717-7b13-4771-a8cc-59c4a8c7b47f/docs.jpg?v=e87b7b23ab2fa076f760f600261d1de4&w=700&fm=webp"
+        tags:
+          - "workshop"
+          - "family"
+          - "christmas"
+          - "printmaking"
+          - "hands-on"
+        raw: "**ArtLab Festive Edition – Bricks, Ink + Print** — Sat, 12 Dec 2026. WORKSHOPS · FAMILY. HOTA Gallery Public Program. [Buy Tickets](https://hota.com.au/events/artlab-festive-edition-bricks-ink-print/tickets?performanceId=56353)"
+        summary: "Festive family printmaking workshop using LEGO bricks to print gift cards, tied to the Brickman exhibition."
+        confidence: "high"
+      - id: "art/hota-gallery#896f953e38"
+        sourceId: "art/hota-gallery"
+        title: "Little ArtLab Festive Edition – Gingerbread Friends!"
+        subcategory: "HOTA Gallery Public Programs"
+        occurrence:
+          kind: "single"
+          date: "2026-12-18"
+        status: "scheduled"
+        url: "https://hota.com.au/events/little-artlab-festive-edition-gingerbread-friends"
+        image: "https://hota.com.au/api/img/05c92aac-03d1-0235-0767-bdf54020d78e/48c005dc-471c-4120-bf50-e4c202fe338b/docs.jpg?v=e515c17d3b1cd0741fd2421b1afa4bf3&w=700&fm=webp"
+        tags:
+          - "kids"
+          - "workshop"
+          - "christmas"
+          - "school-holidays"
+        raw: "**Little ArtLab Festive Edition – Gingerbread Friends!** — Fri, 18 Dec 2026. WORKSHOPS · FAMILY. HOTA Gallery Public Programs. [Buy Tickets](https://hota.com.au/events/little-artlab-festive-edition-gingerbread-friends/tickets?performanceId=56355)"
+        summary: "Festive workshop for little ones: decorate an edible gingerbread portrait of someone you love."
+        confidence: "high"
+      - id: "art/hota-gallery#34cb7c097f"
+        sourceId: "art/hota-gallery"
+        title: "Sunroom Festive Edition – Bells, Beads and Bling"
+        subcategory: "HOTA Gallery Public Programs"
+        occurrence:
+          kind: "single"
+          date: "2026-12-23"
+        status: "scheduled"
+        url: "https://hota.com.au/events/sunroom-festive-edition-bells-beads-and-bling"
+        image: "https://hota.com.au/api/img/05c92aac-03d1-0235-0767-bdf54020d78e/0d431208-6106-4eb0-b42c-74352fefc05e/docs.jpg?v=fc225b3c574a6bdfa5d70ba34fd80d75&w=700&fm=webp"
+        tags:
+          - "workshop"
+          - "christmas"
+          - "crafts"
+        raw: "**Sunroom Festive Edition – Bells, Beads and Bling** — Wed, 23 Dec 2026. WORKSHOPS. HOTA Gallery Public Programs. [Register](https://hota.com.au/events/sunroom-festive-edition-bells-beads-and-bling/tickets?performanceId=56360)"
+        summary: "Sunroom craft session decorating a Christmas wreath with ribbons, bells, sequins and beads to take home."
+        confidence: "high"
+      - id: "art/hota-gallery#7426071af2"
+        sourceId: "art/hota-gallery"
+        title: "ArtLab – Cut, Flip, Disrupt: Photo Mosaics"
+        subcategory: "HOTA Gallery Public Programs"
+        occurrence:
+          kind: "single"
+          date: "2027-01-09"
+        status: "scheduled"
+        url: "https://hota.com.au/events/artlab-cut-flip-disrupt-photo-mosaics"
+        image: "https://hota.com.au/api/img/05c92aac-03d1-0235-0767-bdf54020d78e/1ffdf582-a25e-4c7c-a1e7-c226288fd2f0/docs.jpg?v=91ed436815fdadd874abb92225b44751&w=700&fm=webp"
+        tags:
+          - "workshop"
+          - "family"
+          - "photography"
+          - "school-holidays"
+        raw: "**ArtLab – Cut, Flip, Disrupt: Photo Mosaics** — Sat, 9 Jan 2027. WORKSHOPS · FAMILY. HOTA Gallery Public Programs. [Buy Tickets](https://hota.com.au/events/artlab-cut-flip-disrupt-photo-mosaics/tickets?performanceId=56696)"
+        summary: "Family ArtLab cutting and rearranging photographs into mosaics, in the January school holidays."
+        confidence: "high"
+      - id: "art/hota-gallery#95edac4c0a"
+        sourceId: "art/hota-gallery"
+        title: "Little ArtLab – Fancy Frames"
+        subcategory: "HOTA Gallery Public Programs"
+        occurrence:
+          kind: "single"
+          date: "2027-01-15"
+        status: "scheduled"
+        url: "https://hota.com.au/events/little-artlab-fancy-frames"
+        image: "https://hota.com.au/api/img/05c92aac-03d1-0235-0767-bdf54020d78e/52d45d19-3ecf-4ed3-923e-e6d71d485a67/docs.jpg?v=9fb1d31256bfb5da705e63537c34cf5c&w=700&fm=webp"
+        tags:
+          - "kids"
+          - "workshop"
+          - "crafts"
+          - "school-holidays"
+        raw: "**Little ArtLab – Fancy Frames** — Fri, 15 Jan 2027. WORKSHOPS · FAMILY. HOTA Gallery Public Programs. [Buy Tickets](https://hota.com.au/events/little-artlab-fancy-frames/tickets?performanceId=56702)"
+        summary: "Making decorated picture frames, a Little ArtLab session for young children in the school holidays."
+        confidence: "high"
+      - id: "art/hota-gallery#faab24d2a0"
+        sourceId: "art/hota-gallery"
+        title: "Summer Series: Craft + Spritz"
+        subcategory: "HOTA Gallery Public Program"
+        occurrence:
+          kind: "run"
+          start: "2026-10-23"
+          end: "2027-02-26"
+        status: "scheduled"
+        url: "https://hota.com.au/events/summer-series-craft-spritz"
+        image: "https://hota.com.au/api/img/05c92aac-03d1-0235-0767-bdf54020d78e/dbce3407-b6b4-4f85-ba51-849aa0c9aa33/docs.jpg?v=18bc70147695a2889ca020534eb081b7&w=700&fm=webp"
+        tags:
+          - "workshop"
+          - "crafts"
+          - "food-drink"
+        raw: "**Summer Series: Craft + Spritz** — Fri, 23 Oct 2026 – Fri, 26 Feb 2027. WORKSHOPS. HOTA Gallery Public Program. [Buy Tickets](https://hota.com.au/events/summer-series-craft-spritz/tickets?performanceId=55831)"
+        summary: "Ticketed adult craft sessions with a spritz, running through the summer as part of the gallery's public programme."
+        confidence: "medium"
+      - id: "art/hota-gallery#d11cfd51cc"
+        sourceId: "art/hota-gallery"
+        title: "Sunroom – Lights, Camera, Print!"
+        subcategory: "HOTA Gallery Public Program"
+        occurrence:
+          kind: "single"
+          date: "2027-01-27"
+        status: "scheduled"
+        url: "https://hota.com.au/events/sunroom-lights-camera-print"
+        image: "https://hota.com.au/api/img/05c92aac-03d1-0235-0767-bdf54020d78e/15877de3-3596-4c4e-9061-a35d29041649/docs.jpg?v=1e4c82678b2e23bc7a33abb896d4d56d&w=700&fm=webp"
+        tags:
+          - "workshop"
+          - "printmaking"
+        raw: "**Sunroom – Lights, Camera, Print!** — Wed, 27 Jan 2027. WORKSHOPS. HOTA Gallery Public Program. [Register](https://hota.com.au/events/sunroom-lights-camera-print/tickets?performanceId=56704)"
+        summary: "A Sunroom printmaking session in the gallery, with registration required."
+        confidence: "high"
+      - id: "art/hota-gallery#364838139e"
+        sourceId: "art/hota-gallery"
+        title: "Drop-In, Do Art!!! - Festive Edition"
+        subcategory: "HOTA Gallery Public Programs"
+        occurrence:
+          kind: "run"
+          start: "2026-12-14"
+          end: "2026-12-18"
+        status: "scheduled"
+        url: "https://hota.com.au/events/school-holiday-drop-in-workshops-2026"
+        image: "https://hota.com.au/api/img/05c92aac-03d1-0235-0767-bdf54020d78e/3ba41fc4-d158-4c27-9d6b-d22aba9e058f/docs.jpg?v=21e547c2c396e3d55f4d02e8a6b2a365&w=700&fm=webp"
+        tags:
+          - "drop-in"
+          - "family"
+          - "school-holidays"
+          - "christmas"
+        raw: "**Drop-In, Do Art!!! - Festive Edition** — Mon, 14 Dec 2026 – Fri, 18 Dec 2026. WORKSHOPS · FAMILY. HOTA Gallery Public Programs."
+        summary: "A week of drop-in festive art-making for families at the start of the summer school holidays."
+        confidence: "high"
+    notes: "Read /events?category=exhibitions (6 items) and the gallery public programs under /events?category=workshops (2 pages, 12 items). /events?category=visual-arts returned the same six exhibitions as the exhibitions filter. Skipped from the workshops list: Dumpling Masterclass (a dining class at The Exhibitionist Bar) and AllWays: After the Rain Online Workshop (an online NGA schools programme booked through nga.gov.au). The index prints dates only, no session times or prices; event pages were not opened (16 items, above the dozen-event threshold for enrichment). Experience Gold Coast lists Energies 26 and HOTA Collects: Alchemy as closing 12 Mar 2027; HOTA's own page says 11 Apr and 4 Apr 2027 respectively, and HOTA is recorded here."
+  - sourceId: "art/gallery-one"
+    fetch:
+      ok: true
+      url: "https://gallery-one.com.au/exhibitions/"
+      status: 200
+    events:
+      - id: "art/gallery-one#7046278fc0"
+        sourceId: "art/gallery-one"
+        title: "Summer Exhibition for the Christmas Season"
+        occurrence:
+          kind: "run"
+          start: "2026-12-08"
+          end: "2027-01-31"
+        status: "scheduled"
+        url: "https://gallery-one.com.au/exhibition/summer-exhibition-for-the-christmas-season/"
+        image: "https://gallery-one.com.au/wp-content/uploads/2026/12/DSC05812.jpg"
+        tags:
+          - "exhibition"
+          - "painting"
+          - "christmas"
+        raw: "**Summer Exhibition for the Christmas Season** — Featuring new works by Dean Home, Anita West, Paul Haggith, Anne Smerdon, Michael Whitehead and introducing Corinne Lewis to Gallery One. December 8, 2026 - January 31, 2027"
+        summary: "Gallery One's summer group show of new paintings by Dean Home, Anita West, Paul Haggith, Anne Smerdon, Michael Whitehead and newcomer Corinne Lewis."
+        confidence: "high"
+      - id: "art/gallery-one#e6bf257d44"
+        sourceId: "art/gallery-one"
+        title: "Summer Feature: Kathrin Longhurst – 'Dance with Me'"
+        occurrence:
+          kind: "run"
+          start: "2026-12-12"
+          end: "2027-01-15"
+        status: "scheduled"
+        url: "https://gallery-one.com.au/exhibition/summer-feature-kathrin-longhurst/"
+        image: "https://gallery-one.com.au/wp-content/uploads/2026/09/OntheDescend-web-1.jpg"
+        tags:
+          - "exhibition"
+          - "painting"
+        raw: "**Summer Feature: KATHRIN LONGHURST December 2026 / January 2027** — 'Dance with Me'. December 12, 2026 - January 15, 2027"
+        summary: "Summer feature of new paintings by Kathrin Longhurst under the title 'Dance with Me'."
+        confidence: "high"
+      - id: "art/gallery-one#1893877914"
+        sourceId: "art/gallery-one"
+        title: "Ken Done – Through the decades"
+        occurrence:
+          kind: "run"
+          start: "2026-11-12"
+          end: "2026-12-08"
+        status: "scheduled"
+        url: "https://gallery-one.com.au/exhibition/ken-done-2/"
+        image: "https://gallery-one.com.au/wp-content/uploads/2026/11/Magic-reef-2026.jpg"
+        tags:
+          - "exhibition"
+          - "painting"
+        raw: "**Ken Done** — Through the decades. November 12, 2026 - December 8, 2026. (Site banner: \"Ken Done - Through the decades - Exhibition On Now\")"
+        summary: "Ken Done paintings spanning decades of his career, from 2014 reef pictures to new 2026 work; closes 8 December."
+        confidence: "high"
+    notes: "The /exhibitions/ archive lists titles only, newest first; opened the four most recent exhibition pages for dates (Summer Exhibition, Kathrin Longhurst, Ken Done, Lauren Esplin). Lauren Esplin (29 Sep - 12 Oct 2026) and the March 2026 features are past and not recorded. Page 2 of the archive (older shows) not read. No opening times or events are printed; the gallery is open Mon-Sat 9am-5pm, Sun 10.30am-4pm."
+  - sourceId: "art/anthea-polson-art"
+    fetch:
+      ok: true
+      url: "https://antheapolsonart.com.au/exhibitions/?more-post=upcoming"
+      status: 200
+    events:
+      - id: "art/anthea-polson-art#70a6e3e51f"
+        sourceId: "art/anthea-polson-art"
+        title: "Melissa Egan: Otherworldliness"
+        occurrence:
+          kind: "run"
+          start: "2026-12-05"
+          end: "2026-12-19"
+        status: "scheduled"
+        timesText: "Official opening Saturday 5 December 4 – 6 pm"
+        url: "https://antheapolsonart.com.au/view-exhibitions/?exhibition_id=15820"
+        image: "https://antheapolsonart.com.au/wp-content/uploads/2025/06/exthumb.jpg"
+        tags:
+          - "exhibition"
+          - "painting"
+          - "contemporary"
+        raw: "**Melissa Egan** — *Otherworldliness*. December 5 to December 19, 2026. Official opening Saturday 5 December 4 – 6 pm. [View Media Release](https://antheapolsonart.com.au/otherworldliness/)"
+        summary: "Solo show of new work by Melissa Egan, opening with an evening reception on Saturday 5 December."
+        confidence: "high"
+      - id: "art/anthea-polson-art#4ffbcc95ed"
+        sourceId: "art/anthea-polson-art"
+        title: "Sophie Gralton: The Pausing Of Time"
+        occurrence:
+          kind: "run"
+          start: "2026-12-19"
+          end: "2027-01-08"
+        status: "scheduled"
+        url: "https://antheapolsonart.com.au/view-exhibitions/?exhibition_id=17375"
+        image: "https://antheapolsonart.com.au/wp-content/uploads/2026/04/2026exthumb.jpg"
+        tags:
+          - "exhibition"
+          - "painting"
+        raw: "**Sophie Gralton** — *The Pausing Of Time*. December 19, 2026 - January 8, 2027"
+        summary: "Solo exhibition of Sophie Gralton's paintings across the Christmas and New Year period."
+        confidence: "high"
+      - id: "art/anthea-polson-art#48196b88ac"
+        sourceId: "art/anthea-polson-art"
+        title: "Kirsten Chambers: The Bangalow Diaries"
+        occurrence:
+          kind: "run"
+          start: "2027-01-09"
+          end: "2027-01-23"
+        status: "scheduled"
+        url: "https://antheapolsonart.com.au/view-exhibitions/?exhibition_id=16890"
+        image: "https://antheapolsonart.com.au/wp-content/uploads/2026/01/2026-exthumb-1.jpg"
+        tags:
+          - "exhibition"
+          - "painting"
+        raw: "**Kirsten Chambers** — *The Bangalow Diaries*. January 9, 2027 - January 23, 2027"
+        summary: "Kirsten Chambers shows The Bangalow Diaries, a two-week solo exhibition in January."
+        confidence: "high"
+      - id: "art/anthea-polson-art#6463b6d3b9"
+        sourceId: "art/anthea-polson-art"
+        title: "Samantha Everton: Thirteen - Series Launch"
+        occurrence:
+          kind: "run"
+          start: "2027-01-30"
+          end: "2027-02-13"
+        status: "scheduled"
+        url: "https://antheapolsonart.com.au/view-exhibitions/?exhibition_id=17937"
+        image: "https://antheapolsonart.com.au/wp-content/uploads/2026/01/2026-exthumb-Field-Of-Devotion-90x115cm.jpg"
+        tags:
+          - "exhibition"
+          - "photography"
+        raw: "**Samantha Everton** — *Thirteen - Series Launch*. January 30, 2027 - February 13, 2027"
+        summary: "Launch of Samantha Everton's Thirteen series, previewed at the gallery in October."
+        confidence: "high"
+      - id: "art/anthea-polson-art#93e58cf0dd"
+        sourceId: "art/anthea-polson-art"
+        title: "Martin Edge: New Works"
+        occurrence:
+          kind: "run"
+          start: "2027-02-27"
+          end: "2027-03-13"
+        status: "scheduled"
+        image: "https://antheapolsonart.com.au/wp-content/uploads/2025/11/2027-exthumb-1.jpg"
+        tags:
+          - "exhibition"
+        raw: "**Martin Edge** — *New Works*. February 27, 2027 - March 13, 2027"
+        summary: "Exhibition of new works by Martin Edge."
+        confidence: "high"
+      - id: "art/anthea-polson-art#b761de4938"
+        sourceId: "art/anthea-polson-art"
+        title: "Kate Douglas: Shelter From The Storm"
+        occurrence:
+          kind: "run"
+          start: "2027-02-27"
+          end: "2027-03-13"
+        status: "scheduled"
+        url: "https://antheapolsonart.com.au/view-exhibitions/?exhibition_id=16627"
+        image: "https://antheapolsonart.com.au/wp-content/uploads/2025/11/2027-exthumb.jpg"
+        tags:
+          - "exhibition"
+        raw: "**Kate Douglas** — *Shelter From The Storm*. February 27, 2027 - March 13, 2027"
+        summary: "Kate Douglas's exhibition Shelter From The Storm, running alongside Martin Edge."
+        confidence: "high"
+    notes: "Homepage carousel (Melissa Egan) and /exhibitions/?more-post=upcoming read. The Current/Upcoming/Past tabs are client-side; the HTML carries all of them, listed by month. Martin Edge \"New Works\" has no View Exhibition link on the page, so no url recorded."
+  - sourceId: "art/david-hart-galleries"
+    fetch:
+      ok: false
+      url: "https://davidhart.com.au/"
+      status: 403
+      error: "Cloudflare \"Just a moment\" challenge to curl (browser user-agent) and to WebFetch"
+    events: []
+    notes: "Still behind a Cloudflare challenge for every fetcher tried. Not harvestable as catalogued; consider dropping or finding an alternative listing."
+  - sourceId: "art/19-karen"
+    fetch:
+      ok: true
+      url: "https://www.19karen.com.au/exhibitions/"
+      status: 200
+    events:
+      - id: "art/19-karen#33c4632b1d"
+        sourceId: "art/19-karen"
+        title: "Brian Cirmo: 'Easily Amused' Solo Show"
+        occurrence:
+          kind: "undated"
+          note: "NOW SHOWING (no dates given)"
+        status: "scheduled"
+        url: "https://www.19karen.com.au/artists/brian-cirmo-usa/"
+        tags:
+          - "exhibition"
+          - "painting"
+          - "contemporary"
+        raw: "**'EASILY AMUSED' Solo Show Brian Cirmo** — NOW SHOWING. 14 new works by internationally acclaimed US artist Brian Cirmo have landed at 19 Karen. The artist states, \"Easily Amused continues my exploration of the ordinary moments, gestures, and encounters that shape our understanding of ourselves and the world around us...\""
+        summary: "Fourteen new paintings by US artist Brian Cirmo about ordinary moments and gestures; on show now, no closing date given."
+        confidence: "medium"
+      - id: "art/19-karen#b37fa0e037"
+        sourceId: "art/19-karen"
+        title: "STRIPES Australian and International Group Show"
+        occurrence:
+          kind: "run"
+          start: "2026-12-10"
+          end: "2027-01-31"
+        status: "scheduled"
+        url: "https://www.19karen.com.au/exhibitions/stripes-australian-and-international-group-show/"
+        image: "https://www.19karen.com.au/wp-content/uploads/2026/10/STRIPES-BANNER.png"
+        tags:
+          - "exhibition"
+          - "contemporary"
+        raw: "**STRIPES Australian and International Group Show** — December 10th, 2026 - January 31st, 2027. Amber Kingi’s curatorial debut brings together Australian and International artists exploring the idea of STRIPES through their own distinct perspectives. Featuring: Christina Gcshwantner, Vienna | Emma Young, Aus | Glendon Cordell, Aus | Jose Ramon Lozano, Spain | Marina Gonzalez Eme, Spain | Mellissa Read-Devine, Aus | Tracie Bertram, Aus. Please note: There will be no opening event."
+        summary: "Amber Kingi's curatorial debut: seven Australian and international artists take on stripes. No opening night; drop in any time."
+        confidence: "high"
+      - id: "art/19-karen#a8260b1cd4"
+        sourceId: "art/19-karen"
+        title: "Ryuzo Kojima – Featured Artist, Gallery 2"
+        occurrence:
+          kind: "undated"
+          note: "FEATURED ARTIST NOW SHOWING IN GALLERY 2 (no dates given)"
+        status: "scheduled"
+        url: "https://www.19karen.com.au/artists/ryuzo-kojima/"
+        tags:
+          - "exhibition"
+          - "contemporary"
+        raw: "**FEATURED ARTIST NOW SHOWING IN GALLERY 2** — Ryuzo Kojima - Japan. Ryuzo Kojima is a Japanese mixed-media artist. He has exhibited his unique and peculiar mixed media work prolifically throughout Tokyo. Through his pieces, Kojima highlights the poignant interactions between nature and humans."
+        summary: "Tokyo mixed-media artist Ryuzo Kojima, whose work is about the meeting of nature and people, in Gallery 2."
+        confidence: "medium"
+    notes: "Read the homepage (NOW SHOWING / COMING SOON panels), /exhibitions/ (Current & Upcoming) and the Stripes exhibition page. /category/events/ has nothing newer than the \"IN TIME\" opening night of 25 March 2026. The two shows now hanging carry no dates on the site, so they are recorded as undated. The Creative Salon art trail stop on Sun 13 Dec is recorded under art/whats-on-gold-coast-arts-culture. Address printed on /exhibitions/: 19 Karen Ave, Mermaid Beach QLD 4218 (catalogue omits it)."
+  - sourceId: "art/alow-gallery"
+    fetch:
+      ok: true
+      url: "https://www.alowgallery.com.au/exhibitions-1"
+      status: 200
+    events: []
+    notes: "The events calendar still lists nothing newer than \"HOME\" (Abbey McCulloch, 1-14 Nov 2025). Nothing current or upcoming; looks dormant as an exhibition space."
+  - sourceId: "art/mint-art-house"
+    fetch:
+      ok: true
+      url: "https://www.mintarthouse.com/events"
+      status: 200
+    events:
+      - id: "art/mint-art-house#f3276f5e5d"
+        sourceId: "art/mint-art-house"
+        title: "ELSEWHERE/HERE Group Exhibition"
+        occurrence:
+          kind: "run"
+          start: "2026-12-05"
+          end: "2026-12-19"
+        status: "scheduled"
+        timesText: "Opening Night: Saturday 5 December, 5 - 9pm. Exhibition Open Hours: Saturday 12 + 19 December, 10am - 2pm"
+        url: "https://www.mintarthouse.com/events/elsewherehere-group-exhibition"
+        image: "https://images.squarespace-cdn.com/content/v1/641be7275f751716d70e2549/1792462624701-UMTL56LL7CRC6QYVLP6U/Iggy+Show.png"
+        tags:
+          - "exhibition"
+          - "contemporary"
+        raw: "**ELSEWHERE/HERE Group Exhibition** — Saturday 5 December 2026, 5:00 pm – 9:00 pm.
+
+
+          Elsewhere / Here brings together six artists whose work explores the places we carry within us, and how the there and the then continue to shape the here and now.
+
+
+          Featuring Cristian Frost · Constanza · Ju Ferreira · Mincho · Ignacio Marin · Sam Suttie
+
+
+          Opening Night: Saturday 5 December | 5 - 9pm
+
+          Exhibition Open Hours: Saturday 12 + 19 December | 10am - 2pm"
+        summary: "Six artists on memory, belonging and the places we carry with us; opening night Sat 5 Dec, then open two Saturday mornings."
+        confidence: "high"
+      - id: "art/mint-art-house#75eb3a44ed"
+        sourceId: "art/mint-art-house"
+        title: "Christmas Art Market | Open Day at Mint Art House"
+        occurrence:
+          kind: "single"
+          date: "2026-12-12"
+          startTime: "12:00"
+          endTime: "16:00"
+        status: "scheduled"
+        url: "https://www.mintarthouse.com/events/christmas-art-market-open-day-at-mint-art-house"
+        image: "https://images.squarespace-cdn.com/content/v1/641be7275f751716d70e2549/1792468140847-KN0Y9QWB0HWHTBYV0SR4/TGAM_MINT_Oct2025_23.jpg"
+        price:
+          free: true
+          text: "Free Entry | All Welcome"
+        tags:
+          - "christmas"
+          - "market"
+          - "open-studios"
+          - "free-entry"
+        raw: "**Christmas Art Market | Open Day at Mint Art House** — Saturday 12 December 2026, 12:00 pm – 4:00 pm.
+
+
+          Join us for our Christmas Art Market at 87 West Burleigh Rd, Burleigh Heads in conjunction with our neighbours The Craft Parlour and Dirty Hands studios. There will be prints, cards, ceramics, textiles and original pieces for sale. Free Entry | All Welcome"
+        summary: "Open studios and Christmas art market with neighbours The Craft Parlour and Dirty Hands: prints, cards, ceramics and textiles by resident artists."
+        confidence: "high"
+      - id: "art/mint-art-house#0b529ceca0"
+        sourceId: "art/mint-art-house"
+        title: "Poetry Night - 4 February"
+        occurrence:
+          kind: "single"
+          date: "2027-02-04"
+          startTime: "18:00"
+          endTime: "19:00"
+        status: "scheduled"
+        url: "https://www.mintarthouse.com/events/poetry-night-4-february"
+        image: "https://images.squarespace-cdn.com/content/v1/641be7275f751716d70e2549/1796343607767-RGBGSCTG6Y9PQJRS3NLK/FEB+27.png"
+        tags:
+          - "poetry"
+          - "open-mic"
+          - "booking-required"
+        raw: "**Poetry Night - 4 February** — Thursday 4 February 2027, 6:00 pm – 7:00 pm.
+
+
+          Join us for an intimate evening of open mic poetry followed by spoken performance by our February feature, Denis Tadayo. [Book Tickets here](https://www.mintarthouse.com/shop/p/poetry-night-thursday-4-february)"
+        summary: "Monthly open-mic poetry evening, with carpenter-poet Denis Tadayo as the featured reader."
+        confidence: "high"
+      - id: "art/mint-art-house#8739cf87e2"
+        sourceId: "art/mint-art-house"
+        title: "Poetry Night - 4 March"
+        occurrence:
+          kind: "single"
+          date: "2027-03-04"
+          startTime: "18:00"
+          endTime: "20:00"
+        status: "scheduled"
+        url: "https://www.mintarthouse.com/events/poetry-night-4-march"
+        image: "https://images.squarespace-cdn.com/content/v1/641be7275f751716d70e2549/1796343909247-QK573PXO3VZM4M0B3HM7/MAR+27.png"
+        tags:
+          - "poetry"
+          - "open-mic"
+          - "booking-required"
+        raw: "**Poetry Night - 4 March** — Thursday 4 March 2027, 6:00 pm – 8:00 pm.
+
+
+          Join us for an intimate evening of open mic poetry followed by spoken performance by our February feature, Chris Roberts-Thomson. [Book tickets here](https://www.mintarthouse.com/shop/p/poetry-night-thursday-4-march)"
+        summary: "Open-mic poetry night featuring Tweed Valley spoken-word newcomer Chris Roberts-Thomson (Foolish Genius)."
+        confidence: "high"
+    notes: "Squarespace events list read; upcoming items recorded, past ones (e.g. Manna Magazine launch, 2 Dec) left out. The March poetry-night blurb calls its poet \"our February feature\"; copied as printed."
+  - sourceId: "art/the-hive-art-gallery"
+    fetch:
+      ok: true
+      url: "https://www.thehiveartgallery.com.au/exhibitions"
+      status: 200
+    events:
+      - id: "art/the-hive-art-gallery#51cd838713"
+        sourceId: "art/the-hive-art-gallery"
+        title: "Inspired By Nature, Kingscliff, NSW"
+        occurrence:
+          kind: "run"
+          start: "2026-11-14"
+          end: "2027-02-04"
+        status: "scheduled"
+        timesText: "OPENING HOURS NSW Time: Mon, Thurs, Fri 9-3pm, Wed & Sat 10-12noon"
+        venue:
+          name: "St James Church Hall"
+          area: "Kingscliff"
+          address:
+            street: "41 Pearl St"
+            locality: "Kingscliff"
+            country: "Australia"
+        url: "https://www.thehiveartgallery.com.au/exhibitions/inspired-by-nature-kingscliff"
+        image: "https://images.squarespace-cdn.com/content/v1/5f472ca88b9cf805f89eaef3/6a99b41d-2b0b-45a5-a053-cba846c31c74/Invitation+No+QR.jpg"
+        tags:
+          - "exhibition"
+          - "painting"
+          - "nature"
+        raw: "**Inspired By Nature, Kingscliff, NSW**
+
+
+          OPENING HOURS NSW Time: Mon, Thurs, Fri 9-3pm, Wed & Sat 10-12noon
+
+          Location: St James Church Hall, 41 Pearl St, Kingscliff, NSW
+
+          Exhibition Dates: 14 November 2026 - 4 February 2027
+
+
+          INSPIRED BY NATURE : A group exhibition featuring artists from Anna Mason’s Nature Studio Australian Collective, alongside talented local Gold Coast and Northern Rivers artists."
+        summary: "Botanical art, landscape and still life from Anna Mason's Nature Studio collective and local artists, in a Kingscliff church hall over summer."
+        confidence: "high"
+    notes: "Exhibitions are blog posts; opened the two newest. \"Living on the Gold Coast\" ran 17 Oct - 3 Nov 2026 and is past. The site footer and JSON-LD now give the address as 23/5 Coghill Drive, Currumbin Waters QLD 4223 (the catalogue says Currumbin and has no street address). Workshops and kids-class pages were not read."
+  - sourceId: "art/dust-temple"
+    fetch:
+      ok: false
+      url: "https://www.dusttemple.com.au/whats-on"
+      status: 200
+      error: "calendar is client-rendered (\"Loading events…\"); the HTML and its JS bundles carry no event data"
+    events: []
+    notes: "Page answers 200 but events load from a backend API at runtime; a plain fetch gets none. WebSearch was unavailable this run, so the Humanitix/Eventbrite fallback in the hint could not be followed. Needs a structured route (feed or ticketing organiser page) added in stage 1."
+  - sourceId: "art/rqas-gold-coast"
+    fetch:
+      ok: true
+      url: "https://rqasgoldcoast.com/whats-on/"
+      status: 200
+    events:
+      - id: "art/rqas-gold-coast#8a954d2152"
+        sourceId: "art/rqas-gold-coast"
+        title: "Monthly Exhibition: Where We Live – from the Gold Coast to the Scenic Rim"
+        occurrence:
+          kind: "run"
+          start: "2026-11-28"
+          end: "2027-01-29"
+        status: "scheduled"
+        timesText: "Gallery open Monday – Sunday 9:00 am – 2:00 pm"
+        url: "https://rqasgoldcoast.com/monthly-exhibits/"
+        tags:
+          - "exhibition"
+          - "painting"
+          - "community"
+        raw: "**December 2026 Theme: Where We Live - from the Gold Coast to the Scenic Rim** - Fri 27 & Sat 28 November [change-over]. Our monthly exhibitions have both a themed and non-themed section. February: Non Theme, change-over Fri 29 & Sat 30 January."
+        summary: "Members' monthly exhibition on the theme of where we live, from the Gold Coast to the Scenic Rim, hanging over the summer."
+        confidence: "medium"
+      - id: "art/rqas-gold-coast#a2d49f2f73"
+        sourceId: "art/rqas-gold-coast"
+        title: "Monthly Exhibition: February (Non Theme)"
+        occurrence:
+          kind: "run"
+          start: "2027-01-30"
+          end: "2027-03-05"
+        status: "scheduled"
+        timesText: "Gallery open Monday – Sunday 9:00 am – 2:00 pm"
+        url: "https://rqasgoldcoast.com/monthly-exhibits/"
+        tags:
+          - "exhibition"
+          - "painting"
+          - "community"
+        raw: "**February — Non Theme** — change-over Fri 29 & Sat 30 January. Opening & Prizes: Sunday - 3:00 pm. Next change-over (March, \"Colour - from monochrome to colour\"): Fri 5 & Sat 6 March."
+        summary: "February members' exhibition with no set theme, opening with prizes on the Sunday after change-over."
+        confidence: "medium"
+      - id: "art/rqas-gold-coast#ecae5d35f5"
+        sourceId: "art/rqas-gold-coast"
+        title: "Watercolour Foundations - Part 3 with Annette Raff"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+          startTime: "09:15"
+          endTime: "16:15"
+        status: "scheduled"
+        url: "https://www.eventbrite.com.au/e/watercolour-foundations-beginners-workshop-part-3-tickets-2003902099122"
+        price:
+          free: false
+          text: "7 Hrs $130"
+          min: 130
+          max: 130
+          currency: "AUD"
+        tags:
+          - "workshop"
+          - "painting"
+          - "booking-required"
+        raw: "**Sun 5 Dec** 9:15 am-4:15 pm — Annette Raff — Watercolour Foundations - Part 3. Building on watercolour fundamentals, refining skills and developing techniques. Not suitable for complete beginners. Bookings: Via Eventbrite. 7 Hrs $130"
+        summary: "One-day watercolour workshop with Annette Raff building on the fundamentals; not for complete beginners."
+        confidence: "medium"
+      - id: "art/rqas-gold-coast#c8ec0bfffd"
+        sourceId: "art/rqas-gold-coast"
+        title: "Xmas Pottery Workshop with Wendy Lane (Lil Miss Potty Mouth)"
+        occurrence:
+          kind: "single"
+          date: "2026-12-20"
+          startTime: "13:00"
+          endTime: "17:30"
+        status: "scheduled"
+        price:
+          free: false
+          text: "4 Hrs $?"
+        tags:
+          - "workshop"
+          - "christmas"
+          - "crafts"
+          - "hands-on"
+        raw: "**Sun 20 Dec** 1:00-5:30 pm — Wendy Lane — Lil Miss Potty Mouth — Xmas Pottery Workshop — 4 Hrs $?"
+        summary: "Christmas pottery workshop with Wendy Lane of Lil Miss Potty Mouth; price not yet published."
+        confidence: "medium"
+      - id: "art/rqas-gold-coast#0f7650b51c"
+        sourceId: "art/rqas-gold-coast"
+        title: "Art in the Park"
+        occurrence:
+          kind: "recurring"
+          pattern: "Held quarterly - 14 Feb 2027; 9 May 2027; 8 Aug 2027; 14 Nov 2027"
+          start: "2027-02-14"
+          end: "2027-11-14"
+          startTime: "08:00"
+        status: "scheduled"
+        timesText: "8 am - 12 pm"
+        url: "https://rqasgoldcoast.com/art-in-the-park/"
+        tags:
+          - "market"
+          - "outdoor"
+          - "community"
+        raw: "**ART IN THE PARK** — Art in The Park is located out the front of the Royal Queensland Art Society on the green space. Members have a variety of Art works that they sell to the public. The next Art in the Park will run on 14 February 2027, 8 am - 12 pm. Dates for 2027: 14 Feb 2027, 9 May 2027, 8 Aug 2027, 14 Nov 2027"
+        summary: "Quarterly outdoor art sale by RQAS members on the green in front of the Broadbeach gallery."
+        confidence: "high"
+    notes: "Read /whats-on/, /monthly-exhibits/, /workshops/ and /art-in-the-park/. The workshops table prints \"Sun 5 Dec\" for Annette Raff; 5 Dec 2026 is a Saturday and the linked Eventbrite page gives Sat 5 Dec 2026 09:15 +10:00, so that date is used. Monthly exhibitions run between the change-over dates in the /monthly-exhibits/ table (December theme hung Fri 27 / Sat 28 Nov; next change-over Fri 29 / Sat 30 Jan 2027); run ends are derived from those change-overs. Daily classes and the members' Art Fresco group are not listed as events."
+  - sourceId: "art/kirra-hill-community-cultural-centre"
+    fetch:
+      ok: true
+      url: "https://www.goldcoast.qld.gov.au/Services/Venues-facilities/Community-centres/Kirra-Hill-Community-Cultural-Centre"
+      status: 200
+    events: []
+    notes: "Council page and its Art Gallery sub-page (.../Kirra-Hill-Community-Cultural-Centre-Art-Gallery) describe the hire gallery (two- or four-week community exhibitions, Mon-Fri 9am-4.30pm) but list no current shows; the What's On PDF brochure was not read. No Kirra Hill exhibitions appeared on What's On Gold Coast's Arts & culture listing this run. Low-yield; candidate to fold into the council listing."
+  - sourceId: "art/tweed-regional-gallery"
+    fetch:
+      ok: true
+      url: "https://gallery.tweed.nsw.gov.au/whats-on/exhibitions"
+      status: 200
+    events:
+      - id: "art/tweed-regional-gallery#a222712dee"
+        sourceId: "art/tweed-regional-gallery"
+        title: "Mirror-view: Artists by Artists"
+        occurrence:
+          kind: "run"
+          start: "2025-11-07"
+          end: "2026-12-06"
+        status: "scheduled"
+        url: "https://gallery.tweed.nsw.gov.au/whats-on/exhibitions/mirror-view-artists-by-artists"
+        image: "https://gallery.tweed.nsw.gov.au/files/assets/gallery/v/3/images/whatson/exhibitions/quilty_olley.jpg"
+        tags:
+          - "exhibition"
+          - "permanent-collection"
+          - "painting"
+        raw: "**Mirror-view: Artists by Artists** — 7 November 2025 – 6 December 2026. Portraits drawn mainly from the gallery's collection, with artists as both subjects and portrait makers."
+        summary: "Last days of a collection show of portraits in which artists are both the sitters and the painters; closes 6 December."
+        confidence: "high"
+      - id: "art/tweed-regional-gallery#11f7dba5db"
+        sourceId: "art/tweed-regional-gallery"
+        title: "Margaret Olley: Shapes of Stillness"
+        occurrence:
+          kind: "run"
+          start: "2026-09-18"
+          end: "2027-03-07"
+        status: "scheduled"
+        url: "https://gallery.tweed.nsw.gov.au/whats-on/exhibitions/shapes-of-stillness-margaret-olley"
+        image: "https://gallery.tweed.nsw.gov.au/files/assets/gallery/v/2/images/whatson/exhibitions/margaret-olley_shapes-of-stillness.jpg"
+        tags:
+          - "exhibition"
+          - "painting"
+        raw: "**Margaret Olley: Shapes of Stillness** — 18 September 2026 – 7 March 2027. Olley's still lifes are shown alongside Morandi's work, highlighting shared beauty and artistic influence."
+        summary: "Margaret Olley's still lifes hung beside Giorgio Morandi's, tracing what the two painters share."
+        confidence: "high"
+      - id: "art/tweed-regional-gallery#ce228fb378"
+        sourceId: "art/tweed-regional-gallery"
+        title: "Sharing the National Collection"
+        occurrence:
+          kind: "run"
+          start: "2026-09-18"
+          end: "2027-03-07"
+        status: "scheduled"
+        url: "https://gallery.tweed.nsw.gov.au/whats-on/exhibitions/olley-morandi-sharing-national-collection"
+        image: "https://gallery.tweed.nsw.gov.au/files/assets/gallery/v/1/images/whatson/exhibitions/margaret-olley-morning-interior-detail.jpg"
+        tags:
+          - "exhibition"
+          - "painting"
+        raw: "**Sharing the National Collection** — 18 September 2026 – 7 March 2027. Four well-known works from the National Gallery, including Olley's *Morning Interior*, on display at the gallery until 2029."
+        summary: "Four loans from the National Gallery of Australia, including Olley's Morning Interior."
+        confidence: "high"
+      - id: "art/tweed-regional-gallery#7fe65e725f"
+        sourceId: "art/tweed-regional-gallery"
+        title: "Michael Cook: Majority Rule"
+        occurrence:
+          kind: "run"
+          start: "2026-10-30"
+          end: "2027-03-27"
+        status: "scheduled"
+        url: "https://gallery.tweed.nsw.gov.au/whats-on/exhibitions/majority-rule"
+        image: "https://gallery.tweed.nsw.gov.au/files/assets/gallery/v/1/images/whatson/exhibitions/michael-cook-majority-rule-bus.jpg"
+        tags:
+          - "exhibition"
+          - "photography"
+          - "contemporary"
+        raw: "**Majority Rule** (Michael Cook) — 30 October 2026 – 27 March 2027. Imagines an Australia with an Indigenous majority, inviting reflection on identity, power and social structures."
+        summary: "Michael Cook imagines an Australia with an Indigenous majority, inviting questions about identity and power."
+        confidence: "high"
+      - id: "art/tweed-regional-gallery#ef1e903876"
+        sourceId: "art/tweed-regional-gallery"
+        title: "Kinza Larmor: Attend the Weather"
+        occurrence:
+          kind: "run"
+          start: "2026-11-27"
+          end: "2027-02-21"
+        status: "scheduled"
+        url: "https://gallery.tweed.nsw.gov.au/whats-on/exhibitions/attend-the-weather"
+        image: "https://gallery.tweed.nsw.gov.au/files/assets/gallery/v/1/images/whatson/exhibitions/attend-the-weather-kinza-larmor-larmor-monolith.jpg"
+        tags:
+          - "exhibition"
+          - "painting"
+          - "contemporary"
+        raw: "**Attend the Weather** (Kinza Larmor) — 27 November 2026 – 21 February 2027. Abstract works that explore natural and built environments, shaped by memory, erosion and time."
+        summary: "Abstract works by Kinza Larmor on natural and built environments, memory and erosion."
+        confidence: "high"
+      - id: "art/tweed-regional-gallery#300518a48b"
+        sourceId: "art/tweed-regional-gallery"
+        title: "Brendan Kelly: The Drink"
+        occurrence:
+          kind: "run"
+          start: "2026-11-27"
+          end: "2027-02-28"
+        status: "scheduled"
+        url: "https://gallery.tweed.nsw.gov.au/whats-on/exhibitions/the-drink"
+        image: "https://gallery.tweed.nsw.gov.au/files/assets/gallery/v/1/images/whatson/exhibitions/the-drink-brendan-kelly-six-oclock-swill.jpg"
+        tags:
+          - "exhibition"
+          - "painting"
+        raw: "**The Drink** (Brendan Kelly) — 27 November 2026 – 28 February 2027. A vivid, dreamlike exploration of different states of intoxication, both literal and emotional, by a regional artist."
+        summary: "Regional artist Brendan Kelly's dreamlike pictures of intoxication, literal and emotional."
+        confidence: "high"
+      - id: "art/tweed-regional-gallery#d474fffc03"
+        sourceId: "art/tweed-regional-gallery"
+        title: "Beautiful Tensions: Gray Street Workshop celebrates forty years"
+        occurrence:
+          kind: "run"
+          start: "2026-11-28"
+          end: "2027-02-21"
+        status: "scheduled"
+        url: "https://gallery.tweed.nsw.gov.au/whats-on/exhibitions/beautiful-tensions"
+        image: "https://gallery.tweed.nsw.gov.au/files/assets/gallery/v/1/images/whatson/exhibitions/beautiful-tensions-jess-dare-undoing.jpg"
+        tags:
+          - "exhibition"
+          - "crafts"
+          - "tour"
+        raw: "**Beautiful Tensions** — 28 November 2026 – 21 February 2027. Gray Street Workshop celebrates forty years. A playful and poignant show about the value of making and the meaning objects can carry, with work by Jess Dare, Lisa Furno, Sue Lorraine and Catherine Truman."
+        summary: "JamFactory touring exhibition marking forty years of Gray Street Workshop, with work by Jess Dare, Lisa Furno, Sue Lorraine and Catherine Truman."
+        confidence: "high"
+      - id: "art/tweed-regional-gallery#cefbdf911f"
+        sourceId: "art/tweed-regional-gallery"
+        title: "Emily Imeson: Eating Light, Becoming Soil"
+        occurrence:
+          kind: "run"
+          start: "2027-02-05"
+          end: "2027-05-16"
+        status: "scheduled"
+        url: "https://gallery.tweed.nsw.gov.au/whats-on/exhibitions/eating-light-becoming-soil"
+        image: "https://gallery.tweed.nsw.gov.au/files/assets/gallery/v/1/images/whatson/exhibitions/eating-light-becoming-soil-emily-imeson-the-discard-and-the-ferment.jpg"
+        tags:
+          - "exhibition"
+          - "painting"
+          - "nature"
+        raw: "**Eating Light, Becoming Soil** (Emily Imeson) — 5 February 2027 – 16 May 2027. An invitation to rethink how we map, relate to and engage with land and landscape painting, through ecological processes and circular systems."
+        summary: "Emily Imeson rethinks landscape painting through ecological processes and circular systems."
+        confidence: "high"
+      - id: "art/tweed-regional-gallery#1712405817"
+        sourceId: "art/tweed-regional-gallery"
+        title: "Drop in & Draw with Zion Levy Stewart"
+        occurrence:
+          kind: "single"
+          date: "2026-12-04"
+          startTime: "11:00"
+          endTime: "12:00"
+        status: "scheduled"
+        image: "https://gallery.tweed.nsw.gov.au/files/assets/gallery/v/1/images/whatson/activities-and-events/drop-in-and-draw-zion-levy-stewart.jpg"
+        price:
+          free: true
+          text: "FREE"
+        tags:
+          - "drawing"
+          - "drop-in"
+          - "accessible"
+          - "free-entry"
+        raw: "**Drop in & Draw with Zion Levy Stewart** — Friday 4 December 2026, 11:00 AM - 12:00 PM. FREE. A drop-in drawing session in the Gallery foyer with guest artist Zion Levy Stewart, marking International Day of People with Disability."
+        summary: "Free drop-in drawing in the gallery foyer with guest artist Zion Levy Stewart, for International Day of People with Disability."
+        confidence: "high"
+      - id: "art/tweed-regional-gallery#cfc727eb31"
+        sourceId: "art/tweed-regional-gallery"
+        title: "IDPWD Artmaking session"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+          startTime: "14:00"
+          endTime: "15:30"
+        status: "scheduled"
+        url: "https://events.humanitix.com/idpwd-gallery-workshop"
+        image: "https://gallery.tweed.nsw.gov.au/files/assets/gallery/v/1/images/whatson/activities-and-events/artmaking-paint-palette.jpg"
+        price:
+          free: true
+          text: "FREE"
+        tags:
+          - "workshop"
+          - "accessible"
+          - "booking-required"
+          - "free-entry"
+        raw: "**IDPWD Artmaking session** — Saturday 5 December 2026, 2:00 PM - 3:30 PM. FREE. A relaxed artmaking session designed by and for people with disability, held in the Frances Mills Education Workshop. Bookings are essential."
+        summary: "Relaxed art-making session designed by and for people with disability; free, bookings essential."
+        confidence: "high"
+      - id: "art/tweed-regional-gallery#1e16cc8224"
+        sourceId: "art/tweed-regional-gallery"
+        title: "Murwillumbah Philharmonic Choir"
+        occurrence:
+          kind: "single"
+          date: "2026-12-13"
+          startTime: "11:45"
+          endTime: "12:45"
+        status: "scheduled"
+        image: "https://gallery.tweed.nsw.gov.au/files/assets/gallery/v/1/images/whatson/activities-and-events/philharmonic-orchestra-carols-2026.jpg"
+        price:
+          free: true
+          text: "FREE"
+        tags:
+          - "christmas"
+          - "live-music"
+          - "free-entry"
+        raw: "**Murwillumbah Philharmonic Choir** — Sunday 13 December 2026, 11:45 AM - 12:45 PM. FREE. A Christmas carol performance by the choir in the Gallery foyer. No bookings are required."
+        summary: "Free Christmas carols from the Murwillumbah Philharmonic Choir in the gallery foyer."
+        confidence: "high"
+      - id: "art/tweed-regional-gallery#e6ba4778f9"
+        sourceId: "art/tweed-regional-gallery"
+        title: "Artmaking for Everyone"
+        occurrence:
+          kind: "run"
+          start: "2026-12-12"
+          end: "2027-02-14"
+        status: "scheduled"
+        timesText: "10 am – 4 pm"
+        image: "https://gallery.tweed.nsw.gov.au/files/assets/gallery/v/1/images/whatson/activities-and-events/girl-creating-art-with-dad.jpg"
+        price:
+          free: true
+          text: "FREE"
+        tags:
+          - "family"
+          - "drop-in"
+          - "school-holidays"
+          - "free-entry"
+        raw: "**Artmaking for Everyone** — Saturday 12 December 2026 – Sunday 14 February 2027, 10 am – 4 pm. FREE. Join us in the Gallery Foyer this summer for free family-fun artmaking activities inspired by exhibitions on display. No bookings required."
+        summary: "Free summer art-making for families in the gallery foyer, inspired by the exhibitions; no booking needed."
+        confidence: "high"
+      - id: "art/tweed-regional-gallery#d668ce6aff"
+        sourceId: "art/tweed-regional-gallery"
+        title: "Art Maker: Mask Play with Lisa Furno"
+        occurrence:
+          kind: "single"
+          date: "2027-01-22"
+          startTime: "10:30"
+          endTime: "12:30"
+        status: "scheduled"
+        url: "https://events.humanitix.com/am-mp-lf"
+        image: "https://gallery.tweed.nsw.gov.au/files/assets/gallery/v/1/images/whatson/activities-and-events/art-maker-mask-play-lisa-furno.jpg"
+        price:
+          free: false
+          text: "$25 + booking fee"
+          min: 25
+          max: 25
+          currency: "AUD"
+        tags:
+          - "workshop"
+          - "kids"
+          - "school-holidays"
+          - "booking-required"
+        raw: "**Art Maker: Mask Play with Lisa Furno** — Friday 22 January 2027, 10:30 AM - 12:30 PM. $25 + booking fee. \"Join Gray Street Workshop artist Lisa Furno for a mask making workshop using recycled materials.\""
+        summary: "School-holiday mask-making from recycled materials with Gray Street Workshop artist Lisa Furno; masks are worn, animated and photographed."
+        confidence: "high"
+      - id: "art/tweed-regional-gallery#9ae1068b68"
+        sourceId: "art/tweed-regional-gallery"
+        title: "Shapes of Stillness Ceramics Workshop with Kat Shapiro Wood"
+        occurrence:
+          kind: "run"
+          start: "2027-03-06"
+          end: "2027-03-07"
+        status: "scheduled"
+        timesText: "Saturday 6 and Sunday 7 March 2027, 10:00 AM - 4:00 PM both days"
+        url: "https://events.humanitix.com/sos-ks"
+        image: "https://gallery.tweed.nsw.gov.au/files/assets/gallery/v/1/images/whatson/activities-and-events/shapes-of-stillness-kat-shapiro-wood.jpg"
+        price:
+          free: false
+          text: "Cost: $360"
+          min: 360
+          max: 360
+          currency: "AUD"
+        tags:
+          - "workshop"
+          - "crafts"
+          - "booking-required"
+          - "multi-day"
+        raw: "**Shapes of Stillness Ceramics Workshop with Kat Shapiro Wood** — Saturday 6 March 2027 and Sunday 7 March 2027, 10:00 AM - 4:00 PM. Cost: $360. A two-day hand-building clay workshop inspired by Giorgio Morandi's quiet forms and colours. Places are limited and bookings are essential."
+        summary: "Two-day hand-built ceramics workshop inspired by Morandi's still-life forms, linked to the Olley exhibition."
+        confidence: "high"
+      - id: "art/tweed-regional-gallery#9106aa9593"
+        sourceId: "art/tweed-regional-gallery"
+        title: "Artists by Artists: Monthly Portrait Sessions"
+        occurrence:
+          kind: "undated"
+          note: "2027 dates coming soon"
+        status: "scheduled"
+        tags:
+          - "painting"
+          - "drawing"
+        raw: "**Artists by Artists: Monthly Portrait Sessions** — 2027 dates coming soon. Anne Smerdon hosts relaxed monthly portrait painting sessions where artists work from a live sitter; each session includes a 3-hour pose."
+        summary: "Monthly portrait-painting sessions from a live sitter, hosted by Anne Smerdon; 2027 dates not yet announced."
+        confidence: "medium"
+    notes: "Read via WebFetch (curl gets an Akamai 403). Also read /whats-on/activities-events/workshops-openings-events and /children-families. Times are NSW local (AEDT, UTC+11:00 in summer) as printed. Past items (Summer Exhibitions Opening 27 Nov, Gallery Playdates 2 Dec) not recorded. Exhibitions page shows no price beyond a \"Free\" filter, so price is left off exhibitions. The catalogue hint lists only three summer exhibitions; the page now has eight."
+  - sourceId: "art/tweed-regional-museum"
+    fetch:
+      ok: true
+      url: "https://museum.tweed.nsw.gov.au/whats-on/exhibitions"
+      status: 200
+    events:
+      - id: "art/tweed-regional-museum#5f8609dd1a"
+        sourceId: "art/tweed-regional-museum"
+        title: "BIRDS"
+        occurrence:
+          kind: "run"
+          start: "2026-12-15"
+          end: "2027-05-15"
+        status: "scheduled"
+        url: "https://museum.tweed.nsw.gov.au/whats-on/exhibitions/birds"
+        image: "https://museum.tweed.nsw.gov.au/files/assets/museum/v/2/images/whats-on/exhibitions/birds-postcard.jpg?dimension=largethumbnail&w=480&h=316"
+        tags:
+          - "exhibition"
+          - "nature"
+          - "wildlife"
+          - "heritage"
+        raw: "**BIRDS** — 15 December 2026 – 15 May 2027. A major exhibition, developed with Tweed Shire Council's Conservation Team, covering birds through science, conservation, art, and untold stories."
+        summary: "Major new exhibition about birds of the Tweed through science, conservation, art and local stories, opening when the museum reopens."
+        confidence: "high"
+      - id: "art/tweed-regional-museum#6c347a9844"
+        sourceId: "art/tweed-regional-museum"
+        title: "Land | Life | Culture"
+        occurrence:
+          kind: "ongoing"
+        status: "scheduled"
+        url: "https://museum.tweed.nsw.gov.au/whats-on/exhibitions/land-life-culture"
+        image: "https://museum.tweed.nsw.gov.au/files/assets/museum/v/1/images/temp-updating-pictures/untitled-design-9.png?dimension=largethumbnail&w=480&h=316"
+        tags:
+          - "permanent-collection"
+          - "heritage"
+        raw: "**Land | Life | Culture** — Permanent exhibition. Introduces visitors to the unique natural and cultural heritage of the Tweed."
+        summary: "The museum's permanent introduction to the natural and cultural heritage of the Tweed."
+        confidence: "high"
+      - id: "art/tweed-regional-museum#a3dfdc04f0"
+        sourceId: "art/tweed-regional-museum"
+        title: "Thunder eggs: Tweed's hidden gems"
+        occurrence:
+          kind: "ongoing"
+        status: "scheduled"
+        url: "https://museum.tweed.nsw.gov.au/whats-on/exhibitions/thunder-eggs"
+        image: "https://museum.tweed.nsw.gov.au/files/assets/museum/v/1/images/whats-on/exhibitions/thunder-eggs.jpg?dimension=largethumbnail&w=480&h=316"
+        tags:
+          - "exhibition"
+          - "nature"
+          - "heritage"
+        raw: "**Thunder eggs: Tweed's hidden gems** — On exhibition (Murwillumbah). Describes spherical wonders found in the silica-rich volcanic landscape of the Tweed."
+        summary: "Small display of thunder eggs, the round geological curiosities of the Tweed's volcanic landscape."
+        confidence: "medium"
+      - id: "art/tweed-regional-museum#aa4c5471c2"
+        sourceId: "art/tweed-regional-museum"
+        title: "Curator on Demand"
+        occurrence:
+          kind: "recurring"
+          pattern: "between 10 am – 4 pm Tuesday to Fridays, by booking"
+        status: "scheduled"
+        url: "https://au.openforms.com/Form/af700aa4-28f1-46e2-aeb9-0aaeb85afd86"
+        image: "https://museum.tweed.nsw.gov.au/files/assets/museum/v/1/images/whats-on/events/cureall_222_1.jpg"
+        price:
+          free: true
+          text: "FREE"
+        tags:
+          - "guided-tour"
+          - "booking-required"
+          - "free-entry"
+        raw: "**Curator on Demand** — FREE. Would you like to hear insights into some of the stories behind objects on display in one of our exhibitions. Curator-led tours available between 10 am – 4 pm Tuesday to Fridays, groups of up to 15 people. Bookings must be made at least one week in advance and are subject to availability."
+        summary: "Free curator-led tours of the exhibitions for groups of up to 15, booked at least a week ahead."
+        confidence: "high"
+    notes: "Read via WebFetch (curl gets 403), plus /whats-on/events-workshops-activities. The museum is closed Sun 22 Nov - Mon 14 Dec 2026 and reopens Tue 15 Dec at 10am with BIRDS. Not recorded: Ritual (listed from 28 July 2026 with no end date, but the museum has since closed for changeover - the catalogue note says it ran to 21 Nov), Old School (ended 21 Nov 2026), and the two online-only exhibitions (Small Town Queer, Untold Stories). The events page lists only the bookable Curator on Demand tours; no Museum on Wheels dates. Times are NSW local."
+  - sourceId: "art/surf-world-gold-coast"
+    fetch:
+      ok: true
+      url: "https://surfworldgoldcoast.com.au/events"
+      status: 200
+    events: []
+    notes: "Events page still has nothing newer than \"Kirra Eagle Event\" (30 May 2026) and a Burleigh Boardriders single-fin festival display post; nothing current or upcoming."
+  - sourceId: "art/gold-coast-hinterland-heritage-museum"
+    fetch:
+      ok: true
+      url: "https://gchheritagemuseum.org.au/main.html"
+      status: 200
+    events:
+      - id: "art/gold-coast-hinterland-heritage-museum#8631819646"
+        sourceId: "art/gold-coast-hinterland-heritage-museum"
+        title: "Sunday opening at the Gold Coast Hinterland Heritage Museum"
+        occurrence:
+          kind: "recurring"
+          pattern: "open Sundays between 10 am and 2 pm"
+          startTime: "10:00"
+        status: "scheduled"
+        timesText: "Sundays 10 am – 2 pm; special opening times for groups can be arranged"
+        url: "https://gchheritagemuseum.org.au/main.html"
+        price:
+          free: false
+          text: "Adults and High School: $10. Primary school children: $5. Family (2 adults and 2 or more children) $25."
+          min: 5
+          max: 25
+          currency: "AUD"
+        tags:
+          - "heritage"
+          - "weekly"
+          - "family"
+        raw: "We are open Sundays between 10 am and 2 pm, special openings times for groups can be arranged. Museum admission cost: Adults and High School: $10. Primary school children: $5. Family (2 adults and 2 or more children) $25."
+        summary: "Volunteer-run local history museum in Mudgeeraba, open every Sunday morning to early afternoon."
+        confidence: "high"
+    notes: "main.html gives Sunday opening hours and admission only; no dated programme."
+  - sourceId: "art/jellurgal-aboriginal-cultural-centre"
+    fetch:
+      ok: true
+      url: "https://www.jellurgal.com.au/"
+      status: 200
+    events:
+      - id: "art/jellurgal-aboriginal-cultural-centre#854c26295a"
+        sourceId: "art/jellurgal-aboriginal-cultural-centre"
+        title: "Unity in Community"
+        occurrence:
+          kind: "recurring"
+          pattern: "Fridays from 11.30am"
+          startTime: "11:30"
+        status: "scheduled"
+        url: "https://www.jellurgal.com.au/programs/unity-in-community"
+        tags:
+          - "first-nations"
+          - "talk"
+          - "storytelling"
+          - "community"
+          - "weekly"
+        raw: "**Unity in Community (Friday Mornings)** — In “Unity in Community”, Elder Uncle John Graham welcomes you on the land of the Yugambeh language-speaking people for a morning of meaningful conversation, story-sharing, cultural connection and personal reflection. Begin with a Casual Yarning session (approx. 30 minutes), then a Group Yarning Circle led by Uncle John. Meeting point: Jellurgal Aboriginal Cultural Centre, Burleigh Headland. Start time: Fridays from 11.30am. Please note: Space is limited."
+        summary: "Weekly yarning circle led by Yugambeh Elder Uncle John Graham at the foot of Burleigh headland; everyone welcome, space limited."
+        confidence: "high"
+    notes: "Homepage plus the Walkabout, Little Explorers, Cruise with Culture and Unity in Community pages read. No dated calendar: Walkabout ($59 adult / $29 child) and Cruise with Culture are booked through jellurgal.rezdy.com with no schedule printed, and Little Explorers runs \"on selected dates during the Queensland school holidays\" without the dates, so none are recorded. /centre/art-gallery returned an empty body."
+  - sourceId: "art/yugambeh-museum"
+    fetch:
+      ok: true
+      url: "https://www.yugambeh.com/"
+      status: 200
+    events:
+      - id: "art/yugambeh-museum#966df5d6c0"
+        sourceId: "art/yugambeh-museum"
+        title: "Yugambeh Language Workshops"
+        occurrence:
+          kind: "recurring"
+          pattern: "Mondays (public holidays excluded)"
+        status: "scheduled"
+        url: "https://www.yugambeh.com/cultural-research-and-connection-days"
+        tags:
+          - "first-nations"
+          - "languages"
+          - "workshop"
+          - "booking-required"
+          - "weekly"
+        raw: "**Weekly Language Workshops** — The Yugambeh Museum is hosting a series of language workshops based on word lists from the region. Bookings required (public holidays excluded). Language Workshops: Mondays."
+        summary: "Weekly Monday workshops in the Yugambeh language, built on historic word lists from the region; bookings required."
+        confidence: "high"
+    notes: "Homepage lists weekly Monday language workshops (more info at /cultural-research-and-connection-days, not opened); the rest is cultural-awareness training for organisations, not public events."
+  - sourceId: "art/swell-sculpture-festival"
+    fetch:
+      ok: true
+      url: "https://www.swellsculpture.com.au/"
+      status: 200
+    events:
+      - id: "art/swell-sculpture-festival#aea5726bc7"
+        sourceId: "art/swell-sculpture-festival"
+        title: "SWELL Sculpture Festival 2027"
+        occurrence:
+          kind: "run"
+          start: "2027-09-10"
+          end: "2027-09-19"
+        status: "scheduled"
+        url: "https://www.swellsculpture.com.au/"
+        image: "https://www.swellsculpture.com.au/wp-content/uploads/2026/07/fe12e157b50669f2211576c6baa9e5b02e7dbeba.jpg"
+        tags:
+          - "festival"
+          - "sculpture"
+          - "outdoor"
+        raw: "Queensland’s largest outdoor sculpture exhibition, transforming Currumbin Beach to Flat Rock, Tugun, 10 - 19 September 2027. Over 80 large scale contemporary sculptures set among the natural landscape from Currumbin Beach to Flat Rock, Tugun, Queensland. Pop-up exhibitions across the City of Gold Coast."
+        summary: "Ten days of 80-plus large-scale sculptures on the beach from Currumbin to Flat Rock, Tugun, with pop-up shows around the city."
+        confidence: "medium"
+    notes: "Homepage body promotes SWELL 2027 artist applications; the 2027 dates (10 - 19 September 2027) appear in the page's meta description and are confirmed by What's On Gold Coast (first date 10 Sep 2027 plus 9 more). The catalogue hint \"dates usually published mid-year\" is out of date."
+  - sourceId: "art/doyles-art-award"
+    fetch:
+      ok: true
+      url: "https://thedoylesaward.com.au/"
+      status: 200
+    events: []
+    notes: "Homepage unchanged since July 2026; no 2027 entry or exhibition dates published."
+  - sourceId: "art/whats-on-gold-coast-arts-culture"
+    fetch:
+      ok: true
+      url: "https://www.whatsongoldcoast.au/Arts-culture"
+      status: 200
+    events:
+      - id: "art/whats-on-gold-coast-arts-culture#e30d375620"
+        sourceId: "art/whats-on-gold-coast-arts-culture"
+        title: "Voices of Canvases Art Exhibition"
+        occurrence:
+          kind: "run"
+          start: "2026-12-01"
+          end: "2026-12-09"
+        status: "scheduled"
+        timesText: "Daily 09:30 AM - 04:00 PM; Art Awards Ceremony Saturday 5 December, 2pm - 4pm"
+        venue:
+          name: "The View Social, Hinze Dam"
+          area: "Advancetown"
+          address:
+            street: "100-200 Advancetown Road"
+            locality: "Advancetown"
+            postcode: "4211"
+            country: "Australia"
+        url: "https://www.whatsongoldcoast.au/All-events/Voices-of-Canvases-Art-Exhibition"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/voices-of-canvases-art-exhibition/img_5084.jpg"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "exhibition"
+          - "accessible"
+          - "free-entry"
+          - "community"
+        raw: "**Voices of Canvases Art Exhibition** — Tuesday, 01 December 2026 to Wednesday, 09 December 2026, 09:30 AM - 04:00 PM daily. Free. The View Social, 100-200 Advancetown Road, Advancetown, 4211.
+
+
+          Voices of Canvases 2026 is an annual art exhibition celebrating the International Day of Persons with Disabilities. Now in its fourth year... Meet the artists, explore their work and enjoy free workshops, demonstrations and creative activities throughout the exhibition.
+
+
+          Art Awards Ceremony: Saturday 5 December, 2pm - 4pm. [Book now](https://events.humanitix.com/voices-of-canvases)"
+        summary: "Fourth annual all-abilities art exhibition and sale for International Day of Persons with Disabilities, at Hinze Dam, with free workshops and an awards ceremony on Sat 5 Dec."
+        confidence: "high"
+      - id: "art/whats-on-gold-coast-arts-culture#f2b6547447"
+        sourceId: "art/whats-on-gold-coast-arts-culture"
+        title: "Art Exhibit: Our Rights, Our Voices, Our Future"
+        occurrence:
+          kind: "run"
+          start: "2026-11-25"
+          end: "2026-12-06"
+        status: "scheduled"
+        timesText: "Daily 10:00 AM - 04:00 PM"
+        venue:
+          name: "Robina Community Art Gallery"
+          area: "Robina"
+          address:
+            street: "1 San Antonio Court"
+            locality: "Robina"
+            postcode: "4226"
+            country: "Australia"
+        url: "https://www.whatsongoldcoast.au/All-events/Art-Exhibit-Our-Rights-Our-Voices-Our-Future"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/art-exhibit-our-rights-our-voices-our-future/amnesty-vision-exhibit.png"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "exhibition"
+          - "community"
+          - "free-entry"
+        raw: "**Art Exhibit: Our Rights, Our Voices, Our Future** — Wednesday, 25 November 2026 to Sunday, 06 December 2026, 10:00 AM - 04:00 PM. Free. Robina Community Art Gallery, 1 San Antonio Court, Robina, 4226.
+
+
+          A vibrant and thought-provoking community art exhibition presented by Amnesty International, bringing together collaborative artworks created through community events and workshops over recent months."
+        summary: "Amnesty International community art show on human rights, with a chance to join the Write for Rights campaign; closes 6 December."
+        confidence: "high"
+      - id: "art/whats-on-gold-coast-arts-culture#221bccabe5"
+        sourceId: "art/whats-on-gold-coast-arts-culture"
+        title: "Edge of the Ocean – Art Exhibition by Richard Harvey"
+        occurrence:
+          kind: "run"
+          start: "2026-12-02"
+          end: "2026-12-08"
+        status: "scheduled"
+        timesText: "Daily 10:00 AM - 04:00 PM"
+        venue:
+          name: "Studio 8 Currumbin"
+          area: "Currumbin Waters"
+          address:
+            street: "Unit 8, 5 Traders Way"
+            locality: "Currumbin Waters"
+            postcode: "4223"
+            country: "Australia"
+        url: "https://www.whatsongoldcoast.au/All-events/Edge-of-the-Ocean-Art-Exhibition-by-Richard-Harvey"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/edge-of-the-ocean-art-exhibition-by-richard-harvey/screenshot-2026-11-25-at-7.18.12%E2%80%AFam.png"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "exhibition"
+          - "painting"
+          - "free-entry"
+        raw: "**Edge of the Ocean – Art Exhibition by Richard Harvey** — Wednesday, 02 December 2026 to Tuesday, 08 December 2026, 10:00 AM - 04:00 PM. Free. Studio 8 Currumbin, Unit 8, 5 Traders Way, Currumbin Waters, 4223.
+
+
+          A celebrated surfer and highly regarded surfboard shaper... Edge of the Ocean brings together a collection of works inspired by Richard's extensive travels, his lifelong relationship with the sea... the exhibition also features uniquely designed surfboards."
+        summary: "Surfer and board shaper Richard Harvey shows his \"Organic Pop\" ocean paintings alongside designed surfboards."
+        confidence: "high"
+      - id: "art/whats-on-gold-coast-arts-culture#f63d6975dc"
+        sourceId: "art/whats-on-gold-coast-arts-culture"
+        title: "Lino Stamps – Queermas Edition"
+        occurrence:
+          kind: "single"
+          date: "2026-12-13"
+          startTime: "13:00"
+          endTime: "14:30"
+        status: "scheduled"
+        venue:
+          name: "Hairy Mary's"
+          area: "Mermaid Beach"
+          address:
+            street: "7 Surfers Ave"
+            locality: "Mermaid Beach"
+            postcode: "4218"
+            country: "Australia"
+        url: "https://www.whatsongoldcoast.au/All-events/Lino-Stamps-Queermas-Edition"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/lino-stamps-queermas-edition/bee-lino-print.jpg"
+        price:
+          free: false
+          text: "$25"
+          min: 25
+          max: 25
+          currency: "AUD"
+        tags:
+          - "workshop"
+          - "printmaking"
+          - "lgbtq"
+          - "christmas"
+          - "18-plus"
+        raw: "**Lino Stamps – Queermas Edition** — Sunday, 13 December 2026, 01:00 PM - 02:30 PM. $25. Hairy Mary's, 7 Surfers Ave, Mermaid Beach.
+
+
+          Carve and print you own lino stamp – then use them to make Queermas (Queer, Xmas / Solstice, and nature themed) gift cards, tags, and present wrapping paper. Great for all skill levels. Adult art group. We use sharp tools, it's at a pub, and may have some adult content. Held inside (air con) at Hairy Mary's during their Xmas Markets."
+        summary: "Adults-only lino-carving workshop in a pub, making queer and festive gift cards and wrapping paper; all materials provided."
+        confidence: "high"
+      - id: "art/whats-on-gold-coast-arts-culture#c413b4dbf3"
+        sourceId: "art/whats-on-gold-coast-arts-culture"
+        title: "Creative Salon: Summer Edition"
+        occurrence:
+          kind: "single"
+          date: "2026-12-13"
+          startTime: "15:00"
+          endTime: "18:00"
+        status: "scheduled"
+        venue:
+          name: "Better Days Studio (art trail across Mermaid Beach)"
+          area: "Mermaid Beach"
+          address:
+            street: "Cronulla Avenue and Karen Avenue"
+            locality: "Mermaid Beach"
+            postcode: "4218"
+            country: "Australia"
+        url: "https://www.whatsongoldcoast.au/All-events/Creative-Salon-Summer-Edition"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/creative-salon-summer-edition/creativesalonwesellprints.jpg"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "open-studios"
+          - "christmas"
+          - "free-entry"
+          - "drop-in"
+        raw: "**Creative Salon: Summer Edition** — Sunday, 13 December 2026, 03:00 PM - 06:00 PM. Free.
+
+
+          Explore galleries, artist studios and creative businesses on a self-guided art trail through Mermaid Beach. What's on: 19 Karen Gallery - explore the gallery with curator Amber Kingi and watch award-winning artist Caitlyn Taylor paint live. David Smouha Studio - annual stockroom exhibition. Claudio Kirac Studio. Better Days Studio Group micro gallery. The Sweet Fine Artist Studio - Gelli printing demonstration. We Sell Prints - behind the scenes of fine art printing. The Borrowed Nursery, Jodi Phillips Fine Jewellery, Isabelle Quinn and more."
+        summary: "Self-guided Sunday-afternoon art trail through Mermaid Beach galleries and studios, including 19 Karen, with live painting and demos."
+        confidence: "high"
+      - id: "art/whats-on-gold-coast-arts-culture#310cc76caf"
+        sourceId: "art/whats-on-gold-coast-arts-culture"
+        title: "Plein-air Watercolour Escape"
+        occurrence:
+          kind: "single"
+          date: "2027-01-23"
+          startTime: "09:30"
+          endTime: "13:30"
+        status: "scheduled"
+        venue:
+          name: "Hand Bent Banana Art Nature Health Centre"
+          area: "Tallebudgera Valley"
+          address:
+            street: "335 Petsch Creek Road"
+            locality: "Tallebudgera Valley"
+            postcode: "4228"
+            country: "Australia"
+        url: "https://www.whatsongoldcoast.au/All-events/Plein-air-Watercolour-Escape"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/plein-air-watercolour-escape/watercolour-bluesforest.png"
+        price:
+          free: false
+          text: "$130–$290"
+          min: 130
+          max: 290
+          currency: "AUD"
+        tags:
+          - "workshop"
+          - "painting"
+          - "outdoor"
+          - "nature"
+          - "wellbeing"
+        raw: "**Plein-air Watercolour Escape** — Saturday, 23 January 2027, 09:30 AM - 01:30 PM. $130–$290. Hand Bent Banana Art Nature Health Centre, 335 Petsch Creek Road, Tallebudgera Valley.
+
+
+          Step away from painting photographs. Return to the roots of observation in this inspiring half-day nature focused watercolour retreat. Led by artist and researcher Dr. Karleen Gwinner... materials, portable plein air setups and a hinterland morning tea included."
+        summary: "Half-day outdoor watercolour session in the Tallebudgera Valley hinterland led by Dr Karleen Gwinner, materials and morning tea included."
+        confidence: "high"
+      - id: "art/whats-on-gold-coast-arts-culture#7c94bf3752"
+        sourceId: "art/whats-on-gold-coast-arts-culture"
+        title: "Photography for Everyone"
+        occurrence:
+          kind: "single"
+          date: "2027-02-05"
+          startTime: "10:00"
+          endTime: "11:00"
+        status: "scheduled"
+        venue:
+          name: "Runaway Bay Library"
+          area: "Runaway Bay"
+          address:
+            street: "Lae Drive"
+            locality: "Runaway Bay"
+            postcode: "4216"
+            country: "Australia"
+        url: "https://www.whatsongoldcoast.au/All-events/Photography-for-Everyone"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/photography-for-everyone/equipment-catherine-anna-photography.jpg"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "workshop"
+          - "photography"
+          - "beginners"
+          - "free-entry"
+        raw: "**Photography for Everyone** — Friday, 05 February 2027, 10:00 AM - 11:00 AM. Free. Runaway Bay Library, Lae Drive, Runaway Bay.
+
+
+          Discover how to take better photos with any camera or smartphone. A hands-on workshop for adults and seniors led by Caterina Smith from Catherine Anna Photography. No previous experience is required. Free for library customers."
+        summary: "Free library workshop on composition, light and simple editing for any camera or phone, for adults and seniors."
+        confidence: "high"
+      - id: "art/whats-on-gold-coast-arts-culture#a08d7daa7e"
+        sourceId: "art/whats-on-gold-coast-arts-culture"
+        title: "Capture the Little Moments"
+        occurrence:
+          kind: "single"
+          date: "2027-02-08"
+          startTime: "10:00"
+          endTime: "11:00"
+        status: "scheduled"
+        venue:
+          name: "Broadbeach Library"
+          area: "Mermaid Waters"
+          address:
+            street: "61 Sunshine Boulevard"
+            locality: "Mermaid Waters"
+            postcode: "4218"
+            country: "Australia"
+        url: "https://www.whatsongoldcoast.au/All-events/Capture-the-Little-Moments"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/capture-the-little-moments/newborn-catherine-anna-photography.jpg"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "workshop"
+          - "photography"
+          - "beginners"
+          - "free-entry"
+        raw: "**Capture the Little Moments** — Monday, 08 February 2027, 10:00 AM - 11:00 AM. Free. Broadbeach Library, 61 Sunshine Boulevard, Mermaid Waters.
+
+
+          Learn how to photograph babies and young children naturally, capturing genuine expressions and special family moments. Led by Caterina Smith from Catherine Anna Photography."
+        summary: "Free library workshop on photographing babies and young children naturally, with any camera or smartphone."
+        confidence: "high"
+    notes: "All three pages read (31 cards). Pages 2 and 3 are ASP.NET postbacks, not links - the page number is a form submit, so a future run needs to POST the pager rather than follow a URL. Opened the eight art items' detail pages for full dates, times, prices and venues. Kept exhibitions, art workshops and the Mermaid Beach art trail. Left out as other categories: comedy (Troy Kinne), carols and Christmas community events, music gigs, Christmas Carol Goes Wrong (theatre), Christmas Markets GC, a book launch, AACTA Festival, Gold Coast Film Festival, Storyfest (literary), Lunar New Year, Drag Bingo. Left out as duplicates of art/hota-gallery's own observation: Art Explorers (11 Dec), ArtLab Festive Edition (12 Dec), Little ArtLab Gingerbread Friends (18 Dec), Sunroom Festive Edition (23 Dec). SWELL Sculpture Festival 2027 is recorded under art/swell-sculpture-festival. Nothing at Kirra Hill this run."
+  - sourceId: "art/experience-gold-coast-arts"
+    fetch:
+      ok: true
+      url: "https://experiencegoldcoast.com/events/arts-and-culture"
+      status: 200
+    events: []
+    notes: "The server-rendered page carried only 8 cards; the rest of the listing (including Brickman and the Christmas boat parade noted in the catalogue) loads by script and was not reached. Of the 8: Edge of the Ocean (recorded under art/whats-on-gold-coast-arts-culture), and Josephine Ulrick and Win Schubert Photography Award, Energies 26, HOTA Collects: Alchemy and Quiet Hour (all recorded under art/hota-gallery) are duplicates; Christmas at HOTA (performance and dining), River House Markets and Carrara Markets Car Boot Sale are not art. Nothing new recorded. Its closing dates for Energies 26 and Alchemy (12 Mar 2027) disagree with HOTA's own page (11 Apr and 4 Apr 2027). Low marginal value as an art source."
+  - sourceId: "art/art-at-the-glades"
+    fetch:
+      ok: true
+      url: "https://www.tamborinemountainglades.com.au/art-at-the-glades/"
+      status: 200
+    events:
+      - id: "art/art-at-the-glades#0c5f43a049"
+        sourceId: "art/art-at-the-glades"
+        title: "The Tamborine Mountain Glades Sculpture Walk"
+        occurrence:
+          kind: "ongoing"
+        status: "scheduled"
+        url: "https://www.tamborinemountainglades.com.au/art-at-the-glades/"
+        tags:
+          - "sculpture"
+          - "outdoor"
+          - "exhibition"
+        raw: "**The Glades Sculpture Walk** — a new exhibition set within a working rainforest, with 14+ works to explore at your own pace, lit at night. All sculptures on the walk are available for purchase ($50 – $77k+)."
+        summary: "Self-paced rainforest walk past 14-plus sculptures at Tamborine Mountain Glades, lit after dark; works are for sale."
+        confidence: "medium"
+    notes: "Read via WebFetch (curl gets a Cloudflare 403). The page describes the Sculpture Walk with no dates, opening hours or admission price, and no gallery exhibition programme. /whats-on/ lists local markets (Makers' Market 1st Sunday monthly, Twilight Market 2nd Saturday) and hotel dining offers, not recorded here. The page links to /the-art-gallery/, which carries the same content."

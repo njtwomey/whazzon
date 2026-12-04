@@ -1,0 +1,1229 @@
+schema: "whazzon.harvest/1"
+locationId: "au-gold-coast"
+date: "2026-12-04"
+category: "comedy"
+harvestedAt: "2026-12-04T21:56:53Z"
+prompt:
+  name: "stage2-harvest"
+  version: "5"
+model: "claude-opus-5-5"
+observations:
+  - sourceId: "comedy/based-comedy"
+    fetch:
+      ok: true
+      url: "https://basedcomedy.com.au/"
+      status: 200
+    events:
+      - id: "comedy/based-comedy#6202b353c7"
+        sourceId: "comedy/based-comedy"
+        title: "Comedy Underground: Saturday Showcase Show"
+        subcategory: "Saturday Showcase Show"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Saturday night"
+          start: "2026-12-05"
+          startTime: "19:00"
+        status: "scheduled"
+        timesText: "7:00 PM. Dates listed: Sat 5, 12, 19 and 26 December 2026"
+        venue:
+          sourceId: "comedy/hota"
+        url: "https://basedcomedy.com.au/the-shows/comedy-underground.html"
+        image: "https://basedcomedy.com.au/assets/images/performers/comedy-underground-feature.jpg"
+        price:
+          free: false
+          text: "$37"
+          min: 37
+          max: 37
+          currency: "AUD"
+        tags:
+          - "stand-up"
+          - "weekly"
+          - "headliner"
+        raw: "**Comedy Underground** — *Saturday Showcase Show*
+
+
+          Sat. 5 / 12 / 19 / 26 December, 2026 — 7:00 PM. The Basement, HOTA. Tickets $37. [Info & Tickets](https://basedcomedy.com.au/the-shows/comedy-underground.html)\n"
+        summary: "Based Comedy's weekly Saturday showcase in HOTA's Basement: 90 minutes of touring and local stand-up with a fresh line-up each week."
+        description: "Every Saturday night, Based Comedy presents Comedy Underground in The Basement. It's a weekly showcase of hand-picked talent from all over the Australia and around the world. Big name acts, up-and-coming crushers and the wild, subversive and unique voices making waves in live comedy.
+
+
+          Saturday nights in The Basement are packed with 90 minutes of side splitting laughs, and fresh new line ups every week. Comedy Underground is the Gold Coast's home of the very best live comedy.
+
+
+          Comedy Underground is presented by Based Comedy and HOTA, Home of the Arts.
+
+
+          [Buy Tickets](https://tickets.hota.com.au/50591)\n"
+        confidence: "high"
+      - id: "comedy/based-comedy#331e954aba"
+        sourceId: "comedy/based-comedy"
+        title: "Sunday Night Comedy at Atrium Bar"
+        subcategory: "Sunday Night Comedy"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Sunday"
+          start: "2026-12-06"
+          startTime: "18:30"
+        status: "scheduled"
+        timesText: "6:30 PM. Dates listed: Sun 6, 13, 20 and 27 December 2026"
+        venue:
+          sourceId: "nightlife/the-star-gold-coast-bars"
+          name: "Atrium Bar, Casino Level, The Star Gold Coast"
+        url: "https://basedcomedy.com.au/the-shows/atrium-bar.html"
+        image: "https://basedcomedy.com.au/assets/images/performers/atrium-feature.jpg"
+        price:
+          free: true
+          text: "Free Entry"
+        tags:
+          - "stand-up"
+          - "weekly"
+          - "free-entry"
+        raw: "**Atrium Bar** — *Sunday Night Comedy*
+
+
+          Sun. 6 / 13 / 20 / 27 December, 2026 — 6:30 PM. Atrium Bar, Casino Level, The Star Gold Coast. Free Entry. [Book Here](https://www.star.com.au/goldcoast/whats-on/comedy-nights)\n"
+        summary: "Free Sunday-night stand-up in The Star's Atrium Bar, hosted by radio presenter Danny Lakey, with a new line-up of local and national comics each week."
+        description: "Fill your night with laughter at Atrium Bar’s Comedy Club, presented by Based Comedy and hosted by local radio personality Danny Lakey! Enjoy a new line up of local and national comedians every week, and settle into one of our comfy bean bags for a night full of fun and food.
+
+
+          Reserve space for your group at the link.\n"
+        confidence: "high"
+      - id: "comedy/based-comedy#076a76c4ac"
+        sourceId: "comedy/based-comedy"
+        title: "Friday Night Comedy at Madocke Beer Brewing Company"
+        subcategory: "Friday Night Comedy"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Friday night"
+          start: "2027-01-15"
+          startTime: "17:30"
+        status: "scheduled"
+        timesText: "Listed at 5:30 PM; show page says \"Every week from 7pm\". Dates listed: Fri 15, 22, 29 January, 5 and 12 February 2027"
+        venue:
+          sourceId: "food-drink/madocke-beer"
+        url: "https://basedcomedy.com.au/the-shows/madocke-beer-brewing-company.html"
+        image: "https://basedcomedy.com.au/assets/images/performers/madocke-feature.jpg"
+        price:
+          free: false
+          text: "$25"
+          min: 25
+          max: 25
+          currency: "AUD"
+        tags:
+          - "stand-up"
+          - "weekly"
+          - "brewery"
+        raw: "**Madocke Beer Brewing Company** — *Friday Night Comedy*
+
+
+          Fri. 15 / 22 / 29 January, 5 / 12 February, 2027 — 5:30 PM. Madocke Beer Brewing Company, Ashmore. Tickets $25. [Buy Tickets](https://www.eventbrite.com.au/e/comedy-at-madocke-tickets-314230520947)\n"
+        summary: "Friday stand-up upstairs at a small Belgian-style brewery in Ashmore, back after the Christmas break from 15 January."
+        description: "Every Friday night we are taking over upstairs at Madocke with a line up of the best comedians from around Australia and internationally at one of the Gold Coast's newest and coolest little breweries. Belgian beers, big laughs and the perfect way to knock off for the week with a laugh.
+
+
+          Every week from 7pm at Madocke Beer Brewing Company.\n"
+        confidence: "medium"
+    notes: "Homepage carries the whole dated list (Sat 5 Dec 2026 to Fri 12 Feb 2027). Opened the three show pages for price, venue and description (3 extra fetches). Weekly rooms recorded as recurring, one row each. The Madocke show page gives the time as 5:30 PM in its header but its body says \"Every week from 7pm\"; both kept in timesText. The catalogue hint refers to comedy/madocke-beer-brewing, which does not exist; the catalogued venue is food-drink/madocke-beer, used here. Christmas break: no Saturday or Sunday dates after 27 Dec, Fridays resume 15 Jan 2027."
+  - sourceId: "comedy/hota"
+    fetch:
+      ok: true
+      url: "https://hota.com.au/events?category=comedy"
+      status: 200
+    events:
+      - id: "comedy/hota#6dc7436c4e"
+        sourceId: "comedy/hota"
+        title: "Christmas Comedy Gala"
+        subcategory: "COMEDY"
+        occurrence:
+          kind: "single"
+          date: "2026-12-18"
+          startTime: "20:00"
+        status: "sold-out"
+        timesText: "Friday 18 December, 8:00 pm. Duration 2 hrs 5 mins incl. interval"
+        url: "https://hota.com.au/events/christmas-comedy-gala-2026"
+        image: "https://hota.com.au/api/img/05c92aac-03d1-0235-0767-bdf54020d78e/ae83df43-7f8f-4b71-9f19-c6fb6b8aa7f7/docs.jpg?v=92b2c67f009b55affd4426df13e1f0bf&w=700&fm=webp"
+        ageRestriction: "16+"
+        tags:
+          - "stand-up"
+          - "christmas"
+          - "one-night"
+        raw: "**Christmas Comedy Gala** — HOTA Presents. Fri, 18 Dec 2026. COMEDY.
+
+
+          Detail page: Friday 18 December, 8:00 pm, Theatre 1. Ages 16+. Tickets **SOLD OUT**. Featuring Becky Lucas, Rhys Nicholson, Dave Thornton, Geraldine Hickey, Peter James and Dusty Rich; host Emma Holland.\n"
+        summary: "A festive two-hour stand-up gala in Theatre 1 with six comics (Becky Lucas, Rhys Nicholson, Dave Thornton, Geraldine Hickey, Peter James, Dusty Rich) and host Emma Holland. Sold out."
+        description: "Christmas is the most wonderful time of the year… until someone burns the turkey, the office party gets weird or Mariah Carey songs get stuck in your head. Escape the festive frenzy for the Christmas Comedy Gala featuring 6 sensational comedians, 1 brave host, 2 hours of side splitting stand-up and a partridge in a pear tree.
+
+
+          Featuring, Becky Lucas, Rhys Nicholson, Dave Thornton, Geraldine Hickey, Peter James and Dusty Rich, all wrapped up in a bow with your host, Emma Holland, bringing the festive funnies. Expect big laughs, questionable life choices and jokes that sleigh (Christmas pun intended).
+
+
+          Whether you’re celebrating the birth of a baby in a manger, procrastinating on your Christmas shopping or avoiding your in-laws, this is the funniest way to wrap up the year. Don’t be a grinch, just come laugh your baubles off.\n"
+        confidence: "high"
+      - id: "comedy/hota#4b0026a46c"
+        sourceId: "comedy/hota"
+        title: "Toni and Ryan Live Podcast Recording"
+        subcategory: "COMEDY TALKS & IDEAS"
+        occurrence:
+          kind: "single"
+          date: "2027-01-31"
+          startTime: "14:00"
+        status: "scheduled"
+        timesText: "Sunday 31 January, 2:00 pm. Duration 1 hr"
+        url: "https://hota.com.au/events/toni-and-ryan-podcast"
+        image: "https://hota.com.au/api/img/05c92aac-03d1-0235-0767-bdf54020d78e/0a943d42-0409-4109-b5e8-912543c16298/docs.jpg?v=0f76316192a24058003aa710c5c1fb2e&w=700&fm=webp"
+        price:
+          free: false
+          text: "$49.00 (Join Waitlist shown)"
+          min: 49
+          max: 49
+          currency: "AUD"
+        ageRestriction: "16+"
+        tags:
+          - "talk"
+          - "one-night"
+          - "matinee"
+        raw: "**Toni and Ryan Live Podcast Recording** — Sun, 31 Jan 2027. COMEDY · TALKS & IDEAS.
+
+
+          Detail page: Sunday 31 January, 2:00 pm, Theatre 1. Ages 16+. Tickets $49.00 — Join Waitlist.\n"
+        summary: "The Toni and Ryan podcast records a live episode in Theatre 1, a Sunday-afternoon session of unfiltered chat for its TARPer fans. The page offers a waitlist."
+        description: "Toni and Ryan are bringing live podcast recordings to Australia and you’re invited! Known for their unfiltered conversations, sharp humour, and the kind of honesty that makes you feel like you're catching up with your best friends, Toni and Ryan have built one of Australia's most loving and friendly podcast communities. Now, for the first time, they're live in their home country.
+
+
+          Expect all the chaos, candid chats, and laugh-out-loud moments you love from the pod, PLUS the energy that ONLY comes from a live audience of TARPers. Whether you've been listening from the very first episode or just discovered them last week, this is your chance to be a part of a live episode recording and meet other TARPers in your town.\n"
+        confidence: "high"
+      - id: "comedy/hota#d4c34c64b0"
+        sourceId: "comedy/hota"
+        title: "Thomas Green: Brainstorm"
+        subcategory: "COMEDY"
+        occurrence:
+          kind: "single"
+          date: "2027-02-27"
+          startTime: "19:30"
+        status: "scheduled"
+        timesText: "Saturday 27 February, 7:30 pm. Duration 1 hr 15 mins"
+        url: "https://hota.com.au/events/thomas-green"
+        image: "https://hota.com.au/api/img/05c92aac-03d1-0235-0767-bdf54020d78e/f513ec1e-4998-4c42-945e-0f390d222ade/docs.jpg?v=7da2c318a4e12a1a4ff9cd2795f204c7&w=700&fm=webp"
+        price:
+          free: false
+          text: "$50.53 (Join Waitlist shown)"
+          min: 50.53
+          max: 50.53
+          currency: "AUD"
+        ageRestriction: "15+"
+        tags:
+          - "stand-up"
+          - "tour"
+          - "headliner"
+        raw: "**Thomas Green** — Live Nation. Sat, 27 Feb 2027. COMEDY.
+
+
+          Detail page: *Brainstorm*. Saturday 27 February, 7:30 pm, Lakeside Room. Ages 15+. Tickets $50.53 — Join Waitlist.\n"
+        summary: "Australian-born, UK-based comic Thomas Green brings Brainstorm, his follow-up to a sell-out debut tour, to the Lakeside Room."
+        description: "One of Australia's best exports, Thomas Green storms back onto the stage to electrify audiences with a brand new hour, following his sell-out debut tour. After a significant self-discovery, Green realises his life is a whirlwind full of tangents of his own making, navigating through the impulsive, random and stupid.
+
+
+          After selling out all UK shows in 2025, Thomas Green's Brainstorm tour is one of the hottest tickets around - now running into 2027 including 14 shows at London's Leicester Square Theatre.
+
+
+          As seen on ITV and as heard on BBC radio. Tour support for Mo Gilligan, Jason Manford, Russell Kane and Adam Rowe. A podcast fan-favourite, and regular guest on the hit podcast 'Have A Word'.
+
+
+          \"Incredible comic. One of my favourites to watch live\" - Mo Gilligan
+
+
+          \"Seriously funny f***er\" - Russell Kane
+
+
+          \"He’s proof you don’t need a gimmick to be great\" ★★★★ - The List (UK)\n"
+        confidence: "high"
+      - id: "comedy/hota#1872d0c184"
+        sourceId: "comedy/hota"
+        title: "Melbourne International Comedy Festival Roadshow"
+        subcategory: "COMEDY"
+        occurrence:
+          kind: "single"
+          date: "2027-05-01"
+          startTime: "19:30"
+        status: "scheduled"
+        timesText: "Saturday 1 May, 7:30 pm. Duration 1 hr 55 mins incl. interval"
+        url: "https://hota.com.au/events/melbourne-comedy-festival-roadshow"
+        image: "https://hota.com.au/api/img/05c92aac-03d1-0235-0767-bdf54020d78e/7bbdab6b-ee27-4bd3-b7c0-a53014342728/docs.jpg?v=016fe4c96c8c917dbfc612da97f93b94&w=700&fm=webp"
+        price:
+          free: false
+          text: "$44.80 – $56.00"
+          min: 44.8
+          max: 56
+          currency: "AUD"
+        ageRestriction: "15+ recommended"
+        tags:
+          - "stand-up"
+          - "festival"
+          - "tour"
+        raw: "**Melbourne International Comedy Festival Roadshow** — Melbourne International Comedy Festival. Sat, 1 May 2027. COMEDY.
+
+
+          Detail page: Saturday 1 May, 7:30 pm, Lakeside Room. Tickets $44.80 – $56.00. Recommended for people aged 15 years and over.\n"
+        summary: "The national MICF Roadshow: five comedians from the Melbourne festival in one night. The line-up has not been announced."
+        description: "Australia’s biggest comedy festival in your own backyard!
+
+
+          Get ready for a massive night of laughs as the Melbourne International Comedy Festival Roadshow brings five of the Festival’s funniest comedians to you!
+
+
+          With a curated line-up of comedy legends and fresh faces from Australia and beyond, the Roadshow is the perfect night out for comedy lovers, mates and anyone in need of a good laugh.
+
+
+          For almost 30 years, the Melbourne International Comedy Festival Roadshow has been bringing some of the biggest names and most exciting rising stars in comedy to over 80 locations across Australia. And true to tradition, this year’s line-up is set to sizzle!
+
+
+          The Melbourne International Comedy Festival Roadshow has everyone’s funny bone covered. So don’t miss your chance to experience Australia’s biggest comedy festival in your own backyard!\n"
+        confidence: "high"
+      - id: "comedy/hota#61a1c1bd80"
+        sourceId: "comedy/hota"
+        title: "Guy Montgomery: What Do People Do All Day?"
+        subcategory: "COMEDY"
+        occurrence:
+          kind: "single"
+          date: "2027-05-07"
+          startTime: "20:00"
+        status: "scheduled"
+        timesText: "Friday 7 May, 8:00 pm. Duration 1 hr 15 mins"
+        url: "https://hota.com.au/events/guy-montgomery"
+        image: "https://hota.com.au/api/img/05c92aac-03d1-0235-0767-bdf54020d78e/373758f4-d1d8-4d53-ae28-7487a4cb1127/docs.jpg?v=ff208faf80633b76b68156a38506c2e2&w=700&fm=webp"
+        price:
+          free: false
+          text: "$49.90"
+          min: 49.9
+          max: 49.9
+          currency: "AUD"
+        ageRestriction: "16+"
+        tags:
+          - "stand-up"
+          - "tour"
+          - "headliner"
+        raw: "**Guy Montgomery** — Jubilee Street & Live Nation. Fri, 7 May 2027. COMEDY.
+
+
+          Detail page: *What Do People Do All Day?* Friday 7 May, 8:00 pm, Theatre 1. Ages 16+. Tickets $49.90.\n"
+        summary: "New Zealand comedian Guy Montgomery's new hour, built around the question of what people actually do all day."
+        description: "Not since Richard Scarry in 1968 has anyone been brave enough to try to answer the unanswerable: What do people do all day? If you’ve ever been in or out of your house, you will appreciate this is a hefty prospect to consider. Take me for example. I’ve been alive literally for as long as I can remember and I still couldn’t tell you what I get up to on a day-to-day basis. I know I wake up and I know I go to sleep but the middle bit? That’s what we’ll be exploring. And it won’t just be my days either. As an ally, I am aware that hundreds, even thousands of other people are also having their own days, every single day. So you’ve got to imagine I’ll be getting into that a little bit too.\n"
+        confidence: "high"
+      - id: "comedy/hota#381b4e3291"
+        sourceId: "comedy/hota"
+        title: "Urzila Carlson: That’s Enough Already"
+        subcategory: "COMEDY"
+        occurrence:
+          kind: "single"
+          date: "2027-06-06"
+          startTime: "19:00"
+        status: "scheduled"
+        timesText: "Sunday 6 June, 7:00 pm. Duration 1 hr 30 mins"
+        url: "https://hota.com.au/events/urzila-carlson"
+        image: "https://hota.com.au/api/img/05c92aac-03d1-0235-0767-bdf54020d78e/a3d69343-7ac5-49a7-88d4-31839f973209/docs.jpg?v=93b878639fc09dfdf8814ec50a256434&w=700&fm=webp"
+        price:
+          free: false
+          text: "$69.90"
+          min: 69.9
+          max: 69.9
+          currency: "AUD"
+        ageRestriction: "16+"
+        tags:
+          - "stand-up"
+          - "tour"
+          - "headliner"
+        raw: "**URZILA CARLSON - That’s Enough Already** — Jubilee Street & Live Nation. Sun, 6 June 2027. COMEDY.
+
+
+          Detail page: Sunday 6 June, 7:00 pm, Theatre 1. Ages 16+. Tickets $69.90.\n"
+        summary: "Urzila Carlson's new show That's Enough Already, following her sold-out 2026 tour."
+        description: "Urzila Carlson is back on tour in Australia with her brand-new show, That’s Enough Already, following her sold-out 2026 tour.
+
+
+          People talk about their “cups runneth over” or tell you to “fill your cup.” But what happens when your cup keeps getting filled with shit and somehow there’s always room for more? It’s an expandable shit cup. But the moment it’s filled with something good? Suddenly, it’s a shot glass. Enough is enough. That’s Enough Already!\n"
+        confidence: "high"
+      - id: "comedy/hota#303ea830d1"
+        sourceId: "comedy/hota"
+        title: "Asian Aunties"
+        subcategory: "COMEDY THEATRE"
+        occurrence:
+          kind: "single"
+          date: "2027-06-19"
+          startTime: "19:00"
+        status: "scheduled"
+        timesText: "Saturday 19 June, 7:00 pm. Duration 1 hr 30 mins incl. interval"
+        url: "https://hota.com.au/events/asian-aunties"
+        image: "https://hota.com.au/api/img/05c92aac-03d1-0235-0767-bdf54020d78e/8aa533c2-674b-48c4-b2ca-2d1db13b5542/docs.jpg?v=22366b0d417322b60564c366c8f4d3f2&w=700&fm=webp"
+        price:
+          free: false
+          text: "$35.00"
+          min: 35
+          max: 35
+          currency: "AUD"
+        ageRestriction: "MA15+"
+        tags:
+          - "improv"
+          - "one-night"
+        raw: "**Asian Aunties** — Asian Aunties Improv. Sat, 19 June 2027. COMEDY · THEATRE.
+
+
+          Detail page: Saturday 19 June, 7:00 pm, Theatre 2. MA15+. Tickets $35.00.\n"
+        summary: "Brisbane improv duo the Asian Aunties take audience problems from a rice cooker and improvise scenes about them."
+        description: "One improvised show. Two sassy Aunties. Infinite judgement.
+
+
+          The Asian Aunties think they know exactly what’s best for you.
+
+
+          Aunty Rani from Sri Lanka (Himali Ratnayake) and Aunty Maria from the Philippines (Janette McBride) are shimmying into the Gold Coast with their signature blend of brutal honesty, invaluable wisdom, and unstoppable Aunty energy that can both bless you and roast you in the same breath.
+
+
+          Write down your problems and put them in the rice cooker, so the Aunties can serve you their most generous advice! They’ll then improvise scenes inspired by your juicy dilemmas!
+
+
+          The Asian Aunties are an improv comedy duo who performed at the sold‑out BrisAsia Comedy Gala at the Brisbane Powerhouse, and they have continued selling out shows across Brisbane, Melbourne, and Sydney. They are the reigning champs in Big Fork Theatre's Cage Match with their 12-week winning streak.
+
+
+          Audience members may be judged by the Aunties but will not be brought on stage (unless you really want to), so you can enjoy the chaos from the comfort of your seats.\n"
+        confidence: "high"
+      - id: "comedy/hota#8b433b98f8"
+        sourceId: "comedy/hota"
+        title: "Nazeem Hussain: I Am Being Calm!"
+        subcategory: "COMEDY"
+        occurrence:
+          kind: "single"
+          date: "2027-09-18"
+          startTime: "19:00"
+        status: "scheduled"
+        timesText: "Saturday 18 September, 7:00 pm. Duration 1 hr"
+        url: "https://hota.com.au/events/nazeem-hussain"
+        image: "https://hota.com.au/api/img/05c92aac-03d1-0235-0767-bdf54020d78e/afb348ef-4423-4cff-8f21-7f3e2eaf7f73/docs.jpg?v=5a32dce72920f1aed2e160d8e118cd60&w=700&fm=webp"
+        price:
+          free: false
+          text: "$49.90"
+          min: 49.9
+          max: 49.9
+          currency: "AUD"
+        ageRestriction: "15+"
+        tags:
+          - "stand-up"
+          - "tour"
+          - "headliner"
+        raw: "**Nazeem Hussain** — Jubilee Street & Live Nation. Sat, 18 Sept 2027. COMEDY.
+
+
+          Detail page: *I am Being Calm!* Saturday 18 September, 7:00 pm, Theatre 1. Ages 15+. Tickets $49.90.\n"
+        summary: "Nazeem Hussain, star of the ABC's Separated at Birth, with a new hour of stand-up."
+        description: "Nazeem is being very calm.
+
+
+          He's not angry.
+
+
+          He's not raising his voice.
+
+
+          He's simply back with a brand new hour of stand up.
+
+
+          Fresh from starring in his hit new TV show Separated at Birth on ABC and the biggest tour of his career, Nazeem returns in 2027 with I AM BEING CALM!
+
+
+          Outrageous jokes. Wild stories. Unhinged characters. No filter.
+
+
+          So, please remain calm and come and see Nazeem at the top of his game.\n"
+        confidence: "high"
+      - id: "comedy/hota#ec457281a9"
+        sourceId: "comedy/hota"
+        title: "Tommy Little: Shafted"
+        subcategory: "COMEDY"
+        occurrence:
+          kind: "single"
+          date: "2027-11-27"
+          startTime: "19:00"
+        status: "scheduled"
+        timesText: "Saturday 27 November, 7:00 pm. Duration 1 hr"
+        url: "https://hota.com.au/events/tommy-little"
+        image: "https://hota.com.au/api/img/05c92aac-03d1-0235-0767-bdf54020d78e/b87a721d-51ad-4efd-8d1f-c8d571373302/docs.jpg?v=11d0e4de414931e4d36bf150c2e9723d&w=700&fm=webp"
+        price:
+          free: false
+          text: "$42.00 – $59.00"
+          min: 42
+          max: 59
+          currency: "AUD"
+        tags:
+          - "stand-up"
+          - "tour"
+          - "headliner"
+        raw: "**Tommy Little** — Token Events. Sat, 27 Nov 2027. COMEDY.
+
+
+          Detail page: *Shafted*. Saturday 27 November, 7:00 pm, Theatre 1. Tickets $42.00 – $59.00.\n"
+        summary: "Tommy Little (Have You Been Paying Attention?, Taskmaster Australia) with a new hour, Shafted."
+        description: "Shafted. Boned. Screwed. Whatever you want to call it. Tommy is celebrating the moments where life bends you over and shows you who's boss.
+
+
+          Tommy Little suddenly finds himself with a lot of free time, and he’s decided the best thing to do with it is write a brand-new hour of stand-up. Fast, loose and relentlessly adventurous, one of the country’s most in-demand comedians is hitting the stage and life is looking good.
+
+
+          ★★★★★ “Little can’t be faulted… an hour somehow feeling like seconds.” The Advertiser
+
+
+          Seen on Have You Been Paying Attention?, Spicks and Specks and Taskmaster Australia.\n"
+        confidence: "high"
+    notes: "Read both pages of the comedy filter (page 2: /events?category=comedy&page=2), 12 items, and opened the 9 comedy events' own pages for times, prices and descriptions (9 extra fetches; small programme). Skipped Christmas Carol Goes Wrong and Murder, She Didn't Write (theatre/hota) and the Comedy Underground Saturday Showcase long run (listed here as Sat 15 Mar 2025 – Fri 1 Jan 2027; recorded under comedy/based-comedy). Christmas Comedy Gala is SOLD OUT on its HOTA page. Toni and Ryan and Thomas Green show a price and \"Join Waitlist\"; recorded as scheduled because the page does not say sold out. No HOTA comedy dates between 19 Dec 2026 and 30 Jan 2027."
+  - sourceId: "comedy/gc-laughs"
+    fetch:
+      ok: true
+      url: "https://gclaughs.com.au/"
+      status: 200
+    events:
+      - id: "comedy/gc-laughs#53b231a3bd"
+        sourceId: "comedy/gc-laughs"
+        title: "Christmas Comedy Gala"
+        occurrence:
+          kind: "single"
+          date: "2026-12-18"
+          startTime: "20:00"
+        status: "scheduled"
+        timesText: "8:00 PM, Theatre 1"
+        venue:
+          sourceId: "comedy/hota"
+        url: "https://gclaughs.com.au/the-shows/christmas-comedy-gala.html"
+        image: "https://gclaughs.com.au/assets/images/performers/christmas-comedy-gala-feature.jpg"
+        price:
+          free: false
+          text: "$69"
+          min: 69
+          max: 69
+          currency: "AUD"
+        tags:
+          - "stand-up"
+          - "christmas"
+          - "one-night"
+        raw: "**Christmas Comedy Gala** — HOTA, Home of the Arts. Fri. 18 December, 2026 — 8:00 PM. Theatre 1. Tickets $69. [Buy Tickets](https://hota.com.au/events/christmas-comedy-gala-2026/tickets?performanceId=55951)\n"
+        summary: "GC Laughs' festive stand-up gala at HOTA, with six comedians and host Emma Holland."
+        description: "Christmas is the most wonderful time of the year… until someone burns the turkey, the office party gets weird or Mariah Carey songs get stuck in your head. Escape the festive frenzy for the Christmas Comedy Gala featuring 6 sensational comedians, 1 brave host, 2 hours of side splitting stand-up and a partridge in a pear tree.
+
+
+          Featuring, Becky Lucas, Rhys Nicholson, Dave Thornton, Geraldine Hickey, Peter James and Dusty Rich, all wrapped up in a bow with your host, Emma Holland, bringing the festive funnies. Expect big laughs, questionable life choices and jokes that sleigh (Christmas pun intended).
+
+
+          Whether you’re celebrating the birth of a baby in a manger, procrastinating on your Christmas shopping or avoiding your in-laws, this is the funniest way to wrap up the year. Don’t be a grinch, just come laugh your baubles off.\n"
+        confidence: "high"
+    notes: "Homepage lists the Christmas Comedy Gala (18 Dec 2026) above the March 2026 festival programme (13–21 Mar 2026), all past and greyed out; those were not recorded. No 2027 festival dates yet. Opened the gala's show page (1 extra fetch). The GC Laughs page still shows a $69 ticket link, but HOTA's own event page marks the gala SOLD OUT (see comedy/hota)."
+  - sourceId: "comedy/gold-coast-comedy-club"
+    fetch:
+      ok: true
+      url: "https://www.trybooking.com/au/event/1653783"
+      status: 200
+    events:
+      - id: "comedy/gold-coast-comedy-club#e4ad79ad3c"
+        sourceId: "comedy/gold-coast-comedy-club"
+        title: "Gold Coast Comedy Club"
+        subcategory: "Showcase"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Thursday night"
+          start: "2026-10-01"
+          end: "2026-12-17"
+          startTime: "18:30"
+        status: "scheduled"
+        timesText: "Thursdays, 6:30pm – 8:30pm"
+        venue:
+          sourceId: "theatre/illusions-magic-theatre"
+        url: "https://www.trybooking.com/au/event/1653783"
+        image: "https://www.trybooking.com/UserData/Homepage/J/EHI1653783-7d9ca861ac184932b2a66b18de0f3884.jpeg"
+        price:
+          free: false
+          text: "$29 – $39"
+          min: 29
+          max: 39
+          currency: "AUD"
+        tags:
+          - "stand-up"
+          - "weekly"
+          - "headliner"
+        raw: "**GOLD COAST COMEDY CLUB** — Thursday 1 October 2026 - Thursday 17 December 2026. Illusions Magic Theatre, Level 1, 3113 Surfers Paradise Blvd.
+
+
+          THE GC’S ULTIMATE COMEDY EXPERIENCE! Every Thursday night, A-list national & international stars share the stage with Queensland’s hottest emerging comics inside a spectacular world-class cabaret theatre. Leading the laughs each week is award-winning comedy writer & Gold Coast radio favourite Sean “Flan” Flanagan.\n"
+        summary: "Thursday showcase pairing national headliners with Queensland comics in the Illusions Magic Theatre, compered by radio host Sean \"Flan\" Flanagan. The run ends 17 December."
+        confidence: "high"
+    notes: "TryBooking page (and its JSON-LD) give one event, Thursday 1 October – Thursday 17 December 2026, 6:30pm start, $29–$39. Two Thursdays remain (10 and 17 Dec). No 2027 run is listed yet; a new run will probably have a new TryBooking event id. The page labels the dates \"(UTC+11)\" and its endDate carries +11:00, which is wrong for Queensland (UTC+10); times here are local."
+  - sourceId: "comedy/mr-pps-comedy-club"
+    fetch:
+      ok: true
+      url: "https://www.mrpps.com/"
+      status: 200
+    events:
+      - id: "comedy/mr-pps-comedy-club#361813a0d1"
+        sourceId: "comedy/mr-pps-comedy-club"
+        title: "Mr PP's Comedy Club - December - Hosted by Andrew Roper"
+        occurrence:
+          kind: "single"
+          date: "2026-12-27"
+          startTime: "12:00"
+          endTime: "15:00"
+        status: "scheduled"
+        timesText: "12pm–3pm"
+        url: "https://www.mrpps.com/event-details/mr-pps-comedy-club-december-hosted-by-andrew-roper"
+        price:
+          free: false
+          text: "$15 a ticket, includes a welcome drink"
+          min: 15
+          max: 15
+          currency: "AUD"
+        tags:
+          - "stand-up"
+          - "matinee"
+          - "christmas"
+        raw: "**Mr PP's Comedy Club - December - Hosted by Andrew Roper** — Sun, 27 Dec
+
+
+          **Finish the Year with a Whole Lot of Laughs at Mr PP’s Comedy Club!**
+
+          **Sunday 27th December 2026 | 12pm–3pm** only $15 a ticket and includes a welcome drink.\n"
+        summary: "The last of Mr PP's monthly Sunday-afternoon comedy sessions for 2026, hosted by Andrew Roper on the Southport rooftop; $15 including a drink."
+        confidence: "high"
+    notes: "Homepage What's On block lists one comedy date (27 Dec). Other items there (rooftop live music 6 Dec, Christmas Sip & Paint + music bingo 17 Dec, Ink & Drink tattoo workshop 21 Jan) are not comedy and were left for other categories."
+  - sourceId: "comedy/next-stop-comedy"
+    fetch:
+      ok: true
+      url: "https://www.nextstopcomedy.com/comedy/burleigh-heads-qld"
+      status: 200
+    events:
+      - id: "comedy/next-stop-comedy#a546c15771"
+        sourceId: "comedy/next-stop-comedy"
+        title: "Stand-Up Comedy at Pink Monkey"
+        subcategory: "Show"
+        occurrence:
+          kind: "single"
+          date: "2026-12-31"
+          startTime: "18:00"
+          endTime: "20:00"
+        status: "scheduled"
+        venue:
+          name: "Pink Monkey"
+          area: "Burleigh Heads"
+        url: "https://www.nextstopcomedy.com/events/pink-monkey-2026-12-31-6-pm"
+        image: "https://sq0ma0ipjxghdvjf.public.blob.vercel-storage.com/event-image-pool/landscape-c13-79dcc6d920.webp"
+        price:
+          free: false
+          text: "$35.00 all fees included"
+          min: 35
+          max: 35
+          currency: "AUD"
+        ageRestriction: "18+"
+        tags:
+          - "stand-up"
+          - "new-year"
+          - "18-plus"
+        raw: "**Dec 31 Thu** — Show — **Pink Monkey**, 6:00 PM, Burleigh Heads, QLD.
+
+
+          Show page: Nan Chen, Denzo, Jakob Friske, James O'Connell. General Admission $35.00 all fees included. 18+ Only.\n"
+        summary: "New Year's Eve early show of touring stand-up at Pink Monkey, Burleigh, with Nan Chen, Denzo, Jakob Friske and James O'Connell."
+        description: "Next Stop Comedy brings the best comedians, with new lineups every time, straight to your neighborhood for an unforgettable night of laughter! Our shows feature top-tier talent from across the country, delivering high-energy performances in intimate, local venues.\n"
+        confidence: "high"
+      - id: "comedy/next-stop-comedy#18b5e6bcf1"
+        sourceId: "comedy/next-stop-comedy"
+        title: "Stand-Up Comedy at Mo's Desert Clubhouse"
+        subcategory: "Show"
+        occurrence:
+          kind: "single"
+          date: "2027-01-09"
+          startTime: "19:30"
+          endTime: "21:30"
+        status: "scheduled"
+        venue:
+          name: "Mo's Desert Clubhouse"
+          area: "Burleigh Heads"
+        url: "https://www.nextstopcomedy.com/events/mo-s-desert-clubhouse-2027-01-09-7-30-pm"
+        image: "https://sq0ma0ipjxghdvjf.public.blob.vercel-storage.com/event-image-pool/IEESal_0tHVkm1JPZkVx8.webp"
+        price:
+          free: false
+          text: "$35.00 all fees included"
+          min: 35
+          max: 35
+          currency: "AUD"
+        tags:
+          - "stand-up"
+          - "tour"
+        raw: "**Jan 9 Sat** — Show — **Mo's Desert Clubhouse**, 7:30 PM, Burleigh Heads, QLD.
+
+
+          Show page: Ting Lim, James O'Connell, Jai Demeule, Nan Chen. General Admission $35.00 all fees included.\n"
+        summary: "Next Stop's touring showcase at Mo's Desert Clubhouse with Ting Lim, James O'Connell, Jai Demeule and Nan Chen."
+        description: "Next Stop Comedy brings the best comedians, with new lineups every time, straight to your neighborhood for an unforgettable night of laughter! Our shows feature top-tier talent from across the country, delivering high-energy performances in intimate, local venues.\n"
+        confidence: "high"
+      - id: "comedy/next-stop-comedy#1f675e0d9a"
+        sourceId: "comedy/next-stop-comedy"
+        title: "Stand-Up Comedy at Waxy's Irish Pub"
+        subcategory: "Show"
+        occurrence:
+          kind: "single"
+          date: "2027-01-22"
+          startTime: "20:00"
+          endTime: "22:00"
+        status: "scheduled"
+        venue:
+          name: "Waxy's Irish Pub"
+          area: "Surfers Paradise"
+        url: "https://www.nextstopcomedy.com/events/waxy-s-irish-pub-2027-01-22-8-pm"
+        image: "https://sq0ma0ipjxghdvjf.public.blob.vercel-storage.com/event-image-pool/2023-08-18%20Boston%20Comedy%20Club-164%20%28EB%20Size%29.jpg"
+        price:
+          free: false
+          text: "$35.00 all fees included"
+          min: 35
+          max: 35
+          currency: "AUD"
+        ageRestriction: "18+"
+        tags:
+          - "stand-up"
+          - "18-plus"
+        raw: "**Jan 22 Fri** — Show — **Waxy's Irish Pub**, 8:00 PM, Surfers Paradise, QLD.
+
+
+          Show page: John Peacock. General Admission $35.00 all fees included. 18+ Only. 3206 Surfers Paradise Blvd.\n"
+        summary: "Next Stop Comedy's showcase upstairs at Waxy's Irish Pub in Surfers Paradise, with John Peacock on the bill."
+        description: "Next Stop Comedy brings the best comedians, with new lineups every time, straight to your neighborhood for an unforgettable night of laughter! Our shows feature top-tier talent from across the country, delivering high-energy performances in intimate, local venues.\n"
+        confidence: "high"
+      - id: "comedy/next-stop-comedy#9bc1ba3662"
+        sourceId: "comedy/next-stop-comedy"
+        title: "Stand-Up Comedy at Mo's Desert Clubhouse"
+        subcategory: "Show"
+        occurrence:
+          kind: "single"
+          date: "2027-02-13"
+          startTime: "19:00"
+          endTime: "21:00"
+        status: "scheduled"
+        venue:
+          name: "Mo's Desert Clubhouse"
+          area: "Burleigh Heads"
+        url: "https://www.nextstopcomedy.com/events/mo-s-desert-clubhouse-2027-02-13-7-pm"
+        image: "https://sq0ma0ipjxghdvjf.public.blob.vercel-storage.com/event-image-pool/landscape-c05-43f43a84e2.webp"
+        price:
+          free: false
+          text: "$35.00 all fees included"
+          min: 35
+          max: 35
+          currency: "AUD"
+        tags:
+          - "stand-up"
+          - "tour"
+        raw: "**Feb 13 Sat** — Show — **Mo's Desert Clubhouse**, 7:00 PM, Burleigh Heads, QLD.
+
+
+          Show page: line-up not yet named. General Admission $35.00 all fees included.\n"
+        summary: "A touring stand-up showcase at Mo's Desert Clubhouse, Burleigh. The line-up has not been announced."
+        description: "Next Stop Comedy brings the best comedians, with new lineups every time, straight to your neighborhood for an unforgettable night of laughter! Our shows feature top-tier talent from across the country, delivering high-energy performances in intimate, local venues.\n"
+        confidence: "high"
+      - id: "comedy/next-stop-comedy#a5628a30b6"
+        sourceId: "comedy/next-stop-comedy"
+        title: "Stand-Up Comedy at Waxy's Irish Pub"
+        subcategory: "Show"
+        occurrence:
+          kind: "single"
+          date: "2027-03-19"
+          startTime: "20:00"
+          endTime: "22:00"
+        status: "scheduled"
+        venue:
+          name: "Waxy's Irish Pub"
+          area: "Surfers Paradise"
+        url: "https://www.nextstopcomedy.com/events/waxy-s-irish-pub-2027-03-19-8-pm"
+        image: "https://sq0ma0ipjxghdvjf.public.blob.vercel-storage.com/event-image-pool/2023-08-18%20Boston%20Comedy%20Club-164%20%28EB%20Size%29.jpg"
+        price:
+          free: false
+          text: "$35.00 all fees included"
+          min: 35
+          max: 35
+          currency: "AUD"
+        ageRestriction: "18+"
+        tags:
+          - "stand-up"
+          - "18-plus"
+        raw: "**Mar 19 Fri** — Show — **Waxy's Irish Pub**, 8:00 PM, Surfers Paradise, QLD.
+
+
+          Show page: line-up not yet named. General Admission $35.00 all fees included. 18+ Only.\n"
+        summary: "Next Stop Comedy's showcase at Waxy's Irish Pub in Surfers Paradise. The line-up has not been announced."
+        description: "Next Stop Comedy brings the best comedians, with new lineups every time, straight to your neighborhood for an unforgettable night of laughter! Our shows feature top-tier talent from across the country, delivering high-energy performances in intimate, local venues.\n"
+        confidence: "high"
+    notes: "Burleigh Heads page lists 3 shows; its \"Comedy Near Burleigh Heads\" block adds 2 Waxy's Irish Pub (Surfers Paradise) dates. Opened all 5 show pages for line-ups and prices (5 extra fetches). All $35 incl. fees. None of the three venues is catalogued, so venue.name is used."
+  - sourceId: "comedy/kings-of-comedy-surfers-paradise"
+    fetch:
+      ok: true
+      url: "https://www.eventbrite.com.au/e/kings-of-comedys-gold-coast-comedy-club-tickets-512739446487"
+      status: 200
+    events:
+      - id: "comedy/kings-of-comedy-surfers-paradise#2a9e96984d"
+        sourceId: "comedy/kings-of-comedy-surfers-paradise"
+        title: "Kings of Comedy's Gold Coast Comedy Club"
+        occurrence:
+          kind: "single"
+          date: "2027-01-14"
+          startTime: "19:00"
+          endTime: "20:30"
+        status: "scheduled"
+        venue:
+          name: "Oaks Gold Coast Hotel"
+          area: "Surfers Paradise"
+        url: "https://www.eventbrite.com.au/e/kings-of-comedys-gold-coast-comedy-club-tickets-512739446487"
+        image: "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F782155879%2F87907596647%2F1%2Foriginal.20240603-213457?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=5%2C0%2C2994%2C1497&s=ec7d4fadaf0f5b88a63f38a814cb0ae3"
+        price:
+          free: false
+          text: "$29.72 – $68.77"
+          min: 29.72
+          max: 68.77
+          currency: "AUD"
+        ageRestriction: "18+"
+        tags:
+          - "stand-up"
+          - "18-plus"
+        raw: "**Kings of Comedy's Gold Coast Comedy Club** — Multiple dates. Oaks Gold Coast Hotel, 2801 Gold Coast Highway, Surfers Paradise.
+
+
+          Uncensored, underground comedy hits Surfers Paradise! Our comedy club brings big laughs & real talent to the GC. 18+ only. Book now!\n"
+        summary: "Simon Hughes's 18+ Kings of Comedy showcase of rising comics and celebrity headliners at the Oaks hotel in Surfers Paradise."
+        confidence: "medium"
+    notes: "The Eventbrite series page does not show its date picker to a plain fetch, but the embedded page data gives the series end as 14 Jan 2027 20:30 (Australia/Brisbane) and \"nextAvailableSession\" 2027-01-14T19:00+10. Only that one session is recorded. Festlio separately lists a \"Showcase Special\" on Thu 10 Dec 2026 linking to this same Eventbrite id (recorded under comedy/festlio-gold-coast-comedy). It may be sold out or off sale, since Eventbrite's next available session is in January. The series is still live, so the lapse suspected in the catalogue notes is not confirmed."
+  - sourceId: "comedy/mermaid-waters-hotel"
+    fetch:
+      ok: false
+      url: "https://www.mermaidwatershotel.com.au/whats-on/"
+      status: 200
+      error: "page answers 200 but its events are rendered by JavaScript; no listings in the HTML"
+    events: []
+    notes: "Tried /whats-on/ (curl and WebFetch), the homepage, /whats-on-1, and Squarespace's ?format=json and ?format=rss on /whats-on. None carries the events block. The Troy Kinne & Monty Franklin show on Sat 12 Dec 2026, 7:30pm, is listed via Festlio/Eventbrite and recorded under comedy/festlio-gold-coast-comedy. This source probably needs an Eventbrite organiser page or the Festlio venue route as its structured listing."
+  - sourceId: "comedy/brisbane-comedy-festival"
+    fetch:
+      ok: true
+      url: "https://www.brisbanecomedyfestival.com/events/brisbane-comedy-festival-roadshow/"
+      status: 200
+    events:
+      - id: "comedy/brisbane-comedy-festival#fd873e17cf"
+        sourceId: "comedy/brisbane-comedy-festival"
+        title: "Brisbane Comedy Festival Roadshow"
+        occurrence:
+          kind: "run"
+          start: "2027-04-21"
+          end: "2027-04-22"
+        status: "scheduled"
+        timesText: "Wed 21 Apr 2027 7:30pm; Thu 22 Apr 2027 7:30pm (one night at Eaton Hills Hotel, one at The Star Gold Coast; page does not say which)"
+        venue:
+          sourceId: "theatre/the-star-gold-coast"
+        url: "https://www.brisbanecomedyfestival.com/events/brisbane-comedy-festival-roadshow/"
+        image: "https://www.brisbanecomedyfestival.com/wp-content/uploads/2026/12/BCFR_Blue_1920x1080.jpg"
+        price:
+          free: false
+          text: "Admit $49.90* (*$7.20 transaction fee applies to all ticket purchases)"
+          min: 49.9
+          max: 49.9
+          currency: "AUD"
+        ageRestriction: "18+"
+        tags:
+          - "stand-up"
+          - "festival"
+          - "tour"
+          - "18-plus"
+        raw: "**Brisbane Comedy Festival Roadshow** — 21-22 Apr. [BOOK](https://premier.ticketek.com.au/shows/Show.aspx?sh=BNECOMED27)
+
+
+          PERFORMANCE DATES & TIMES: Wed 21 Apr 2027 7:30pm; Thu 22 Apr 2027 7:30pm. VENUE: Eaton Hills Hotel + The Star Gold Coast. TICKETS: Admit $49.90*. Line-up coming soon. Suitable for 18+.\n"
+        summary: "The Brisbane Comedy Festival's first touring roadshow, with one of its two nights at The Star Gold Coast. The line-up has not been announced."
+        description: "Love comedy but hate peak hour?
+
+
+          Brisbane Comedy Festival has heard your calls, and in 2027, we’re answering!
+
+
+          For the first time ever, we’re rounding up a bunch of your favourite comedians, squeezing them into a minivan and taking the laughs on tour. Introducing Brisbane Comedy Festival Roadshow!
+
+
+          Think big names, bigger laughs and a much shorter drive home.
+
+
+          Line-up coming soon.
+
+
+          Duration 1 hour and 50 minutes (including 20 minute interval). Suitable for 18+. Contains adult themes, coarse language and sexual references. Presented by TEG Live.\n"
+        confidence: "low"
+    notes: "Homepage lists the Roadshow as \"21-22 Apr\", and \"The Star Gold Coast\" appears only as a JavaScript venue filter. The Roadshow's own page gives Wed 21 Apr 2027 7:30pm and Thu 22 Apr 2027 7:30pm at \"Eaton Hills Hotel + The Star Gold Coast\" but does not say which night is the Gold Coast one, so this is recorded as a two-day run with low confidence. The catalogue hint's 22 Apr for the Gold Coast is not confirmed by the page. No other festival show has a Gold Coast venue. The main festival (Brisbane) was not recorded."
+  - sourceId: "comedy/micf-roadshow"
+    fetch:
+      ok: true
+      url: "https://www.comedyfestival.com.au/roadshow/"
+      status: 200
+    events:
+      - id: "comedy/micf-roadshow#17f3f1fd48"
+        sourceId: "comedy/micf-roadshow"
+        title: "Melbourne International Comedy Festival Roadshow"
+        occurrence:
+          kind: "single"
+          date: "2027-05-01"
+          startTime: "19:30"
+        status: "scheduled"
+        venue:
+          sourceId: "comedy/hota"
+        url: "https://hota.com.au/events/melbourne-comedy-festival-roadshow"
+        tags:
+          - "stand-up"
+          - "festival"
+          - "tour"
+        raw: "**Gold Coast** — HOTA — Performers: To be confirmed — Sat 1 May, 7.30pm — [On sale now](https://hota.com.au/events/melbourne-comedy-festival-roadshow)\n"
+        summary: "The MICF Roadshow's Gold Coast stop at HOTA, a night of festival comedians whose line-up has not been confirmed."
+        confidence: "high"
+    notes: "The /roadshow/ page now has a location table. Its QLD rows include Gold Coast, HOTA, Sat 1 May, 7.30pm, \"On sale now\", line-up \"To be confirmed\". No Tweed Heads stop is listed. RAW Comedy heats are not on this page. Other Queensland stops (Cleveland, Noosa, Mackay, Gladstone and others) are outside the location and were not recorded."
+  - sourceId: "comedy/festlio-gold-coast-comedy"
+    fetch:
+      ok: true
+      url: "https://festlio.com/city/gold-coast/comedy"
+      status: 200
+    events:
+      - id: "comedy/festlio-gold-coast-comedy#94c37de834"
+        sourceId: "comedy/festlio-gold-coast-comedy"
+        title: "Kings of Comedy's Gold Coast Showcase Special"
+        occurrence:
+          kind: "single"
+          date: "2026-12-10"
+          startTime: "19:00"
+          endTime: "20:30"
+        status: "scheduled"
+        venue:
+          sourceId: "comedy/kings-of-comedy-surfers-paradise"
+          name: "Oaks Gold Coast Hotel"
+        url: "https://festlio.com/events/kings-of-comedys-gold-coast-showcase-special-special"
+        image: "https://destinationgoldcoast.stylelabs.cloud/api/public/content/9daaeb9bbe6c457c81bffdd25a080ff9?v=48d0b068"
+        tags:
+          - "stand-up"
+          - "headliner"
+        raw: "**Dec 10** — Kings of Comedy's Gold Coast Showcase Special. Kings of Comedy's premiere shows were a huge success, now they're back to do it all over again! This time with another completely different lineup.\n"
+        summary: "A special edition of the Kings of Comedy showcase at the Oaks in Surfers Paradise: rising comics plus celebrity headline acts."
+        confidence: "medium"
+      - id: "comedy/festlio-gold-coast-comedy#b791f80e0c"
+        sourceId: "comedy/festlio-gold-coast-comedy"
+        title: "Comedy Fundraiser - Save the Animals"
+        occurrence:
+          kind: "single"
+          date: "2026-12-11"
+          startTime: "19:00"
+        status: "scheduled"
+        venue:
+          name: "Panezski Artisan Distillery"
+          area: "Upper Coomera"
+        url: "https://festlio.com/events/comedy-fundraiser-save-the-animals-1689249"
+        image: "https://www.trybooking.com/UserData/Homepage/T/EHI1689249-c71858227fcb4838bee331f9c8856203.jpeg"
+        price:
+          free: false
+          text: "Just $29 - 100% of ticket sales go directly to DRU"
+          min: 29
+          max: 29
+          currency: "AUD"
+        tags:
+          - "stand-up"
+          - "fundraiser"
+          - "one-night"
+        raw: "**Dec 11** — COMEDY FUNDRAISER - SAVE THE ANIMALS. Laugh for a great cause. Join us for a night of top notch stand up comedy to raise much needed funds for Death Row Unchsined (DRU) Animal Sanctuary! Panezski Artisan Distillery, Gold Coast.\n"
+        summary: "Stand-up night at an Upper Coomera distillery with every ticket dollar going to the Death Row Unchained animal sanctuary."
+        confidence: "medium"
+      - id: "comedy/festlio-gold-coast-comedy#fb84a12b90"
+        sourceId: "comedy/festlio-gold-coast-comedy"
+        title: "December GC Comedy Showcase"
+        occurrence:
+          kind: "single"
+          date: "2026-12-11"
+          startTime: "19:30"
+        status: "scheduled"
+        venue:
+          name: "SPEC bar & tapas"
+          area: "Miami"
+        url: "https://festlio.com/events/december-gc-comedy-showcase-2004836548084"
+        image: "https://cdn.evbuc.com/images/1189526599/2996077833532/1/original.20260724-042455"
+        price:
+          free: false
+          text: "From $9.78"
+          min: 9.78
+          max: 18.26
+          currency: "AUD"
+        tags:
+          - "stand-up"
+          - "one-night"
+        raw: "**Dec 11** — From $9.78 — **December GC Comedy Showcase**. Laugh out loud with the funniest local* acts live at GC Comedy Shows – your new favorite night out! (*may include one ring in from Brisbane). SPEC bar & tapas, Miami.\n"
+        summary: "Cheap local-comics showcase at SPEC bar & tapas in Miami."
+        confidence: "high"
+      - id: "comedy/festlio-gold-coast-comedy#20252c6ca1"
+        sourceId: "comedy/festlio-gold-coast-comedy"
+        title: "Troy Kinne & Monty Franklin: Live - Gold Coast"
+        occurrence:
+          kind: "single"
+          date: "2026-12-12"
+          startTime: "19:30"
+        status: "scheduled"
+        venue:
+          sourceId: "comedy/mermaid-waters-hotel"
+        url: "https://festlio.com/events/troy-kinne-monty-franklin-live-gold-coast-2002182079497"
+        image: "https://cdn.evbuc.com/images/1194249529/2566473534721/1/original.20260924-021233"
+        price:
+          free: false
+          text: "From $60"
+          min: 60
+          max: 60
+          currency: "AUD"
+        tags:
+          - "stand-up"
+          - "tour"
+          - "christmas"
+        raw: "**Dec 12** — **TROY KINNE & MONTY FRANKLIN: LIVE - GOLD COAST**. Monty Franklin and Troy Kinne are joining forces for an unforgettable night of comedy this December! Mermaid Waters Hotel, Mermaid Waters. (A second card, \"Troy Kinne and Monty Franklin: Live\", Dec 12, From $60: \"Join this iconic Australian duo for a hilarious night of comedy to bring in the festive season.\")\n"
+        summary: "TV comic Troy Kinne and Monty Franklin share a festive-season bill at the Mermaid Waters Hotel."
+        confidence: "high"
+      - id: "comedy/festlio-gold-coast-comedy#385962722d"
+        sourceId: "comedy/festlio-gold-coast-comedy"
+        title: "Akmal - My Family and Other Criminals"
+        occurrence:
+          kind: "single"
+          date: "2027-01-22"
+          startTime: "20:00"
+        status: "scheduled"
+        venue:
+          name: "Twin Towns Services Club"
+          area: "Tweed Heads"
+        url: "https://festlio.com/events/akmal-my-family-and-other-criminals-404779"
+        image: "https://cdn.eventfinda.com.au/uploads/events/transformed/860000-404779-35.jpg?v=10"
+        price:
+          free: false
+          text: "From $54.90"
+          min: 54.9
+          max: 54.9
+          currency: "AUD"
+        tags:
+          - "stand-up"
+          - "tour"
+          - "headliner"
+        raw: "**Jan 22** — From $54.90 — **Akmal - My Family and Other Criminals**. Akmal returns, sharing stories and thoughts about people who affected his life. Twin Towns Services Club, Gold Coast.\n"
+        summary: "Akmal's storytelling stand-up about the relatives who shaped him, including an uncle who posed as a doctor for years. At Twin Towns, Tweed Heads."
+        confidence: "high"
+      - id: "comedy/festlio-gold-coast-comedy#75e4171b72"
+        sourceId: "comedy/festlio-gold-coast-comedy"
+        title: "LIVE BARE (El Ranchero Comedy Special) - January"
+        occurrence:
+          kind: "single"
+          date: "2027-01-24"
+          startTime: "15:00"
+        status: "scheduled"
+        venue:
+          name: "Mo's Desert Clubhouse"
+          area: "Burleigh Heads"
+        url: "https://festlio.com/events/live-bare-el-ranchero-comedy-special-january-255175"
+        image: "https://assets.oztix.com.au/image/b11ee4c5-9406-42b7-b4d6-7dc9bc4e9675.png?width=600&height=300"
+        price:
+          free: false
+          text: "From $20"
+          min: 20
+          max: 20
+          currency: "AUD"
+        tags:
+          - "stand-up"
+          - "matinee"
+          - "interactive"
+        raw: "**Jan 24** — From $20 — **LIVE BARE (El Ranchero Comedy Special) - JANUARY**. LIVE BARE — COMEDY WITH A TWIST! Three minutes to make you laugh. A panel of comedians ready to have their say. And absolutely no idea what's going to happen next. Mo's Desert Clubhouse, Burleigh Heads.\n"
+        summary: "A panel-format comedy afternoon at Mo's Desert Clubhouse: each act gets three minutes, then a panel of comedians weighs in."
+        confidence: "high"
+      - id: "comedy/festlio-gold-coast-comedy#982ec4fcc9"
+        sourceId: "comedy/festlio-gold-coast-comedy"
+        title: "Inside the Writers Room: Comedy"
+        occurrence:
+          kind: "single"
+          date: "2027-02-06"
+          startTime: "11:00"
+          endTime: "12:00"
+        status: "scheduled"
+        venue:
+          sourceId: "comedy/hota"
+        url: "https://festlio.com/events/inside-the-writers-room-comedy-6afe71c7a0e8e37444707032"
+        image: "https://images.humanitix.com/i/8c8ba5f8-2b21-4c56-9421-3bad3a8a5291.jpg@seo-800.jpg"
+        price:
+          free: true
+          text: "FREE"
+        tags:
+          - "talk"
+          - "free-entry"
+          - "booking-required"
+        raw: "**Feb 6** — FREE — **Inside the Writers Room: Comedy**. HOTA, Home of the Arts, Surfers Paradise.\n"
+        summary: "A free one-hour Saturday-morning session at HOTA on comedy writing. The listing gives no further detail; registration is through Humanitix."
+        confidence: "high"
+      - id: "comedy/festlio-gold-coast-comedy#07a518999b"
+        sourceId: "comedy/festlio-gold-coast-comedy"
+        title: "The New Comedy: Connor McDuff & Maitland Hanley"
+        occurrence:
+          kind: "single"
+          date: "2027-02-07"
+          startTime: "11:30"
+          endTime: "12:30"
+        status: "scheduled"
+        venue:
+          sourceId: "comedy/hota"
+        url: "https://festlio.com/events/the-new-comedy-connor-mcduff-maitland-handley-6ae15e62123ce83540088ba1"
+        image: "https://images.humanitix.com/i/b0824a49-275d-4f74-a5a6-2dbefb0718d0.png@seo-800.jpg"
+        price:
+          free: true
+          text: "FREE"
+        tags:
+          - "stand-up"
+          - "free-entry"
+          - "booking-required"
+        raw: "**Feb 7** — FREE — **The New Comedy: Connor McDuff & Maitland Hanley**. HOTA, Home of the Arts, Surfers Paradise.\n"
+        summary: "Free Sunday-morning hour at HOTA with emerging comics Connor McDuff and Maitland Hanley; registration through Humanitix."
+        confidence: "high"
+      - id: "comedy/festlio-gold-coast-comedy#29a4c5f5a3"
+        sourceId: "comedy/festlio-gold-coast-comedy"
+        title: "Casey Rocket | As Above, So Down Under"
+        occurrence:
+          kind: "single"
+          date: "2027-02-18"
+          startTime: "18:30"
+        status: "scheduled"
+        venue:
+          name: "The SoundLounge, Currumbin RSL"
+          area: "Currumbin"
+        url: "https://festlio.com/events/casey-rocket-as-above-so-down-under-249523"
+        image: "https://assets.oztix.com.au/image/d8f9284c-11fd-4c0c-8239-da61d2163aaa.png?width=600&height=300"
+        price:
+          free: false
+          text: "From $64.90"
+          min: 64.9
+          max: 64.9
+          currency: "AUD"
+        tags:
+          - "tour"
+          - "live-music"
+        raw: "**Feb 18** — From $64.90 — **Casey Rocket | As Above, So Down Under**. Casey Rocket | As Above, So Down Under: The Return from the Riff Gulag. The SoundLounge, Currumbin.\n"
+        summary: "Casey Rocket brings his \"Riff Gulag\" show to the SoundLounge on a 17-date Australia and New Zealand tour. Festlio files it under comedy."
+        confidence: "medium"
+      - id: "comedy/festlio-gold-coast-comedy#f291f78a6e"
+        sourceId: "comedy/festlio-gold-coast-comedy"
+        title: "Dave Thornton - Full Circle"
+        occurrence:
+          kind: "single"
+          date: "2027-06-04"
+          startTime: "19:30"
+        status: "scheduled"
+        venue:
+          name: "The SoundLounge, Currumbin RSL"
+          area: "Currumbin"
+        url: "https://festlio.com/events/dave-thornton-full-circle-254612"
+        image: "https://assets.oztix.com.au/image/0759032f-5049-4e0f-b218-a071b439cdf4.png?width=600&height=300"
+        price:
+          free: false
+          text: "From $40"
+          min: 40
+          max: 40
+          currency: "AUD"
+        tags:
+          - "stand-up"
+          - "tour"
+          - "headliner"
+        raw: "**Jun 4** — From $40 — **Dave Thornton - Full Circle**. His kids are being funnier than he is. His Mum went on TV with him and got better reviews than he did. The SoundLounge, Currumbin.\n"
+        summary: "Dave Thornton (Sam Pang Tonight, Upper Middle Bogan) with Full Circle, a new show about family and getting older."
+        confidence: "high"
+      - id: "comedy/festlio-gold-coast-comedy#938bb944f8"
+        sourceId: "comedy/festlio-gold-coast-comedy"
+        title: "Georgie Carroll - Infectious"
+        occurrence:
+          kind: "single"
+          date: "2027-06-25"
+          startTime: "20:00"
+        status: "scheduled"
+        venue:
+          name: "Twin Towns Services Club"
+          area: "Tweed Heads"
+        url: "https://festlio.com/events/georgie-carroll-infectious-405808"
+        image: "https://cdn.eventfinda.com.au/uploads/events/transformed/861996-405808-7.jpg?v=21"
+        price:
+          free: false
+          text: "From $64.90"
+          min: 64.9
+          max: 64.9
+          currency: "AUD"
+        tags:
+          - "stand-up"
+          - "tour"
+          - "headliner"
+        raw: "**Jun 25** — From $64.90 — **Georgie Carroll - Infectious**. Georgie Carroll is back with her brand-new show, INFECTIOUS. Twin Towns Services Club, Gold Coast.\n"
+        summary: "Nurse-turned-comedian Georgie Carroll's new show Infectious, at Twin Towns in Tweed Heads."
+        confidence: "high"
+      - id: "comedy/festlio-gold-coast-comedy#4d0d01373d"
+        sourceId: "comedy/festlio-gold-coast-comedy"
+        title: "Daniel Delby - Teacher Comedy Night"
+        occurrence:
+          kind: "single"
+          date: "2027-07-06"
+          startTime: "19:30"
+        status: "scheduled"
+        venue:
+          name: "Burleigh Town Hotel"
+          area: "West Burleigh"
+        url: "https://festlio.com/events/daniel-delby-teacher-comedy-night-254391"
+        image: "https://assets.oztix.com.au/image/fe95024d-8872-4942-a6ed-acde77751f62.png?width=600&height=300"
+        price:
+          free: false
+          text: "From $30"
+          min: 30
+          max: 30
+          currency: "AUD"
+        tags:
+          - "stand-up"
+          - "interactive"
+        raw: "**Jul 6** — From $30 — **Daniel Delby - Teacher Comedy Night**. You may recognise Daniel Delby from the 2026 Britain’s Got Talent semi-finals — but before stand-up comedy, he spent more than a decade surviving the front lines as a high school teacher. Burleigh Town Hotel, West Burleigh.\n"
+        summary: "Ex-teacher and Britain's Got Talent semi-finalist Daniel Delby's interactive show of classroom stories and real student work."
+        confidence: "high"
+    notes: "Index lists 33 items, each a date without year or time. Opened 12 event pages (the cap) for times, years (from JSON-LD) and prices. Recorded 12 Gold Coast comedy items not covered by their own catalogued sources. Not recorded: items covered elsewhere (Comedy Underground, Gold Coast Comedy Club, Christmas Comedy Gala, Mr PP's, three Next Stop dates, Kings of Comedy 14 Jan); theatre, dining and other categories (Christmas Carol Goes Wrong, Christmas at HOTA, Faulty Towers Dining Experience [sold out], Be More Chill, Confetti & Chaos, Dracula's NYE Party, NOSTALGIA cabaret, Micky Dolenz, The Magical World of Crazy Science, Festive Lunch the Irish Way, American Pie 2 trivia, Contact Improv class); and a duplicate second Troy Kinne card. Twin Towns (Tweed Heads, NSW) times are the printed 8pm local. Festlio's JSON-LD stamps them +10:00, which is wrong for NSW daylight time. The Comedy Fundraiser page says \"Friday 11th November\" in its body while the listing and JSON-LD give 11 Dec 2026 (a Friday); recorded as 11 Dec with medium confidence. The Kings of Comedy Showcase Special (10 Dec) links to the same Eventbrite series as comedy/kings-of-comedy-surfers-paradise, whose page now offers 14 Jan as the next session. The Mermaid Waters Hotel row stands in for that source's failed JavaScript page."
+  - sourceId: "comedy/eventbrite-gold-coast-comedy"
+    fetch:
+      ok: true
+      url: "https://www.eventbrite.com.au/d/australia--gold-coast/comedy/"
+      status: 200
+    events:
+      - id: "comedy/eventbrite-gold-coast-comedy#095c12601b"
+        sourceId: "comedy/eventbrite-gold-coast-comedy"
+        title: "December GC Comedy Showcase"
+        occurrence:
+          kind: "single"
+          date: "2026-12-11"
+          startTime: "19:30"
+        status: "scheduled"
+        venue:
+          name: "SPEC bar & tapas"
+          area: "Miami"
+        url: "https://www.eventbrite.com.au/e/december-gc-comedy-showcase-tickets-2004836548084"
+        image: "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1189526599%2F2996077833532%2F1%2Foriginal.20260724-042455?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.516&fp-y=0.711&s=18a51bc6d13bda7c1dac5568403001c3"
+        tags:
+          - "stand-up"
+          - "one-night"
+        raw: "**December GC Comedy Showcase** — Fri, Dec 11, 7:30 PM — Miami · SPEC bar & tapas\n"
+        summary: "Local-comics showcase at SPEC bar & tapas in Miami."
+        confidence: "high"
+      - id: "comedy/eventbrite-gold-coast-comedy#89490337d7"
+        sourceId: "comedy/eventbrite-gold-coast-comedy"
+        title: "Mr PP's Comedy Club December - Hosted by Andrew Roper"
+        occurrence:
+          kind: "single"
+          date: "2026-12-27"
+          startTime: "12:00"
+        status: "scheduled"
+        venue:
+          sourceId: "comedy/mr-pps-comedy-club"
+        url: "https://www.eventbrite.com.au/e/mr-pps-comedy-club-december-hosted-by-andrew-roper-tickets-2004357396930"
+        image: "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197243263%2F290497051956%2F1%2Foriginal.20261104-093100?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=861c6dcf0d9244c7444bbd34df9cf284"
+        tags:
+          - "stand-up"
+          - "matinee"
+          - "christmas"
+        raw: "**Mr PP's Comedy Club December - Hosted by Andrew Roper** — Sun, Dec 27, 12:00 PM — Southport · Mr PP's Rooftop and Laneway\n"
+        summary: "Andrew Roper hosts the last Mr PP's Sunday-afternoon comedy session of 2026 on the Southport rooftop."
+        confidence: "high"
+    notes: "Read pages 1–3 of 5 (?page=2, ?page=3; 42 cards). Only 2 are on the Gold Coast. The rest are Brisbane rooms (Good Chat Comedy Club Petrie Terrace, Big Fork Theatre and Red Hot Comedy Club Fortitude Valley, Arcana, Lyceum Theatre, State Library) and were dropped as outside the location. Pages 4–5 were not read because Brisbane dominates the ordering. No Day Off Comedy (Brazilian) dates appeared on pages 1–3. Prices are not on the search cards."

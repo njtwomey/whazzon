@@ -1,0 +1,2797 @@
+schema: "whazzon.harvest/1"
+locationId: "au-gold-coast"
+date: "2026-12-04"
+category: "cinema"
+harvestedAt: "2026-12-04T21:57:23Z"
+prompt:
+  name: "stage2-harvest"
+  version: "5"
+model: "claude-opus-5-5"
+observations:
+  - sourceId: "cinema/hota-cinema"
+    fetch:
+      ok: true
+      url: "https://hota.com.au/events?category=cinema"
+      status: 200
+    events:
+      - id: "cinema/hota-cinema#7f8d312ecb"
+        sourceId: "cinema/hota-cinema"
+        title: "Wild Horse Nine"
+        occurrence:
+          kind: "run"
+          start: "2026-11-19"
+          end: "2026-12-09"
+        status: "scheduled"
+        timesText: "Sat 5 Dec [1] Tue 8 Dec [1] Wed 9 Dec [1]; CINEMA 1 10:30 AM"
+        url: "https://hota.com.au/events/wild-horse-nine"
+        image: "https://hota.com.au/api/img/05c92aac-03d1-0235-0767-bdf54020d78e/8392a28e-1726-4d7e-b06a-6bcaffe68a07/docs.jpg?v=90fae0bf1ded1c2f8f9d27efebb26ace&w=700&fm=webp"
+        ageRestriction: "MA15+"
+        tags:
+          - "screening"
+          - "new-release"
+        raw: "**Wild Horse Nine** — Thu, 19 Nov 2026 – Wed, 9 Dec 2026 · Mature Accompanied (MA15+)
+
+
+          Sessions: Sat 5 Dec [1] Tue 8 Dec [1] Wed 9 Dec [1] · CINEMA 1 10:30 AM"
+        summary: "New release in HOTA Cinema 1, with its last few morning sessions before the run ends on 9 December."
+        confidence: "high"
+      - id: "cinema/hota-cinema#09e5766af4"
+        sourceId: "cinema/hota-cinema"
+        title: "Bitter Christmas"
+        occurrence:
+          kind: "run"
+          start: "2026-11-26"
+          end: "2026-12-09"
+        status: "scheduled"
+        timesText: "Sat 5 Dec [1] Sun 6 Dec [1] Tue 8 Dec [1] Wed 9 Dec [1]; CINEMA 2 5:20 PM"
+        url: "https://hota.com.au/events/bitter-christmas"
+        image: "https://hota.com.au/api/img/05c92aac-03d1-0235-0767-bdf54020d78e/c8defab9-ed09-46be-9a7a-54dba4ad8390/docs.jpg?v=287fad9b21a5890bdccb83c549156301&w=700&fm=webp"
+        ageRestriction: "MA15+"
+        tags:
+          - "screening"
+          - "new-release"
+          - "christmas"
+        raw: "**Bitter Christmas** — Thu, 26 Nov 2026 – Wed, 9 Dec 2026 · Mature Accompanied (MA15+)
+
+
+          Sessions: Sat 5 Dec [1] Sun 6 Dec [1] Tue 8 Dec [1] Wed 9 Dec [1] · CINEMA 2 5:20 PM"
+        summary: "Christmas-titled new release in HOTA Cinema 2, playing evening sessions until 9 December."
+        confidence: "high"
+      - id: "cinema/hota-cinema#1682d2fb82"
+        sourceId: "cinema/hota-cinema"
+        title: "You Can See Everything"
+        occurrence:
+          kind: "run"
+          start: "2026-11-26"
+          end: "2026-12-09"
+        status: "scheduled"
+        timesText: "Sat 5 Dec [1] Sun 6 Dec [1] Tue 8 Dec [1] Wed 9 Dec [2]; CINEMA 1 4:20 PM"
+        url: "https://hota.com.au/events/you-can-see-everything"
+        image: "https://hota.com.au/api/img/05c92aac-03d1-0235-0767-bdf54020d78e/d7bcd828-9584-42e4-af59-9df4931d9cdf/docs.jpg?v=42e01cd2ba8776b3d9156037e7aeaa83&w=700&fm=webp"
+        ageRestriction: "M"
+        tags:
+          - "screening"
+          - "new-release"
+        raw: "**You Can See Everything** — Thu, 26 Nov 2026 – Wed, 9 Dec 2026 · Mature (M)
+
+
+          Sessions: Sat 5 Dec [1] Sun 6 Dec [1] Tue 8 Dec [1] Wed 9 Dec [2] · CINEMA 1 4:20 PM"
+        summary: "New release in HOTA Cinema 1, afternoon sessions through to 9 December."
+        confidence: "high"
+      - id: "cinema/hota-cinema#66956da4bc"
+        sourceId: "cinema/hota-cinema"
+        title: "Behemoth"
+        occurrence:
+          kind: "run"
+          start: "2026-12-03"
+          end: "2026-12-09"
+        status: "scheduled"
+        timesText: "Sat 5 Dec [3] Sun 6 Dec [3] Tue 8 Dec [3] Wed 9 Dec [3]; CINEMA 2 9:45 AM CINEMA 2 2:50 PM CINEMA 2 7:35 PM"
+        url: "https://hota.com.au/events/behemoth"
+        image: "https://hota.com.au/api/img/05c92aac-03d1-0235-0767-bdf54020d78e/f083c386-23ff-467a-8d81-4de71244cd47/docs.jpg?v=9d4b04a2a657f3dd5906a0ac21aea774&w=700&fm=webp"
+        ageRestriction: "M"
+        tags:
+          - "screening"
+          - "new-release"
+        raw: "**Behemoth** — Thu, 3 Dec 2026 – Wed, 9 Dec 2026 · Mature (M)
+
+
+          Sessions: Sat 5 Dec [3] Sun 6 Dec [3] Tue 8 Dec [3] Wed 9 Dec [3] · CINEMA 2 9:45 AM CINEMA 2 2:50 PM CINEMA 2 7:35 PM"
+        summary: "New release in HOTA Cinema 2 for a week, three sessions a day (9:45, 2:50, 7:35)."
+        confidence: "high"
+      - id: "cinema/hota-cinema#eb4e05a78e"
+        sourceId: "cinema/hota-cinema"
+        title: "The Uprising"
+        occurrence:
+          kind: "run"
+          start: "2026-12-03"
+          end: "2026-12-09"
+        status: "scheduled"
+        timesText: "Sat 5 Dec [2] Sun 6 Dec [2] Tue 8 Dec [2] Wed 9 Dec [2]; CINEMA 2 12:15 PM CINEMA 1 7:35 PM"
+        url: "https://hota.com.au/events/the-uprising"
+        image: "https://hota.com.au/api/img/05c92aac-03d1-0235-0767-bdf54020d78e/19b9c3c2-1c75-4afe-a9c7-96c86a2c22ab/docs.jpg?v=a0aae9688408a3b3f1af8442a0e8dfdd&w=700&fm=webp"
+        ageRestriction: "MA15+"
+        tags:
+          - "screening"
+          - "new-release"
+        raw: "**The Uprising** — Thu, 3 Dec 2026 – Wed, 9 Dec 2026 · Mature Accompanied (MA15+)
+
+
+          Sessions: Sat 5 Dec [2] Sun 6 Dec [2] Tue 8 Dec [2] Wed 9 Dec [2] · CINEMA 2 12:15 PM CINEMA 1 7:35 PM"
+        summary: "New release across both HOTA cinemas for a week, midday and evening sessions."
+        confidence: "high"
+      - id: "cinema/hota-cinema#a3e53e534b"
+        sourceId: "cinema/hota-cinema"
+        title: "André Rieu’s 2026 Christmas Concert: Let It Snow"
+        subcategory: "Special Event"
+        occurrence:
+          kind: "run"
+          start: "2026-12-05"
+          end: "2026-12-06"
+        status: "scheduled"
+        timesText: "Sat 5 Dec [1] Sun 6 Dec [1]; CINEMA 1 1:00 PM"
+        url: "https://hota.com.au/events/andr-rieu-s-2026-christmas-concert-let-it-snow"
+        image: "https://hota.com.au/api/img/05c92aac-03d1-0235-0767-bdf54020d78e/3487f15a-e2a9-4d1c-87e9-2f861ee4a23d/docs.jpg?v=b8b00e750e353dcbd4eac471ff24221b&w=700&fm=webp"
+        ageRestriction: "E"
+        tags:
+          - "screening"
+          - "christmas"
+          - "classical"
+        raw: "**André Rieu’s 2026 Christmas Concert: Let It Snow** — Sat, 5 Dec 2026 – Sun, 6 Dec 2026 · SPECIAL EVENT · Exempt (E)
+
+
+          Sessions: Sat 5 Dec [1] Sun 6 Dec [1] · CINEMA 1 1:00 PM"
+        summary: "André Rieu and the Johann Strauss Orchestra's 2026 Christmas concert film, two Saturday/Sunday matinees in Cinema 1."
+        confidence: "high"
+      - id: "cinema/hota-cinema#4dfe020d80"
+        sourceId: "cinema/hota-cinema"
+        title: "Heated Rivalry"
+        subcategory: "Special Event"
+        occurrence:
+          kind: "single"
+          date: "2026-12-12"
+          startTime: "12:45"
+        status: "scheduled"
+        timesText: "Sat 12 Dec [1]; CINEMA 2 12:45 PM"
+        url: "https://hota.com.au/events/heated-rivalry"
+        image: "https://hota.com.au/api/img/05c92aac-03d1-0235-0767-bdf54020d78e/446b01cc-4db1-4367-af2e-60beabde1d1b/docs.jpg?v=04493b118f9da5cb44cd44e8a720a286&w=700&fm=webp"
+        ageRestriction: "R18+"
+        tags:
+          - "screening"
+          - "lgbtq"
+          - "one-night"
+        raw: "**Heated Rivalry** — Sat, 12 Dec 2026 · SPECIAL EVENT · Restricted (R18+)
+
+
+          Sessions: Sat 12 Dec [1] · CINEMA 2 12:45 PM"
+        summary: "One-off big-screen marathon of the hit series Heated Rivalry, Season 1, in HOTA Cinema 2."
+        confidence: "high"
+      - id: "cinema/hota-cinema#3c126e045c"
+        sourceId: "cinema/hota-cinema"
+        title: "Royal Opera: Carmen"
+        subcategory: "Special Event"
+        occurrence:
+          kind: "single"
+          date: "2026-12-13"
+          startTime: "13:00"
+        status: "scheduled"
+        timesText: "Sun 13 Dec [1]; CINEMA 1 1:00 PM"
+        url: "https://hota.com.au/events/royal-opera-carmen"
+        image: "https://hota.com.au/api/img/05c92aac-03d1-0235-0767-bdf54020d78e/db327e03-3113-4a48-ad52-bd3e3dea21cd/docs.jpg?v=b3e151989ffeb1ebb02162c8d706fc35&w=700&fm=webp"
+        ageRestriction: "E"
+        tags:
+          - "screening"
+          - "opera"
+          - "matinee"
+        raw: "**Royal Opera: Carmen** — Sun, 13 Dec 2026 · SPECIAL EVENT · Exempt (E)
+
+
+          Sessions: Sun 13 Dec [1] · CINEMA 1 1:00 PM"
+        summary: "The Royal Opera's Carmen from Covent Garden, screened as a Sunday matinee."
+        confidence: "high"
+      - id: "cinema/hota-cinema#6751aae14c"
+        sourceId: "cinema/hota-cinema"
+        title: "Royal Ballet: The Nutcracker"
+        subcategory: "Special Event"
+        occurrence:
+          kind: "single"
+          date: "2026-12-20"
+          startTime: "13:00"
+        status: "scheduled"
+        timesText: "Sun 20 Dec [1]; CINEMA 1 1:00 PM"
+        url: "https://hota.com.au/events/royal-ballet-the-nutcracker"
+        image: "https://hota.com.au/api/img/05c92aac-03d1-0235-0767-bdf54020d78e/fe9f89f2-8ef6-48be-bf30-79aa2adc60f6/docs.jpg?v=cb7715d22e7dd934e347c8af47167ab1&w=700&fm=webp"
+        ageRestriction: "E"
+        tags:
+          - "screening"
+          - "dance"
+          - "christmas"
+          - "matinee"
+        raw: "**Royal Ballet: The Nutcracker** — Sun, 20 Dec 2026 · SPECIAL EVENT · Exempt (E)
+
+
+          Sessions: Sun 20 Dec [1] · CINEMA 1 1:00 PM"
+        summary: "The Royal Ballet's The Nutcracker on the big screen, a Sunday matinee five days before Christmas."
+        confidence: "high"
+      - id: "cinema/hota-cinema#7fcfef5ecf"
+        sourceId: "cinema/hota-cinema"
+        title: "Ocean Film Festival World Tour 2027"
+        subcategory: "Special Event"
+        occurrence:
+          kind: "single"
+          date: "2027-03-18"
+          startTime: "19:00"
+        status: "scheduled"
+        timesText: "Thu 18 Mar [1]; THEATRE 1 7:00 PM"
+        url: "https://hota.com.au/events/ocean-film-festival-world-tour-2027"
+        image: "https://hota.com.au/api/img/05c92aac-03d1-0235-0767-bdf54020d78e/6b586e45-d9fa-448f-b838-cce46e734beb/docs.jpg?v=54afd24a7ec7a165d248f468a74b9a8f&w=700&fm=webp"
+        tags:
+          - "screening"
+          - "documentary"
+          - "tour"
+          - "festival"
+        raw: "**Ocean Film Festival World Tour 2027** — Thu, 18 Mar 2027 · SPECIAL EVENT
+
+
+          Sessions: Thu 18 Mar [1] · THEATRE 1 7:00 PM"
+        summary: "The touring Ocean Film Festival programme of short ocean and adventure films, one night in HOTA Theatre 1."
+        confidence: "high"
+      - id: "cinema/hota-cinema#80cbdb0754"
+        sourceId: "cinema/hota-cinema"
+        title: "Royal Opera: Così fan tutte"
+        subcategory: "Special Event"
+        occurrence:
+          kind: "single"
+          date: "2027-04-04"
+          startTime: "13:00"
+        status: "scheduled"
+        timesText: "Sun 4 Apr [1]; CINEMA 1 1:00 PM"
+        url: "https://hota.com.au/events/royal-opera-cos-fan-tutte"
+        image: "https://hota.com.au/api/img/05c92aac-03d1-0235-0767-bdf54020d78e/b9e1492e-f151-46fe-a2f3-c891d6f5137f/docs.jpg?v=f5000508caed13fa61e215b4b464de76&w=700&fm=webp"
+        ageRestriction: "E"
+        tags:
+          - "screening"
+          - "opera"
+          - "matinee"
+        raw: "**Royal Opera: Così fan tutte** — Sun, 4 Apr 2027 · SPECIAL EVENT · Exempt (E)
+
+
+          Sessions: Sun 4 Apr [1] · CINEMA 1 1:00 PM"
+        summary: "The Royal Opera's Così fan tutte, screened as a Sunday matinee."
+        confidence: "high"
+      - id: "cinema/hota-cinema#8b09339280"
+        sourceId: "cinema/hota-cinema"
+        title: "Royal Ballet: Alice's Adventures In Wonderland"
+        subcategory: "Special Event"
+        occurrence:
+          kind: "single"
+          date: "2027-04-18"
+          startTime: "13:00"
+        status: "scheduled"
+        timesText: "Sun 18 Apr [1]; CINEMA 1 1:00 PM"
+        url: "https://hota.com.au/events/royal-ballet-alices-adventures-in-wonderland"
+        image: "https://hota.com.au/api/img/05c92aac-03d1-0235-0767-bdf54020d78e/ddc0ce53-68e3-4b92-b90d-f6fe5aa81b7c/docs.jpg?v=5e39ac79fb0cbf8a3903f8d2631e88e6&w=700&fm=webp"
+        ageRestriction: "E"
+        tags:
+          - "screening"
+          - "dance"
+          - "matinee"
+        raw: "**Royal Ballet: Alice's Adventures In Wonderland** — Sun, 18 Apr 2027 · SPECIAL EVENT · Exempt (E)
+
+
+          Sessions: Sun 18 Apr [1] · CINEMA 1 1:00 PM"
+        summary: "The Royal Ballet's Alice's Adventures in Wonderland, screened as a Sunday matinee."
+        confidence: "high"
+      - id: "cinema/hota-cinema#9db015b3ab"
+        sourceId: "cinema/hota-cinema"
+        title: "Banff Mountain Film Festival World Tour 2027"
+        subcategory: "Special Event"
+        occurrence:
+          kind: "single"
+          date: "2027-05-14"
+          startTime: "19:00"
+        status: "scheduled"
+        timesText: "Fri 14 May [1]; THEATRE 1 7:00 PM"
+        url: "https://hota.com.au/events/banff-mountain-film-festival-world-tour-2027"
+        image: "https://hota.com.au/api/img/05c92aac-03d1-0235-0767-bdf54020d78e/9d19b9f7-2f1a-4aeb-b066-f0274b9b041a/docs.jpg?v=08d7f2240ed06edbf4c3020ca39bbb32&w=700&fm=webp"
+        ageRestriction: "E"
+        tags:
+          - "screening"
+          - "documentary"
+          - "tour"
+          - "festival"
+        raw: "**Banff Mountain Film Festival World Tour 2027** — Fri, 14 May 2027 · SPECIAL EVENT · Exempt (E)
+
+
+          Sessions: Fri 14 May [1] · THEATRE 1 7:00 PM"
+        summary: "Banff Mountain Film Festival's touring programme of mountain and adventure films, one night in HOTA Theatre 1."
+        confidence: "high"
+      - id: "cinema/hota-cinema#f442f95bb7"
+        sourceId: "cinema/hota-cinema"
+        title: "Royal Ballet: Swan Lake"
+        subcategory: "Special Event"
+        occurrence:
+          kind: "single"
+          date: "2027-05-16"
+          startTime: "13:00"
+        status: "scheduled"
+        timesText: "Sun 16 May [1]; CINEMA 1 1:00 PM"
+        url: "https://hota.com.au/events/royal-ballet-swan-lake"
+        image: "https://hota.com.au/api/img/05c92aac-03d1-0235-0767-bdf54020d78e/ed29dd36-23f1-406f-a151-07a796cfe640/docs.jpg?v=b26b412e471ebbd461a4235b3d5fb746&w=700&fm=webp"
+        ageRestriction: "E"
+        tags:
+          - "screening"
+          - "dance"
+          - "matinee"
+        raw: "**Royal Ballet: Swan Lake** — Sun, 16 May 2027 · SPECIAL EVENT · Exempt (E)
+
+
+          Sessions: Sun 16 May [1] · CINEMA 1 1:00 PM"
+        summary: "The Royal Ballet's Swan Lake, screened as a Sunday matinee."
+        confidence: "high"
+      - id: "cinema/hota-cinema#3fc8b60a8e"
+        sourceId: "cinema/hota-cinema"
+        title: "Royal Opera: Tosca"
+        subcategory: "Special Event"
+        occurrence:
+          kind: "single"
+          date: "2027-06-06"
+          startTime: "13:00"
+        status: "scheduled"
+        timesText: "Sun 6 Jun [1]; CINEMA 1 1:00 PM"
+        url: "https://hota.com.au/events/royal-opera-tosca"
+        image: "https://hota.com.au/api/img/05c92aac-03d1-0235-0767-bdf54020d78e/455f4b9d-8963-4ecc-a2f2-b488bd736941/docs.jpg?v=c4d17d6211697c2b1f5ce9fc230c3507&w=700&fm=webp"
+        ageRestriction: "E"
+        tags:
+          - "screening"
+          - "opera"
+          - "matinee"
+        raw: "**Royal Opera: Tosca** — Sun, 6 June 2027 · SPECIAL EVENT · Exempt (E)
+
+
+          Sessions: Sun 6 Jun [1] · CINEMA 1 1:00 PM"
+        summary: "The Royal Opera's Tosca, screened as a Sunday matinee."
+        confidence: "high"
+      - id: "cinema/hota-cinema#7645fe1012"
+        sourceId: "cinema/hota-cinema"
+        title: "Royal Ballet: Romeo and Juliet"
+        subcategory: "Special Event"
+        occurrence:
+          kind: "single"
+          date: "2027-06-20"
+          startTime: "13:00"
+        status: "scheduled"
+        timesText: "Sun 20 Jun [1]; CINEMA 1 1:00 PM"
+        url: "https://hota.com.au/events/royal-ballet-romeo-and-juliet"
+        image: "https://hota.com.au/api/img/05c92aac-03d1-0235-0767-bdf54020d78e/155c3490-8762-479b-9614-1952f938ff16/docs.jpg?v=fc69e09bc4baeb273a80718546b0cac5&w=700&fm=webp"
+        ageRestriction: "E"
+        tags:
+          - "screening"
+          - "dance"
+          - "matinee"
+        raw: "**Royal Ballet: Romeo and Juliet** — Sun, 20 June 2027 · SPECIAL EVENT · Exempt (E)
+
+
+          Sessions: Sun 20 Jun [1] · CINEMA 1 1:00 PM"
+        summary: "The Royal Ballet's Romeo and Juliet, screened as a Sunday matinee."
+        confidence: "high"
+      - id: "cinema/hota-cinema#0e89bbab36"
+        sourceId: "cinema/hota-cinema"
+        title: "Ebenezer"
+        occurrence:
+          kind: "single"
+          date: "2026-12-10"
+        status: "scheduled"
+        url: "https://hota.com.au/events/ebenezer"
+        image: "https://hota.com.au/api/img/05c92aac-03d1-0235-0767-bdf54020d78e/a8c930b5-42fa-4f95-a428-560693d6f359/docs.jpg?v=5b9c96e195f83394c6a3adc70d67e12f&w=700&fm=webp"
+        ageRestriction: "M"
+        tags:
+          - "screening"
+          - "new-release"
+          - "christmas"
+        raw: "**Ebenezer** — Thu, 10 Dec 2026 · Mature (M)
+
+
+          No sessions on sale yet (More Info only).
+
+
+          This December, prepare to be ghosted. Johnny Depp is the deliciously unpleasant Ebenezer Scrooge in a thrilling reimagining of the most iconic ghost story of al…"
+        summary: "Johnny Depp plays Scrooge in a ghost-story reimagining of A Christmas Carol; HOTA lists it for Thu 10 Dec with no sessions on sale yet."
+        confidence: "medium"
+      - id: "cinema/hota-cinema#e3b5d2e5c5"
+        sourceId: "cinema/hota-cinema"
+        title: "The Debut"
+        occurrence:
+          kind: "single"
+          date: "2026-12-26"
+        status: "scheduled"
+        url: "https://hota.com.au/events/the-debut"
+        image: "https://hota.com.au/api/img/05c92aac-03d1-0235-0767-bdf54020d78e/86cad43f-55af-4cc5-aff3-cc92b1b924d2/docs.jpg?v=13efc0a5c2a8a2a0eb2a37057f364cca&w=700&fm=webp"
+        ageRestriction: "M"
+        tags:
+          - "screening"
+          - "new-release"
+        raw: "**The Debut** — Sat, 26 Dec 2026 · Mature (M)
+
+
+          No sessions on sale yet (More Info only).
+
+
+          When Mona Friedman (Julianne Moore) is cast in a bit part at a small community theatre, she transforms from a shy, unassuming housewife into a zealous method ac…"
+        summary: "Julianne Moore as a shy housewife turned zealous method actor in community theatre; HOTA lists it for Boxing Day, sessions not yet on sale."
+        confidence: "medium"
+      - id: "cinema/hota-cinema#464fa16723"
+        sourceId: "cinema/hota-cinema"
+        title: "I Play Rocky"
+        occurrence:
+          kind: "single"
+          date: "2027-01-01"
+        status: "scheduled"
+        url: "https://hota.com.au/events/i-play-rocky"
+        image: "https://hota.com.au/api/img/05c92aac-03d1-0235-0767-bdf54020d78e/7e2d1e26-88c4-4573-9642-45fedbb4008e/docs.jpg?v=f06a120541ecaf64e81b6a3c73937bde&w=700&fm=webp"
+        tags:
+          - "screening"
+          - "new-release"
+        raw: "**I Play Rocky** — Fri, 1 Jan 2027
+
+
+          No sessions on sale yet (More Info only).
+
+
+          A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unles…"
+        summary: "Drama about Sylvester Stallone's fight to star in his own Rocky script; HOTA lists it for New Year's Day, sessions not yet on sale."
+        confidence: "medium"
+      - id: "cinema/hota-cinema#f8a30e59e3"
+        sourceId: "cinema/hota-cinema"
+        title: "Paper Tiger"
+        occurrence:
+          kind: "single"
+          date: "2027-01-21"
+        status: "scheduled"
+        url: "https://hota.com.au/events/paper-tiger"
+        image: "https://hota.com.au/api/img/05c92aac-03d1-0235-0767-bdf54020d78e/6bd72ecc-bfd5-42db-9bea-369d756c4f0e/docs.jpg?v=80592814794ee4617ca5b4afc77e603a&w=700&fm=webp"
+        tags:
+          - "screening"
+          - "new-release"
+          - "drama"
+        raw: "**Paper Tiger** — Thu, 21 Jan 2027
+
+
+          No sessions on sale yet (More Info only).
+
+
+          In James Gray’s deeply felt and intense drama, two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their…"
+        summary: "James Gray's drama about two brothers caught in a too-good-to-be-true scheme; HOTA lists it for 21 January, sessions not yet on sale."
+        confidence: "medium"
+    notes: "Read both pages of the cinema filter (?category=cinema and &page=2), 20 listings. Films are recorded as runs between the printed first and last dates, with the per-day session counts and times in timesText. Ebenezer (10 Dec), The Debut (26 Dec), I Play Rocky (1 Jan) and Paper Tiger (21 Jan) show only a single date and \"More Info\", with no sessions on sale yet; recorded as single on that date with medium confidence, since it is probably an opening date rather than one screening. Opened those four event pages, plus Heated Rivalry, only for their meta descriptions (HOTA truncates them). Ocean Film Festival and Banff are in HOTA Theatre 1 but sit in the cinema filter, so they are recorded here."
+  - sourceId: "cinema/event-cinemas-pacific-fair"
+    fetch:
+      ok: true
+      url: "https://www.eventcinemas.com.au/Cinema/Pacific-Fair"
+      status: 200
+    events:
+      - id: "cinema/event-cinemas-pacific-fair#d686324c59"
+        sourceId: "cinema/event-cinemas-pacific-fair"
+        title: "Avengers: Doomsday"
+        subcategory: "Events & Festivals"
+        occurrence:
+          kind: "ongoing"
+          start: "2026-12-17"
+        status: "scheduled"
+        timesText: "In cinemas 17 December"
+        url: "https://www.eventcinemas.com.au/eventsfestivals/avengersdoomsdayuye"
+        image: "https://cdn.eventcinemas.com.au/cdn/resources/eventspromtions_v42/avengersdoomsdayuye/thumb.jpg"
+        tags:
+          - "screening"
+          - "new-release"
+          - "sci-fi"
+        raw: "**Avengers: Doomsday** — Tickets on sale now
+
+
+          DATE: In cinemas 17 December"
+        summary: "Marvel's Avengers: Doomsday opens on 17 December; tickets already on sale."
+        confidence: "high"
+      - id: "cinema/event-cinemas-pacific-fair#38109e1ae7"
+        sourceId: "cinema/event-cinemas-pacific-fair"
+        title: "Dune: Part Three"
+        subcategory: "Events & Festivals"
+        occurrence:
+          kind: "ongoing"
+          start: "2026-12-16"
+        status: "scheduled"
+        timesText: "In cinemas 16 December"
+        url: "https://www.eventcinemas.com.au/eventsfestivals/dunepart3uye"
+        image: "https://cdn.eventcinemas.com.au/cdn/resources/eventspromtions_v42/dunepart3uye/thumb.jpg"
+        tags:
+          - "screening"
+          - "new-release"
+          - "sci-fi"
+        raw: "**Dune: Part Three** — Tickets on sale now
+
+
+          DATE: In cinemas 16 December"
+        summary: "Dune: Part Three opens on 16 December; tickets on sale."
+        confidence: "high"
+      - id: "cinema/event-cinemas-pacific-fair#ecc0a33f6c"
+        sourceId: "cinema/event-cinemas-pacific-fair"
+        title: "Avengers: Doomsday — Advance Screening"
+        subcategory: "Events & Festivals"
+        occurrence:
+          kind: "single"
+          date: "2026-12-16"
+        status: "scheduled"
+        timesText: "Wednesday 16 December"
+        url: "https://www.eventcinemas.com.au/eventsfestivals/avengersdoomsdaysif"
+        image: "https://cdn.eventcinemas.com.au/cdn/resources/eventspromtions_v42/avengersdoomsdaysif/thumb.jpg"
+        tags:
+          - "screening"
+          - "preview"
+          - "sci-fi"
+        raw: "**Avengers: Doomsday** — Advance Screening
+
+
+          DATE: Wednesday 16 December"
+        summary: "Advance screenings of Avengers: Doomsday the night before it opens."
+        confidence: "high"
+      - id: "cinema/event-cinemas-pacific-fair#5dc4bd1490"
+        sourceId: "cinema/event-cinemas-pacific-fair"
+        title: "Dune: Part Three — Midnight Screenings"
+        subcategory: "Events & Festivals"
+        occurrence:
+          kind: "single"
+          date: "2026-12-16"
+          startTime: "00:01"
+        status: "scheduled"
+        timesText: "Wednesday 16 December, 12:01am"
+        url: "https://www.eventcinemas.com.au/eventsfestivals/dunepart3midnight"
+        image: "https://cdn.eventcinemas.com.au/cdn/resources/eventspromtions_v42/dunepart3midnight/thumb.jpg"
+        tags:
+          - "screening"
+          - "late-night"
+          - "sci-fi"
+        raw: "**Dune: Part Three** — Midnight Screenings
+
+
+          DATE: Wednesday 16 December
+
+
+          TIME: 12:01am"
+        summary: "Midnight screenings of Dune: Part Three at 12:01am on opening day."
+        confidence: "high"
+      - id: "cinema/event-cinemas-pacific-fair#1794825af7"
+        sourceId: "cinema/event-cinemas-pacific-fair"
+        title: "Heated Rivalry - Season 1 Marathon"
+        subcategory: "Events & Festivals"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+        status: "scheduled"
+        timesText: "Saturday 5 December"
+        url: "https://www.eventcinemas.com.au/eventsfestivals/heatedrivalryseason1marathon"
+        image: "https://cdn.eventcinemas.com.au/cdn/resources/eventspromtions_v42/heatedrivalryseason1marathon/thumb.jpg"
+        tags:
+          - "screening"
+          - "lgbtq"
+          - "one-night"
+        raw: "**Heated Rivalry - Season 1 Marathon** — Tickets on sale now
+
+
+          DATE: Saturday 5 December"
+        summary: "A cinema marathon of the whole first season of the hit series Heated Rivalry."
+        confidence: "high"
+      - id: "cinema/event-cinemas-pacific-fair#cc8c8f06c8"
+        sourceId: "cinema/event-cinemas-pacific-fair"
+        title: "The Further Mis-Adventures of Cliff Booth"
+        subcategory: "Events & Festivals"
+        occurrence:
+          kind: "ongoing"
+          start: "2026-11-25"
+        status: "scheduled"
+        timesText: "From 25 November"
+        url: "https://www.eventcinemas.com.au/eventsfestivals/thefurthermisadventuresofcliffbooth"
+        image: "https://cdn.eventcinemas.com.au/cdn/resources/eventspromtions_v42/thefurthermisadventuresofcliffbooth/thumb.jpg"
+        tags:
+          - "screening"
+          - "new-release"
+        raw: "**The Further Mis-Adventures of Cliff Booth** — Only in IMAX - tickets on sale now
+
+
+          DATE: From 25 November"
+        summary: "The Further Mis-Adventures of Cliff Booth, showing only in IMAX since 25 November."
+        confidence: "high"
+      - id: "cinema/event-cinemas-pacific-fair#17510b8069"
+        sourceId: "cinema/event-cinemas-pacific-fair"
+        title: "Dune and Dune: Part Two IMAX® Double Feature"
+        subcategory: "Events & Festivals"
+        occurrence:
+          kind: "ongoing"
+          start: "2026-12-04"
+        status: "scheduled"
+        timesText: "From 4 December"
+        url: "https://www.eventcinemas.com.au/eventsfestivals/duneimaxdoublefeature"
+        image: "https://cdn.eventcinemas.com.au/cdn/resources/eventspromtions_v42/duneimaxdoublefeature/thumb.jpg"
+        tags:
+          - "screening"
+          - "sci-fi"
+        raw: "**Dune and Dune: Part Two IMAX® Double Feature** — Tickets on sale now
+
+
+          DATE: From 4 December"
+        summary: "Dune and Dune: Part Two back to back on the IMAX screen, from 4 December in the run-up to Part Three."
+        confidence: "high"
+      - id: "cinema/event-cinemas-pacific-fair#9a085936e3"
+        sourceId: "cinema/event-cinemas-pacific-fair"
+        title: "ZERO A.D.: The Birth of Christ — Advance Screenings"
+        subcategory: "Events & Festivals"
+        occurrence:
+          kind: "run"
+          start: "2026-12-04"
+          end: "2026-12-09"
+        status: "scheduled"
+        timesText: "Friday 4 – Wednesday 9 December"
+        url: "https://www.eventcinemas.com.au/eventsfestivals/zeroadthebirthofchristadvscreenings"
+        image: "https://cdn.eventcinemas.com.au/cdn/resources/eventspromtions_v42/zeroadthebirthofchristadvscreenings/thumb.jpg"
+        tags:
+          - "screening"
+          - "preview"
+          - "christmas"
+        raw: "**ZERO A.D.: The Birth of Christ** — Advance Screenings
+
+
+          DATE: Friday 4 – Wednesday 9 December"
+        summary: "Advance screenings of ZERO A.D.: The Birth of Christ, Friday 4 to Wednesday 9 December."
+        confidence: "high"
+      - id: "cinema/event-cinemas-pacific-fair#b9e6fa6289"
+        sourceId: "cinema/event-cinemas-pacific-fair"
+        title: "André Rieu’s 2026 Christmas Concert"
+        subcategory: "Events & Festivals"
+        occurrence:
+          kind: "recurring"
+          pattern: "Saturday 5, Sunday 6 December & Wednesday 9 December"
+          start: "2026-12-05"
+          end: "2026-12-09"
+        status: "scheduled"
+        timesText: "Saturday 5, Sunday 6 December & Wednesday 9 December"
+        url: "https://www.eventcinemas.com.au/eventsfestivals/andrerieus2026christmasconcert"
+        image: "https://cdn.eventcinemas.com.au/cdn/resources/eventspromtions_v42/andrerieus2026christmasconcert/thumb.jpg"
+        tags:
+          - "screening"
+          - "christmas"
+          - "classical"
+        raw: "**André Rieu’s 2026 Christmas Concert** — Tickets on sale now
+
+
+          DATE: Saturday 5, Sunday 6 December & Wednesday 9 December"
+        summary: "André Rieu's 2026 Christmas concert film, three dates in the week ahead."
+        confidence: "high"
+      - id: "cinema/event-cinemas-pacific-fair#c4fcca4eaf"
+        sourceId: "cinema/event-cinemas-pacific-fair"
+        title: "King"
+        subcategory: "Events & Festivals"
+        occurrence:
+          kind: "ongoing"
+          start: "2026-12-24"
+        status: "scheduled"
+        timesText: "In cinemas 24 December"
+        url: "https://www.eventcinemas.com.au/eventsfestivals/kingtos"
+        image: "https://cdn.eventcinemas.com.au/cdn/resources/eventspromtions_v42/kingtos/thumb.jpg"
+        tags:
+          - "screening"
+          - "new-release"
+        raw: "**King** — Tickets on sale now
+
+
+          DATE: In cinemas 24 December"
+        summary: "King opens on Christmas Eve; tickets on sale."
+        confidence: "high"
+      - id: "cinema/event-cinemas-pacific-fair#e741d38bec"
+        sourceId: "cinema/event-cinemas-pacific-fair"
+        title: "Jumanji: Open World"
+        subcategory: "Events & Festivals"
+        occurrence:
+          kind: "ongoing"
+          start: "2026-12-26"
+        status: "scheduled"
+        timesText: "In cinemas Boxing Day"
+        url: "https://www.eventcinemas.com.au/eventsfestivals/jumanjiopenworldtos"
+        image: "https://cdn.eventcinemas.com.au/cdn/resources/eventspromtions_v42/jumanjiopenworldtos/thumb.jpg"
+        tags:
+          - "screening"
+          - "new-release"
+          - "family"
+          - "school-holidays"
+        raw: "**Jumanji: Open World** — Tickets on sale now
+
+
+          DATE: In cinemas Boxing Day"
+        summary: "Jumanji: Open World opens on Boxing Day, early in the summer school holidays."
+        confidence: "high"
+      - id: "cinema/event-cinemas-pacific-fair#aaaac9120f"
+        sourceId: "cinema/event-cinemas-pacific-fair"
+        title: "BTS WORLD TOUR ‘ARIRANG’ IN KAOHSIUNG & JAKARTA: LIVE VIEWING"
+        subcategory: "Events & Festivals"
+        occurrence:
+          kind: "recurring"
+          pattern: "Sunday 22 November & Wednesday 30 December"
+          start: "2026-11-22"
+          end: "2026-12-30"
+        status: "scheduled"
+        timesText: "Sunday 22 November & Wednesday 30 December"
+        url: "https://www.eventcinemas.com.au/eventsfestivals/btsarirangkaohsiungjakarta"
+        image: "https://cdn.eventcinemas.com.au/cdn/resources/eventspromtions_v42/btsarirangkaohsiungjakarta/thumb.jpg"
+        tags:
+          - "screening"
+          - "pop"
+          - "live-music"
+        raw: "**BTS WORLD TOUR ‘ARIRANG’ IN KAOHSIUNG & JAKARTA: LIVE VIEWING** — Tickets on sale now
+
+
+          DATE: Sunday 22 November & Wednesday 30 December"
+        summary: "Live viewing of BTS's 'Arirang' world tour from Kaohsiung and Jakarta; the second date is 30 December."
+        confidence: "high"
+      - id: "cinema/event-cinemas-pacific-fair#3fc530e614"
+        sourceId: "cinema/event-cinemas-pacific-fair"
+        title: "Little Kids Screenings"
+        subcategory: "Events & Festivals"
+        occurrence:
+          kind: "ongoing"
+        status: "scheduled"
+        url: "https://www.eventcinemas.com.au/eventsfestivals/littlekidsscreenings"
+        image: "https://cdn.eventcinemas.com.au/cdn/resources/eventspromtions_v42/littlekidsscreenings/thumb.jpg"
+        tags:
+          - "screening"
+          - "kids"
+          - "family"
+        raw: "**Little Kids Screenings** — Big Screen Experience for Kids under 5"
+        summary: "Big-screen sessions aimed at children under five."
+        confidence: "medium"
+      - id: "cinema/event-cinemas-pacific-fair#8348fb5d7b"
+        sourceId: "cinema/event-cinemas-pacific-fair"
+        title: "Seniors Pick"
+        subcategory: "Events & Festivals"
+        occurrence:
+          kind: "recurring"
+          pattern: "Select Wednesdays, first session of the day"
+        status: "scheduled"
+        url: "https://www.eventcinemas.com.au/eventsfestivals/seniorsscreenings"
+        image: "https://cdn.eventcinemas.com.au/cdn/resources/eventspromtions_v42/seniorsscreenings/thumb.jpg"
+        tags:
+          - "screening"
+          - "weekly"
+        raw: "**Seniors Pick** — Select Wednesdays, first session of the day"
+        summary: "Seniors Pick: a chosen film in the first session on selected Wednesdays."
+        confidence: "medium"
+      - id: "cinema/event-cinemas-pacific-fair#c7ec7e2b4a"
+        sourceId: "cinema/event-cinemas-pacific-fair"
+        title: "Bring Your Baby"
+        subcategory: "Events & Festivals"
+        occurrence:
+          kind: "ongoing"
+        status: "scheduled"
+        url: "https://www.eventcinemas.com.au/eventsfestivals/bringyourbaby"
+        image: "https://cdn.eventcinemas.com.au/cdn/resources/eventspromtions_v42/bringyourbaby/thumb.jpg"
+        tags:
+          - "screening"
+          - "family"
+        raw: "**Bring Your Baby** — "
+        summary: "Bring Your Baby sessions, for parents who want to see a film with their baby in tow."
+        confidence: "medium"
+    notes: "Session times are loaded by JavaScript and are not in the HTML, so routine screenings are not recorded. Took the cinema page's \"Events & Festivals\" tiles (previews, midnight screenings, event cinema, Christmas releases). Skipped the open-ended Fright Night and K-pop in Cinemas umbrella tiles and every Promotions tile (discounts, candy-bar combos). Pacific Fair alone has the IMAX items (Cliff Booth, the Dune IMAX double, the Dune: Part Three midnight sessions). \"In cinemas <date>\" releases are recorded as ongoing from that date."
+  - sourceId: "cinema/event-cinemas-robina"
+    fetch:
+      ok: true
+      url: "https://www.eventcinemas.com.au/Cinema/Robina"
+      status: 200
+    events:
+      - id: "cinema/event-cinemas-robina#9502f49044"
+        sourceId: "cinema/event-cinemas-robina"
+        title: "Avengers: Doomsday"
+        subcategory: "Events & Festivals"
+        occurrence:
+          kind: "ongoing"
+          start: "2026-12-17"
+        status: "scheduled"
+        timesText: "In cinemas 17 December"
+        url: "https://www.eventcinemas.com.au/eventsfestivals/avengersdoomsdayuye"
+        image: "https://cdn.eventcinemas.com.au/cdn/resources/eventspromtions_v42/avengersdoomsdayuye/thumb.jpg"
+        tags:
+          - "screening"
+          - "new-release"
+          - "sci-fi"
+        raw: "**Avengers: Doomsday** — Tickets on sale now
+
+
+          DATE: In cinemas 17 December"
+        summary: "Marvel's Avengers: Doomsday opens on 17 December; tickets already on sale."
+        confidence: "high"
+      - id: "cinema/event-cinemas-robina#8a7631f935"
+        sourceId: "cinema/event-cinemas-robina"
+        title: "Dune: Part Three"
+        subcategory: "Events & Festivals"
+        occurrence:
+          kind: "ongoing"
+          start: "2026-12-16"
+        status: "scheduled"
+        timesText: "In cinemas 16 December"
+        url: "https://www.eventcinemas.com.au/eventsfestivals/dunepart3uye"
+        image: "https://cdn.eventcinemas.com.au/cdn/resources/eventspromtions_v42/dunepart3uye/thumb.jpg"
+        tags:
+          - "screening"
+          - "new-release"
+          - "sci-fi"
+        raw: "**Dune: Part Three** — Tickets on sale now
+
+
+          DATE: In cinemas 16 December"
+        summary: "Dune: Part Three opens on 16 December; tickets on sale."
+        confidence: "high"
+      - id: "cinema/event-cinemas-robina#921d89462b"
+        sourceId: "cinema/event-cinemas-robina"
+        title: "Avengers: Doomsday — Advance Screening"
+        subcategory: "Events & Festivals"
+        occurrence:
+          kind: "single"
+          date: "2026-12-16"
+        status: "scheduled"
+        timesText: "Wednesday 16 December"
+        url: "https://www.eventcinemas.com.au/eventsfestivals/avengersdoomsdaysif"
+        image: "https://cdn.eventcinemas.com.au/cdn/resources/eventspromtions_v42/avengersdoomsdaysif/thumb.jpg"
+        tags:
+          - "screening"
+          - "preview"
+          - "sci-fi"
+        raw: "**Avengers: Doomsday** — Advance Screening
+
+
+          DATE: Wednesday 16 December"
+        summary: "Advance screenings of Avengers: Doomsday the night before it opens."
+        confidence: "high"
+      - id: "cinema/event-cinemas-robina#70e63df3b4"
+        sourceId: "cinema/event-cinemas-robina"
+        title: "Heated Rivalry - Season 1 Marathon"
+        subcategory: "Events & Festivals"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+        status: "scheduled"
+        timesText: "Saturday 5 December"
+        url: "https://www.eventcinemas.com.au/eventsfestivals/heatedrivalryseason1marathon"
+        image: "https://cdn.eventcinemas.com.au/cdn/resources/eventspromtions_v42/heatedrivalryseason1marathon/thumb.jpg"
+        tags:
+          - "screening"
+          - "lgbtq"
+          - "one-night"
+        raw: "**Heated Rivalry - Season 1 Marathon** — Tickets on sale now
+
+
+          DATE: Saturday 5 December"
+        summary: "A cinema marathon of the whole first season of the hit series Heated Rivalry."
+        confidence: "high"
+      - id: "cinema/event-cinemas-robina#e8f2d1beef"
+        sourceId: "cinema/event-cinemas-robina"
+        title: "ZERO A.D.: The Birth of Christ — Advance Screenings"
+        subcategory: "Events & Festivals"
+        occurrence:
+          kind: "run"
+          start: "2026-12-04"
+          end: "2026-12-09"
+        status: "scheduled"
+        timesText: "Friday 4 – Wednesday 9 December"
+        url: "https://www.eventcinemas.com.au/eventsfestivals/zeroadthebirthofchristadvscreenings"
+        image: "https://cdn.eventcinemas.com.au/cdn/resources/eventspromtions_v42/zeroadthebirthofchristadvscreenings/thumb.jpg"
+        tags:
+          - "screening"
+          - "preview"
+          - "christmas"
+        raw: "**ZERO A.D.: The Birth of Christ** — Advance Screenings
+
+
+          DATE: Friday 4 – Wednesday 9 December"
+        summary: "Advance screenings of ZERO A.D.: The Birth of Christ, Friday 4 to Wednesday 9 December."
+        confidence: "high"
+      - id: "cinema/event-cinemas-robina#01b5a78880"
+        sourceId: "cinema/event-cinemas-robina"
+        title: "André Rieu’s 2026 Christmas Concert"
+        subcategory: "Events & Festivals"
+        occurrence:
+          kind: "recurring"
+          pattern: "Saturday 5, Sunday 6 December & Wednesday 9 December"
+          start: "2026-12-05"
+          end: "2026-12-09"
+        status: "scheduled"
+        timesText: "Saturday 5, Sunday 6 December & Wednesday 9 December"
+        url: "https://www.eventcinemas.com.au/eventsfestivals/andrerieus2026christmasconcert"
+        image: "https://cdn.eventcinemas.com.au/cdn/resources/eventspromtions_v42/andrerieus2026christmasconcert/thumb.jpg"
+        tags:
+          - "screening"
+          - "christmas"
+          - "classical"
+        raw: "**André Rieu’s 2026 Christmas Concert** — Tickets on sale now
+
+
+          DATE: Saturday 5, Sunday 6 December & Wednesday 9 December"
+        summary: "André Rieu's 2026 Christmas concert film, three dates in the week ahead."
+        confidence: "high"
+      - id: "cinema/event-cinemas-robina#30def24288"
+        sourceId: "cinema/event-cinemas-robina"
+        title: "King"
+        subcategory: "Events & Festivals"
+        occurrence:
+          kind: "ongoing"
+          start: "2026-12-24"
+        status: "scheduled"
+        timesText: "In cinemas 24 December"
+        url: "https://www.eventcinemas.com.au/eventsfestivals/kingtos"
+        image: "https://cdn.eventcinemas.com.au/cdn/resources/eventspromtions_v42/kingtos/thumb.jpg"
+        tags:
+          - "screening"
+          - "new-release"
+        raw: "**King** — Tickets on sale now
+
+
+          DATE: In cinemas 24 December"
+        summary: "King opens on Christmas Eve; tickets on sale."
+        confidence: "high"
+      - id: "cinema/event-cinemas-robina#4807bbc39a"
+        sourceId: "cinema/event-cinemas-robina"
+        title: "Jumanji: Open World"
+        subcategory: "Events & Festivals"
+        occurrence:
+          kind: "ongoing"
+          start: "2026-12-26"
+        status: "scheduled"
+        timesText: "In cinemas Boxing Day"
+        url: "https://www.eventcinemas.com.au/eventsfestivals/jumanjiopenworldtos"
+        image: "https://cdn.eventcinemas.com.au/cdn/resources/eventspromtions_v42/jumanjiopenworldtos/thumb.jpg"
+        tags:
+          - "screening"
+          - "new-release"
+          - "family"
+          - "school-holidays"
+        raw: "**Jumanji: Open World** — Tickets on sale now
+
+
+          DATE: In cinemas Boxing Day"
+        summary: "Jumanji: Open World opens on Boxing Day, early in the summer school holidays."
+        confidence: "high"
+      - id: "cinema/event-cinemas-robina#dc7ed4fc0f"
+        sourceId: "cinema/event-cinemas-robina"
+        title: "BTS WORLD TOUR ‘ARIRANG’ IN KAOHSIUNG & JAKARTA: LIVE VIEWING"
+        subcategory: "Events & Festivals"
+        occurrence:
+          kind: "recurring"
+          pattern: "Sunday 22 November & Wednesday 30 December"
+          start: "2026-11-22"
+          end: "2026-12-30"
+        status: "scheduled"
+        timesText: "Sunday 22 November & Wednesday 30 December"
+        url: "https://www.eventcinemas.com.au/eventsfestivals/btsarirangkaohsiungjakarta"
+        image: "https://cdn.eventcinemas.com.au/cdn/resources/eventspromtions_v42/btsarirangkaohsiungjakarta/thumb.jpg"
+        tags:
+          - "screening"
+          - "pop"
+          - "live-music"
+        raw: "**BTS WORLD TOUR ‘ARIRANG’ IN KAOHSIUNG & JAKARTA: LIVE VIEWING** — Tickets on sale now
+
+
+          DATE: Sunday 22 November & Wednesday 30 December"
+        summary: "Live viewing of BTS's 'Arirang' world tour from Kaohsiung and Jakarta; the second date is 30 December."
+        confidence: "high"
+      - id: "cinema/event-cinemas-robina#6b02bfcc28"
+        sourceId: "cinema/event-cinemas-robina"
+        title: "Little Kids Screenings"
+        subcategory: "Events & Festivals"
+        occurrence:
+          kind: "ongoing"
+        status: "scheduled"
+        url: "https://www.eventcinemas.com.au/eventsfestivals/littlekidsscreenings"
+        image: "https://cdn.eventcinemas.com.au/cdn/resources/eventspromtions_v42/littlekidsscreenings/thumb.jpg"
+        tags:
+          - "screening"
+          - "kids"
+          - "family"
+        raw: "**Little Kids Screenings** — Big Screen Experience for Kids under 5"
+        summary: "Big-screen sessions aimed at children under five."
+        confidence: "medium"
+      - id: "cinema/event-cinemas-robina#28544153cc"
+        sourceId: "cinema/event-cinemas-robina"
+        title: "Seniors Pick"
+        subcategory: "Events & Festivals"
+        occurrence:
+          kind: "recurring"
+          pattern: "Select Wednesdays, first session of the day"
+        status: "scheduled"
+        url: "https://www.eventcinemas.com.au/eventsfestivals/seniorsscreenings"
+        image: "https://cdn.eventcinemas.com.au/cdn/resources/eventspromtions_v42/seniorsscreenings/thumb.jpg"
+        tags:
+          - "screening"
+          - "weekly"
+        raw: "**Seniors Pick** — Select Wednesdays, first session of the day"
+        summary: "Seniors Pick: a chosen film in the first session on selected Wednesdays."
+        confidence: "medium"
+      - id: "cinema/event-cinemas-robina#3d05e648be"
+        sourceId: "cinema/event-cinemas-robina"
+        title: "Bring Your Baby"
+        subcategory: "Events & Festivals"
+        occurrence:
+          kind: "ongoing"
+        status: "scheduled"
+        url: "https://www.eventcinemas.com.au/eventsfestivals/bringyourbaby"
+        image: "https://cdn.eventcinemas.com.au/cdn/resources/eventspromtions_v42/bringyourbaby/thumb.jpg"
+        tags:
+          - "screening"
+          - "family"
+        raw: "**Bring Your Baby** — "
+        summary: "Bring Your Baby sessions, for parents who want to see a film with their baby in tow."
+        confidence: "medium"
+    notes: "Sessions are JavaScript-loaded, as at Pacific Fair; recorded the Events & Festivals tiles only. Skipped Fright Night, K-pop and the Promotions tiles."
+  - sourceId: "cinema/event-cinemas-coomera"
+    fetch:
+      ok: true
+      url: "https://www.eventcinemas.com.au/Cinema/Coomera"
+      status: 200
+    events:
+      - id: "cinema/event-cinemas-coomera#d3d08c5753"
+        sourceId: "cinema/event-cinemas-coomera"
+        title: "Avengers: Doomsday"
+        subcategory: "Events & Festivals"
+        occurrence:
+          kind: "ongoing"
+          start: "2026-12-17"
+        status: "scheduled"
+        timesText: "In cinemas 17 December"
+        url: "https://www.eventcinemas.com.au/eventsfestivals/avengersdoomsdayuye"
+        image: "https://cdn.eventcinemas.com.au/cdn/resources/eventspromtions_v42/avengersdoomsdayuye/thumb.jpg"
+        tags:
+          - "screening"
+          - "new-release"
+          - "sci-fi"
+        raw: "**Avengers: Doomsday** — Tickets on sale now
+
+
+          DATE: In cinemas 17 December"
+        summary: "Marvel's Avengers: Doomsday opens on 17 December; tickets already on sale."
+        confidence: "high"
+      - id: "cinema/event-cinemas-coomera#f9f23bce2c"
+        sourceId: "cinema/event-cinemas-coomera"
+        title: "Dune: Part Three"
+        subcategory: "Events & Festivals"
+        occurrence:
+          kind: "ongoing"
+          start: "2026-12-16"
+        status: "scheduled"
+        timesText: "In cinemas 16 December"
+        url: "https://www.eventcinemas.com.au/eventsfestivals/dunepart3uye"
+        image: "https://cdn.eventcinemas.com.au/cdn/resources/eventspromtions_v42/dunepart3uye/thumb.jpg"
+        tags:
+          - "screening"
+          - "new-release"
+          - "sci-fi"
+        raw: "**Dune: Part Three** — Tickets on sale now
+
+
+          DATE: In cinemas 16 December"
+        summary: "Dune: Part Three opens on 16 December; tickets on sale."
+        confidence: "high"
+      - id: "cinema/event-cinemas-coomera#565dc39cf5"
+        sourceId: "cinema/event-cinemas-coomera"
+        title: "Avengers: Doomsday — Advance Screening"
+        subcategory: "Events & Festivals"
+        occurrence:
+          kind: "single"
+          date: "2026-12-16"
+        status: "scheduled"
+        timesText: "Wednesday 16 December"
+        url: "https://www.eventcinemas.com.au/eventsfestivals/avengersdoomsdaysif"
+        image: "https://cdn.eventcinemas.com.au/cdn/resources/eventspromtions_v42/avengersdoomsdaysif/thumb.jpg"
+        tags:
+          - "screening"
+          - "preview"
+          - "sci-fi"
+        raw: "**Avengers: Doomsday** — Advance Screening
+
+
+          DATE: Wednesday 16 December"
+        summary: "Advance screenings of Avengers: Doomsday the night before it opens."
+        confidence: "high"
+      - id: "cinema/event-cinemas-coomera#738cac5e45"
+        sourceId: "cinema/event-cinemas-coomera"
+        title: "Heated Rivalry - Season 1 Marathon"
+        subcategory: "Events & Festivals"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+        status: "scheduled"
+        timesText: "Saturday 5 December"
+        url: "https://www.eventcinemas.com.au/eventsfestivals/heatedrivalryseason1marathon"
+        image: "https://cdn.eventcinemas.com.au/cdn/resources/eventspromtions_v42/heatedrivalryseason1marathon/thumb.jpg"
+        tags:
+          - "screening"
+          - "lgbtq"
+          - "one-night"
+        raw: "**Heated Rivalry - Season 1 Marathon** — Tickets on sale now
+
+
+          DATE: Saturday 5 December"
+        summary: "A cinema marathon of the whole first season of the hit series Heated Rivalry."
+        confidence: "high"
+      - id: "cinema/event-cinemas-coomera#24cccbdcb3"
+        sourceId: "cinema/event-cinemas-coomera"
+        title: "ZERO A.D.: The Birth of Christ — Advance Screenings"
+        subcategory: "Events & Festivals"
+        occurrence:
+          kind: "run"
+          start: "2026-12-04"
+          end: "2026-12-09"
+        status: "scheduled"
+        timesText: "Friday 4 – Wednesday 9 December"
+        url: "https://www.eventcinemas.com.au/eventsfestivals/zeroadthebirthofchristadvscreenings"
+        image: "https://cdn.eventcinemas.com.au/cdn/resources/eventspromtions_v42/zeroadthebirthofchristadvscreenings/thumb.jpg"
+        tags:
+          - "screening"
+          - "preview"
+          - "christmas"
+        raw: "**ZERO A.D.: The Birth of Christ** — Advance Screenings
+
+
+          DATE: Friday 4 – Wednesday 9 December"
+        summary: "Advance screenings of ZERO A.D.: The Birth of Christ, Friday 4 to Wednesday 9 December."
+        confidence: "high"
+      - id: "cinema/event-cinemas-coomera#5f88d86659"
+        sourceId: "cinema/event-cinemas-coomera"
+        title: "André Rieu’s 2026 Christmas Concert"
+        subcategory: "Events & Festivals"
+        occurrence:
+          kind: "recurring"
+          pattern: "Saturday 5, Sunday 6 December & Wednesday 9 December"
+          start: "2026-12-05"
+          end: "2026-12-09"
+        status: "scheduled"
+        timesText: "Saturday 5, Sunday 6 December & Wednesday 9 December"
+        url: "https://www.eventcinemas.com.au/eventsfestivals/andrerieus2026christmasconcert"
+        image: "https://cdn.eventcinemas.com.au/cdn/resources/eventspromtions_v42/andrerieus2026christmasconcert/thumb.jpg"
+        tags:
+          - "screening"
+          - "christmas"
+          - "classical"
+        raw: "**André Rieu’s 2026 Christmas Concert** — Tickets on sale now
+
+
+          DATE: Saturday 5, Sunday 6 December & Wednesday 9 December"
+        summary: "André Rieu's 2026 Christmas concert film, three dates in the week ahead."
+        confidence: "high"
+      - id: "cinema/event-cinemas-coomera#d91ff5adc9"
+        sourceId: "cinema/event-cinemas-coomera"
+        title: "King"
+        subcategory: "Events & Festivals"
+        occurrence:
+          kind: "ongoing"
+          start: "2026-12-24"
+        status: "scheduled"
+        timesText: "In cinemas 24 December"
+        url: "https://www.eventcinemas.com.au/eventsfestivals/kingtos"
+        image: "https://cdn.eventcinemas.com.au/cdn/resources/eventspromtions_v42/kingtos/thumb.jpg"
+        tags:
+          - "screening"
+          - "new-release"
+        raw: "**King** — Tickets on sale now
+
+
+          DATE: In cinemas 24 December"
+        summary: "King opens on Christmas Eve; tickets on sale."
+        confidence: "high"
+      - id: "cinema/event-cinemas-coomera#e539829de6"
+        sourceId: "cinema/event-cinemas-coomera"
+        title: "Jumanji: Open World"
+        subcategory: "Events & Festivals"
+        occurrence:
+          kind: "ongoing"
+          start: "2026-12-26"
+        status: "scheduled"
+        timesText: "In cinemas Boxing Day"
+        url: "https://www.eventcinemas.com.au/eventsfestivals/jumanjiopenworldtos"
+        image: "https://cdn.eventcinemas.com.au/cdn/resources/eventspromtions_v42/jumanjiopenworldtos/thumb.jpg"
+        tags:
+          - "screening"
+          - "new-release"
+          - "family"
+          - "school-holidays"
+        raw: "**Jumanji: Open World** — Tickets on sale now
+
+
+          DATE: In cinemas Boxing Day"
+        summary: "Jumanji: Open World opens on Boxing Day, early in the summer school holidays."
+        confidence: "high"
+      - id: "cinema/event-cinemas-coomera#67340708d6"
+        sourceId: "cinema/event-cinemas-coomera"
+        title: "BTS WORLD TOUR ‘ARIRANG’ IN KAOHSIUNG & JAKARTA: LIVE VIEWING"
+        subcategory: "Events & Festivals"
+        occurrence:
+          kind: "recurring"
+          pattern: "Sunday 22 November & Wednesday 30 December"
+          start: "2026-11-22"
+          end: "2026-12-30"
+        status: "scheduled"
+        timesText: "Sunday 22 November & Wednesday 30 December"
+        url: "https://www.eventcinemas.com.au/eventsfestivals/btsarirangkaohsiungjakarta"
+        image: "https://cdn.eventcinemas.com.au/cdn/resources/eventspromtions_v42/btsarirangkaohsiungjakarta/thumb.jpg"
+        tags:
+          - "screening"
+          - "pop"
+          - "live-music"
+        raw: "**BTS WORLD TOUR ‘ARIRANG’ IN KAOHSIUNG & JAKARTA: LIVE VIEWING** — Tickets on sale now
+
+
+          DATE: Sunday 22 November & Wednesday 30 December"
+        summary: "Live viewing of BTS's 'Arirang' world tour from Kaohsiung and Jakarta; the second date is 30 December."
+        confidence: "high"
+      - id: "cinema/event-cinemas-coomera#72dc4d7242"
+        sourceId: "cinema/event-cinemas-coomera"
+        title: "Little Kids Screenings"
+        subcategory: "Events & Festivals"
+        occurrence:
+          kind: "ongoing"
+        status: "scheduled"
+        url: "https://www.eventcinemas.com.au/eventsfestivals/littlekidsscreenings"
+        image: "https://cdn.eventcinemas.com.au/cdn/resources/eventspromtions_v42/littlekidsscreenings/thumb.jpg"
+        tags:
+          - "screening"
+          - "kids"
+          - "family"
+        raw: "**Little Kids Screenings** — Big Screen Experience for Kids under 5"
+        summary: "Big-screen sessions aimed at children under five."
+        confidence: "medium"
+      - id: "cinema/event-cinemas-coomera#fa2d6ad467"
+        sourceId: "cinema/event-cinemas-coomera"
+        title: "Seniors Pick"
+        subcategory: "Events & Festivals"
+        occurrence:
+          kind: "recurring"
+          pattern: "Select Wednesdays, first session of the day"
+        status: "scheduled"
+        url: "https://www.eventcinemas.com.au/eventsfestivals/seniorsscreenings"
+        image: "https://cdn.eventcinemas.com.au/cdn/resources/eventspromtions_v42/seniorsscreenings/thumb.jpg"
+        tags:
+          - "screening"
+          - "weekly"
+        raw: "**Seniors Pick** — Select Wednesdays, first session of the day"
+        summary: "Seniors Pick: a chosen film in the first session on selected Wednesdays."
+        confidence: "medium"
+      - id: "cinema/event-cinemas-coomera#c559ffbfcd"
+        sourceId: "cinema/event-cinemas-coomera"
+        title: "Bring Your Baby"
+        subcategory: "Events & Festivals"
+        occurrence:
+          kind: "ongoing"
+        status: "scheduled"
+        url: "https://www.eventcinemas.com.au/eventsfestivals/bringyourbaby"
+        image: "https://cdn.eventcinemas.com.au/cdn/resources/eventspromtions_v42/bringyourbaby/thumb.jpg"
+        tags:
+          - "screening"
+          - "family"
+        raw: "**Bring Your Baby** — "
+        summary: "Bring Your Baby sessions, for parents who want to see a film with their baby in tow."
+        confidence: "medium"
+    notes: "Sessions are JavaScript-loaded, as at Pacific Fair; recorded the Events & Festivals tiles only. Skipped Fright Night, K-pop and the Promotions tiles."
+  - sourceId: "cinema/cineplex-southport"
+    fetch:
+      ok: true
+      url: "https://www.cineplex.com.au/MovieSessions/CompactSessions/Southport"
+      status: 200
+    events:
+      - id: "cinema/cineplex-southport#6688cd8c8f"
+        sourceId: "cinema/cineplex-southport"
+        title: "The Hunger Games: Sunrise on the Reaping"
+        occurrence:
+          kind: "run"
+          start: "2026-12-05"
+          end: "2026-12-09"
+        status: "scheduled"
+        timesText: "Sa 10:00, 11:00 (Deluxe), 12:10, 14:30 (Deluxe), 15:30, 18:15 (Deluxe), 19:00; Su 10:00, 11:00 (Deluxe), 12:10, 14:30 (Deluxe), 15:30, 18:15 (Deluxe), 19:00; Mo 10:00, 11:00 (Deluxe), 12:10, 14:30 (Deluxe), 15:30, 18:15 (Deluxe), 19:00; Tu 10:00, 11:00 (Deluxe), 12:10, 14:30 (Deluxe), 15:30, 18:15 (Deluxe), 19:00; We 10:00, 11:00 (Deluxe), 12:10, 14:30 (Deluxe), 15:30, 18:15 (Deluxe), 19:00"
+        url: "https://www.cineplex.com.au/Movie/3559"
+        image: "https://www.cineplex.com.au/MovieImages/hungergame.jpg"
+        ageRestriction: "M"
+        tags:
+          - "screening"
+          - "new-release"
+        raw: "**The Hunger Games: Sunrise on the Reaping** — Recommended for Mature Audiences.
+
+
+          Sa 10:00 [2D] 12:10 [2D] 15:30 [2D] 19:00 [2D] 14:30 [DX] 18:15 [DX] 11:00 [DX]
+
+
+          Su 12:10 [2D] 10:00 [2D] 19:00 [2D] 15:30 [2D] 11:00 [DX] 18:15 [DX] 14:30 [DX]
+
+
+          Mo 15:30 [2D] 12:10 [2D] 10:00 [2D] 19:00 [2D] 18:15 [DX] 11:00 [DX] 14:30 [DX]
+
+
+          Tu 10:00 [2D] 15:30 [2D] 19:00 [2D] 12:10 [2D] 11:00 [DX] 18:15 [DX] 14:30 [DX]
+
+
+          We 10:00 [2D] 12:10 [2D] 19:00 [2D] 15:30 [2D] 18:15 [DX] 11:00 [DX] 14:30 [DX]"
+        summary: "The Hunger Games: Sunrise on the Reaping — 7 sessions a day on every day of the Sat 5 – Wed 9 December sheet, some on the Deluxe screens."
+        confidence: "medium"
+      - id: "cinema/cineplex-southport#36d6818473"
+        sourceId: "cinema/cineplex-southport"
+        title: "Focker-In-Law"
+        occurrence:
+          kind: "run"
+          start: "2026-12-05"
+          end: "2026-12-09"
+        status: "scheduled"
+        timesText: "Sa 11:05, 13:35, 16:10, 18:40; Su 11:05, 13:35, 16:10, 18:40; Mo 11:05, 13:35, 16:10, 18:40; Tu 11:05, 13:35, 16:10, 18:40; We 11:05, 13:35, 16:10, 18:40"
+        url: "https://www.cineplex.com.au/Movie/3837"
+        image: "https://www.cineplex.com.au/MovieImages/fockerinlaw.jpg"
+        ageRestriction: "M"
+        tags:
+          - "screening"
+          - "new-release"
+          - "comedy"
+        raw: "**Focker-In-Law NFT** — Recommended for Mature Audiences.
+
+
+          Sa 11:05 [2D] 18:40 [2D] 16:10 [2D] 13:35 [2D]
+
+
+          Su 13:35 [2D] 11:05 [2D] 18:40 [2D] 16:10 [2D]
+
+
+          Mo 16:10 [2D] 11:05 [2D] 13:35 [2D] 18:40 [2D]
+
+
+          Tu 11:05 [2D] 16:10 [2D] 13:35 [2D] 18:40 [2D]
+
+
+          We 16:10 [2D] 18:40 [2D] 11:05 [2D] 13:35 [2D]"
+        summary: "Focker-In-Law — 4 sessions a day on every day of the Sat 5 – Wed 9 December sheet."
+        confidence: "medium"
+      - id: "cinema/cineplex-southport#8ab25345e1"
+        sourceId: "cinema/cineplex-southport"
+        title: "Violent Night 2"
+        occurrence:
+          kind: "run"
+          start: "2026-12-05"
+          end: "2026-12-09"
+        status: "scheduled"
+        timesText: "Sa 10:35, 13:15, 16:00, 19:15; Su 10:35, 13:15, 16:00, 19:15; Mo, We 10:35, 13:15, 16:00, 19:15; Tu 10:35, 13:15, 16:00, 19:15"
+        url: "https://www.cineplex.com.au/Movie/3481"
+        image: "https://www.cineplex.com.au/MovieImages/violent2.jpg"
+        ageRestriction: "MA15+"
+        tags:
+          - "screening"
+          - "new-release"
+          - "christmas"
+        raw: "**Violent Night 2 NFT** — Mature Audiences 15+
+
+
+          Sa 10:35 [2D] 16:00 [2D] 19:15 [2D] 13:15 [2D]
+
+
+          Su 10:35 [2D] 19:15 [2D] 16:00 [2D] 13:15 [2D]
+
+
+          Mo, We 10:35 [2D] 13:15 [2D] 16:00 [2D] 19:15 [2D]
+
+
+          Tu 10:35 [2D] 13:15 [2D] 19:15 [2D] 16:00 [2D]"
+        summary: "Violent Night 2 — 4 sessions a day on every day of the Sat 5 – Wed 9 December sheet."
+        confidence: "medium"
+      - id: "cinema/cineplex-southport#0bf565686d"
+        sourceId: "cinema/cineplex-southport"
+        title: "The Uprising"
+        occurrence:
+          kind: "run"
+          start: "2026-12-05"
+          end: "2026-12-09"
+        status: "scheduled"
+        timesText: "Sa, Su 10:00, 18:30; Mo, Tu, We 10:00, 18:30"
+        url: "https://www.cineplex.com.au/Movie/3716"
+        image: "https://www.cineplex.com.au/MovieImages/uprising.jpg"
+        ageRestriction: "MA15+"
+        tags:
+          - "screening"
+          - "new-release"
+        raw: "**The Uprising NFT** — Mature Audiences 15+
+
+
+          Sa, Su 18:30 [2D] 10:00 [2D]
+
+
+          Mo, Tu, We 10:00 [2D] 18:30 [2D]"
+        summary: "The Uprising — 2 sessions a day on every day of the Sat 5 – Wed 9 December sheet."
+        confidence: "medium"
+      - id: "cinema/cineplex-southport#05b19492eb"
+        sourceId: "cinema/cineplex-southport"
+        title: "Avengers: Doomsday"
+        occurrence:
+          kind: "run"
+          start: "2026-12-16"
+          end: "2026-12-23"
+        status: "scheduled"
+        timesText: "We 18:00 (Deluxe), 18:05, 19:00 (Deluxe), 19:15, 21:30 (Deluxe), 21:55, 22:15 (Deluxe); Th 09:45 (Deluxe), 10:20, 11:20 (Deluxe), 13:05 (Deluxe), 13:35, 14:45 (Deluxe), 16:20 (Deluxe), 17:00, 18:15 (Deluxe), 19:35 (Deluxe), 20:15; Fr 09:45 (Deluxe), 10:20, 11:20 (Deluxe), 13:05 (Deluxe), 13:35, 14:45 (Deluxe), 16:20 (Deluxe), 17:00, 18:15 (Deluxe), 19:35 (Deluxe), 20:15; Sa 09:45 (Deluxe), 10:20, 11:20 (Deluxe), 13:05 (Deluxe), 13:35, 14:45 (Deluxe), 16:20 (Deluxe), 17:00, 18:15 (Deluxe), 19:35 (Deluxe), 20:15; Su 09:45 (Deluxe), 10:20, 11:20 (Deluxe), 13:05 (Deluxe), 13:35, 14:45 (Deluxe), 16:20 (Deluxe), 17:00, 18:15 (Deluxe), 19:35 (Deluxe), 20:15; Mo 09:45 (Deluxe), 10:20, 11:20 (Deluxe), 13:05 (Deluxe), 13:35, 14:45 (Deluxe), 16:20 (Deluxe), 17:00, 18:15 (Deluxe), 19:35 (Deluxe), 20:15; Tu 09:45 (Deluxe), 10:20, 11:20 (Deluxe), 13:05 (Deluxe), 13:35, 14:45 (Deluxe), 16:20 (Deluxe), 17:00, 18:15 (Deluxe), 19:35 (Deluxe), 20:15; We 09:45 (Deluxe), 10:20, 11:20 (Deluxe), 13:05 (Deluxe), 13:35, 14:45 (Deluxe), 16:20 (Deluxe), 17:00, 18:15 (Deluxe), 19:35 (Deluxe), 20:15"
+        url: "https://www.cineplex.com.au/Movie/3502"
+        image: "https://www.cineplex.com.au/MovieImages/doomsday.jpg"
+        ageRestriction: "Yet to be classified"
+        tags:
+          - "screening"
+          - "new-release"
+          - "sci-fi"
+        raw: "**Avengers: Doomsday NFT** — Yet to be classified
+
+
+          We 21:30 [DX] 18:05 [2D] 19:00 [DX] 21:55 [2D] 19:15 [2D] 18:00 [DX] 22:15 [DX]
+
+
+          Th 19:35 [DX] 17:00 [2D] 10:20 [2D] 14:45 [DX] 16:20 [DX] 20:15 [2D] 09:45 [DX] 13:35 [2D] 13:05 [DX] 18:15 [DX] 11:20 [DX]
+
+
+          Fr 18:15 [DX] 16:20 [DX] 13:35 [2D] 13:05 [DX] 10:20 [2D] 14:45 [DX] 20:15 [2D] 17:00 [2D] 19:35 [DX] 09:45 [DX] 11:20 [DX]
+
+
+          Sa 20:15 [2D] 11:20 [DX] 17:00 [2D] 13:05 [DX] 18:15 [DX] 16:20 [DX] 09:45 [DX] 13:35 [2D] 10:20 [2D] 19:35 [DX] 14:45 [DX]
+
+
+          Su 14:45 [DX] 13:05 [DX] 09:45 [DX] 13:35 [2D] 16:20 [DX] 11:20 [DX] 18:15 [DX] 17:00 [2D] 19:35 [DX] 20:15 [2D] 10:20 [2D]
+
+
+          Mo 17:00 [2D] 13:05 [DX] 14:45 [DX] 19:35 [DX] 11:20 [DX] 18:15 [DX] 16:20 [DX] 09:45 [DX] 13:35 [2D] 10:20 [2D] 20:15 [2D]
+
+
+          Tu 14:45 [DX] 10:20 [2D] 19:35 [DX] 13:05 [DX] 09:45 [DX] 11:20 [DX] 16:20 [DX] 18:15 [DX] 20:15 [2D] 17:00 [2D] 13:35 [2D]
+
+
+          We 14:45 [DX] 17:00 [2D] 11:20 [DX] 16:20 [DX] 13:05 [DX] 20:15 [2D] 18:15 [DX] 09:45 [DX] 13:35 [2D] 19:35 [DX] 10:20 [2D]"
+        summary: "Avengers: Doomsday from its opening on Wednesday 16 December, up to 11 sessions a day including Deluxe screens."
+        confidence: "medium"
+      - id: "cinema/cineplex-southport#2267dd0019"
+        sourceId: "cinema/cineplex-southport"
+        title: "Dune Part Three"
+        occurrence:
+          kind: "run"
+          start: "2026-12-16"
+          end: "2026-12-23"
+        status: "scheduled"
+        timesText: "We 11:15, 14:35, 18:00, 21:15; Th 09:50, 13:05, 16:20, 19:35; Fr 09:50, 13:05, 16:20, 19:35; Sa 09:50, 13:05, 16:20, 19:35; Su 09:50, 13:05, 16:20, 19:35; Mo 09:50, 13:05, 16:20, 19:35; Tu 09:50, 13:05, 16:20, 19:35; We 09:50, 13:05, 16:20, 19:35"
+        url: "https://www.cineplex.com.au/Movie/3482"
+        image: "https://www.cineplex.com.au/MovieImages/dunee3.jpg"
+        ageRestriction: "Yet to be classified"
+        tags:
+          - "screening"
+          - "new-release"
+          - "sci-fi"
+        raw: "**Dune Part Three NFT** — Yet to be classified
+
+
+          We 11:15 [2D] 18:00 [2D] 21:15 [2D] 14:35 [2D]
+
+
+          Th 09:50 [2D] 13:05 [2D] 19:35 [2D] 16:20 [2D]
+
+
+          Fr 09:50 [2D] 13:05 [2D] 16:20 [2D] 19:35 [2D]
+
+
+          Sa 13:05 [2D] 19:35 [2D] 16:20 [2D] 09:50 [2D]
+
+
+          Su 13:05 [2D] 09:50 [2D] 19:35 [2D] 16:20 [2D]
+
+
+          Mo 13:05 [2D] 16:20 [2D] 09:50 [2D] 19:35 [2D]
+
+
+          Tu 16:20 [2D] 19:35 [2D] 09:50 [2D] 13:05 [2D]
+
+
+          We 13:05 [2D] 16:20 [2D] 19:35 [2D] 09:50 [2D]"
+        summary: "Dune Part Three from its opening on Wednesday 16 December, up to 4 sessions a day."
+        confidence: "medium"
+      - id: "cinema/cineplex-southport#64223d6468"
+        sourceId: "cinema/cineplex-southport"
+        title: "Hexed"
+        occurrence:
+          kind: "run"
+          start: "2026-12-05"
+          end: "2026-12-09"
+        status: "scheduled"
+        timesText: "Sa 10:30, 13:05, 15:40, 18:15; Su 10:30, 13:05, 15:40, 18:15; Mo 10:30, 13:05, 15:40, 18:15; Tu 10:30, 13:05, 15:40, 18:15; We 10:30, 13:05, 15:40, 18:15"
+        url: "https://www.cineplex.com.au/Movie/3728"
+        image: "https://www.cineplex.com.au/MovieImages/hexed.jpg"
+        ageRestriction: "PG"
+        tags:
+          - "screening"
+          - "new-release"
+          - "family"
+          - "animation"
+          - "school-holidays"
+        raw: "**Hexed NFT** — Parent Guidance Recommended
+
+
+          Sa 10:30 [2D] 13:05 [2D] 15:40 [2D] 18:15 [2D]
+
+
+          Su 13:05 [2D] 15:40 [2D] 18:15 [2D] 10:30 [2D]
+
+
+          Mo 10:30 [2D] 18:15 [2D] 15:40 [2D] 13:05 [2D]
+
+
+          Tu 10:30 [2D] 13:05 [2D] 18:15 [2D] 15:40 [2D]
+
+
+          We 15:40 [2D] 10:30 [2D] 13:05 [2D] 18:15 [2D]"
+        summary: "Hexed — 4 sessions a day on every day of the Sat 5 – Wed 9 December sheet."
+        confidence: "medium"
+      - id: "cinema/cineplex-southport#56779bdf27"
+        sourceId: "cinema/cineplex-southport"
+        title: "Little Monsters 2"
+        occurrence:
+          kind: "run"
+          start: "2026-12-05"
+          end: "2026-12-09"
+        status: "scheduled"
+        timesText: "Sa 10:00, 12:15, 15:00, 17:20; Su 10:00, 12:15, 15:00, 17:20; Mo 10:00, 12:15, 15:00, 17:20; Tu 10:00, 12:15, 15:00, 17:20; We 10:00, 12:15, 15:00, 17:20"
+        url: "https://www.cineplex.com.au/Movie/3735"
+        image: "https://www.cineplex.com.au/MovieImages/littlemonster2.jpg"
+        ageRestriction: "PG"
+        tags:
+          - "screening"
+          - "new-release"
+        raw: "**Little Monsters 2 NFT** — Parent Guidance Recommended
+
+
+          Sa 15:00 [2D] 17:20 [2D] 10:00 [2D] 12:15 [2D]
+
+
+          Su 15:00 [2D] 12:15 [2D] 17:20 [2D] 10:00 [2D]
+
+
+          Mo 10:00 [2D] 15:00 [2D] 17:20 [2D] 12:15 [2D]
+
+
+          Tu 17:20 [2D] 15:00 [2D] 10:00 [2D] 12:15 [2D]
+
+
+          We 15:00 [2D] 10:00 [2D] 17:20 [2D] 12:15 [2D]"
+        summary: "Little Monsters 2 — 4 sessions a day on every day of the Sat 5 – Wed 9 December sheet."
+        confidence: "medium"
+      - id: "cinema/cineplex-southport#c3cb45f9a3"
+        sourceId: "cinema/cineplex-southport"
+        title: "Buddy"
+        occurrence:
+          kind: "run"
+          start: "2026-12-05"
+          end: "2026-12-09"
+        status: "scheduled"
+        timesText: "Sa, We 13:05, 17:30, 20:00; Su 13:05, 17:30, 20:00; Mo, Tu 13:05, 17:30, 20:00"
+        url: "https://www.cineplex.com.au/Movie/3835"
+        image: "https://www.cineplex.com.au/MovieImages/buddy.jpg"
+        ageRestriction: "MA15+"
+        tags:
+          - "screening"
+          - "new-release"
+        raw: "**Buddy NFT** — Mature Audiences 15+
+
+
+          Sa, We 13:05 [2D] 17:30 [2D] 20:00 [2D]
+
+
+          Su 13:05 [2D] 20:00 [2D] 17:30 [2D]
+
+
+          Mo, Tu 17:30 [2D] 20:00 [2D] 13:05 [2D]"
+        summary: "Buddy — 3 sessions a day on every day of the Sat 5 – Wed 9 December sheet."
+        confidence: "medium"
+      - id: "cinema/cineplex-southport#eeb051cfa8"
+        sourceId: "cinema/cineplex-southport"
+        title: "The Fox"
+        occurrence:
+          kind: "run"
+          start: "2026-12-05"
+          end: "2026-12-09"
+        status: "scheduled"
+        timesText: "Sa, Tu, We 10:00, 19:30; Su, Mo 10:00, 19:30"
+        url: "https://www.cineplex.com.au/Movie/3782"
+        image: "https://www.cineplex.com.au/MovieImages/thefox.jpg"
+        ageRestriction: "MA15+"
+        tags:
+          - "screening"
+          - "new-release"
+        raw: "**The Fox NFT** — Mature Audiences 15+
+
+
+          Sa, Tu, We 10:00 [2D] 19:30 [2D]
+
+
+          Su, Mo 19:30 [2D] 10:00 [2D]"
+        summary: "The Fox — 2 sessions a day on every day of the Sat 5 – Wed 9 December sheet."
+        confidence: "medium"
+      - id: "cinema/cineplex-southport#39a1e795f4"
+        sourceId: "cinema/cineplex-southport"
+        title: "Zero A.D.: The Birth of Christ"
+        occurrence:
+          kind: "run"
+          start: "2026-12-05"
+          end: "2026-12-09"
+        status: "scheduled"
+        timesText: "Sa 10:00, 12:50, 15:35, 18:20; Su 10:00, 12:50, 15:35, 18:20; Mo 10:00, 12:50, 15:35, 18:20; Tu 10:00, 12:50, 15:35, 18:20; We 10:00, 12:50, 15:35, 18:20"
+        url: "https://www.cineplex.com.au/Movie/3849"
+        image: "https://www.cineplex.com.au/MovieImages/chrst.jpg"
+        ageRestriction: "M"
+        tags:
+          - "screening"
+          - "new-release"
+          - "christmas"
+        raw: "**Zero A.D.: The Birth of Christ NFT** — Recommended for Mature Audiences.
+
+
+          Sa 15:35 [2D] 18:20 [2D] 10:00 [2D] 12:50 [2D]
+
+
+          Su 15:35 [2D] 12:50 [2D] 18:20 [2D] 10:00 [2D]
+
+
+          Mo 10:00 [2D] 15:35 [2D] 18:20 [2D] 12:50 [2D]
+
+
+          Tu 12:50 [2D] 15:35 [2D] 10:00 [2D] 18:20 [2D]
+
+
+          We 18:20 [2D] 10:00 [2D] 15:35 [2D] 12:50 [2D]"
+        summary: "Zero A.D.: The Birth of Christ — 4 sessions a day on every day of the Sat 5 – Wed 9 December sheet."
+        confidence: "medium"
+      - id: "cinema/cineplex-southport#989c328342"
+        sourceId: "cinema/cineplex-southport"
+        title: "Ghost Soldier"
+        occurrence:
+          kind: "run"
+          start: "2026-12-05"
+          end: "2026-12-09"
+        status: "scheduled"
+        timesText: "Sa, Mo, We 12:50, 17:15, 19:30; Su 12:50, 17:15, 19:30; Tu 12:50, 17:15, 19:30"
+        url: "https://www.cineplex.com.au/Movie/3805"
+        image: "https://www.cineplex.com.au/MovieImages/ghostsoldier.jpg"
+        ageRestriction: "M"
+        tags:
+          - "screening"
+          - "new-release"
+        raw: "**Ghost Soldier NFT** — Recommended for Mature Audiences.
+
+
+          Sa, Mo, We 12:50 [2D] 17:15 [2D] 19:30 [2D]
+
+
+          Su 12:50 [2D] 19:30 [2D] 17:15 [2D]
+
+
+          Tu 17:15 [2D] 12:50 [2D] 19:30 [2D]"
+        summary: "Ghost Soldier — 3 sessions a day on every day of the Sat 5 – Wed 9 December sheet."
+        confidence: "medium"
+      - id: "cinema/cineplex-southport#af4e0516dd"
+        sourceId: "cinema/cineplex-southport"
+        title: "Ebenezer"
+        occurrence:
+          kind: "run"
+          start: "2026-12-05"
+          end: "2026-12-09"
+        status: "scheduled"
+        timesText: "Sa, Su, Mo, We 10:30, 15:30; Tu 10:30, 15:30"
+        url: "https://www.cineplex.com.au/Movie/3827"
+        image: "https://www.cineplex.com.au/MovieImages/ebenezer.jpg"
+        ageRestriction: "M"
+        tags:
+          - "screening"
+          - "new-release"
+          - "christmas"
+        raw: "**Ebenezer** — Recommended for Mature Audiences.
+
+
+          Sa, Su, Mo, We 10:30 [2D] 15:30 [2D]
+
+
+          Tu 15:30 [2D] 10:30 [2D]"
+        summary: "Ebenezer — 2 sessions a day on every day of the Sat 5 – Wed 9 December sheet."
+        confidence: "medium"
+      - id: "cinema/cineplex-southport#a16d4d691d"
+        sourceId: "cinema/cineplex-southport"
+        title: "Godzilla Minus Zero"
+        occurrence:
+          kind: "run"
+          start: "2026-12-05"
+          end: "2026-12-09"
+        status: "scheduled"
+        timesText: "Sa, Su, Mo, Tu, We 14:30"
+        url: "https://www.cineplex.com.au/Movie/3818"
+        image: "https://www.cineplex.com.au/MovieImages/gzlminzero.jpg"
+        ageRestriction: "M"
+        tags:
+          - "screening"
+          - "new-release"
+        raw: "**Godzilla Minus Zero** — Recommended for Mature Audiences.
+
+
+          Sa, Su, Mo, Tu, We 14:30 [2D]"
+        summary: "Godzilla Minus Zero — 1 session a day on every day of the Sat 5 – Wed 9 December sheet."
+        confidence: "medium"
+      - id: "cinema/cineplex-southport#4e93613617"
+        sourceId: "cinema/cineplex-southport"
+        title: "Ramayana (Hindi Version)"
+        occurrence:
+          kind: "run"
+          start: "2026-12-05"
+          end: "2026-12-09"
+        status: "scheduled"
+        timesText: "Sa, Su, Mo, Tu, We 13:25"
+        url: "https://www.cineplex.com.au/Movie/3800"
+        image: "https://www.cineplex.com.au/MovieImages/ramayana.jpg"
+        ageRestriction: "M"
+        tags:
+          - "screening"
+          - "new-release"
+        raw: "**Ramayana (Hindi Version) NFT** — Recommended for Mature Audiences.
+
+
+          Sa, Su, Mo, Tu, We 13:25 [2D]"
+        summary: "Ramayana (Hindi Version) — 1 session a day on every day of the Sat 5 – Wed 9 December sheet."
+        confidence: "medium"
+    notes: "The catalogued /MovieSessions/Southport page renders its sessions with JavaScript and is empty to curl; /MovieSessions/CompactSessions/Southport carries them, so use that as the listings route. The compact sheet labels days only by two-letter weekday (Sa-We) with no dates. Read as Sat 5 - Wed 9 Dec 2026 (the sheet was read on Saturday morning, Queensland time). Avengers: Doomsday and Dune Part Three run We-Th-Fr-Sa-Su-Mo-Tu-We and are read as 16-23 Dec, which agrees with Event Cinemas' printed release dates. Every row is therefore confidence medium. Each film is one run over the days shown, all times in timesText. Movie links are the site-wide /Movie/<id> pages from the header film list."
+  - sourceId: "cinema/cineplex-nerang"
+    fetch:
+      ok: true
+      url: "https://www.cineplex.com.au/MovieSessions/CompactSessions/Nerang"
+      status: 200
+    events:
+      - id: "cinema/cineplex-nerang#7051c58e2f"
+        sourceId: "cinema/cineplex-nerang"
+        title: "The Hunger Games: Sunrise on the Reaping"
+        occurrence:
+          kind: "run"
+          start: "2026-12-05"
+          end: "2026-12-09"
+        status: "scheduled"
+        timesText: "Sa 09:45, 13:00, 15:00, 18:20; Su 09:45, 13:00, 15:00, 18:20; Mo 09:45, 13:00, 15:00, 18:20; Tu 09:45, 13:00, 15:00, 18:20; We 09:45, 13:00, 15:00, 18:20"
+        url: "https://www.cineplex.com.au/Movie/3559"
+        image: "https://www.cineplex.com.au/MovieImages/hungergame.jpg"
+        ageRestriction: "M"
+        tags:
+          - "screening"
+          - "new-release"
+        raw: "**The Hunger Games: Sunrise on the Reaping** — Recommended for Mature Audiences.
+
+
+          Sa 09:45 [2D] 15:00 [2D] 13:00 [2D] 18:20 [2D]
+
+
+          Su 13:00 [2D] 09:45 [2D] 18:20 [2D] 15:00 [2D]
+
+
+          Mo 09:45 [2D] 18:20 [2D] 15:00 [2D] 13:00 [2D]
+
+
+          Tu 09:45 [2D] 13:00 [2D] 18:20 [2D] 15:00 [2D]
+
+
+          We 09:45 [2D] 15:00 [2D] 18:20 [2D] 13:00 [2D]"
+        summary: "The Hunger Games: Sunrise on the Reaping — 4 sessions a day on every day of the Sat 5 – Wed 9 December sheet."
+        confidence: "medium"
+      - id: "cinema/cineplex-nerang#30be5756c9"
+        sourceId: "cinema/cineplex-nerang"
+        title: "Focker-In-Law"
+        occurrence:
+          kind: "run"
+          start: "2026-12-05"
+          end: "2026-12-09"
+        status: "scheduled"
+        timesText: "Sa 10:00, 12:30, 16:20, 18:45; Su 10:00, 12:30, 16:20, 18:45; Mo 10:00, 12:30, 16:20, 18:45; Tu 10:00, 12:30, 16:20, 18:45; We 10:00, 12:30, 16:20, 18:45"
+        url: "https://www.cineplex.com.au/Movie/3837"
+        image: "https://www.cineplex.com.au/MovieImages/fockerinlaw.jpg"
+        ageRestriction: "M"
+        tags:
+          - "screening"
+          - "new-release"
+          - "comedy"
+        raw: "**Focker-In-Law NFT** — Recommended for Mature Audiences.
+
+
+          Sa 10:00 [2D] 18:45 [2D] 12:30 [2D] 16:20 [2D]
+
+
+          Su 12:30 [2D] 16:20 [2D] 18:45 [2D] 10:00 [2D]
+
+
+          Mo 10:00 [2D] 12:30 [2D] 18:45 [2D] 16:20 [2D]
+
+
+          Tu 10:00 [2D] 16:20 [2D] 12:30 [2D] 18:45 [2D]
+
+
+          We 10:00 [2D] 12:30 [2D] 16:20 [2D] 18:45 [2D]"
+        summary: "Focker-In-Law — 4 sessions a day on every day of the Sat 5 – Wed 9 December sheet."
+        confidence: "medium"
+      - id: "cinema/cineplex-nerang#ad6e9687c5"
+        sourceId: "cinema/cineplex-nerang"
+        title: "Violent Night 2"
+        occurrence:
+          kind: "run"
+          start: "2026-12-05"
+          end: "2026-12-09"
+        status: "scheduled"
+        timesText: "Sa, Tu 12:50, 15:30, 18:10; Su, Mo, We 12:50, 15:30, 18:10"
+        url: "https://www.cineplex.com.au/Movie/3481"
+        image: "https://www.cineplex.com.au/MovieImages/violent2.jpg"
+        ageRestriction: "MA15+"
+        tags:
+          - "screening"
+          - "new-release"
+          - "christmas"
+        raw: "**Violent Night 2 NFT** — Mature Audiences 15+
+
+
+          Sa, Tu 12:50 [2D] 15:30 [2D] 18:10 [2D]
+
+
+          Su, Mo, We 12:50 [2D] 18:10 [2D] 15:30 [2D]"
+        summary: "Violent Night 2 — 3 sessions a day on every day of the Sat 5 – Wed 9 December sheet."
+        confidence: "medium"
+      - id: "cinema/cineplex-nerang#a09700d554"
+        sourceId: "cinema/cineplex-nerang"
+        title: "Avengers: Doomsday"
+        occurrence:
+          kind: "single"
+          date: "2026-12-16"
+        status: "scheduled"
+        timesText: "We 18:10, 19:10"
+        url: "https://www.cineplex.com.au/Movie/3502"
+        image: "https://www.cineplex.com.au/MovieImages/doomsday.jpg"
+        ageRestriction: "Yet to be classified"
+        tags:
+          - "screening"
+          - "new-release"
+          - "sci-fi"
+        raw: "**Avengers: Doomsday NFT** — Yet to be classified
+
+
+          We 19:10 [2D] 18:10 [2D]"
+        summary: "Avengers: Doomsday from its opening on Wednesday 16 December, with 2 evening sessions on the night."
+        confidence: "medium"
+      - id: "cinema/cineplex-nerang#2789946284"
+        sourceId: "cinema/cineplex-nerang"
+        title: "Hexed"
+        occurrence:
+          kind: "run"
+          start: "2026-12-05"
+          end: "2026-12-09"
+        status: "scheduled"
+        timesText: "Sa, Mo, Tu 10:00, 12:40, 15:20, 18:00; Su 10:00, 12:40, 15:20, 18:00; We 10:00, 12:40, 15:20, 18:00"
+        url: "https://www.cineplex.com.au/Movie/3728"
+        image: "https://www.cineplex.com.au/MovieImages/hexed.jpg"
+        ageRestriction: "PG"
+        tags:
+          - "screening"
+          - "new-release"
+          - "family"
+          - "animation"
+          - "school-holidays"
+        raw: "**Hexed NFT** — Parent Guidance Recommended
+
+
+          Sa, Mo, Tu 10:00 [2D] 12:40 [2D] 15:20 [2D] 18:00 [2D]
+
+
+          Su 18:00 [2D] 12:40 [2D] 15:20 [2D] 10:00 [2D]
+
+
+          We 15:20 [2D] 10:00 [2D] 18:00 [2D] 12:40 [2D]"
+        summary: "Hexed — 4 sessions a day on every day of the Sat 5 – Wed 9 December sheet."
+        confidence: "medium"
+      - id: "cinema/cineplex-nerang#91787e21fe"
+        sourceId: "cinema/cineplex-nerang"
+        title: "Little Monsters 2"
+        occurrence:
+          kind: "run"
+          start: "2026-12-05"
+          end: "2026-12-09"
+        status: "scheduled"
+        timesText: "Sa, Su, Mo, Tu, We 10:15"
+        url: "https://www.cineplex.com.au/Movie/3735"
+        image: "https://www.cineplex.com.au/MovieImages/littlemonster2.jpg"
+        ageRestriction: "PG"
+        tags:
+          - "screening"
+          - "new-release"
+        raw: "**Little Monsters 2 NFT** — Parent Guidance Recommended
+
+
+          Sa, Su, Mo, Tu, We 10:15 [2D]"
+        summary: "Little Monsters 2 — 1 session a day on every day of the Sat 5 – Wed 9 December sheet."
+        confidence: "medium"
+    notes: "Same as Southport: the catalogued /MovieSessions/Nerang is JavaScript-only, while /MovieSessions/CompactSessions/Nerang has the sessions. Days are weekday labels only, read as Sat 5 - Wed 9 Dec; the Avengers: Doomsday \"We\" row is read as its 16 Dec opening night. Confidence medium throughout."
+  - sourceId: "cinema/reading-cinemas-harbour-town"
+    fetch:
+      ok: false
+      url: "https://www.readingcinemas.com.au/harbour-town"
+      status: 200
+      error: "JavaScript app: the HTML is only \"You need to enable JavaScript to run this app\", with no listings"
+    events: []
+    notes: "Answers 200 but has no content without a JavaScript renderer. The Flicks fallback named in the hint also failed (see cinema/flicks-gold-coast). Needs a rendering fetch or another route."
+  - sourceId: "cinema/hoyts-tweed-city"
+    fetch:
+      ok: false
+      url: "https://www.hoyts.com.au/cinemas/tweed-city"
+      status: 403
+      error: "Cloudflare 403 to curl (browser user-agent, HTTP/1.1) and to WebFetch; the site root is also 403"
+    events: []
+    notes: "Still unverified that this cinema or URL exists, as the catalogue note says. Nothing harvested."
+  - sourceId: "cinema/regent-cinema-murwillumbah"
+    fetch:
+      ok: true
+      url: "https://theregentcinema.com.au/all-events?tag=Cinema"
+      status: 200
+    events:
+      - id: "cinema/regent-cinema-murwillumbah#88194bd052"
+        sourceId: "cinema/regent-cinema-murwillumbah"
+        title: "The Regent Film Society"
+        subcategory: "Music, Cinema"
+        occurrence:
+          kind: "single"
+          date: "2026-12-16"
+          startTime: "18:30"
+          endTime: "20:30"
+        status: "scheduled"
+        url: "https://theregentcinema.com.au/all-events/marts-market-fashion-plants-abjrk-nnasw-c3srr"
+        image: "https://images.squarespace-cdn.com/content/v1/695dd04efa06d219099438bf/1790550014718-FX7MELGBRH1CND2LZZOV/TheRegent+Film+Society.jpg"
+        tags:
+          - "screening"
+          - "classic"
+          - "heritage"
+        raw: "**Dec 16 — The Regent Film Society** — Wednesday 16 December 2026, 6:30 pm – 8:30 pm
+
+
+          The Regent Cinema is proud to introduce The Regent Film Society, a new home for film lovers who believe that great cinema is meant to be experienced together. Enjoy 15 carefully curated films each year, celebrating timeless stories from around the world, all screened in the unique atmosphere of our heritage cinema with its original flapper seats. Your Foundation Membership is just $99 per year and includes:"
+        summary: "December screening of the Regent's new members' film society: curated world cinema in the 1947 art-deco auditorium with its original flapper seats. The film is not named on the listing."
+        confidence: "high"
+    notes: "Also read /cinema (\"Upcoming Screenings\"). Everything tagged Cinema from 5 Dec on is a gig, a party or the monthly market (S.I.T.E techno 5 Dec, Hinterland Hoedown 5 Dec, Legends of Country 6 Dec, Mood Spill 11 Dec, Techno Boudoir 12 Dec, M|Arts M|Arket first Saturdays). Per the hint, those are left for music/nightlife/markets. The only screening is the Film Society night on 16 Dec. Its \"View Event\" link is the oddly named /all-events/marts-market-fashion-plants-abjrk-nnasw-c3srr, a Squarespace duplicate slug, taken verbatim. The Google Calendar link gives 07:30-09:30Z, which is 18:30-20:30 AEDT (NSW, UTC+11) and matches the printed time. Tickets are sold through Veezi/Humanitix, which were not fetched."
+  - sourceId: "cinema/yatala-drive-in"
+    fetch:
+      ok: false
+      url: "https://www.yataladrivein.com.au/"
+      status: 403
+      error: "403 Forbidden to curl (browser user-agent, with and without www, http and https) and to WebFetch"
+    events: []
+    notes: "Still unverified. Summer-holiday sessions are unknown. Needs another route, such as a ticketing platform or social page, for stage 1 to find."
+  - sourceId: "cinema/gold-coast-film-festival"
+    fetch:
+      ok: true
+      url: "https://gcff.com.au/"
+      status: 200
+    events:
+      - id: "cinema/gold-coast-film-festival#bad5099640"
+        sourceId: "cinema/gold-coast-film-festival"
+        title: "Gold Coast Film Festival 2027"
+        occurrence:
+          kind: "run"
+          start: "2027-04-28"
+          end: "2027-05-09"
+        status: "scheduled"
+        tags:
+          - "festival"
+          - "screening"
+        raw: "**28 APRIL - 9 MAY 2027**"
+        summary: "The city's annual film festival returns for twelve days from 28 April 2027; the programme is not out yet (the 2026 one appeared as a PDF in April)."
+        confidence: "high"
+    notes: "curl --http1.1 failed outright (HTTP 000, connection dropped); WebFetch worked. The homepage gives only \"28 APRIL - 9 MAY 2027\". It has no events page, and the only programme linked is the 2026 PDF, so the festival is recorded as one run. Re-harvest in April when the 2027 programme PDF appears."
+  - sourceId: "cinema/aacta-festival"
+    fetch:
+      ok: true
+      url: "https://www.aactafestival.com/2027-program"
+      status: 200
+    events:
+      - id: "cinema/aacta-festival#6c29b7f10a"
+        sourceId: "cinema/aacta-festival"
+        title: "From Priscilla to Captain America: Designing Worlds with Owen Paterson"
+        occurrence:
+          kind: "single"
+          date: "2027-02-07"
+        status: "scheduled"
+        url: "https://www.aactafestival.com/program/2027/from-priscilla-to-jumanji-designing-worlds-with-owen-paterson"
+        image: "https://static.wixstatic.com/media/5f98db_885c5860ba2c43698448ab2d90a953b2~mv2.jpeg"
+        tags:
+          - "talk"
+          - "festival"
+        raw: "7 February 2027 — **From Priscilla to Captain America: Designing Worlds with Owen Paterson** — [Find out more](https://www.aactafestival.com/program/2027/from-priscilla-to-jumanji-designing-worlds-with-owen-paterson)"
+        summary: "From Priscilla to Captain America: Designing Worlds with Owen Paterson: an AACTA Festival session on Sun 7 Feb 2027, part of the festival's public weekend."
+        confidence: "high"
+      - id: "cinema/aacta-festival#4614b450d6"
+        sourceId: "cinema/aacta-festival"
+        title: "The New Comedy: Connor McDuff & Maitland Hanley"
+        occurrence:
+          kind: "single"
+          date: "2027-02-07"
+        status: "scheduled"
+        url: "https://www.aactafestival.com/program/2027/the-new-comedy-with-crackermilks-connor-mcduff-maitland-handley"
+        image: "https://static.wixstatic.com/media/5f98db_dc42f929e2b042aeaff677e67ea1aadf~mv2.png"
+        tags:
+          - "talk"
+          - "festival"
+        raw: "7 February 2027 — **The New Comedy: Connor McDuff & Maitland Hanley** — [Find out more](https://www.aactafestival.com/program/2027/the-new-comedy-with-crackermilks-connor-mcduff-maitland-handley)"
+        summary: "The New Comedy: Connor McDuff & Maitland Hanley: an AACTA Festival session on Sun 7 Feb 2027, part of the festival's public weekend."
+        confidence: "high"
+      - id: "cinema/aacta-festival#b4e33635bf"
+        sourceId: "cinema/aacta-festival"
+        title: "Actor on Actor - Gemma Chua-Tran"
+        occurrence:
+          kind: "single"
+          date: "2027-02-07"
+        status: "scheduled"
+        url: "https://www.aactafestival.com/program/2027/actor-on-actor-gemma-chua-tran"
+        image: "https://static.wixstatic.com/media/5f98db_9cee47a4ccd746a0b15d29c1a0d28163~mv2.jpg"
+        tags:
+          - "talk"
+          - "festival"
+        raw: "7 February 2027 — **Actor on Actor - Gemma Chua-Tran** — [Find out more](https://www.aactafestival.com/program/2027/actor-on-actor-gemma-chua-tran)"
+        summary: "Actor on Actor - Gemma Chua-Tran: an AACTA Festival session on Sun 7 Feb 2027, part of the festival's public weekend."
+        confidence: "high"
+      - id: "cinema/aacta-festival#dda67e8a22"
+        sourceId: "cinema/aacta-festival"
+        title: "Alice in Borderland: VFX Deconstruction"
+        occurrence:
+          kind: "single"
+          date: "2027-02-07"
+        status: "scheduled"
+        url: "https://www.aactafestival.com/program/2027/alice-in-borderland-vfx-deconstruction"
+        image: "https://static.wixstatic.com/media/5f98db_f8710f2a86ed4659b8a97cf8f107b8fa~mv2.jpg"
+        tags:
+          - "talk"
+          - "festival"
+        raw: "7 February 2027 — **Alice in Borderland: VFX Deconstruction** — [Find out more](https://www.aactafestival.com/program/2027/alice-in-borderland-vfx-deconstruction)"
+        summary: "Alice in Borderland: VFX Deconstruction: an AACTA Festival session on Sun 7 Feb 2027, part of the festival's public weekend."
+        confidence: "high"
+      - id: "cinema/aacta-festival#f02ad4a56d"
+        sourceId: "cinema/aacta-festival"
+        title: "Costa's World - The Stories We Grow"
+        occurrence:
+          kind: "single"
+          date: "2027-02-07"
+        status: "scheduled"
+        url: "https://www.aactafestival.com/program/2027/costas-world-the-stories-we-grow"
+        image: "https://static.wixstatic.com/media/5f98db_29e29fd50b3b4216b10fbaffe2de399a~mv2.jpg"
+        tags:
+          - "talk"
+          - "festival"
+        raw: "7 February 2027 — **Costa's World - The Stories We Grow** — [Find out more](https://www.aactafestival.com/program/2027/costas-world-the-stories-we-grow)"
+        summary: "Costa's World - The Stories We Grow: an AACTA Festival session on Sun 7 Feb 2027, part of the festival's public weekend."
+        confidence: "high"
+      - id: "cinema/aacta-festival#47c453611e"
+        sourceId: "cinema/aacta-festival"
+        title: "Inside the Rehearsal Room with Bruce Beresford"
+        occurrence:
+          kind: "single"
+          date: "2027-02-07"
+        status: "scheduled"
+        url: "https://www.aactafestival.com/program/2027/the-ballad-of-les-darcy-live-direction-with-bruce-beresford"
+        image: "https://static.wixstatic.com/media/5f98db_a7508a6e1100402ebfccf65195ecefe8~mv2.jpg"
+        tags:
+          - "talk"
+          - "festival"
+        raw: "7 February 2027 — **Inside the Rehearsal Room with Bruce Beresford** — [Find out more](https://www.aactafestival.com/program/2027/the-ballad-of-les-darcy-live-direction-with-bruce-beresford)"
+        summary: "Inside the Rehearsal Room with Bruce Beresford: an AACTA Festival session on Sun 7 Feb 2027, part of the festival's public weekend."
+        confidence: "high"
+      - id: "cinema/aacta-festival#863959f19e"
+        sourceId: "cinema/aacta-festival"
+        title: "Outrageous: When Australian TV Led The Way"
+        occurrence:
+          kind: "single"
+          date: "2027-02-07"
+        status: "scheduled"
+        url: "https://www.aactafestival.com/program/2027/outrageous-when-australian-tv-led-the-way"
+        image: "https://static.wixstatic.com/media/5f98db_35476640f580446a875d730eda7fd2a2~mv2.png"
+        tags:
+          - "talk"
+          - "festival"
+        raw: "7 February 2027 — **Outrageous: When Australian TV Led The Way** — [Find out more](https://www.aactafestival.com/program/2027/outrageous-when-australian-tv-led-the-way)"
+        summary: "Outrageous: When Australian TV Led The Way: an AACTA Festival session on Sun 7 Feb 2027, part of the festival's public weekend."
+        confidence: "high"
+      - id: "cinema/aacta-festival#08bb27c170"
+        sourceId: "cinema/aacta-festival"
+        title: "Directing ANDOR with Ariel Kleiman"
+        occurrence:
+          kind: "single"
+          date: "2027-02-07"
+        status: "scheduled"
+        url: "https://www.aactafestival.com/program/2027/directing-andor"
+        image: "https://static.wixstatic.com/media/5f98db_58b32c48f12343f0bae1dff610ff92f4~mv2.jpg"
+        tags:
+          - "talk"
+          - "festival"
+        raw: "7 February 2027 — **Directing ANDOR with Ariel Kleiman** — [Find out more](https://www.aactafestival.com/program/2027/directing-andor)"
+        summary: "Directing ANDOR with Ariel Kleiman: an AACTA Festival session on Sun 7 Feb 2027, part of the festival's public weekend."
+        confidence: "high"
+      - id: "cinema/aacta-festival#a6f498f1b4"
+        sourceId: "cinema/aacta-festival"
+        title: "From Dance Studio to Screen"
+        occurrence:
+          kind: "single"
+          date: "2027-02-07"
+        status: "scheduled"
+        url: "https://www.aactafestival.com/program/2027/from-dance-studio-to-screen"
+        image: "https://static.wixstatic.com/media/5f98db_f6f5116632ac455a924defe9f1e4431f~mv2.jpg"
+        tags:
+          - "talk"
+          - "festival"
+        raw: "7 February 2027 — **From Dance Studio to Screen** — [Find out more](https://www.aactafestival.com/program/2027/from-dance-studio-to-screen)"
+        summary: "From Dance Studio to Screen: an AACTA Festival session on Sun 7 Feb 2027, part of the festival's public weekend."
+        confidence: "high"
+      - id: "cinema/aacta-festival#530b113454"
+        sourceId: "cinema/aacta-festival"
+        title: "Posthumous Q&A and sneak peek"
+        occurrence:
+          kind: "single"
+          date: "2027-02-07"
+        status: "scheduled"
+        url: "https://www.aactafestival.com/program/2027/posthumous-qa-and-sneak-peek"
+        image: "https://static.wixstatic.com/media/5f98db_96d124fb316e4cf881944acb36a2fe75~mv2.png"
+        tags:
+          - "screening"
+          - "preview"
+          - "festival"
+          - "q-and-a"
+        raw: "7 February 2027 — **Posthumous Q&A and sneak peek** — [Find out more](https://www.aactafestival.com/program/2027/posthumous-qa-and-sneak-peek)"
+        summary: "Posthumous Q&A and sneak peek: an AACTA Festival session on Sun 7 Feb 2027, part of the festival's public weekend."
+        confidence: "high"
+      - id: "cinema/aacta-festival#564c610dd6"
+        sourceId: "cinema/aacta-festival"
+        title: "Chloe Hayden - The Next Chapter"
+        occurrence:
+          kind: "single"
+          date: "2027-02-07"
+        status: "scheduled"
+        url: "https://www.aactafestival.com/program/2027/chloe-hayden-the-next-chapter"
+        image: "https://static.wixstatic.com/media/5f98db_c4e52e2f6293445c98965a31dcfe5299~mv2.png"
+        tags:
+          - "talk"
+          - "festival"
+        raw: "7 February 2027 — **Chloe Hayden - The Next Chapter** — [Find out more](https://www.aactafestival.com/program/2027/chloe-hayden-the-next-chapter)"
+        summary: "Chloe Hayden - The Next Chapter: an AACTA Festival session on Sun 7 Feb 2027, part of the festival's public weekend."
+        confidence: "high"
+      - id: "cinema/aacta-festival#79931ab67c"
+        sourceId: "cinema/aacta-festival"
+        title: "Bound for the Big Screen: Australia meets Korea"
+        occurrence:
+          kind: "single"
+          date: "2027-02-07"
+        status: "scheduled"
+        url: "https://www.aactafestival.com/program/2027/bound-for-the-big-screen-australia-meets-korea"
+        image: "https://static.wixstatic.com/media/5f98db_9faadefa8583471b99ef51931e792ff6~mv2.jpg"
+        tags:
+          - "talk"
+          - "festival"
+        raw: "7 February 2027 — **Bound for the Big Screen: Australia meets Korea** — [Find out more](https://www.aactafestival.com/program/2027/bound-for-the-big-screen-australia-meets-korea)"
+        summary: "Bound for the Big Screen: Australia meets Korea: an AACTA Festival session on Sun 7 Feb 2027, part of the festival's public weekend."
+        confidence: "high"
+      - id: "cinema/aacta-festival#d14e480831"
+        sourceId: "cinema/aacta-festival"
+        title: "Inside Dad’s House"
+        occurrence:
+          kind: "single"
+          date: "2027-02-07"
+        status: "scheduled"
+        url: "https://www.aactafestival.com/program/2027/inside-dad%E2%80%99s-house"
+        image: "https://static.wixstatic.com/media/5f98db_9050a692203848d4a36cde4c697447cf~mv2.jpg"
+        tags:
+          - "talk"
+          - "festival"
+        raw: "7 February 2027 — **Inside Dad’s House** — [Find out more](https://www.aactafestival.com/program/2027/inside-dad%E2%80%99s-house)"
+        summary: "Inside Dad’s House: an AACTA Festival session on Sun 7 Feb 2027, part of the festival's public weekend."
+        confidence: "high"
+      - id: "cinema/aacta-festival#4b549c9970"
+        sourceId: "cinema/aacta-festival"
+        title: "Dean Semler: Behind the Oscar-Winning Lens"
+        occurrence:
+          kind: "single"
+          date: "2027-02-07"
+        status: "scheduled"
+        url: "https://www.aactafestival.com/program/2027/dean-semler-behind-the-oscar-winning-lens"
+        image: "https://static.wixstatic.com/media/5f98db_2e8cc829f49b42a99f57d9a7a4221062~mv2.jpg"
+        tags:
+          - "talk"
+          - "festival"
+        raw: "7 February 2027 — **Dean Semler: Behind the Oscar-Winning Lens** — [Find out more](https://www.aactafestival.com/program/2027/dean-semler-behind-the-oscar-winning-lens)"
+        summary: "Dean Semler: Behind the Oscar-Winning Lens: an AACTA Festival session on Sun 7 Feb 2027, part of the festival's public weekend."
+        confidence: "high"
+      - id: "cinema/aacta-festival#c3f6e6a59e"
+        sourceId: "cinema/aacta-festival"
+        title: "The Movie Magic of John Cox"
+        occurrence:
+          kind: "single"
+          date: "2027-02-07"
+        status: "scheduled"
+        url: "https://www.aactafestival.com/program/2027/the-movie-magic-of-john-cox"
+        image: "https://static.wixstatic.com/media/5f98db_998fe4c30f2e4b3a9f6e8b147a8bfb6d~mv2.jpg"
+        tags:
+          - "talk"
+          - "festival"
+        raw: "7 February 2027 — **The Movie Magic of John Cox** — [Find out more](https://www.aactafestival.com/program/2027/the-movie-magic-of-john-cox)"
+        summary: "The Movie Magic of John Cox: an AACTA Festival session on Sun 7 Feb 2027, part of the festival's public weekend."
+        confidence: "high"
+      - id: "cinema/aacta-festival#401fd20ccf"
+        sourceId: "cinema/aacta-festival"
+        title: "Meet The Voice of Zac Power - Parker Little"
+        occurrence:
+          kind: "single"
+          date: "2027-02-07"
+        status: "scheduled"
+        url: "https://www.aactafestival.com/program/2027/meet-the-voice-of-zac-power-parker-little"
+        image: "https://static.wixstatic.com/media/5f98db_84a97635ce9049908aefb0ae9507497a~mv2.png"
+        tags:
+          - "talk"
+          - "festival"
+          - "q-and-a"
+        raw: "7 February 2027 — **Meet The Voice of Zac Power - Parker Little** — [Find out more](https://www.aactafestival.com/program/2027/meet-the-voice-of-zac-power-parker-little)"
+        summary: "Meet The Voice of Zac Power - Parker Little: an AACTA Festival session on Sun 7 Feb 2027, part of the festival's public weekend."
+        confidence: "high"
+      - id: "cinema/aacta-festival#9391f24a6e"
+        sourceId: "cinema/aacta-festival"
+        title: "NEVER GET BUSTED! Queensland Premiere"
+        occurrence:
+          kind: "single"
+          date: "2027-02-07"
+        status: "scheduled"
+        url: "https://www.aactafestival.com/program/2027/never-get-busted-queensland-premiere"
+        image: "https://static.wixstatic.com/media/5f98db_d1e491f556a84508a81a8546a5fee2ed~mv2.jpeg"
+        tags:
+          - "screening"
+          - "preview"
+          - "festival"
+        raw: "7 February 2027 — **NEVER GET BUSTED! Queensland Premiere** — [Find out more](https://www.aactafestival.com/program/2027/never-get-busted-queensland-premiere)"
+        summary: "NEVER GET BUSTED! Queensland Premiere: an AACTA Festival session on Sun 7 Feb 2027, part of the festival's public weekend."
+        confidence: "high"
+      - id: "cinema/aacta-festival#6592c71fa1"
+        sourceId: "cinema/aacta-festival"
+        title: "FORTITUDE VALLEY World Premiere"
+        occurrence:
+          kind: "single"
+          date: "2027-02-07"
+          startTime: "18:45"
+        status: "scheduled"
+        timesText: "Arrivals from 5:45pm, screening commences 6:45pm"
+        url: "https://www.aactafestival.com/program/2027/fortitude-valley-world-premiere"
+        image: "https://static.wixstatic.com/media/5f98db_2f5c5da83535440a9fbbf59c44c6087e~mv2.jpg"
+        price:
+          free: false
+          text: "$10"
+          min: 10
+          max: 10
+          currency: "AUD"
+        ageRestriction: "Unclassified 18+"
+        tags:
+          - "screening"
+          - "preview"
+          - "festival"
+        raw: "7 February 2027 — **FORTITUDE VALLEY World Premiere** — [Find out more](https://www.aactafestival.com/program/2027/fortitude-valley-world-premiere)"
+        summary: "Red-carpet world premiere of Fortitude Valley, a six-part Brisbane crime thriller, with cast and showrunners on stage after the screening."
+        description: "Walk the red carpet at the world premiere of Fortitude Valley a gripping new Australian series set on the streets of Brisbane, starring Hunter Page-Lochard, Kat Stewart and Rupert Everett. Join Hunter Page-Lochard, director Sian Davies and showrunners Stephen M Irwin and Leigh McGrath for a special on-stage conversation following a screening.
+
+
+          Fortitude Valley is a six-part crime thriller following Queensland police detective Ethan Tobane, whose investigation into a decades-old murder uncovers a disturbing connection to his own family and a web of corruption involving some of the city's most powerful figures.
+
+
+          Arrivals from 5:45pm, screening commences 6:45pm. Unclassified 18+."
+        confidence: "high"
+      - id: "cinema/aacta-festival#245bf3a30e"
+        sourceId: "cinema/aacta-festival"
+        title: "Yellowjackets Liv Hewson and Courtney Eaton Return"
+        occurrence:
+          kind: "single"
+          date: "2027-02-07"
+        status: "scheduled"
+        url: "https://www.aactafestival.com/program/2027/yellowjackets-liv-hewson-and-courtney-eaton-return"
+        image: "https://static.wixstatic.com/media/5f98db_93c4241e22fe41f6af10c8e251fe02e1~mv2.png"
+        tags:
+          - "talk"
+          - "festival"
+        raw: "7 February 2027 — **Yellowjackets Liv Hewson and Courtney Eaton Return** — [Find out more](https://www.aactafestival.com/program/2027/yellowjackets-liv-hewson-and-courtney-eaton-return)"
+        summary: "Yellowjackets Liv Hewson and Courtney Eaton Return: an AACTA Festival session on Sun 7 Feb 2027, part of the festival's public weekend."
+        confidence: "high"
+      - id: "cinema/aacta-festival#1aa77c2a81"
+        sourceId: "cinema/aacta-festival"
+        title: "Meet the Casting Agents - How To Get In The Room"
+        occurrence:
+          kind: "single"
+          date: "2027-02-07"
+        status: "scheduled"
+        url: "https://www.aactafestival.com/program/2027/meet-the-casting-agents-how-to-get-in-the-room"
+        image: "https://static.wixstatic.com/media/5f98db_ca57fb6236cf43ab9a3291134818a87b~mv2.png"
+        tags:
+          - "talk"
+          - "festival"
+          - "q-and-a"
+        raw: "7 February 2027 — **Meet the Casting Agents - How To Get In The Room** — [Find out more](https://www.aactafestival.com/program/2027/meet-the-casting-agents-how-to-get-in-the-room)"
+        summary: "Meet the Casting Agents - How To Get In The Room: an AACTA Festival session on Sun 7 Feb 2027, part of the festival's public weekend."
+        confidence: "high"
+      - id: "cinema/aacta-festival#68cad9e37f"
+        sourceId: "cinema/aacta-festival"
+        title: "Beyond the Screen: Grow Your Audience with Meta"
+        occurrence:
+          kind: "single"
+          date: "2027-02-07"
+        status: "scheduled"
+        url: "https://www.aactafestival.com/program/2027/growwithmeta"
+        image: "https://static.wixstatic.com/media/5f98db_53f671df14834e45a0e1e6f17f782b6a~mv2.jpeg"
+        tags:
+          - "talk"
+          - "festival"
+        raw: "7 February 2027 — **Beyond the Screen: Grow Your Audience with Meta** — [Find out more](https://www.aactafestival.com/program/2027/growwithmeta)"
+        summary: "Beyond the Screen: Grow Your Audience with Meta: an AACTA Festival session on Sun 7 Feb 2027, part of the festival's public weekend."
+        confidence: "high"
+      - id: "cinema/aacta-festival#ca511e40a9"
+        sourceId: "cinema/aacta-festival"
+        title: "Sneak Peek of HOLD STILL"
+        occurrence:
+          kind: "single"
+          date: "2027-02-06"
+        status: "scheduled"
+        url: "https://www.aactafestival.com/program/2027/sneak-peek-of-hold-still"
+        image: "https://static.wixstatic.com/media/5f98db_626271b542a941688e1634eaefe712f8~mv2.jpg"
+        tags:
+          - "screening"
+          - "preview"
+          - "festival"
+        raw: "6 February 2027 — **Sneak Peek of HOLD STILL** — [Find out more](https://www.aactafestival.com/program/2027/sneak-peek-of-hold-still)"
+        summary: "Sneak Peek of HOLD STILL: an AACTA Festival session on Sat 6 Feb 2027, part of the festival's public weekend."
+        confidence: "high"
+      - id: "cinema/aacta-festival#083fbaaf18"
+        sourceId: "cinema/aacta-festival"
+        title: "Jeffrey Walker - Director Showcase"
+        occurrence:
+          kind: "single"
+          date: "2027-02-06"
+        status: "scheduled"
+        url: "https://www.aactafestival.com/program/2027/jeffrey-walker-on-allen-bull-and-who-the-hell-is-hamish"
+        image: "https://static.wixstatic.com/media/5f98db_8c50b0f6e1d04787821be75b83f147cd~mv2.png"
+        tags:
+          - "talk"
+          - "festival"
+        raw: "6 February 2027 — **Jeffrey Walker - Director Showcase** — [Find out more](https://www.aactafestival.com/program/2027/jeffrey-walker-on-allen-bull-and-who-the-hell-is-hamish)"
+        summary: "Jeffrey Walker - Director Showcase: an AACTA Festival session on Sat 6 Feb 2027, part of the festival's public weekend."
+        confidence: "high"
+      - id: "cinema/aacta-festival#2f489ca96c"
+        sourceId: "cinema/aacta-festival"
+        title: "Molly Rogers - Dressing The Devil Wears Prada 2"
+        occurrence:
+          kind: "single"
+          date: "2027-02-06"
+        status: "scheduled"
+        url: "https://www.aactafestival.com/program/2027/costume-designer-of-the-devil-wears-prada-2"
+        image: "https://static.wixstatic.com/media/5f98db_255641c53ad74375a9789eb9f3b14b65~mv2.png"
+        tags:
+          - "talk"
+          - "festival"
+        raw: "6 February 2027 — **Molly Rogers - Dressing The Devil Wears Prada 2** — [Find out more](https://www.aactafestival.com/program/2027/costume-designer-of-the-devil-wears-prada-2)"
+        summary: "Molly Rogers - Dressing The Devil Wears Prada 2: an AACTA Festival session on Sat 6 Feb 2027, part of the festival's public weekend."
+        confidence: "high"
+      - id: "cinema/aacta-festival#b436a3c4d7"
+        sourceId: "cinema/aacta-festival"
+        title: "Patrick Hughes deconstructs WAR MACHINE"
+        occurrence:
+          kind: "single"
+          date: "2027-02-06"
+        status: "scheduled"
+        url: "https://www.aactafestival.com/program/2027/patrick-hughes-deconstructs-war-machine"
+        image: "https://static.wixstatic.com/media/5f98db_3ebaf867afc842b28c8ecc6cc9815293~mv2.jpg"
+        tags:
+          - "talk"
+          - "festival"
+        raw: "6 February 2027 — **Patrick Hughes deconstructs WAR MACHINE** — [Find out more](https://www.aactafestival.com/program/2027/patrick-hughes-deconstructs-war-machine)"
+        summary: "Patrick Hughes deconstructs WAR MACHINE: an AACTA Festival session on Sat 6 Feb 2027, part of the festival's public weekend."
+        confidence: "high"
+      - id: "cinema/aacta-festival#8539a621a7"
+        sourceId: "cinema/aacta-festival"
+        title: "Inside the Writers Room: Comedy"
+        occurrence:
+          kind: "single"
+          date: "2027-02-06"
+        status: "scheduled"
+        url: "https://www.aactafestival.com/program/2027/inside-the-writers-room-comedy"
+        image: "https://static.wixstatic.com/media/5f98db_8339773217764f328ce9cd6ee2c33849~mv2.jpg"
+        tags:
+          - "talk"
+          - "festival"
+        raw: "6 February 2027 — **Inside the Writers Room: Comedy** — [Find out more](https://www.aactafestival.com/program/2027/inside-the-writers-room-comedy)"
+        summary: "Inside the Writers Room: Comedy: an AACTA Festival session on Sat 6 Feb 2027, part of the festival's public weekend."
+        confidence: "high"
+      - id: "cinema/aacta-festival#a25442fb27"
+        sourceId: "cinema/aacta-festival"
+        title: "Sneak Peak TWO UGLY PEOPLE"
+        occurrence:
+          kind: "single"
+          date: "2027-02-06"
+        status: "scheduled"
+        url: "https://www.aactafestival.com/program/2027/sneak-peak-two-ugly-people"
+        image: "https://static.wixstatic.com/media/5f98db_237f44b067694e86bae01808c494836b~mv2.png"
+        tags:
+          - "screening"
+          - "preview"
+          - "festival"
+        raw: "6 February 2027 — **Sneak Peak TWO UGLY PEOPLE** — [Find out more](https://www.aactafestival.com/program/2027/sneak-peak-two-ugly-people)"
+        summary: "Sneak Peak TWO UGLY PEOPLE: an AACTA Festival session on Sat 6 Feb 2027, part of the festival's public weekend."
+        confidence: "high"
+      - id: "cinema/aacta-festival#9001c9c3d0"
+        sourceId: "cinema/aacta-festival"
+        title: "Bringing Frankenstein to Life"
+        occurrence:
+          kind: "single"
+          date: "2027-02-06"
+        status: "scheduled"
+        url: "https://www.aactafestival.com/program/2027/bringing-frankenstein-to-life"
+        image: "https://static.wixstatic.com/media/5f98db_7cabb1177a254c6094c071886fff7e61~mv2.png"
+        tags:
+          - "talk"
+          - "festival"
+        raw: "6 February 2027 — **Bringing Frankenstein to Life** — [Find out more](https://www.aactafestival.com/program/2027/bringing-frankenstein-to-life)"
+        summary: "Bringing Frankenstein to Life: an AACTA Festival session on Sat 6 Feb 2027, part of the festival's public weekend."
+        confidence: "high"
+      - id: "cinema/aacta-festival#b1581c6814"
+        sourceId: "cinema/aacta-festival"
+        title: "I Play Rocky: Screening"
+        occurrence:
+          kind: "single"
+          date: "2027-02-06"
+        status: "scheduled"
+        url: "https://www.aactafestival.com/program/2027/i-play-rocky-screening-qa"
+        image: "https://static.wixstatic.com/media/5f98db_c31d645a6fbb438b931a7b94da1ddb3c~mv2.jpg"
+        tags:
+          - "screening"
+          - "preview"
+          - "festival"
+        raw: "6 February 2027 — **I Play Rocky: Screening** — [Find out more](https://www.aactafestival.com/program/2027/i-play-rocky-screening-qa)"
+        summary: "I Play Rocky: Screening: an AACTA Festival session on Sat 6 Feb 2027, part of the festival's public weekend."
+        confidence: "high"
+      - id: "cinema/aacta-festival#229f5e604c"
+        sourceId: "cinema/aacta-festival"
+        title: "Justin Kurzel - On stage visual deconstruction"
+        occurrence:
+          kind: "single"
+          date: "2027-02-06"
+        status: "scheduled"
+        url: "https://www.aactafestival.com/program/2027/justin-kurzel-on-stage-visual-deconstruction"
+        image: "https://static.wixstatic.com/media/5f98db_c35fa77d09ec478f9700c208764e9ef2~mv2.jpg"
+        tags:
+          - "talk"
+          - "festival"
+        raw: "6 February 2027 — **Justin Kurzel - On stage visual deconstruction** — [Find out more](https://www.aactafestival.com/program/2027/justin-kurzel-on-stage-visual-deconstruction)"
+        summary: "Justin Kurzel - On stage visual deconstruction: an AACTA Festival session on Sat 6 Feb 2027, part of the festival's public weekend."
+        confidence: "high"
+      - id: "cinema/aacta-festival#cc7139f172"
+        sourceId: "cinema/aacta-festival"
+        title: "Meet The Nominees: Actors"
+        occurrence:
+          kind: "single"
+          date: "2027-02-06"
+        status: "scheduled"
+        url: "https://www.aactafestival.com/program/2027/meet-the-nominees-actors"
+        image: "https://static.wixstatic.com/media/5f98db_18b4b72a5fe04cbebbfd60c679b26d3e~mv2.png"
+        tags:
+          - "talk"
+          - "festival"
+          - "q-and-a"
+        raw: "6 February 2027 — **Meet The Nominees: Actors** — [Find out more](https://www.aactafestival.com/program/2027/meet-the-nominees-actors)"
+        summary: "Meet The Nominees: Actors: an AACTA Festival session on Sat 6 Feb 2027, part of the festival's public weekend."
+        confidence: "high"
+      - id: "cinema/aacta-festival#767aaed1d0"
+        sourceId: "cinema/aacta-festival"
+        title: "Wentworth Halfway Home - Meet The Cast"
+        occurrence:
+          kind: "single"
+          date: "2027-02-06"
+        status: "scheduled"
+        url: "https://www.aactafestival.com/program/2027/wentworth-halfway-home-meet-the-cast"
+        image: "https://static.wixstatic.com/media/5f98db_548f5d2bf8464bfeb52f98a44da20af1~mv2.jpg"
+        tags:
+          - "talk"
+          - "festival"
+          - "q-and-a"
+        raw: "6 February 2027 — **Wentworth Halfway Home - Meet The Cast** — [Find out more](https://www.aactafestival.com/program/2027/wentworth-halfway-home-meet-the-cast)"
+        summary: "Wentworth Halfway Home - Meet The Cast: an AACTA Festival session on Sat 6 Feb 2027, part of the festival's public weekend."
+        confidence: "high"
+      - id: "cinema/aacta-festival#883b5d383c"
+        sourceId: "cinema/aacta-festival"
+        title: "Temuera Morrison: From Once Were Warriors to Star Wars"
+        occurrence:
+          kind: "single"
+          date: "2027-02-06"
+        status: "scheduled"
+        url: "https://www.aactafestival.com/program/2027/from-once-were-warriors-to-star-wars-temuera-morrison"
+        image: "https://static.wixstatic.com/media/5f98db_b408ee4317b04a7486541845e0211800~mv2.jpg"
+        tags:
+          - "talk"
+          - "festival"
+        raw: "6 February 2027 — **Temuera Morrison: From Once Were Warriors to Star Wars** — [Find out more](https://www.aactafestival.com/program/2027/from-once-were-warriors-to-star-wars-temuera-morrison)"
+        summary: "Temuera Morrison: From Once Were Warriors to Star Wars: an AACTA Festival session on Sat 6 Feb 2027, part of the festival's public weekend."
+        confidence: "high"
+      - id: "cinema/aacta-festival#cc167e0b1c"
+        sourceId: "cinema/aacta-festival"
+        title: "Inside the Writers Room: Adaptation"
+        occurrence:
+          kind: "single"
+          date: "2027-02-06"
+        status: "scheduled"
+        url: "https://www.aactafestival.com/program/2027/inside-the-writers-room-adaptation"
+        image: "https://static.wixstatic.com/media/5f98db_055817c1ab7842c68902cda64c394322~mv2.jpg"
+        tags:
+          - "talk"
+          - "festival"
+        raw: "6 February 2027 — **Inside the Writers Room: Adaptation** — [Find out more](https://www.aactafestival.com/program/2027/inside-the-writers-room-adaptation)"
+        summary: "Inside the Writers Room: Adaptation: an AACTA Festival session on Sat 6 Feb 2027, part of the festival's public weekend."
+        confidence: "high"
+      - id: "cinema/aacta-festival#e1aa53f7c7"
+        sourceId: "cinema/aacta-festival"
+        title: "Christopher Chung - In Conversation"
+        occurrence:
+          kind: "single"
+          date: "2027-02-06"
+        status: "scheduled"
+        url: "https://www.aactafestival.com/program/2027/christopher-chung-in-conversation"
+        image: "https://static.wixstatic.com/media/5f98db_ffffdd7efb1c49779b3a1d1db18062a8~mv2.jpeg"
+        tags:
+          - "talk"
+          - "festival"
+          - "q-and-a"
+        raw: "6 February 2027 — **Christopher Chung - In Conversation** — [Find out more](https://www.aactafestival.com/program/2027/christopher-chung-in-conversation)"
+        summary: "Christopher Chung - In Conversation: an AACTA Festival session on Sat 6 Feb 2027, part of the festival's public weekend."
+        confidence: "high"
+      - id: "cinema/aacta-festival#5bbad129dd"
+        sourceId: "cinema/aacta-festival"
+        title: "Julia Morris - Unfiltered"
+        occurrence:
+          kind: "single"
+          date: "2027-02-06"
+        status: "scheduled"
+        url: "https://www.aactafestival.com/program/2027/julia-morris-unfiltered"
+        image: "https://static.wixstatic.com/media/5f98db_e58ee143b7924150813466978406641f~mv2.jpg"
+        tags:
+          - "talk"
+          - "festival"
+        raw: "6 February 2027 — **Julia Morris - Unfiltered** — [Find out more](https://www.aactafestival.com/program/2027/julia-morris-unfiltered)"
+        summary: "Julia Morris - Unfiltered: an AACTA Festival session on Sat 6 Feb 2027, part of the festival's public weekend."
+        confidence: "high"
+      - id: "cinema/aacta-festival#aa13ad3ba9"
+        sourceId: "cinema/aacta-festival"
+        title: "Diana Reid on adapting Sense & Sensibility"
+        occurrence:
+          kind: "single"
+          date: "2027-02-06"
+        status: "scheduled"
+        url: "https://www.aactafestival.com/program/2027/diana-reid-on-adapting-sense-sensibility"
+        image: "https://static.wixstatic.com/media/5f98db_3f1b9c8bc7f44969afb7d71cd0af9fe2~mv2.jpg"
+        tags:
+          - "talk"
+          - "festival"
+        raw: "6 February 2027 — **Diana Reid on adapting Sense & Sensibility** — [Find out more](https://www.aactafestival.com/program/2027/diana-reid-on-adapting-sense-sensibility)"
+        summary: "Diana Reid on adapting Sense & Sensibility: an AACTA Festival session on Sat 6 Feb 2027, part of the festival's public weekend."
+        confidence: "high"
+      - id: "cinema/aacta-festival#de62b8824c"
+        sourceId: "cinema/aacta-festival"
+        title: "AACTA Screen Careers Expo 2027"
+        occurrence:
+          kind: "single"
+          date: "2027-02-06"
+        status: "scheduled"
+        url: "https://www.aactafestival.com/program/2027/aacta-screen-careers-expo-2027"
+        image: "https://static.wixstatic.com/media/5f98db_c4ba2c4b7ac748e3bcfe7c2a87a44519~mv2.jpg"
+        tags:
+          - "festival"
+          - "young-people"
+        raw: "6 February 2027 — **AACTA Screen Careers Expo 2027** — [Find out more](https://www.aactafestival.com/program/2027/aacta-screen-careers-expo-2027)"
+        summary: "AACTA Screen Careers Expo 2027: an AACTA Festival session on Sat 6 Feb 2027, part of the festival's public weekend."
+        confidence: "high"
+      - id: "cinema/aacta-festival#b2f827f5e1"
+        sourceId: "cinema/aacta-festival"
+        title: "Jasin Boland - Capturing Iconic Film Stills"
+        occurrence:
+          kind: "single"
+          date: "2027-02-06"
+        status: "scheduled"
+        url: "https://www.aactafestival.com/program/2027/jasin-boland-capturing-iconic-film-stills"
+        image: "https://static.wixstatic.com/media/5f98db_93c7a28f31df4320bfe2a247123dc366~mv2.jpg"
+        tags:
+          - "talk"
+          - "festival"
+        raw: "6 February 2027 — **Jasin Boland - Capturing Iconic Film Stills** — [Find out more](https://www.aactafestival.com/program/2027/jasin-boland-capturing-iconic-film-stills)"
+        summary: "Jasin Boland - Capturing Iconic Film Stills: an AACTA Festival session on Sat 6 Feb 2027, part of the festival's public weekend."
+        confidence: "high"
+      - id: "cinema/aacta-festival#5c094b7e9e"
+        sourceId: "cinema/aacta-festival"
+        title: "Leah Purcell - The Stories I Want to Tell"
+        occurrence:
+          kind: "single"
+          date: "2027-02-06"
+        status: "scheduled"
+        url: "https://www.aactafestival.com/program/2027/leah-purcell-the-stories-i-want-to-tell"
+        image: "https://static.wixstatic.com/media/5f98db_85f1703e661a4683b06ccdd298b34ecd~mv2.jpg"
+        tags:
+          - "talk"
+          - "festival"
+        raw: "6 February 2027 — **Leah Purcell - The Stories I Want to Tell** — [Find out more](https://www.aactafestival.com/program/2027/leah-purcell-the-stories-i-want-to-tell)"
+        summary: "Leah Purcell - The Stories I Want to Tell: an AACTA Festival session on Sat 6 Feb 2027, part of the festival's public weekend."
+        confidence: "high"
+      - id: "cinema/aacta-festival#d74c40b6d9"
+        sourceId: "cinema/aacta-festival"
+        title: "Avatar Aang: The Last Airbender Deconstruction"
+        occurrence:
+          kind: "single"
+          date: "2027-02-06"
+        status: "scheduled"
+        url: "https://www.aactafestival.com/program/2027/avatar-aang-the-last-airbender-deconstruction"
+        image: "https://static.wixstatic.com/media/5f98db_edbd589ec1be4af09095367cd4ba7f06~mv2.jpg"
+        tags:
+          - "talk"
+          - "festival"
+        raw: "6 February 2027 — **Avatar Aang: The Last Airbender Deconstruction** — [Find out more](https://www.aactafestival.com/program/2027/avatar-aang-the-last-airbender-deconstruction)"
+        summary: "Avatar Aang: The Last Airbender Deconstruction: an AACTA Festival session on Sat 6 Feb 2027, part of the festival's public weekend."
+        confidence: "high"
+      - id: "cinema/aacta-festival#022cc9a0b7"
+        sourceId: "cinema/aacta-festival"
+        title: "Live! By The Lake"
+        occurrence:
+          kind: "single"
+          date: "2027-02-05"
+        status: "scheduled"
+        venue:
+          sourceId: "cinema/hota-cinema"
+        url: "https://www.aactafestival.com/program/2027/live-by-the-lake"
+        image: "https://static.wixstatic.com/media/5f98db_fd4f9738d1ea4999a963602a67b81c36~mv2.avif"
+        price:
+          free: false
+          text: "AACTA Member $390; Non AACTA Member $440"
+          min: 390
+          max: 440
+          currency: "AUD"
+        tags:
+          - "festival"
+          - "food-drink"
+          - "party"
+        raw: "5 February 2027 — **Live! By The Lake** — [Find out more](https://www.aactafestival.com/program/2027/live-by-the-lake)"
+        summary: "Watch the AACTA Awards live on a big screen beside the lake at HOTA, with a late lunch, drinks, the red carpet and the after party."
+        description: "The 2027 AACTA Awards: Live! by the Lake is a Live Viewing Party style event where you view the AACTA Awards live on the big screen while it unfolds in the theatre next door. Guests are seated at banquet tables and enjoy a late lunch and free flowing drinks throughout the event. Guests still get to walk the AACTA Red Carpet and access the Official After Party.
+
+
+          AACTA Member Price: $390. Non AACTA Member Price: $440."
+        confidence: "high"
+      - id: "cinema/aacta-festival#f4a80ae344"
+        sourceId: "cinema/aacta-festival"
+        title: "AACTA Awards Ceremony"
+        occurrence:
+          kind: "single"
+          date: "2027-02-05"
+        status: "scheduled"
+        venue:
+          sourceId: "cinema/hota-cinema"
+        url: "https://www.aactafestival.com/program/2027/aacta-awards-ceremony"
+        image: "https://static.wixstatic.com/media/5f98db_a45f6ec8792746239458b60146d122b5~mv2.jpg"
+        price:
+          free: false
+          text: "AACTA member: balcony $520, stalls $615; non-member: balcony $580, stalls $750"
+          min: 520
+          max: 750
+          currency: "AUD"
+        tags:
+          - "festival"
+          - "one-night"
+          - "booking-required"
+        raw: "5 February 2027 — **AACTA Awards Ceremony** — [Find out more](https://www.aactafestival.com/program/2027/aacta-awards-ceremony)"
+        summary: "The AACTA Awards night itself at HOTA: Australia's film and TV awards, with public tickets to the ceremony."
+        description: "The AACTA Awards Ceremony, presented by BINGE. Friday 5 February 2027 · HOTA, Home Of The Arts · Gold Coast.
+
+
+          Celebrating the best of Australian screen excellence, the AACTA Awards bring together the nation's leading performers, filmmakers and creatives to recognise outstanding achievements across film, television and online content.
+
+
+          AACTA MEMBER — Balcony: $520, Stalls: $615. NON MEMBER — Balcony: $580, Stalls: $750."
+        confidence: "high"
+      - id: "cinema/aacta-festival#0024ff1035"
+        sourceId: "cinema/aacta-festival"
+        title: "TOUGH LOVE World Premiere"
+        occurrence:
+          kind: "single"
+          date: "2027-02-04"
+          startTime: "19:30"
+        status: "scheduled"
+        timesText: "Arrivals and red carpet from 6:30pm, screening commences 7:30pm"
+        url: "https://www.aactafestival.com/program/2027/tough-love-world-premiere"
+        image: "https://static.wixstatic.com/media/5f98db_e0dcb72eaf9f49bbb3eea60721f648ce~mv2.jpg"
+        price:
+          free: false
+          text: "$10"
+          min: 10
+          max: 10
+          currency: "AUD"
+        ageRestriction: "Unclassified 18+"
+        tags:
+          - "screening"
+          - "preview"
+          - "festival"
+        raw: "4 February 2027 — **TOUGH LOVE World Premiere** — [Find out more](https://www.aactafestival.com/program/2027/tough-love-world-premiere)"
+        summary: "Red-carpet world premiere of BINGE's family comedy series Tough Love, with Miranda Otto and the cast in attendance."
+        description: "Join us on the red carpet for the World Premiere of BINGE’s new Australian comedy series Tough Love, with stars Miranda Otto, Rick Donald, Jay Ryan, Hugo Johnstone-Burt, and Roxie Mohebbi in attendance. Created by Rick Donald, and co-directed by Trent O’Donnell & Madeleine Dyer, the series delivers a fresh, funny take on the complexities of family life, with a distinctly Australian flavour.
+
+
+          Set within the chaos of a suburban Australian family, Tough Love follows Kerry, who receives a cancer diagnosis and her immediate crisis isn't her mortality, it's the terrifying realisation that all her adult children are totally incapable of surviving the world without her.
+
+
+          Arrivals and red carpet from 6:30pm. Screening commences 7:30pm. Unclassified 18+."
+        confidence: "high"
+      - id: "cinema/aacta-festival#39310c5d74"
+        sourceId: "cinema/aacta-festival"
+        title: "Making Documentaries: From Idea to Screen"
+        occurrence:
+          kind: "single"
+          date: "2026-12-04"
+        status: "scheduled"
+        url: "https://www.aactafestival.com/program/2027/making-documentaries-from-idea-to-screen"
+        image: "https://static.wixstatic.com/media/5f98db_e490ff12f4ad4aa2bcb6203f5431f296~mv2.jpeg"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "talk"
+          - "documentary"
+          - "free-entry"
+        raw: "4 December 2026 — **Making Documentaries: From Idea to Screen** — [Find out more](https://www.aactafestival.com/program/2027/making-documentaries-from-idea-to-screen)"
+        summary: "Free session with Queensland documentary makers previewing Black Sunday and How the West Was Won and talking through how they got them made."
+        description: "Join Luke Wheatley and the filmmakers behind Black Sunday and How the West Was Won for a sneak peek at two upcoming documentaries from Queensland filmmakers. Through footage and conversation, they’ll discuss how they found their stories, secured access, raised finance and brought their films to life."
+        confidence: "low"
+      - id: "cinema/aacta-festival#cda70e9c31"
+        sourceId: "cinema/aacta-festival"
+        title: "Festival Karaoke"
+        occurrence:
+          kind: "undated"
+          note: "Listed on the 2027 festival programme with no date"
+        status: "scheduled"
+        url: "https://www.aactafestival.com/program/2027/festival-karaoke"
+        image: "https://static.wixstatic.com/media/5f98db_53cec2d8e32941d8a10c4f15d24d9546~mv2.png"
+        tags:
+          - "festival"
+          - "party"
+        raw: "**Festival Karaoke** — [Find out more](https://www.aactafestival.com/program/2027/festival-karaoke)"
+        summary: "Festival Karaoke: a social event on the AACTA Festival 2027 programme, date not given."
+        confidence: "medium"
+    notes: "The programme index lists 65 items with a date and title only. Per the hint, the Wed 3 Feb industry gala and the Thu 4 Feb industry-day sessions are left out, except the TOUGH LOVE world premiere. Kept the Fri 5 awards events, all Sat 6/Sun 7 public sessions, the 4 Dec 2026 \"Making Documentaries\" session and the undated Festival Karaoke (46 rows). Opened 5 event pages (Fortitude Valley, Tough Love, Awards Ceremony, Live! By The Lake, Making Documentaries) for times, prices and descriptions. Caution: the event pages print a TIME field in a foreign timezone (Fortitude Valley shows \"3:45 am\" against \"screening commences 6:45pm\" in its own text, and \"Making Documentaries\" shows \"Thursday ... 8:15 pm\" against a 4 December 2026 date, which is a Friday). So only times stated in body text are recorded, and Making Documentaries has no time and confidence low; its venue is not stated and may not be on the Gold Coast. Venue is set to cinema/hota-cinema only where the page says HOTA. The festival is HOTA-wide, so cinema/hota-cinema is an imperfect venue id; theatre/hota may suit the awards better."
+  - sourceId: "cinema/banff-mountain-film-festival"
+    fetch:
+      ok: true
+      url: "https://banffaustralia.com.au/tickets/"
+      status: 200
+    events:
+      - id: "cinema/banff-mountain-film-festival#77a2e66bd8"
+        sourceId: "cinema/banff-mountain-film-festival"
+        title: "Banff Mountain Film Festival World Tour 2027"
+        occurrence:
+          kind: "single"
+          date: "2027-05-14"
+          startTime: "19:00"
+          endTime: "22:00"
+        status: "scheduled"
+        venue:
+          sourceId: "theatre/hota"
+        url: "https://hota.com.au/events/banff-mountain-film-festival-world-tour-2027"
+        tags:
+          - "screening"
+          - "documentary"
+          - "tour"
+          - "festival"
+        raw: "**Gold Coast** — HOTA, 135 Bundall Rd, Surfers Paradise
+
+
+          Friday, 14 May 2027 7:00pm - 10:00pm — [BOOK HERE](https://hota.com.au/events/banff-mountain-film-festival-world-tour-2027)"
+        summary: "The touring selection from Canada's Banff Mountain Film Festival, two-plus hours of short mountain, adventure and environment films, one night at HOTA."
+        confidence: "high"
+    notes: "The homepage has no dates; /tickets/ (QLD section) lists Gold Coast at HOTA on Fri 14 May 2027, 7-10pm, booking through HOTA. Use /tickets/ as the listings route. The same night is also in HOTA's own cinema listing (cinema/hota-cinema)."
+  - sourceId: "cinema/flicks-gold-coast"
+    fetch:
+      ok: false
+      url: "https://www.flicks.com.au/cinemas/gold-coast/"
+      status: 200
+      error: "Page answers 200, but the nine Gold Coast cinemas and their sessions are client-rendered and absent from the HTML (no cinema names, no JSON data)"
+    events: []
+    notes: "Not usable as a fallback for Reading, Hoyts or Yatala with a plain fetch. The HTML has only a few /movie/<slug>/ links (Behemoth, Hexed, Ebenezer, etc.), with no cinema or session data."

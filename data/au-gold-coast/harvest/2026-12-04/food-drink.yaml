@@ -1,0 +1,2788 @@
+schema: "whazzon.harvest/1"
+locationId: "au-gold-coast"
+date: "2026-12-04"
+category: "food-drink"
+harvestedAt: "2026-12-04T21:58:14Z"
+prompt:
+  name: "stage2-harvest"
+  version: "5"
+model: "claude-opus-5-5"
+observations:
+  - sourceId: "food-drink/burleigh-brewing"
+    fetch:
+      ok: true
+      url: "https://burleighbrewing.com.au/pages/events"
+      status: 200
+    events:
+      - id: "food-drink/burleigh-brewing#addc24aca7"
+        sourceId: "food-drink/burleigh-brewing"
+        title: "Trivia at Burleigh Brewing"
+        occurrence:
+          kind: "undated"
+          note: "Listed under \"Coming up at the Taphouse\" with no day, date or time"
+        status: "scheduled"
+        tags:
+          - "quiz"
+        raw: "**Trivia at Burleigh Brewing**
+
+
+          Cold beer, good company and prizes up for grabs!"
+        summary: "Trivia night at the Burleigh Taphouse, with prizes; the page gives no day or start time."
+        confidence: "low"
+      - id: "food-drink/burleigh-brewing#b42b8b9780"
+        sourceId: "food-drink/burleigh-brewing"
+        title: "Backstage with the Brewmaster"
+        occurrence:
+          kind: "recurring"
+          pattern: "Selected Saturdays"
+        status: "scheduled"
+        tags:
+          - "guided-tour"
+          - "beer"
+          - "booking-required"
+        raw: "**Backstage with the Brewmaster**
+
+
+          A BREW TOUR LIKE NO OTHER!
+
+          Selected Saturdays. Minimum participants required."
+        summary: "Behind-the-scenes brewery tour with the brewmaster on selected Saturdays; runs only with a minimum number of participants."
+        confidence: "medium"
+    notes: "Plain curl returns 403; curl --http1.1 with a browser user-agent and Accept headers returns the page (200). The \"Coming up at the Taphouse\" block gives no dates or times. \"Christmas Party at Burleigh\" is a function-hire offer and was not recorded. The Discover blog below it holds only past items (Archipelago premiere, 24 Jul)."
+  - sourceId: "food-drink/balter-brewing"
+    fetch:
+      ok: true
+      url: "https://www.balter.com.au/tap-room/whats-on"
+      status: 200
+    events:
+      - id: "food-drink/balter-brewing#89d9571539"
+        sourceId: "food-drink/balter-brewing"
+        title: "Trivia Night at Balter"
+        subcategory: "Weekly Happenings"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Wednesday, kick-off 6:30pm"
+          startTime: "18:30"
+        status: "scheduled"
+        price:
+          free: true
+          text: "Free entry for teams of 2 to 10"
+        tags:
+          - "quiz"
+          - "weekly"
+          - "free-entry"
+        raw: "**Wednesday — TRIVIA NIGHT** 6:30 pm
+
+
+          Free entry for teams of 2 to 10. Kick-off at 6:30pm. Delicious beer prizes, absurd questions and even more questionable host. Trivia Jug Deals from 5pm.
+
+          [Book your table online.](https://www.balter.com.au/tap-room/book-a-table)"
+        summary: "Free Wednesday-night pub trivia at the Balter taproom in Currumbin, teams of two to ten, with beer prizes."
+        confidence: "high"
+      - id: "food-drink/balter-brewing#5d15d08069"
+        sourceId: "food-drink/balter-brewing"
+        title: "Meat, Seafood & Beer Raffle"
+        subcategory: "Weekly Happenings"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Friday, 3pm-6pm, drawn at 6pm"
+          startTime: "15:00"
+        status: "scheduled"
+        tags:
+          - "weekly"
+          - "community"
+          - "fundraiser"
+        raw: "**Friday — MEAT, SEAFOOD & BEER RAFFLE** 3pm - 6pm
+
+
+          Raffle drawn at 6pm. Proceeds go towards local community groups & charities. Post-raffle Jug Deals from 6pm."
+        summary: "Friday-afternoon meat, seafood and beer raffle in the taproom, with proceeds going to local community groups and charities."
+        confidence: "high"
+      - id: "food-drink/balter-brewing#747947ae39"
+        sourceId: "food-drink/balter-brewing"
+        title: "Live Music in the Beer Garden with Spex DJ"
+        subcategory: "Weekly Happenings"
+        occurrence:
+          kind: "recurring"
+          pattern: "Saturdays, 3:00 PM - 9:30 PM"
+          startTime: "15:00"
+        status: "scheduled"
+        tags:
+          - "live-music"
+          - "dj"
+          - "weekly"
+          - "outdoor"
+        raw: "**Saturday — LIVE MUSIC & SPORTS / SPEX DJ**
+
+
+          Screening Live Sports. Live Music in the Beer Garden.
+
+          SPEX DJ 3:00 PM - 9:30 PM, In the Beer Garden"
+        summary: "Saturday afternoons and evenings in the Balter beer garden: live music and a DJ set from Spex, with sport on the screens."
+        confidence: "medium"
+    notes: "Weekly programme only. \"Special Events\" block says \"Stay tuned for upcoming events...\" with nothing listed. Drink specials (locals hour, takeaway specials) and Bag the Balter jackpot draw were not recorded as events."
+  - sourceId: "food-drink/black-hops"
+    fetch:
+      ok: true
+      url: "https://blackhops.com.au/blogs/news/tagged/events"
+      status: 200
+    events: []
+    notes: "Plain curl returns 403; curl --http1.1 with browser headers works. The events tag holds one post, \"Shuck Yeah\" (Sat 15 Nov at Biggera Waters, Sun 16 Nov at Burleigh HQ), already past, so not recorded. Nothing upcoming."
+  - sourceId: "food-drink/hound-and-stag"
+    fetch:
+      ok: true
+      url: "https://www.houndnstag.com.au/events/"
+      status: 200
+    events:
+      - id: "food-drink/hound-and-stag#80f60dd275"
+        sourceId: "food-drink/hound-and-stag"
+        title: "FREE – Boxing Day Family Line Dancing"
+        occurrence:
+          kind: "single"
+          date: "2026-12-26"
+          startTime: "12:00"
+          endTime: "17:00"
+        status: "scheduled"
+        url: "https://www.houndnstag.com.au/event/free-boxing-day-family-line-dancing/"
+        image: "https://www.houndnstag.com.au/wp-content/uploads/2026/12/Nightlife-43-1024x576.jpg"
+        price:
+          free: true
+          text: "FREE"
+        tags:
+          - "dance"
+          - "family"
+          - "free-entry"
+          - "christmas"
+          - "beginners"
+        raw: "**FREE – Boxing Day Family Line Dancing** — Saturday 26 December 2026, 12pm–5pm
+
+
+          An afternoon of family line dancing on Boxing Day, for first-timers and regulars alike."
+        summary: "Free Boxing Day afternoon of line dancing for the whole family at the Gold Coast's biggest taproom, beginners welcome."
+        confidence: "high"
+      - id: "food-drink/hound-and-stag#3f751c325b"
+        sourceId: "food-drink/hound-and-stag"
+        title: "Rose Carleo Band"
+        occurrence:
+          kind: "single"
+          date: "2027-01-23"
+        status: "scheduled"
+        url: "https://www.houndnstag.com.au/event/rose-carleo-band/"
+        image: "https://www.houndnstag.com.au/wp-content/uploads/2026/12/812133545_1397821359201692_5269945789100814945_n-1024x512.jpg"
+        tags:
+          - "live-music"
+        raw: "**Rose Carleo Band** — Saturday 23 January 2027
+
+
+          A live show featuring Rose Carleo and her band."
+        summary: "Rose Carleo and her band play the Hound & Stag taproom; no start time or price given on the listing."
+        confidence: "medium"
+      - id: "food-drink/hound-and-stag#f87ca756e5"
+        sourceId: "food-drink/hound-and-stag"
+        title: "BARNES STORM – Australia's Premier Jimmy Barnes & Cold Chisel Show | Australia Day 2027"
+        occurrence:
+          kind: "single"
+          date: "2027-01-26"
+        status: "scheduled"
+        url: "https://www.houndnstag.com.au/event/barnes-storm-australias-premier-jimmy-barnes-cold-chisel-show-australia-day-2027/"
+        image: "https://www.houndnstag.com.au/wp-content/uploads/2026/11/Barnes-Storm-Australia-Day-Event-Header-1024x536.png"
+        tags:
+          - "tribute-act"
+          - "live-music"
+          - "rock"
+          - "bank-holiday"
+        raw: "**BARNES STORM – Australia's Premier Jimmy Barnes & Cold Chisel Show | Australia Day 2027** — Tuesday 26 January 2027
+
+
+          Turning up the volume for Australia Day with a Jimmy Barnes and Cold Chisel show."
+        summary: "Australia Day tribute show to Jimmy Barnes and Cold Chisel at the Arundel taproom."
+        confidence: "medium"
+      - id: "food-drink/hound-and-stag#80d9929572"
+        sourceId: "food-drink/hound-and-stag"
+        title: "Blink 182 & Greenday Experience Tribute Show"
+        occurrence:
+          kind: "single"
+          date: "2027-02-06"
+        status: "scheduled"
+        url: "https://www.houndnstag.com.au/event/blink-182-greenday-experience-tribute-show/"
+        image: "https://www.houndnstag.com.au/wp-content/uploads/2026/11/FB_Event_Cover_1920x1005-1024x536.jpg"
+        tags:
+          - "tribute-act"
+          - "live-music"
+          - "punk"
+        raw: "**Blink 182 & Greenday Experience Tribute Show** — Saturday 6 February 2027
+
+
+          Time to party like it's 1999!!!"
+        summary: "Pop-punk tribute night covering Blink-182 and Green Day."
+        confidence: "medium"
+      - id: "food-drink/hound-and-stag#3eba9105b2"
+        sourceId: "food-drink/hound-and-stag"
+        title: "Line Dancing – Free Entry"
+        subcategory: "Regular Weekly Programming"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Wednesday (Improvers Night) & Thursday (Beginners Night), 6:30pm"
+          startTime: "18:30"
+        status: "scheduled"
+        url: "https://www.houndnstag.com.au/whats-on/"
+        image: "https://www.houndnstag.com.au/wp-content/uploads/2026/10/Vintage-Line-Dancing-Brewery-Poster-1024x576.png"
+        price:
+          free: true
+          text: "Free entry"
+        tags:
+          - "dance"
+          - "weekly"
+          - "free-entry"
+          - "beginners"
+        raw: "**Line Dancing – Free Entry** — EVERY WEDNESDAY & THURSDAY
+
+
+          Wednesday 6:30pm Improvers Night; Thursday 6:30pm Beginners Night."
+        summary: "Free weekly line dancing in the taproom: improvers on Wednesdays, beginners on Thursdays, from 6:30pm."
+        confidence: "high"
+      - id: "food-drink/hound-and-stag#4b46279d3d"
+        sourceId: "food-drink/hound-and-stag"
+        title: "Live Music every Friday, Saturday and Sunday"
+        subcategory: "Regular Weekly Programming"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Friday, Saturday and Sunday"
+        status: "scheduled"
+        timesText: "Fri 6:30–9:30pm; Sat 1–4pm and 6–9pm; Sun 1–4pm. Times may change."
+        url: "https://www.houndnstag.com.au/recurring-event/every-saturday/"
+        image: "https://www.houndnstag.com.au/wp-content/uploads/2025/07/new-4-x-scaled-e1751867277782-1024x1024.jpg"
+        tags:
+          - "live-music"
+          - "weekly"
+        raw: "**Live Music** — Every friday, saturday and sunday
+
+
+          Assortment of amazing live music with a solo artist in the afternoon, and a band or duo in the evening."
+        summary: "Weekend live music at Hound & Stag: a solo artist in the afternoons and a band or duo in the evenings."
+        confidence: "medium"
+    notes: "curl gets no response (exit 56/92); read via WebFetch: /events/ (4 special events, no further pages) and /whats-on/ (weekly programme). Event start times and prices were not printed on the list for the tribute shows. \"Mid Week Specials\" are food deals and were not recorded. The live-music recurring link is the page's share link (/recurring-event/every-saturday/), whose \"See Details\" points to Facebook."
+  - sourceId: "food-drink/madocke-beer"
+    fetch:
+      ok: true
+      url: "https://www.madocke.com.au/whatson"
+      status: 200
+    events:
+      - id: "food-drink/madocke-beer#f19b40c3b3"
+        sourceId: "food-drink/madocke-beer"
+        title: "Thursday Free Trivia"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Thursday at 6.30pm"
+          startTime: "18:30"
+        status: "scheduled"
+        url: "https://www.eventbrite.com.au/e/trivia-madocke-by-questionable-company-tickets-1998940979279?aff=ebdssbdestsearch"
+        price:
+          free: true
+          text: "Free entry"
+        tags:
+          - "quiz"
+          - "weekly"
+          - "free-entry"
+          - "booking-required"
+        raw: "**THURSDAY FREE TRIVIA** — EVERY THURSDAY AT 6.30PM
+
+
+          Get your smarty pants on and prove you have what it takes to win! Free entry, great prizes to win. Hosted by Questionable Company
+
+          [BOOK YOUR TABLE](https://www.eventbrite.com.au/e/trivia-madocke-by-questionable-company-tickets-1998940979279?aff=ebdssbdestsearch)"
+        summary: "Free Thursday trivia at the Ashmore brewery, hosted by Questionable Company; tables booked through Eventbrite."
+        confidence: "high"
+      - id: "food-drink/madocke-beer#7853471335"
+        sourceId: "food-drink/madocke-beer"
+        title: "Friday Comedy Nights"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Friday at 7PM"
+          startTime: "19:00"
+        status: "scheduled"
+        url: "https://www.eventbrite.com.au/e/comedy-at-madocke-beer-brewing-co-with-based-comedy-tickets-314230520947"
+        tags:
+          - "comedy"
+          - "stand-up"
+          - "weekly"
+          - "booking-required"
+        raw: "**FRIDAY COMEDY NIGHTS** — EVERY FRIDAY AT 7PM
+
+
+          Hosted by Based Comedy in our upstairs function room with an ever changing lineup of the funniest comedians. Beers, big laughs and the perfect way to knock off the week.
+
+          [GET YOUR TICKETS](https://www.eventbrite.com.au/e/comedy-at-madocke-beer-brewing-co-with-based-comedy-tickets-314230520947)"
+        summary: "Weekly Friday stand-up from Based Comedy in the upstairs function room, with a changing line-up; ticketed through Eventbrite."
+        confidence: "high"
+    notes: "Eventbrite pages for individual dates were not opened."
+  - sourceId: "food-drink/precinct-brewing"
+    fetch:
+      ok: true
+      url: "https://www.precinctbrewing.com.au/whats-on"
+      status: 200
+    events:
+      - id: "food-drink/precinct-brewing#d72c23d297"
+        sourceId: "food-drink/precinct-brewing"
+        title: "Smarty Pants Trivia"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Tuesday from 7pm"
+          startTime: "19:00"
+        status: "scheduled"
+        url: "https://www.precinctbrewing.com.au/trivia"
+        price:
+          free: false
+          text: "$15 Entry"
+          min: 15
+          max: 15
+          currency: "AUD"
+        tags:
+          - "quiz"
+          - "weekly"
+          - "booking-required"
+        raw: "**Smarty Pants Trivia**
+
+
+          An interactive and relaxed trivia evening where everyone can contribute! Every Tuesday from 7pm! Booking is essential. 8 People Max Per team. $15 Entry. $20 Pizzas all night long!
+
+          [Book Trivia Now!](https://www.precinctbrewing.com.au/trivia)"
+        summary: "Relaxed Tuesday-night trivia at the Miami brewery, teams of up to eight; booking essential."
+        confidence: "high"
+      - id: "food-drink/precinct-brewing#3019705c67"
+        sourceId: "food-drink/precinct-brewing"
+        title: "Acoustic Music Thursday to Sunday"
+        occurrence:
+          kind: "recurring"
+          pattern: "Live acoustic music happening Thursday - Sunday"
+        status: "scheduled"
+        timesText: "Thursday: 6:00pm - 9:00pm; Friday - Saturday: 7:00pm - 10:00pm; Sunday: 2:00pm-5:00pm"
+        tags:
+          - "live-music"
+          - "weekly"
+          - "free-entry"
+        raw: "**Acoustic Music Friday to Sunday**
+
+
+          Live acoustic music happening Thursday - Sunday
+
+          Thursday: 6:00pm - 9:00pm
+
+          Friday - Saturday: 7:00pm - 10:00pm
+
+          Sunday: 2:00pm-5:00pm
+
+          Head to our Instagram to see our gig guide"
+        summary: "Acoustic sets in the taphouse four nights a week; the named acts are only on the venue's Instagram gig guide."
+        confidence: "medium"
+    notes: "/whats-on does carry listings in the static HTML (slider text): trivia, sports screenings, acoustic music. Headline says \"Friday to Sunday\" but the body says Thursday - Sunday with Thursday times; recorded as Thursday-Sunday. NRL & AFL screenings not recorded. Catalogue URL is fine."
+  - sourceId: "food-drink/roji-cat"
+    fetch:
+      ok: true
+      url: "https://rojicat.com.au/blogs/news"
+      status: 200
+    events:
+      - id: "food-drink/roji-cat#60e75adf38"
+        sourceId: "food-drink/roji-cat"
+        title: "Bottomless Brunch at RojiCat"
+        occurrence:
+          kind: "recurring"
+          pattern: "Saturdays"
+        status: "scheduled"
+        url: "https://rojicat.com.au/blogs/news/bottomless-brunch-on-the-gold-coast-saturdays-just-got-more-roji"
+        tags:
+          - "weekly"
+          - "booking-required"
+        raw: "**[Bottomless Brunch on the Gold Coast: Saturdays ...](https://rojicat.com.au/blogs/news/bottomless-brunch-on-the-gold-coast-saturdays-just-got-more-roji)** — October 9, 2026
+
+
+          Saturday plans looking a little predictable? We're changing that."
+        summary: "Saturday bottomless brunch at the Miami Japanese-style brewery and sake bar; the post was not opened, so times and price are not recorded."
+        confidence: "medium"
+    notes: "Plain curl 403; curl --http1.1 with browser headers works. Blog posts dated 17 Jul to 2 Nov 2026, all editorial apart from the Saturday bottomless-brunch announcement. No dated events."
+  - sourceId: "food-drink/four-pines-coolangatta"
+    fetch:
+      ok: true
+      url: "https://4pinesbeer.com.au/venues/coolangatta"
+      status: 200
+    events:
+      - id: "food-drink/four-pines-coolangatta#4dcf81165d"
+        sourceId: "food-drink/four-pines-coolangatta"
+        title: "Bare Comedy Night at 4 Pines Coolangatta"
+        occurrence:
+          kind: "single"
+          date: "2027-01-05"
+          startTime: "19:00"
+          endTime: "21:30"
+        status: "scheduled"
+        url: "https://4pinesbeer.com.au/event/bare-comedy-night-at-4-pines-coolangatta"
+        tags:
+          - "comedy"
+          - "stand-up"
+        raw: "**Bare Comedy Night at 4 Pines Coolangatta** — 4 Pines x Boardriders Coolangatta, Tuesday, Jan 05, 2027, 7:00 PM - 9:30 PM"
+        summary: "A night of stand-up comedy from Bare Comedy at the beachfront 4 Pines brewpub in Coolangatta."
+        confidence: "high"
+    notes: "One event in the venue events strip. A \"Japanese Bottomless Brunch\" promo links to /event/japanese-bottomless-brunch but is shown site-wide without a venue or date, so not recorded. Weekly deals are not events."
+  - sourceId: "food-drink/the-brew-hub"
+    fetch:
+      ok: true
+      url: "https://thebrewhub.com.au/events"
+      status: 200
+    events: []
+    notes: "Page offers private hire, \"Tasting Nights\" and \"Brewery Tours\" by enquiry only; no dated public events."
+  - sourceId: "food-drink/fortitude-brewing"
+    fetch:
+      ok: true
+      url: "https://fortitudebrewing.com.au/the-brewery/"
+      status: 200
+    events:
+      - id: "food-drink/fortitude-brewing#c7fa931fc5"
+        sourceId: "food-drink/fortitude-brewing"
+        title: "Weekend live music at Fortitude Brewing"
+        occurrence:
+          kind: "recurring"
+          pattern: "Happening Every Weekend"
+        status: "scheduled"
+        tags:
+          - "live-music"
+          - "weekly"
+          - "outdoor"
+        raw: "**What's On at The Brewery?** TALENTED MUSICIANS Happening Every Weekend. COME JOIN US
+
+
+          On weekends tunes emanating from talented musicians means patrons can enjoy a relaxing afternoon in the beer garden."
+        summary: "Live musicians in the beer garden every weekend at the Tamborine Mountain brewery; acts and times are not listed."
+        confidence: "medium"
+    notes: "Read the homepage and its \"What's On\" link, /the-brewery/. The embedded Instagram strip (Hops and Harmony Madonna night, Backbone Stout release) is from 2024 going by the post ids and shows no dates, so nothing was recorded from it; the catalogue hint describing those tribute nights as current is stale."
+  - sourceId: "food-drink/witches-falls-winery"
+    fetch:
+      ok: true
+      url: "https://witchesfalls.com.au/pages/upcoming-events"
+      status: 200
+    events:
+      - id: "food-drink/witches-falls-winery#194be2acb5"
+        sourceId: "food-drink/witches-falls-winery"
+        title: "Salty Saturday Oyster Night"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+          startTime: "14:00"
+          endTime: "19:00"
+        status: "scheduled"
+        url: "https://bookings.nowbookit.com/?accountid=bc31699c-c0e9-4ee2-bf42-03c56bfe7ca2&venueid=3622&theme=outlined-light&colors=hex,37474f&font=Lora&date=2026-12-05&serviceids=event_MGAZL7SRI9R0R_1793331558899"
+        price:
+          free: false
+          text: "$35 per dozen pre-sale (closes 48 hours prior to the day); $40 per dozen on the day (limited availability)"
+          min: 35
+          max: 40
+          currency: "AUD"
+        tags:
+          - "tasting"
+          - "booking-required"
+        raw: "**05/12/2026 2pm-7pm — Salty Saturday Oyster Night**
+
+
+          $35 per dozen pre-sale (closes 48 hours prior to the day)
+
+          $40 per dozen on the day (limited availability)"
+        summary: "Fresh oysters by the dozen at the Tamborine Mountain cellar door from 2pm to 7pm; cheaper if pre-booked."
+        confidence: "high"
+      - id: "food-drink/witches-falls-winery#6bd2f5bec0"
+        sourceId: "food-drink/witches-falls-winery"
+        title: "Fresh Friday Oyster Night"
+        occurrence:
+          kind: "single"
+          date: "2026-12-11"
+          startTime: "14:00"
+          endTime: "19:00"
+        status: "scheduled"
+        url: "https://bookings.nowbookit.com/?accountid=bc31699c-c0e9-4ee2-bf42-03c56bfe7ca2&venueid=3622&theme=outlined-light&colors=hex,37474f&font=Lora&date=2026-12-11&serviceids=event_ZKXPIMH0UJEAL_1793331540678"
+        price:
+          free: false
+          text: "$35 per dozen pre-sale (closes 48 hours prior to the day); $40 per dozen on the day (limited availability)"
+          min: 35
+          max: 40
+          currency: "AUD"
+        tags:
+          - "tasting"
+          - "booking-required"
+        raw: "**11/12/2026 2pm-7pm — Fresh Friday Oyster Night**
+
+
+          $35 per dozen pre-sale (closes 48 hours prior to the day)
+
+          $40 per dozen on the day (limited availability)"
+        summary: "Fresh oysters by the dozen at the Tamborine Mountain cellar door from 2pm to 7pm; cheaper if pre-booked."
+        confidence: "high"
+      - id: "food-drink/witches-falls-winery#05a6060e8e"
+        sourceId: "food-drink/witches-falls-winery"
+        title: "Salty Saturday Oyster Night"
+        occurrence:
+          kind: "single"
+          date: "2026-12-19"
+          startTime: "14:00"
+          endTime: "19:00"
+        status: "scheduled"
+        url: "https://bookings.nowbookit.com/?accountid=bc31699c-c0e9-4ee2-bf42-03c56bfe7ca2&venueid=3622&theme=outlined-light&colors=hex,37474f&font=Lora&date=2026-12-19&serviceids=event_LYHQI78Q48YI5_1793331579031"
+        price:
+          free: false
+          text: "$35 per dozen pre-sale (closes 48 hours prior to the day); $40 per dozen on the day (limited availability)"
+          min: 35
+          max: 40
+          currency: "AUD"
+        tags:
+          - "tasting"
+          - "booking-required"
+        raw: "**19/12/2026 2pm-7pm — Salty Saturday Oyster Night**
+
+
+          $35 per dozen pre-sale (closes 48 hours prior to the day)
+
+          $40 per dozen on the day (limited availability)"
+        summary: "Fresh oysters by the dozen at the Tamborine Mountain cellar door from 2pm to 7pm; cheaper if pre-booked."
+        confidence: "high"
+      - id: "food-drink/witches-falls-winery#52d3a3bc7e"
+        sourceId: "food-drink/witches-falls-winery"
+        title: "Salty Saturday Oyster Night"
+        occurrence:
+          kind: "single"
+          date: "2026-12-26"
+          startTime: "14:00"
+          endTime: "19:00"
+        status: "scheduled"
+        price:
+          free: false
+          text: "$35 per dozen pre-sale (closes 48 hours prior to the day); $40 per dozen on the day (limited availability)"
+          min: 35
+          max: 40
+          currency: "AUD"
+        tags:
+          - "tasting"
+          - "booking-required"
+        raw: "**26/12/2026 2pm-7pm — Salty Saturday Oyster Night**
+
+
+          $35 per dozen pre-sale (closes 48 hours prior to the day)
+
+          $40 per dozen on the day (limited availability)"
+        summary: "Fresh oysters by the dozen at the Tamborine Mountain cellar door from 2pm to 7pm; cheaper if pre-booked."
+        confidence: "high"
+    notes: "Plain curl 403; curl --http1.1 with browser headers works. Four dated oyster nights; the 26 Dec one has no NowBookIt link yet."
+  - sourceId: "food-drink/boxer-brewing-kennel"
+    fetch:
+      ok: true
+      url: "https://boxerbrewing.com.au/whats-on-at-the-kennel"
+      status: 200
+    events: []
+    notes: "curl gets no response; WebFetch returns the page with nothing listed under upcoming events. Witches Falls links to https://boxerbrewing.com.au/pages/upcoming-events, which may be the newer events page (not fetched)."
+  - sourceId: "food-drink/cauldron-distillery"
+    fetch:
+      ok: true
+      url: "https://www.cauldrondistillery.com.au/pages/whats-on-at-cauldron"
+      status: 200
+    events:
+      - id: "food-drink/cauldron-distillery#85a72cc7f8"
+        sourceId: "food-drink/cauldron-distillery"
+        title: "Live music: Brett Gannon"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+          startTime: "13:00"
+          endTime: "16:00"
+        status: "scheduled"
+        tags:
+          - "live-music"
+          - "free-entry"
+        raw: "Join us for live music every weekend, 1-4pm Saturday and Sunday.
+
+
+          **Saturday 5 December – Brett Gannon**"
+        summary: "Brett Gannon plays the weekend 1–4pm live music slot at Cauldron Distillery on Tamborine Mountain."
+        confidence: "medium"
+      - id: "food-drink/cauldron-distillery#db4d80fe33"
+        sourceId: "food-drink/cauldron-distillery"
+        title: "Christmas Carols at Cauldron"
+        occurrence:
+          kind: "single"
+          date: "2026-12-06"
+          startTime: "16:00"
+          endTime: "18:00"
+        status: "scheduled"
+        url: "https://www.cauldrondistillery.com.au/blogs/news/christmas-carols-sunday-6-december"
+        price:
+          free: true
+          text: "Free community event"
+        tags:
+          - "christmas"
+          - "family"
+          - "free-entry"
+          - "community"
+          - "booking-required"
+        raw: "**CHRISTMAS CAROLS AT CAULDRON** — SUNDAY 6TH DECEMBER
+
+
+          We're excited to welcome the Tamborine Mountain Christmas Carols to Cauldron Distillery, presented by the Tamborine Mountain Chamber of Commerce. There'll be live Christmas music, family entertainment, food trucks and market stalls. And yes, Santa's coming too!
+
+
+          Sunday 6 December, 4–6pm. Free community event. Everyone's welcome - register [here](https://events.humanitix.com/tamborine-mountain-christmas-carols)"
+        summary: "The Tamborine Mountain Christmas Carols at the distillery: carols, food trucks, market stalls and a visit from Santa. Free, with registration on Humanitix."
+        confidence: "high"
+      - id: "food-drink/cauldron-distillery#4948670cfa"
+        sourceId: "food-drink/cauldron-distillery"
+        title: "Live music: Johnny Spitz"
+        occurrence:
+          kind: "single"
+          date: "2026-12-06"
+          startTime: "13:00"
+          endTime: "16:00"
+        status: "scheduled"
+        tags:
+          - "live-music"
+          - "free-entry"
+        raw: "Join us for live music every weekend, 1-4pm Saturday and Sunday.
+
+
+          **Sunday 6 December – Johnny Spitz**"
+        summary: "Johnny Spitz plays the weekend 1–4pm live music slot at Cauldron Distillery on Tamborine Mountain."
+        confidence: "medium"
+      - id: "food-drink/cauldron-distillery#ddedc558ca"
+        sourceId: "food-drink/cauldron-distillery"
+        title: "Live music: Nicky Covine"
+        occurrence:
+          kind: "single"
+          date: "2026-12-12"
+          startTime: "13:00"
+          endTime: "16:00"
+        status: "scheduled"
+        tags:
+          - "live-music"
+          - "free-entry"
+        raw: "Join us for live music every weekend, 1-4pm Saturday and Sunday.
+
+
+          **Saturday 12 December – Nicky Covine**"
+        summary: "Nicky Covine plays the weekend 1–4pm live music slot at Cauldron Distillery on Tamborine Mountain."
+        confidence: "medium"
+      - id: "food-drink/cauldron-distillery#25ceeada0c"
+        sourceId: "food-drink/cauldron-distillery"
+        title: "Live music: Greg Wall"
+        occurrence:
+          kind: "single"
+          date: "2026-12-13"
+          startTime: "13:00"
+          endTime: "16:00"
+        status: "scheduled"
+        tags:
+          - "live-music"
+          - "free-entry"
+        raw: "Join us for live music every weekend, 1-4pm Saturday and Sunday.
+
+
+          **Sunday 13 December – Greg Wall**"
+        summary: "Greg Wall plays the weekend 1–4pm live music slot at Cauldron Distillery on Tamborine Mountain."
+        confidence: "medium"
+    notes: "Plain curl 403; curl --http1.1 with browser headers works. Also read /blogs/news (Upcoming Events): only the 6 Dec carols post is upcoming. Live-music listings run to 13 Dec only. Gin Blending and Behind the Scenes tours are bookable via Rezdy, with no days or times on this page, so they were not recorded. The November cocktail of the month is not an event. Weekday checks: 5 Dec 2026 is a Saturday, 6 Dec a Sunday, so the dates are confirmed; the live-music rows are medium only because the page does not say whether they are free."
+  - sourceId: "food-drink/tamborine-mountain-distillery"
+    fetch:
+      ok: true
+      url: "https://tamborinemountaindistillery.com/pages/upcoming-events"
+      status: 200
+    events: []
+    notes: "Plain curl 403; curl --http1.1 with browser headers works. The only listings are market stalls away from the distillery: Tamborine Mountain Markets (every second Sunday of the month, 7-1pm) and Distillery Road Markets Christmas, Eagleby (12-13 Dec, 11am-6pm). Per the hint, neither was recorded; no tastings or classes at the distillery are listed."
+  - sourceId: "food-drink/granddad-jacks"
+    fetch:
+      ok: true
+      url: "https://www.granddadjacks.com/pages/distillery-tours"
+      status: 200
+    events:
+      - id: "food-drink/granddad-jacks#425a0649d1"
+        sourceId: "food-drink/granddad-jacks"
+        title: "Gin Distillery Tour"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Saturday from 1.30pm"
+          startTime: "13:30"
+        status: "scheduled"
+        tags:
+          - "guided-tour"
+          - "tasting"
+          - "booking-required"
+        raw: "Our Gin Tour operates every Saturday from 1.30pm.
+
+
+          **Gin Distillery tour** — This guided distillery tour will introduce you to the gin-making process and the Gold Coast’s thriving craft spirit culture. Includes a guided behind-the-scenes tour of the distillery and a tasting of our five core range products."
+        summary: "Saturday guided tour of the family-run Miami gin distillery, ending with a tasting of the five core spirits."
+        confidence: "high"
+      - id: "food-drink/granddad-jacks#d9c41bd19d"
+        sourceId: "food-drink/granddad-jacks"
+        title: "Queensland Distillery Tour"
+        occurrence:
+          kind: "recurring"
+          pattern: "Wednesday and Thursday from 12pm, and Friday from 1.30pm"
+        status: "scheduled"
+        timesText: "Wed and Thu from 12pm; Fri from 1.30pm"
+        tags:
+          - "guided-tour"
+          - "tasting"
+          - "booking-required"
+        raw: "The Queensland Distillery Tour runs Wednesday and Thursday from 12pm, and Friday from 1.30pm.
+
+
+          **Queensland Distillery Tour** — Savour a tasting session featuring our award-winning gin, whiskey, vodka, and liqueurs, perfectly paired with delightful nibbles. Includes a guided distillery tour, core range spirits tasting and whiskey tasting."
+        summary: "Midweek guided distillery tour with a tasting of gin, whiskey, vodka and liqueurs paired with nibbles; booking recommended."
+        confidence: "high"
+    notes: "Plain curl 403; curl --http1.1 with browser headers works. Session days are now on this page itself. Prices were not printed in the server-rendered text. The hint's \"weekly make-your-own-gin evening\" was not found on this page."
+  - sourceId: "food-drink/capricorn-distilling"
+    fetch:
+      ok: true
+      url: "https://capricorndistilling.com/pages/events"
+      status: 200
+    events: []
+    notes: "Plain curl 403; curl --http1.1 with browser headers works. Page is \"Event Hire\" (private functions) only; no dated public tastings or tours."
+  - sourceId: "food-drink/panezski-distillery"
+    fetch:
+      ok: true
+      url: "https://www.panezski.com.au/pages/events"
+      status: 200
+    events: []
+    notes: "Plain curl 403; curl --http1.1 with browser headers works. The page lists one product, \"Spirits With Spirits\" ($50.00 AUD, /products/spirits-with-spirits), with no date in the listing; opening the product page returned 429 then 403 (rate limited), so its date and nature are unknown and nothing was recorded. The page says some nights are kept off the public list."
+  - sourceId: "food-drink/husk-farm-distillery"
+    fetch:
+      ok: true
+      url: "https://www.huskdistillers.com/husknews"
+      status: 200
+    events: []
+    notes: "Catalogued /events is a community/sponsorship page with no events; read /husknews instead. Latest posts are editorial (newest 18 Aug 2026, the Rum Harvest Fest held 17-18 Oct 2026); nothing upcoming. A Farm Stall Fundraiser for non-profits runs on \"selected busy Saturdays\" but has no dates."
+  - sourceId: "food-drink/oreillys-canungra-valley-vineyards"
+    fetch:
+      ok: true
+      url: "https://oreillysvineyard.com.au/"
+      status: 200
+    events: []
+    notes: "\"Vineyard Events\" strip lists nothing after the Vintage & Country Brocante Markets (1 Nov 2026); everything is past. /events/ is a blog archive. No summer wine launch is listed yet."
+  - sourceId: "food-drink/crafted-festival-gold-coast"
+    fetch:
+      ok: true
+      url: "https://www.craftedfestival.com.au/goldy/"
+      status: 200
+    events: []
+    notes: "Page still describes the past 12 Sep 2026 Kurrawa Park edition; no 2027 date yet."
+  - sourceId: "food-drink/gold-coast-greek-festival"
+    fetch:
+      ok: true
+      url: "https://gcgreekfestival.com.au/"
+      status: 200
+    events: []
+    notes: "Homepage still titled for the past 31 Oct & 1 Nov 2026 edition at HOTA; no 2027 date."
+  - sourceId: "food-drink/viral-food-festival"
+    fetch:
+      ok: true
+      url: "https://www.hottomato.com.au/gold-coast-events/viral-food-festival/"
+      status: 200
+    events: []
+    notes: "Page still shows the past 21-23 Aug 2026 edition; no new date."
+  - sourceId: "food-drink/grapes-of-mirth-tamborine"
+    fetch:
+      ok: true
+      url: "https://grapesofmirth.com.au/events/tamborine-mountain/"
+      status: 200
+    events: []
+    notes: "Page still shows the past Sat 14 Nov 2026 edition at Cauldron Distillery; no 2027 date."
+  - sourceId: "food-drink/big-brass-barbeque"
+    fetch:
+      ok: true
+      url: "https://www.whatsongoldcoast.au/All-events/Big-Brass-Barbeque"
+      status: 200
+    events:
+      - id: "food-drink/big-brass-barbeque#e4b5ef8474"
+        sourceId: "food-drink/big-brass-barbeque"
+        title: "Big Brass Barbeque"
+        occurrence:
+          kind: "single"
+          date: "2027-01-23"
+          startTime: "17:15"
+        status: "scheduled"
+        venue:
+          sourceId: "music/hota"
+        url: "https://www.whatsongoldcoast.au/All-events/Big-Brass-Barbeque"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/big-brass-barbeque/egc-hota-big-brass-bbq-edm-1920x1080px.jpg"
+        price:
+          free: false
+          text: "$39–$180"
+          min: 39
+          max: 180
+          currency: "AUD"
+        tags:
+          - "live-music"
+          - "street-food"
+          - "outdoor"
+          - "school-holidays"
+          - "jazz"
+        raw: "**Big Brass Barbeque** — Saturday 23 January 2027 | 05:15 PM — HOTA Outdoor Stage, 135 Bundall Road, Surfers Paradise
+
+
+          The horns are back, the BBQs are fired up and summer starts here with the return of Big Brass Barbeque. Leading the charge is The Cat Empire, joined by Horns of Leroy featuring THNDO, The Steele Syndicate and special guests Gold Coast City Brass Band for one huge night of live music under the summer sky. Licensed and all ages.
+
+
+          Price: $39–$180"
+        summary: "The Cat Empire headline a summer evening of brass, funk and roots on the HOTA Outdoor Stage, with Horns of Leroy, The Steele Syndicate and the Gold Coast City Brass Band, plus BBQ food trucks."
+        description: "The horns are back, the BBQs are fired up and summer starts here with the return of Big Brass Barbeque.
+
+
+          Following a huge debut in 2026, Big Brass Barbeque returns to HOTA's Outdoor Stage for another sun-soaked celebration of big horns, bold grooves and seriously good times.
+
+
+          Leading the charge is The Cat Empire, joined by Horns of Leroy featuring THNDO, The Steele Syndicate and special guests Gold Coast City Brass Band for one huge night of live music under the summer sky.
+
+
+          Settle in on the lawn as the sun goes down and the Outdoor Stage comes alive with soaring horns, infectious rhythms, funk, soul and roots-driven sounds. Between sets, grab something smoky from the BBQ food trucks, hit the outdoor bars and soak up the atmosphere with family and friends.
+
+
+          Licensed and all ages, Big Brass Barbeque is made for summer – great live music, cold drinks, smoky eats and six hours of festival energy in the heart of the Gold Coast."
+        confidence: "high"
+    notes: "Organiser per the page is HOTA. The council page gives the locality as Surfers Paradise (HOTA, 135 Bundall Road); the catalogue area says Bundall."
+  - sourceId: "food-drink/hop-on-brewery-tours"
+    fetch:
+      ok: true
+      url: "https://hoponbrewerytours.com.au/gold-coast-tours/"
+      status: 200
+    events:
+      - id: "food-drink/hop-on-brewery-tours#de448e1eb0"
+        sourceId: "food-drink/hop-on-brewery-tours"
+        title: "Coldie on the Goldie"
+        occurrence:
+          kind: "recurring"
+          pattern: "Tour operates Thursday – Sunday"
+        status: "scheduled"
+        timesText: "Pick up 11:15am Helensvale Station / 11:40am Sandbar (Surfers Paradise) / 11:55am Loose Moose (Broadbeach); roughly 6 hours"
+        url: "https://hoponbrewerytours.com.au/tour/coldie-on-the-goldie/"
+        tags:
+          - "guided-tour"
+          - "beer"
+          - "booking-required"
+        raw: "**COLDIE ON THE GOLDIE** — Full Day – Breweries
+
+
+          Tour operates Thursday – Sunday. Tour lasts roughly 6 hours. Visit 4 breweries; all tasters & lunch included."
+        summary: "Full-day guided minibus tour of four Gold Coast breweries with tasters and lunch, Thursdays to Sundays."
+        confidence: "high"
+      - id: "food-drink/hop-on-brewery-tours#0290d3064d"
+        sourceId: "food-drink/hop-on-brewery-tours"
+        title: "Quickie on the Coast"
+        occurrence:
+          kind: "recurring"
+          pattern: "Tour operates Tuesday – Sunday"
+        status: "scheduled"
+        timesText: "Pick up 12:15pm Helensvale Station / 12:40pm Sandbar (Surfers Paradise) / 12:55pm Loose Moose (Broadbeach); roughly 4 hours"
+        url: "https://hoponbrewerytours.com.au/tour/quickie-on-the-coast/"
+        tags:
+          - "guided-tour"
+          - "beer"
+          - "booking-required"
+        raw: "**QUICKIE ON THE COAST** — Half Day – Breweries
+
+
+          Tour operates Tuesday – Sunday. Tour lasts roughly 4 hours. Visit 3 breweries; all tasters included."
+        summary: "Half-day guided tour of three Gold Coast breweries with all tasters, Tuesdays to Sundays."
+        confidence: "high"
+      - id: "food-drink/hop-on-brewery-tours#45da44a607"
+        sourceId: "food-drink/hop-on-brewery-tours"
+        title: "Reality Brews"
+        occurrence:
+          kind: "recurring"
+          pattern: "Tour operates Friday-Sunday"
+        status: "scheduled"
+        timesText: "Pick up 11:15am Helensvale Station / 11:35am Sandbar (Surfers Paradise); roughly 5 hours"
+        url: "https://hoponbrewerytours.com.au/tour/reality-brews/"
+        tags:
+          - "guided-tour"
+          - "beer"
+          - "booking-required"
+        raw: "**REALITY BREWS** — Full Day – Combo Tour
+
+
+          Tour operates Friday-Sunday. Tour lasts roughly 5 hours. 30-minute virtual reality session; visit 3 breweries; all tasters & lunch included."
+        summary: "A 30-minute free-roam VR session at Zero Latency followed by three breweries with tasters and lunch, Fridays to Sundays."
+        confidence: "high"
+      - id: "food-drink/hop-on-brewery-tours#427337fdab"
+        sourceId: "food-drink/hop-on-brewery-tours"
+        title: "BrewSki Blast"
+        occurrence:
+          kind: "recurring"
+          pattern: "Tour operates Thursday – Sunday"
+        status: "scheduled"
+        timesText: "Jet ski safari 10am-12pm (own way there), van pick up 12:15pm at Gold Coast Jet Ski Safaris; roughly 7 hours"
+        url: "https://hoponbrewerytours.com.au/tour/brewski-blast/"
+        tags:
+          - "guided-tour"
+          - "beer"
+          - "booking-required"
+        raw: "**BREWSKI BLAST** — Full Day – Combo Tour
+
+
+          Tour operates Thursday – Sunday. Tour lasts roughly 7 hours. Visit 3 breweries; all tasters & lunch included. 10am-12pm: Safari 1hr non-stop adventure!"
+        summary: "A morning jet-ski safari then three breweries with tasters and lunch, Thursdays to Sundays."
+        confidence: "high"
+      - id: "food-drink/hop-on-brewery-tours#59311049fe"
+        sourceId: "food-drink/hop-on-brewery-tours"
+        title: "Brews to Booze Cruise"
+        occurrence:
+          kind: "recurring"
+          pattern: "Tour operates Wednesday – Sunday"
+        status: "scheduled"
+        timesText: "Pick up 11:15am Helensvale Station / 11:40am Sandbar (Surfers Paradise) / 11:55am Loose Moose (Broadbeach); roughly 7 hours"
+        url: "https://hoponbrewerytours.com.au/tour/brews-to-booze-cruise/"
+        price:
+          free: false
+          text: "$279-389pp, group size dependent (between 10-22 guests)"
+          min: 279
+          max: 389
+          currency: "AUD"
+        tags:
+          - "guided-tour"
+          - "beer"
+          - "booking-required"
+        raw: "**BREWS TO BOOZE CRUISE** — Full Day – Combo Tour
+
+
+          Tour operates Wednesday – Sunday. Visit 3 breweries; all tasters & lunch included, then a 3-hour cruise with Top Cruise Rani. Price between $279-389pp, group size dependent (between 10-22 guests)."
+        summary: "Three breweries with lunch, then an evening cruise on the Gold Coast waterways; priced for groups of 10 to 22."
+        confidence: "high"
+    notes: "Read the Gold Coast tours index and the five Gold Coast tour pages (6 fetches). Public tours run with a minimum of 4 guests. Prices other than the cruise were not in the server-rendered text. /tour-calendar/ held no readable dates. Brisbane tours skipped as out of scope."
+  - sourceId: "food-drink/whats-on-gold-coast-food-drink"
+    fetch:
+      ok: true
+      url: "https://www.whatsongoldcoast.au/All-events?dlv_GC%20CL%20Events%20Listing%20Full%20Width%20Grid=(dd_OC%20Event%20Categories=Food%20%26%20drink)(dd_OC%20Composite%20Date=0d)"
+      status: 200
+    events:
+      - id: "food-drink/whats-on-gold-coast-food-drink#5ffa32320f"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "Burleigh Market"
+        occurrence:
+          kind: "recurring"
+          pattern: "Saturdays (22 dates listed, 2026-12-05 to 2027-04-24)"
+          start: "2026-12-05"
+          end: "2027-04-24"
+          startTime: "07:00"
+        status: "scheduled"
+        timesText: "07:00 AM - 12:00 PM"
+        venue:
+          name: "Burleigh Heads State School"
+          area: "Burleigh Heads"
+          address:
+            street: "1750 Gold Coast Highway"
+            locality: "Burleigh Heads"
+            country: "AU"
+        url: "https://www.whatsongoldcoast.au/All-events/Burleigh-Market"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/burleigh-market/img_8697.jpeg"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "market"
+          - "farmers"
+          - "weekly"
+          - "family"
+          - "free-entry"
+        raw: "**Burleigh Market** — Saturday, 05 December 2026 | 07:00 AM - 12:00 PM; Saturday, 12 December 2026 | 07:00 AM - 12:00 PM; Saturday, 19 December 2026 | 07:00 AM - 12:00 PM (+19 more dates)
+
+
+          A community farmers market with a difference. Do your weekly shop, dig through our arts, crafts and plants or grab a coffee while listening to local artists.
+
+
+          Price: Free"
+        summary: "Saturday-morning community farmers market at Burleigh Heads State School: produce, crafts, plants, coffee and local musicians."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#0ffed7286a"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "Santa Breakfast Cruise"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+          startTime: "07:30"
+          endTime: "10:00"
+        status: "scheduled"
+        venue:
+          name: "Sanctuary Cove"
+          area: "Hope Island"
+          address:
+            street: "Masthead Way"
+            locality: "Hope Island"
+            country: "AU"
+        url: "https://www.whatsongoldcoast.au/All-events/Santa-Breakfast-Cruise"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/santa-breakfast-cruise/breakfast-cruises-with-santa.png"
+        price:
+          free: false
+          text: "$120"
+          min: 120
+          max: 120
+          currency: "AUD"
+        tags:
+          - "christmas"
+          - "family"
+          - "booking-required"
+        raw: "**Santa Breakfast Cruise** — Saturday, 05 December 2026 | 07:30 AM - 10:00 AM; Saturday, 12 December 2026 | 07:30 AM - 10:00 AM; Monday, 21 December 2026 | 07:30 AM - 10:00 AM
+
+
+          Make this Christmas extra special with a festive breakfast cruise aboard The Lady, departing from the beautiful Sanctuary Cove Marine Village.
+
+
+          Price: $120"
+        summary: "Christmas breakfast cruise with Santa aboard The Lady from Sanctuary Cove Marine Village."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#f04ce43e5e"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "Santa Breakfast Cruise"
+        occurrence:
+          kind: "single"
+          date: "2026-12-12"
+          startTime: "07:30"
+          endTime: "10:00"
+        status: "scheduled"
+        venue:
+          name: "Sanctuary Cove"
+          area: "Hope Island"
+          address:
+            street: "Masthead Way"
+            locality: "Hope Island"
+            country: "AU"
+        url: "https://www.whatsongoldcoast.au/All-events/Santa-Breakfast-Cruise"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/santa-breakfast-cruise/breakfast-cruises-with-santa.png"
+        price:
+          free: false
+          text: "$120"
+          min: 120
+          max: 120
+          currency: "AUD"
+        tags:
+          - "christmas"
+          - "family"
+          - "booking-required"
+        raw: "**Santa Breakfast Cruise** — Saturday, 05 December 2026 | 07:30 AM - 10:00 AM; Saturday, 12 December 2026 | 07:30 AM - 10:00 AM; Monday, 21 December 2026 | 07:30 AM - 10:00 AM
+
+
+          Make this Christmas extra special with a festive breakfast cruise aboard The Lady, departing from the beautiful Sanctuary Cove Marine Village.
+
+
+          Price: $120"
+        summary: "Christmas breakfast cruise with Santa aboard The Lady from Sanctuary Cove Marine Village."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#6972bd45cb"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "Santa Breakfast Cruise"
+        occurrence:
+          kind: "single"
+          date: "2026-12-21"
+          startTime: "07:30"
+          endTime: "10:00"
+        status: "scheduled"
+        venue:
+          name: "Sanctuary Cove"
+          area: "Hope Island"
+          address:
+            street: "Masthead Way"
+            locality: "Hope Island"
+            country: "AU"
+        url: "https://www.whatsongoldcoast.au/All-events/Santa-Breakfast-Cruise"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/santa-breakfast-cruise/breakfast-cruises-with-santa.png"
+        price:
+          free: false
+          text: "$120"
+          min: 120
+          max: 120
+          currency: "AUD"
+        tags:
+          - "christmas"
+          - "family"
+          - "booking-required"
+        raw: "**Santa Breakfast Cruise** — Saturday, 05 December 2026 | 07:30 AM - 10:00 AM; Saturday, 12 December 2026 | 07:30 AM - 10:00 AM; Monday, 21 December 2026 | 07:30 AM - 10:00 AM
+
+
+          Make this Christmas extra special with a festive breakfast cruise aboard The Lady, departing from the beautiful Sanctuary Cove Marine Village.
+
+
+          Price: $120"
+        summary: "Christmas breakfast cruise with Santa aboard The Lady from Sanctuary Cove Marine Village."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#9d68972f09"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "Cowboys and Country"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+          startTime: "08:00"
+          endTime: "15:00"
+        status: "scheduled"
+        venue:
+          name: "Historic Rivermill"
+          area: "Mount Nathan"
+          address:
+            street: "950 Beaudesert Nerang Road"
+            locality: "Mount Nathan"
+            country: "AU"
+        url: "https://www.whatsongoldcoast.au/All-events/Cowboys-and-Country-3"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/cowboys-and-country-3/cowboys_banner.jpg"
+        price:
+          free: true
+          text: "Free entry to the grounds"
+        tags:
+          - "country"
+          - "live-music"
+          - "dance"
+          - "family"
+          - "free-entry"
+        raw: "**Cowboys and Country** — Saturday, 05 December 2026 | 08:00 AM - 03:00 PM
+
+
+          A one day western event by the Coomera River, with a whip-cracking show, live country music, line dancing, family activities and more!
+
+
+          Price: Free entry to the grounds"
+        summary: "A western day out at the Historic Rivermill by the Coomera River: whip-cracking show, live country music, line dancing and family activities."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#dd1ef83e22"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "Red Rockitz with Rufusbaton, Sagnar and 40 Million Years of Moss"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+          startTime: "12:00"
+          endTime: "16:00"
+        status: "scheduled"
+        venue:
+          sourceId: "music/mos-desert-clubhouse"
+        url: "https://www.whatsongoldcoast.au/All-events/Red-Rockitz-with-Rufusbaton-Sagnar-and-40-Million-Years-of-Moss"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/red-rockitz-with-rufusbaton-sagnar-and-40-million-years-of-moss/music-red-rokitz.png"
+        price:
+          free: false
+          text: "$10 presale | $15 at the door"
+          min: 10
+          max: 15
+          currency: "AUD"
+        tags:
+          - "punk"
+          - "live-music"
+          - "matinee"
+          - "christmas"
+        raw: "**Red Rockitz with Rufusbaton, Sagnar and 40 Million Years of Moss** — Saturday, 05 December 2026 | 12:00 PM - 04:00 PM
+
+
+          Get some Xmas cheer and punk rock right here for an all ages matinee show on the Gold Coast.
+
+
+          Price: $10 presale | $15 at the door"
+        summary: "All-ages Christmas punk matinee with Red Rockitz and three support bands."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#98bb43c518"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "Pacific Pines Christmas Carols"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+          startTime: "16:00"
+          endTime: "20:00"
+        status: "scheduled"
+        venue:
+          name: "Pacific Pines Central Park"
+          area: "Pacific Pines"
+          address:
+            street: "149 Pacific Pines Boulevard"
+            locality: "Pacific Pines"
+            country: "AU"
+        url: "https://www.whatsongoldcoast.au/All-events/Pacific-Pines-Christmas-Carols"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/pacific-pines-christmas-carols/ppcc-pic.png"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "christmas"
+          - "family"
+          - "free-entry"
+          - "outdoor"
+          - "community"
+        raw: "**Pacific Pines Christmas Carols** — Saturday, 05 December 2026 | 04:00 PM - 08:00 PM
+
+
+          Pacific Pines Christmas Carols is back with live music, kids’ activities, food trucks, market stalls, a visit from Santa and a spectacular fireworks finale!
+
+
+          Price: Free"
+        summary: "Community carols in Pacific Pines Central Park with live music, kids' activities, food trucks, Santa and fireworks."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#c88866d082"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "Tugun Lights Up"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+          startTime: "16:00"
+          endTime: "20:00"
+        status: "scheduled"
+        venue:
+          name: "Toolona Street"
+          area: "Tugun"
+        url: "https://www.whatsongoldcoast.au/All-events/Tugun-Lights-Up"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/5/events/tugun-lights-up/tugun-lights-up-2021_event-stills-00104.jpg"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "christmas"
+          - "family"
+          - "free-entry"
+          - "community"
+        raw: "**Tugun Lights Up** — Saturday, 05 December 2026 | 04:00 PM - 08:00 PM
+
+
+          Light up the night at Tugun's thirteenth annual celebration!
+
+
+          Price: Free"
+        summary: "Tugun's thirteenth annual Christmas street celebration on Toolona Street."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#196df55fe0"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "Big Hoss ft. Daffy Schmuck"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+          startTime: "16:00"
+          endTime: "23:30"
+        status: "scheduled"
+        venue:
+          sourceId: "music/den-devine"
+        url: "https://www.whatsongoldcoast.au/All-events/Big-Hoss-ft.-Daffy-Schmuck"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/big-hoss-ft.-daffy-schmuck/livelogobghss.jpg"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "live-music"
+          - "rock"
+          - "blues"
+          - "free-entry"
+        raw: "**Big Hoss ft. Daffy Schmuck** — Saturday, 05 December 2026 | 04:00 PM - 11:30 PM
+
+
+          Catch Daffy Schmuck and Big Hoss for a free double bill of alt-Brit rock and outlaw roots and blues.
+
+
+          Price: Free"
+        summary: "Free double bill of alt-Brit rock and outlaw roots and blues at Den Devine."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#693a01451c"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "Christmas at Frascott"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+          startTime: "17:00"
+          endTime: "20:00"
+        status: "scheduled"
+        venue:
+          name: "Frascott Park"
+          area: "Varsity Lakes"
+          address:
+            street: "Mattocks Road"
+            locality: "Varsity Lakes"
+            country: "AU"
+        url: "https://www.whatsongoldcoast.au/All-events/Christmas-at-Frascott"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/4/events/christmas-at-frascott/0n0a0160.jpg"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "christmas"
+          - "family"
+          - "free-entry"
+          - "community"
+        raw: "**Christmas at Frascott** — Saturday, 05 December 2026 | 05:00 PM - 08:00 PM
+
+
+          Free festive fun for the whole family in Varsity Lakes.
+
+
+          Price: Free"
+        summary: "Free family Christmas party in Frascott Park, Varsity Lakes."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#f7c0fd9a9e"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "Dreamworld Night Market"
+        occurrence:
+          kind: "recurring"
+          pattern: "Fridays and Saturdays (34 dates listed, 2026-12-04 to 2027-03-27)"
+          start: "2026-12-04"
+          end: "2027-03-27"
+          startTime: "17:00"
+        status: "scheduled"
+        timesText: "05:00 PM - 09:00 PM"
+        venue:
+          sourceId: "markets/dreamworld-night-market"
+        url: "https://www.whatsongoldcoast.au/All-events/Dreamworld-Night-Market-62d0efd316f416de60fa4005"
+        price:
+          free: false
+          text: "From $0 to $2"
+          min: 0
+          max: 2
+          currency: "AUD"
+        tags:
+          - "market"
+          - "street-food"
+          - "late-night"
+          - "weekly"
+        raw: "**Dreamworld Night Market** — Friday, 04 December 2026 | 05:00 PM - 09:00 PM; Saturday, 05 December 2026 | 05:00 PM - 09:00 PM; Friday, 11 December 2026 | 05:00 PM - 09:00 PM (+31 more dates)
+
+
+          Moonlight Night Market is the Northern Gold Coast's newest food market, located inside Dreamworld!...
+
+
+          Price: From $0 to $2"
+        summary: "Friday and Saturday evening street-food and stalls market at Dreamworld, Coomera."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#7b0edb7af1"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "Bullhorn \"The Look Out\" Album Launch"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+          startTime: "19:00"
+          endTime: "23:00"
+        status: "scheduled"
+        venue:
+          sourceId: "music/mos-desert-clubhouse"
+        url: "https://www.whatsongoldcoast.au/All-events/Bullhorn-The-Look-Out-Album-Launch"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/bullhorn-the-look-out-album-launch/cover_image_final-bullhorn.jpg"
+        price:
+          free: false
+          text: "General: $30 | Door: $35"
+          min: 30
+          max: 35
+          currency: "AUD"
+        tags:
+          - "live-music"
+          - "rock"
+        raw: "**Bullhorn \"The Look Out\" Album Launch** — Saturday, 05 December 2026 | 07:00 PM - 11:00 PM
+
+
+          The band return with their new album, The Look Out – a ten-track collection of songs written across a significant chapter of personal and creative growth.
+
+
+          Price: General: $30 | Door: $35"
+        summary: "Bullhorn launch their album \"The Look Out\" at Mo's Desert Clubhouse."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#87ef5edf8c"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "HOTA Farmers and Artisan Market"
+        occurrence:
+          kind: "recurring"
+          pattern: "Sundays (62 dates listed, 2026-12-06 to 2028-02-06)"
+          start: "2026-12-06"
+          end: "2028-02-06"
+          startTime: "06:00"
+        status: "scheduled"
+        timesText: "06:00 AM - 11:30 AM"
+        venue:
+          sourceId: "markets/hota-farmers-artisan-market"
+        url: "https://www.whatsongoldcoast.au/All-events/HOTA-Farmers-and-Artisan-Market-60deb811cdcec11c46c40065"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "market"
+          - "farmers"
+          - "weekly"
+          - "free-entry"
+        raw: "**HOTA Farmers and Artisan Market** — Sunday, 06 December 2026 | 06:00 AM - 11:30 AM; Sunday, 13 December 2026 | 06:00 AM - 11:30 AM; Sunday, 20 December 2026 | 06:00 AM - 11:30 AM (+59 more dates)
+
+
+          The HOTA Markets are one of the Gold Coast's most vibrant community markets, held every Sunday morning, in the iconic HOTA precinct.
+
+
+          Price: Free"
+        summary: "Weekly Sunday-morning farmers and artisan market in the HOTA precinct."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#73cf22bbda"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "The Coastal Markets – Broadbeach"
+        occurrence:
+          kind: "recurring"
+          pattern: "Alternate Sundays (13 dates listed, 2026-12-06 to 2027-05-16)"
+          start: "2026-12-06"
+          end: "2027-05-16"
+          startTime: "08:00"
+        status: "scheduled"
+        timesText: "08:00 AM - 02:00 PM"
+        venue:
+          sourceId: "markets/the-coastal-markets"
+        url: "https://www.whatsongoldcoast.au/All-events/The-Coastal-Markets-Broadbeach"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/the-coastal-markets-broadbeach/crowd-5.png"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "market"
+          - "outdoor"
+          - "free-entry"
+        raw: "**The Coastal Markets – Broadbeach** — Sunday, 06 December 2026 | 08:00 AM - 02:00 PM; Sunday, 20 December 2026 | 08:00 AM - 02:00 PM; Sunday, 03 January 2027 | 08:00 AM - 02:00 PM (+10 more dates)
+
+
+          One of the region’s largest and most vibrant beachfront market experiences, bringing together hundreds of handmade and artisan vendors.
+
+
+          Price: Free"
+        summary: "Fortnightly Sunday makers' and food market in Kurrawa Park, Broadbeach."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#81135c4c71"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "Gingerbread House Kids Workshop"
+        occurrence:
+          kind: "single"
+          date: "2026-12-06"
+          startTime: "14:00"
+        status: "scheduled"
+        venue:
+          name: "Island Emporium"
+          area: "Bundall"
+          address:
+            street: "8/6 Ashmore Road"
+            locality: "Bundall"
+            country: "AU"
+        url: "https://www.whatsongoldcoast.au/All-events/Gingerbread-House-Kids-Workshop"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/gingerbread-house-kids-workshop/1000013288.jpg"
+        price:
+          free: false
+          text: "$95"
+          min: 95
+          max: 95
+          currency: "AUD"
+        tags:
+          - "christmas"
+          - "kids"
+          - "workshop"
+          - "hands-on"
+        raw: "**Gingerbread House Kids Workshop** — Sunday, 06 December 2026 | 02:00 PM
+
+
+          Have fun and take home your completed gingerbread house showpiece!
+
+
+          Price: $95"
+        summary: "Kids decorate their own gingerbread house at Greendays Restaurant and Bar's Island Emporium."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#d7d95a2ca8"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "City On A Hill Christmas Carols"
+        occurrence:
+          kind: "single"
+          date: "2026-12-06"
+          startTime: "15:00"
+          endTime: "18:30"
+        status: "scheduled"
+        venue:
+          name: "Worongary State School"
+          area: "Worongary"
+          address:
+            street: "2 Delta Cove Drive"
+            locality: "Worongary"
+            country: "AU"
+        url: "https://www.whatsongoldcoast.au/All-events/City-On-A-Hill-Christmas-Carols"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/city-on-a-hill-christmas-carols/the-gift-of-rest-14.png"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "christmas"
+          - "family"
+          - "free-entry"
+          - "community"
+        raw: "**City On A Hill Christmas Carols** — Sunday, 06 December 2026 | 03:00 PM - 06:30 PM
+
+
+          Come along for an afternoon of festive fun, kids activities, live music, Christmas carols and a message of hope for the whole family.
+
+
+          Price: Free"
+        summary: "Church-run community carols at Worongary State School."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#6542a6d272"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "Large Mirage – 'Watching' Single Tour"
+        occurrence:
+          kind: "single"
+          date: "2026-12-06"
+          startTime: "15:00"
+          endTime: "21:00"
+        status: "scheduled"
+        venue:
+          sourceId: "music/mos-desert-clubhouse"
+        url: "https://www.whatsongoldcoast.au/All-events/Large-Mirage-Watching-Single-Tour"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/large-mirage-watching-single-tour/music-large-mirage.png"
+        price:
+          free: false
+          text: "$20 online | $25 at the door"
+          min: 20
+          max: 25
+          currency: "AUD"
+        tags:
+          - "live-music"
+          - "indie"
+        raw: "**Large Mirage – 'Watching' Single Tour** — Sunday, 06 December 2026 | 03:00 PM - 09:00 PM
+
+
+          Following a huge year of live shows, Large Mirage are hitting the road with ‘Watching’, the second single from their forthcoming EP ‘Wildfire’.
+
+
+          Price: $20 online | $25 at the door"
+        summary: "Large Mirage tour their single \"Watching\", with support, at Mo's Desert Clubhouse."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#39db43b4ee"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "Spice Bag Sundays with Aaron Farmer, Leila & Auslocks"
+        occurrence:
+          kind: "single"
+          date: "2026-12-06"
+          startTime: "16:00"
+          endTime: "22:00"
+        status: "scheduled"
+        venue:
+          sourceId: "music/den-devine"
+        url: "https://www.whatsongoldcoast.au/All-events/Spice-Bag-Sundays-with-Aaron-Farmer-Leila-and-Auslocks"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/spice-bag-sundays-with-aaron-farmer-leila-and-auslocks/leila-001.jpg"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "live-music"
+          - "dj"
+          - "free-entry"
+        raw: "**Spice Bag Sundays with Aaron Farmer, Leila & Auslocks** — Sunday, 06 December 2026 | 04:00 PM - 10:00 PM
+
+
+          Catch Aaron Farmer, Auslocks and Leila on her Australian east coast Heart & Soul tour at Den Devine’s Spice Bag Sundays.
+
+
+          Price: Free"
+        summary: "Free Sunday session of DJs and live sets at Den Devine."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#072644c5f5"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "Alicia Street Christmas Fair"
+        occurrence:
+          kind: "single"
+          date: "2026-12-06"
+          startTime: "16:30"
+          endTime: "19:30"
+        status: "scheduled"
+        venue:
+          name: "28 Alicia Street"
+          area: "Southport"
+        url: "https://www.whatsongoldcoast.au/All-events/Alicia-Street-Christmas-Fair"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/5/events/alicia-street-christmas-fair/al1a5d1.jpg"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "christmas"
+          - "family"
+          - "free-entry"
+          - "community"
+        raw: "**Alicia Street Christmas Fair** — Sunday, 06 December 2026 | 04:30 PM - 07:30 PM
+
+
+          Enjoy live music, market stalls, inflatable fun, and a visit from Santa Claus!
+
+
+          Price: Free"
+        summary: "Free Christmas street fair in Southport."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#74e74aebc6"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "Surfers Paradise Christmas Flicks & Fireworks"
+        occurrence:
+          kind: "single"
+          date: "2026-12-06"
+          startTime: "19:00"
+          endTime: "20:30"
+        status: "scheduled"
+        venue:
+          name: "Surfers Paradise Sign"
+          area: "Surfers Paradise"
+          address:
+            street: "The Esplanade"
+            locality: "Surfers Paradise"
+            country: "AU"
+        url: "https://www.whatsongoldcoast.au/All-events/Surfers-Paradise-Christmas-Flicks-and-Fireworks"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/7/events/surfers-paradise-christmas-flicks-and-fireworks/2026-flicks-fireworks-whats-on-gold-coast-image-2160-x-1080.jpg"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "christmas"
+          - "screening"
+          - "family"
+          - "free-entry"
+          - "outdoor"
+        raw: "**Surfers Paradise Christmas Flicks & Fireworks** — Sunday, 06 December 2026 | 07:00 PM - 08:30 PM; Sunday, 13 December 2026 | 07:00 PM - 08:30 PM; Sunday, 20 December 2026 | 07:00 PM - 08:30 PM
+
+
+          Surfers Paradise Christmas Flicks & Fireworks is back!
+
+
+          Price: Free"
+        summary: "Free outdoor Christmas movie and fireworks by the Surfers Paradise sign."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#d7071363c8"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "Surfers Paradise Christmas Flicks & Fireworks"
+        occurrence:
+          kind: "single"
+          date: "2026-12-13"
+          startTime: "19:00"
+          endTime: "20:30"
+        status: "scheduled"
+        venue:
+          name: "Surfers Paradise Sign"
+          area: "Surfers Paradise"
+          address:
+            street: "The Esplanade"
+            locality: "Surfers Paradise"
+            country: "AU"
+        url: "https://www.whatsongoldcoast.au/All-events/Surfers-Paradise-Christmas-Flicks-and-Fireworks"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/7/events/surfers-paradise-christmas-flicks-and-fireworks/2026-flicks-fireworks-whats-on-gold-coast-image-2160-x-1080.jpg"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "christmas"
+          - "screening"
+          - "family"
+          - "free-entry"
+          - "outdoor"
+        raw: "**Surfers Paradise Christmas Flicks & Fireworks** — Sunday, 06 December 2026 | 07:00 PM - 08:30 PM; Sunday, 13 December 2026 | 07:00 PM - 08:30 PM; Sunday, 20 December 2026 | 07:00 PM - 08:30 PM
+
+
+          Surfers Paradise Christmas Flicks & Fireworks is back!
+
+
+          Price: Free"
+        summary: "Free outdoor Christmas movie and fireworks by the Surfers Paradise sign."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#ca3e79a62f"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "Surfers Paradise Christmas Flicks & Fireworks"
+        occurrence:
+          kind: "single"
+          date: "2026-12-20"
+          startTime: "19:00"
+          endTime: "20:30"
+        status: "scheduled"
+        venue:
+          name: "Surfers Paradise Sign"
+          area: "Surfers Paradise"
+          address:
+            street: "The Esplanade"
+            locality: "Surfers Paradise"
+            country: "AU"
+        url: "https://www.whatsongoldcoast.au/All-events/Surfers-Paradise-Christmas-Flicks-and-Fireworks"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/7/events/surfers-paradise-christmas-flicks-and-fireworks/2026-flicks-fireworks-whats-on-gold-coast-image-2160-x-1080.jpg"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "christmas"
+          - "screening"
+          - "family"
+          - "free-entry"
+          - "outdoor"
+        raw: "**Surfers Paradise Christmas Flicks & Fireworks** — Sunday, 06 December 2026 | 07:00 PM - 08:30 PM; Sunday, 13 December 2026 | 07:00 PM - 08:30 PM; Sunday, 20 December 2026 | 07:00 PM - 08:30 PM
+
+
+          Surfers Paradise Christmas Flicks & Fireworks is back!
+
+
+          Price: Free"
+        summary: "Free outdoor Christmas movie and fireworks by the Surfers Paradise sign."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#adbe95979d"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "Broadwater Christmas Twilight"
+        occurrence:
+          kind: "single"
+          date: "2026-12-12"
+          startTime: "15:00"
+          endTime: "21:00"
+        status: "scheduled"
+        venue:
+          name: "The Great Lawn"
+          area: "Southport"
+          address:
+            street: "Broadwater Parklands, Marine Parade"
+            locality: "Southport"
+            country: "AU"
+        url: "https://www.whatsongoldcoast.au/All-events/Broadwater-Christmas-Twilight"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/broadwater-christmas-twilight/untitled-design-13.png"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "christmas"
+          - "market"
+          - "family"
+          - "free-entry"
+          - "outdoor"
+        raw: "**Broadwater Christmas Twilight** — Saturday, 12 December 2026 | 03:00 PM - 09:00 PM
+
+
+          Unwrap the magic of the festive season by the water at the Broadwater Christmas Twilight.
+
+
+          Price: Free"
+        summary: "Twilight Christmas market and entertainment on the Great Lawn at Broadwater Parklands."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#03b6d062ef"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "Mermaid Waters Christmas Park Party"
+        occurrence:
+          kind: "single"
+          date: "2026-12-12"
+          startTime: "17:00"
+          endTime: "20:00"
+        status: "scheduled"
+        venue:
+          name: "McIlwain Family Park"
+          area: "Mermaid Waters"
+          address:
+            street: "Oceanic Drive"
+            locality: "Mermaid Waters"
+            country: "AU"
+        url: "https://www.whatsongoldcoast.au/All-events/Mermaid-Waters-Christmas-Park-Party"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/3/events/mermaid-waters-christmas-park-party/flotilla.jpg"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "christmas"
+          - "family"
+          - "free-entry"
+          - "community"
+        raw: "**Mermaid Waters Christmas Park Party** — Saturday, 12 December 2026 | 05:00 PM - 08:00 PM
+
+
+          Mermaid’s brightest night of the year!
+
+
+          Price: Free"
+        summary: "Free Christmas party in McIlwain Family Park."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#c09977f6a8"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "Varsity Carols by the Lake"
+        occurrence:
+          kind: "single"
+          date: "2026-12-12"
+          startTime: "17:00"
+          endTime: "20:00"
+        status: "scheduled"
+        venue:
+          name: "Varsity Promenade"
+          area: "Varsity Lakes"
+          address:
+            street: "240 Varsity Parade"
+            locality: "Varsity Lakes"
+            country: "AU"
+        url: "https://www.whatsongoldcoast.au/All-events/Varsity-Carols-by-the-Lake"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/4/events/varsity-carols-by-the-lake/varsity-carols-by-te-lake-2021_event-stills-0099.jpg"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "christmas"
+          - "family"
+          - "free-entry"
+          - "community"
+        raw: "**Varsity Carols by the Lake** — Saturday, 12 December 2026 | 05:00 PM - 08:00 PM
+
+
+          Celebrate Christmas with carols, Santa, fireworks and more!
+
+
+          Price: Free"
+        summary: "Christmas carols on Varsity Promenade by the lake."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#1b6d604179"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "Deck the Halls"
+        occurrence:
+          kind: "single"
+          date: "2026-12-12"
+          startTime: "18:45"
+          endTime: "23:45"
+        status: "scheduled"
+        venue:
+          name: "Gold Coast Convention and Exhibition Centre"
+          area: "Broadbeach"
+          address:
+            street: "2684-2690 Gold Coast Highway"
+            locality: "Broadbeach"
+            country: "AU"
+        url: "https://www.whatsongoldcoast.au/All-events/Deck-the-Halls"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/deck-the-halls/gccec-deckthehalls2026-eventlistingartwork-2160x1080-notitle.jpg"
+        price:
+          free: false
+          text: "$215"
+          min: 215
+          max: 215
+          currency: "AUD"
+        tags:
+          - "christmas"
+          - "party"
+          - "18-plus"
+        raw: "**Deck the Halls** — Saturday, 12 December 2026 | 06:45 PM - 11:45 PM
+
+
+          Step into a night of festive enchantment. Deck the Halls returns this year with an evening where Christmas magic meets mysterious elegance.
+
+
+          Price: $215"
+        summary: "A dressy Christmas evening at the Gold Coast Convention and Exhibition Centre, billed as festive magic with \"mysterious elegance\"."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#0903eb36ec"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "The Coastal Markets – Coolangatta"
+        occurrence:
+          kind: "recurring"
+          pattern: "Selected Sundays (8 dates listed, 2026-12-13 to 2027-05-23)"
+          start: "2026-12-13"
+          end: "2027-05-23"
+          startTime: "08:00"
+        status: "scheduled"
+        timesText: "08:00 AM - 02:00 PM"
+        venue:
+          sourceId: "markets/the-coastal-markets"
+        url: "https://www.whatsongoldcoast.au/All-events/The-Coastal-Markets-Coolangatta"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/the-coastal-markets-coolangatta/crowd-2.png"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "market"
+          - "outdoor"
+          - "free-entry"
+        raw: "**The Coastal Markets – Coolangatta** — Sunday, 13 December 2026 | 08:00 AM - 02:00 PM; Sunday, 10 January 2027 | 08:00 AM - 02:00 PM; Sunday, 24 January 2027 | 08:00 AM - 02:00 PM (+5 more dates)
+
+
+          One of the region’s largest and most vibrant beachfront market experiences, bringing together hundreds of vendors.
+
+
+          Price: Free"
+        summary: "Sunday makers' and food market in Queen Elizabeth Park, Coolangatta, on selected dates."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#c2e28ee4ae"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "Northern Gold Coast Carols"
+        occurrence:
+          kind: "single"
+          date: "2026-12-13"
+          startTime: "16:00"
+          endTime: "21:00"
+        status: "scheduled"
+        venue:
+          name: "Brien Harris Oval"
+          area: "Ormeau"
+          address:
+            street: "Peachey Road"
+            locality: "Ormeau"
+            country: "AU"
+        url: "https://www.whatsongoldcoast.au/All-events/Northern-Gold-Coast-Carols-1"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/northern-gold-coast-carols-1/matt8125.jpg"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "christmas"
+          - "family"
+          - "free-entry"
+          - "community"
+        raw: "**Northern Gold Coast Carols** — Sunday, 13 December 2026 | 04:00 PM - 09:00 PM
+
+
+          A wonderful free evening with your friends and family – celebrating Christmas.
+
+
+          Price: Free"
+        summary: "Northern Gold Coast community carols at Brien Harris Oval, Ormeau."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#56de3080bb"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "Cooly Carols"
+        occurrence:
+          kind: "single"
+          date: "2026-12-13"
+          startTime: "17:30"
+          endTime: "19:30"
+        status: "scheduled"
+        venue:
+          name: "Queen Elizabeth Park"
+          area: "Coolangatta"
+          address:
+            street: "Marine Parade"
+            locality: "Coolangatta"
+            country: "AU"
+        url: "https://www.whatsongoldcoast.au/All-events/Cooly-Carols"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/4/events/cooly-carols/untitled-design.png"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "christmas"
+          - "family"
+          - "free-entry"
+          - "community"
+        raw: "**Cooly Carols** — Sunday, 13 December 2026 | 05:30 PM - 07:30 PM
+
+
+          Seas and greetings. Your favourite beachside carols are back!
+
+
+          Price: Free"
+        summary: "Council carols on the Coolangatta foreshore."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#feee3685f5"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "Hunter Band"
+        occurrence:
+          kind: "single"
+          date: "2026-12-16"
+          startTime: "19:00"
+          endTime: "22:00"
+        status: "scheduled"
+        venue:
+          sourceId: "music/den-devine"
+        url: "https://www.whatsongoldcoast.au/All-events/Hunter-Band"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/hunter-band/music-hunter.png"
+        price:
+          free: false
+          text: "$25"
+          min: 25
+          max: 25
+          currency: "AUD"
+        tags:
+          - "live-music"
+        raw: "**Hunter Band** — Wednesday, 16 December 2026 | 07:00 PM - 10:00 PM
+
+
+          From busking to touring Australia, Hunter brings his band and original music to Den Devine for an all-ages headline show with special guest Bella Jon.
+
+
+          Price: $25"
+        summary: "Hunter Band play a midweek gig at Den Devine."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#331b81bf98"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "Little ArtLab Festive Edition: Gingerbread Friends!"
+        occurrence:
+          kind: "single"
+          date: "2026-12-18"
+          startTime: "10:00"
+        status: "scheduled"
+        timesText: "10:00-11:00am and 11:30am-12:30pm"
+        venue:
+          sourceId: "art/hota-gallery"
+        url: "https://www.whatsongoldcoast.au/All-events/Little-ArtLab-Festive-Edition-Gingerbread-Friends-1"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/little-artlab-festive-edition-gingerbread-friends-1/dsc_0117.jpg"
+        price:
+          free: false
+          text: "$20 (includes parent/carer)"
+          min: 20
+          max: 20
+          currency: "AUD"
+        tags:
+          - "christmas"
+          - "kids"
+          - "workshop"
+          - "school-holidays"
+        raw: "**Little ArtLab Festive Edition: Gingerbread Friends!** — Friday, 18 December 2026 | 10:00 AM - 11:00 AM; Friday, 18 December 2026 | 11:30 AM - 12:30 PM
+
+
+          Come to HOTA Gallery and create an edible portrait of a loved one.
+
+
+          Price: $20 (includes parent/carer)"
+        summary: "Festive art-making session for little ones and a carer at HOTA Gallery; two sessions."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#c1e99f2d8b"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "Kalwun's Christmas Festive Fun Day"
+        occurrence:
+          kind: "single"
+          date: "2026-12-18"
+          startTime: "10:00"
+          endTime: "13:00"
+        status: "scheduled"
+        venue:
+          name: "Kalwun Wellness Centre"
+          area: "Bonogin"
+          address:
+            street: "118 Bonogin Road"
+            locality: "Bonogin"
+            country: "AU"
+        url: "https://www.whatsongoldcoast.au/All-events/Kalwuns-Christmas-Festive-Fun-Day"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/kalwuns-christmas-festive-fun-day/christmas-festive-fun-day-2025.jpg"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "christmas"
+          - "family"
+          - "free-entry"
+          - "community"
+        raw: "**Kalwun's Christmas Festive Fun Day** — Friday, 18 December 2026 | 10:00 AM - 01:00 PM
+
+
+          Bringing our community together to celebrate the year that was with a morning of fun, laughter and festive cheer!
+
+
+          Price: Free"
+        summary: "Free Christmas fun day at the Kalwun Wellness Centre, Bonogin."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#1562050cf6"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "Christmas Markets GC"
+        occurrence:
+          kind: "run"
+          start: "2026-12-18"
+          end: "2026-12-20"
+        status: "scheduled"
+        timesText: "4:00pm - 10:00pm each day"
+        venue:
+          sourceId: "markets/christmas-markets-gc"
+        url: "https://www.whatsongoldcoast.au/All-events/Christmas-Markets-GC-2"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/christmas-markets-gc-2/242003350_4318194628296395_7167963058315476038_n.jpg"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "christmas"
+          - "market"
+          - "free-entry"
+          - "family"
+        raw: "**Christmas Markets GC** — Friday, 18 December 2026 | 04:00 PM - 10:00 PM; Saturday, 19 December 2026 | 04:00 PM - 10:00 PM; Sunday, 20 December 2026 | 04:00 PM - 10:00 PM
+
+
+          Santa flies into the Broadwater Parklands for free photos at his Grotto! Rides, sideshow alley, Christmas shopping, food and festive fun for the whole family!
+
+
+          Price: Free"
+        summary: "Three evenings of Christmas markets at Broadwater Parklands, Southport."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#f616413f62"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "Coomera Christmas Flicks & Fireworks"
+        occurrence:
+          kind: "single"
+          date: "2026-12-18"
+          startTime: "17:30"
+          endTime: "20:30"
+        status: "scheduled"
+        venue:
+          name: "Viney Park"
+          area: "Coomera"
+          address:
+            street: "1 Yuan Street"
+            locality: "Coomera"
+            country: "AU"
+        url: "https://www.whatsongoldcoast.au/All-events/Coomera-Christmas-Flicks-and-Fireworks"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/coomera-christmas-flicks-and-fireworks/2026-coomera-christmas-hero-image.jpg"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "christmas"
+          - "screening"
+          - "family"
+          - "free-entry"
+          - "school-holidays"
+        raw: "**Coomera Christmas Flicks & Fireworks** — Friday, 18 December 2026 | 05:30 PM - 08:30 PM; Saturday, 19 December 2026 | 05:30 PM - 08:30 PM
+
+
+          Get into the Christmas spirit with not one, but two merry evenings of Christmas movies and fireworks in Coomera.
+
+
+          Price: Free"
+        summary: "Free outdoor Christmas movie and fireworks in Viney Park, Coomera."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#e443412741"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "Coomera Christmas Flicks & Fireworks"
+        occurrence:
+          kind: "single"
+          date: "2026-12-19"
+          startTime: "17:30"
+          endTime: "20:30"
+        status: "scheduled"
+        venue:
+          name: "Viney Park"
+          area: "Coomera"
+          address:
+            street: "1 Yuan Street"
+            locality: "Coomera"
+            country: "AU"
+        url: "https://www.whatsongoldcoast.au/All-events/Coomera-Christmas-Flicks-and-Fireworks"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/coomera-christmas-flicks-and-fireworks/2026-coomera-christmas-hero-image.jpg"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "christmas"
+          - "screening"
+          - "family"
+          - "free-entry"
+          - "school-holidays"
+        raw: "**Coomera Christmas Flicks & Fireworks** — Friday, 18 December 2026 | 05:30 PM - 08:30 PM; Saturday, 19 December 2026 | 05:30 PM - 08:30 PM
+
+
+          Get into the Christmas spirit with not one, but two merry evenings of Christmas movies and fireworks in Coomera.
+
+
+          Price: Free"
+        summary: "Free outdoor Christmas movie and fireworks in Viney Park, Coomera."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#222c123776"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "Local Southport Christmas Family Funday"
+        occurrence:
+          kind: "single"
+          date: "2026-12-19"
+          startTime: "09:00"
+          endTime: "14:00"
+        status: "scheduled"
+        venue:
+          name: "23 Village Boulevard"
+          area: "Southport"
+        url: "https://www.whatsongoldcoast.au/All-events/Local-Southport-Christmas-Family-Funday"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/local-southport-christmas-family-funday/facebook-event-2160-x-1080-px.png"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "christmas"
+          - "family"
+          - "free-entry"
+          - "community"
+        raw: "**Local Southport Christmas Family Funday** — Saturday, 19 December 2026 | 09:00 AM - 02:00 PM
+
+
+          Get ready for a day of festive fun, Christmas cheer and plenty to enjoy together.
+
+
+          Price: Free"
+        summary: "Free Christmas family day in Southport."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#33368aab3d"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "Christmas at Greenheart"
+        occurrence:
+          kind: "single"
+          date: "2026-12-19"
+          startTime: "16:00"
+          endTime: "20:00"
+        status: "scheduled"
+        venue:
+          name: "Greenheart Robina Parklands"
+          area: "Robina"
+          address:
+            street: "Stadium Drive"
+            locality: "Robina"
+            country: "AU"
+        url: "https://www.whatsongoldcoast.au/All-events/Christmas-at-Greenheart"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/2/events/christmas-at-greenheart/carols-fw.jpg"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "christmas"
+          - "family"
+          - "free-entry"
+          - "community"
+        raw: "**Christmas at Greenheart** — Saturday, 19 December 2026 | 04:00 PM - 08:00 PM
+
+
+          Celebrate this brand-new community event with festive markets, food trucks, free face painting, Christmas crafts, bubble fun, and a pop-up playground.
+
+
+          Price: Free"
+        summary: "Free Christmas evening in Greenheart Robina Parklands."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#d2fbaf4ccb"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "HOTA Christmas Twilight Markets"
+        occurrence:
+          kind: "single"
+          date: "2026-12-19"
+          startTime: "16:00"
+          endTime: "21:00"
+        status: "scheduled"
+        venue:
+          sourceId: "music/hota"
+        url: "https://www.whatsongoldcoast.au/All-events/HOTA-Christmas-Twilight-Markets-63227d482f2593b447ffde72"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "christmas"
+          - "market"
+          - "free-entry"
+        raw: "**HOTA Christmas Twilight Markets** — Saturday, 19 December 2026 | 04:00 PM - 09:00 PM
+
+
+          Light up this silly season at HotA's magical market wonderland, where Christmas dreams come true under the stars!...
+
+
+          Price: Free"
+        summary: "Christmas twilight market across the HOTA precinct."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#d3145e8b18"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "Currumbin Christmas Carols"
+        occurrence:
+          kind: "single"
+          date: "2026-12-20"
+          startTime: "17:00"
+          endTime: "19:30"
+        status: "scheduled"
+        venue:
+          name: "Merv Craig Recreation Park"
+          area: "Currumbin Waters"
+          address:
+            street: "26 Galleon Way"
+            locality: "Currumbin Waters"
+            country: "AU"
+        url: "https://www.whatsongoldcoast.au/All-events/Currumbin-Christmas-Carols"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/4/events/currumbin-christmas-carols/currumbin-christmas-carols.jpg"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "christmas"
+          - "family"
+          - "free-entry"
+          - "community"
+        raw: "**Currumbin Christmas Carols** — Sunday, 20 December 2026 | 05:00 PM - 07:30 PM
+
+
+          The annual Currumbin Community Christmas Carols will convert the popular Merv Craig Park into a free festive celebration!
+
+
+          Price: Free"
+        summary: "Community carols at Merv Craig Recreation Park, Currumbin Waters."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#95b3ad2324"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "Christmas Carols at Den Devine"
+        occurrence:
+          kind: "single"
+          date: "2026-12-21"
+          startTime: "16:00"
+          endTime: "23:00"
+        status: "scheduled"
+        venue:
+          sourceId: "music/den-devine"
+        url: "https://www.whatsongoldcoast.au/All-events/Christmas-Carols-at-Den-Devine"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/christmas-carols-at-den-devine/dd.aug-12.jpg"
+        price:
+          free: false
+          text: "Donation to the Fred Hollows Foundation"
+        tags:
+          - "christmas"
+          - "fundraiser"
+          - "live-music"
+        raw: "**Christmas Carols at Den Devine** — Monday, 21 December 2026 | 04:00 PM - 11:00 PM
+
+
+          Sing along at Den Devine’s Christmas Carols Night in support of The Fred Hollows Foundation.
+
+
+          Price: Donation to the Fred Hollows Foundation"
+        summary: "Carols night at Den Devine, entry by donation to the Fred Hollows Foundation."
+        confidence: "medium"
+      - id: "food-drink/whats-on-gold-coast-food-drink#c302693dcd"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "Christmas Eve Roast Dinner Party"
+        occurrence:
+          kind: "single"
+          date: "2026-12-24"
+          startTime: "14:00"
+          endTime: "23:00"
+        status: "scheduled"
+        venue:
+          sourceId: "music/den-devine"
+        url: "https://www.whatsongoldcoast.au/All-events/Christmas-Eve-Roast-Dinner-Party"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/christmas-eve-roast-dinner-party/dendevine_17_12-02-3.jpg"
+        price:
+          free: false
+          text: "$65–$70"
+          min: 65
+          max: 70
+          currency: "AUD"
+        tags:
+          - "christmas"
+          - "party"
+        raw: "**Christmas Eve Roast Dinner Party** — Thursday, 24 December 2026 | 02:00 PM - 11:00 PM
+
+
+          Celebrate Christmas Eve at Den Devine with a festive roast dinner and live music from Aaron Farmer and Bella Jon Band.
+
+
+          Price: $65–$70"
+        summary: "Christmas Eve roast dinner party at Den Devine."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#cc9879ac2e"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "The Coastal Markets – Burleigh Heads"
+        occurrence:
+          kind: "recurring"
+          pattern: "Last Sunday of the month (5 dates listed, 2026-12-27 to 2027-04-25)"
+          start: "2026-12-27"
+          end: "2027-04-25"
+          startTime: "08:00"
+        status: "scheduled"
+        timesText: "08:00 AM - 02:00 PM"
+        venue:
+          sourceId: "markets/the-coastal-markets"
+        url: "https://www.whatsongoldcoast.au/All-events/The-Coastal-Markets-Burleigh-Heads"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/the-coastal-markets-burleigh-heads/crowd-5.png"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "market"
+          - "outdoor"
+          - "free-entry"
+        raw: "**The Coastal Markets – Burleigh Heads** — Sunday, 27 December 2026 | 08:00 AM - 02:00 PM; Sunday, 31 January 2027 | 08:00 AM - 02:00 PM; Sunday, 28 February 2027 | 08:00 AM - 02:00 PM (+2 more dates)
+
+
+          One of the region’s largest and most vibrant beachfront market experiences. Bringing together hundreds of handmade and artisan vendors.
+
+
+          Price: Free"
+        summary: "Monthly Sunday makers' and food market in Justins Park, Burleigh Heads."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#85eaabc765"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "New Year's Eve by the Lake"
+        occurrence:
+          kind: "single"
+          date: "2026-12-31"
+          startTime: "17:30"
+          endTime: "20:30"
+        status: "scheduled"
+        venue:
+          name: "Varsity Promenade"
+          area: "Varsity Lakes"
+          address:
+            street: "Varsity Parade"
+            locality: "Varsity Lakes"
+            country: "AU"
+        url: "https://www.whatsongoldcoast.au/All-events/New-Years-Eve-by-the-Lake"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/5/events/new-years-eve-by-the-lake/fw2.jpg"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "new-year"
+          - "family"
+          - "free-entry"
+          - "school-holidays"
+        raw: "**New Year's Eve by the Lake** — Thursday, 31 December 2026 | 05:30 PM - 08:30 PM
+
+
+          Celebrate the last night of the year with live music, food trucks and fireworks!
+
+
+          Price: Free"
+        summary: "Free early-evening family New Year's Eve on Varsity Promenade."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#aa39e8a5a5"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "New Year’s Eve in Coomera"
+        occurrence:
+          kind: "single"
+          date: "2026-12-31"
+          startTime: "18:00"
+          endTime: "20:00"
+        status: "scheduled"
+        venue:
+          name: "Coomera Sports Park"
+          area: "Coomera"
+          address:
+            street: "53 Beattie Road"
+            locality: "Coomera"
+            country: "AU"
+        url: "https://www.whatsongoldcoast.au/All-events/New-Years-Eve-in-Coomera-1"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/new-years-eve-in-coomera-1/whats-on-listing-1.png"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "new-year"
+          - "family"
+          - "free-entry"
+          - "school-holidays"
+        raw: "**New Year’s Eve in Coomera** — Thursday, 31 December 2026 | 06:00 PM - 08:00 PM
+
+
+          Farewell 2026 with an evening of music, food trucks and fireworks.
+
+
+          Price: Free"
+        summary: "Free family New Year's Eve at Coomera Sports Park."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#6f39ad9a91"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "New Year's Eve at Den Devine"
+        occurrence:
+          kind: "single"
+          date: "2026-12-31"
+          startTime: "19:00"
+        status: "scheduled"
+        timesText: "Thursday, 31 December 2026 7:00 PM - Friday, 01 January 2027 2:00 AM"
+        venue:
+          sourceId: "music/den-devine"
+        url: "https://www.whatsongoldcoast.au/All-events/New-Years-Eve-at-Den-Devine"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/new-years-eve-at-den-devine/dd_23-02-5-1.jpg"
+        price:
+          free: false
+          text: "$30–$175"
+          min: 30
+          max: 175
+          currency: "AUD"
+        tags:
+          - "new-year"
+          - "party"
+          - "late-night"
+        raw: "**New Year's Eve at Den Devine** — Thursday, 31 December 2026 | 07:00 PM
+
+
+          Ring in 2027 with live sets from Indocile, Taylor Made and Bachelor’s Handbag, plus canap&#233;s and drinks.
+
+
+          Price: $30–$175"
+        summary: "New Year's Eve party at Den Devine running from 7pm to 2am."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#f5551fe7e2"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "Currumbin Gift"
+        occurrence:
+          kind: "single"
+          date: "2027-01-02"
+          startTime: "08:00"
+          endTime: "18:00"
+        status: "scheduled"
+        venue:
+          name: "Salk Oval"
+          area: "Palm Beach"
+          address:
+            street: "234 Sarawak Avenue"
+            locality: "Palm Beach"
+            country: "AU"
+        url: "https://www.whatsongoldcoast.au/All-events/Currumbin-Gift"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/2/events/currumbin-gift/currumbin-gift-whatson-header.jpg"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "spectator"
+          - "running"
+          - "family"
+          - "free-entry"
+          - "school-holidays"
+        raw: "**Currumbin Gift** — Saturday, 02 January 2027 | 08:00 AM - 06:00 PM
+
+
+          Come and watch the fastest sprinters battle it out at the Currumbin Gift. Live entertainment, food, drink and community stalls – a fun day for all.
+
+
+          Price: Free"
+        summary: "The Currumbin Gift sprint races at Salk Oval, Palm Beach, with entertainment, food and stalls; free to watch."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#4829ebce5a"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "Big Brass Barbeque"
+        occurrence:
+          kind: "single"
+          date: "2027-01-23"
+          startTime: "17:15"
+        status: "scheduled"
+        venue:
+          sourceId: "music/hota"
+        url: "https://www.whatsongoldcoast.au/All-events/Big-Brass-Barbeque"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/big-brass-barbeque/egc-hota-big-brass-bbq-edm-1920x1080px.jpg"
+        price:
+          free: false
+          text: "$39–$180"
+          min: 39
+          max: 180
+          currency: "AUD"
+        tags:
+          - "live-music"
+          - "street-food"
+          - "outdoor"
+          - "school-holidays"
+        raw: "**Big Brass Barbeque** — Saturday, 23 January 2027 | 05:15 PM
+
+
+          The horns are back, the BBQs are fired up and summer starts here with the return of Big Brass Barbeque.
+
+
+          Price: $39–$180"
+        summary: "The Cat Empire headline a summer evening of brass and BBQ food trucks on the HOTA Outdoor Stage."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#1975429999"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "Sofar Piano Session"
+        occurrence:
+          kind: "single"
+          date: "2027-01-28"
+          startTime: "17:30"
+          endTime: "21:30"
+        status: "scheduled"
+        venue:
+          name: "Velvet Cafe and Lounge"
+          area: "Miami"
+          address:
+            street: "3 Ozone Parade"
+            locality: "Miami"
+            country: "AU"
+        url: "https://www.whatsongoldcoast.au/All-events/Sofar-Piano-Session"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/2/events/sofar-piano-session/sofarpiano-2222.jpg"
+        price:
+          free: false
+          text: "$39.50"
+          min: 39.5
+          max: 39.5
+          currency: "AUD"
+        tags:
+          - "live-music"
+          - "classical"
+        raw: "**Sofar Piano Session** — Thursday, 28 January 2027 | 05:30 PM - 09:30 PM
+
+
+          Three artists. One piano. One last Sofar night for the year.
+
+
+          Price: $39.50"
+        summary: "Sofar Sounds' last night of the year: three artists sharing one piano at Velvet Cafe and Lounge, Miami."
+        confidence: "high"
+      - id: "food-drink/whats-on-gold-coast-food-drink#7104af8d06"
+        sourceId: "food-drink/whats-on-gold-coast-food-drink"
+        title: "Nocturne – Tales from the Moonlit Court"
+        occurrence:
+          kind: "single"
+          date: "2027-07-24"
+          startTime: "17:00"
+          endTime: "22:00"
+        status: "scheduled"
+        venue:
+          sourceId: "art/dust-temple"
+        url: "https://www.whatsongoldcoast.au/All-events/Nocturne-Tales-from-the-Moonlit-Court"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/nocturne-tales-from-the-moonlit-court/event-society-the-secret-wilds.jpg"
+        price:
+          free: false
+          text: "$290–$390"
+          min: 290
+          max: 390
+          currency: "AUD"
+        tags:
+          - "party"
+          - "immersive"
+          - "dance"
+        raw: "**Nocturne – Tales from the Moonlit Court** — Saturday, 24 July 2027 | 05:00 PM - 10:00 PM
+
+
+          A fantasy ball for dreamers, storytellers and anyone who's ever wanted to fall into a story for the night.
+
+
+          Price: $290–$390"
+        summary: "A storybook fantasy ball at Dust Temple, Currumbin."
+        confidence: "high"
+    notes: "Read the filtered listing and pages 2-5 via the (pageindex=N) parameter: 44 results, all recorded, with each /All-events/<slug> detail page opened (44 fetches by curl) for times, price, venue and the full date list. Many items are general Christmas/community events tagged Food & drink by the council rather than food events, and overlap the markets, music and festivals sources. Recurring markets (Burleigh Market, Dreamworld Night Market, HOTA Farmers, three Coastal Markets) are one recurring row each, with the span of the dates listed; their patterns are summarised from the dated list, not quoted. Multi-date items with three or fewer dates are one row per date. Venue sourceIds point at catalogued venues in music, markets and art. Currency left off: the schema Currency enum has no AUD."
+  - sourceId: "food-drink/eventbrite-gold-coast-food-drink"
+    fetch:
+      ok: true
+      url: "https://www.eventbrite.com.au/b/australia--gold-coast/food-and-drink/"
+      status: 200
+    events:
+      - id: "food-drink/eventbrite-gold-coast-food-drink#dd1c5a14b5"
+        sourceId: "food-drink/eventbrite-gold-coast-food-drink"
+        title: "Italian Long Lunch at Cucina Vivo, The Star Gold Coast"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+        status: "scheduled"
+        venue:
+          name: "Cucina Vivo"
+          area: "Broadbeach"
+          address:
+            street: "1 Casino Drive"
+            locality: "Broadbeach"
+            postcode: "4218"
+            country: "AU"
+        url: "https://www.eventbrite.com.au/e/italian-long-lunch-at-cucina-vivo-the-star-gold-coast-tickets-1999952542893"
+        image: "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1189932347%2F2842819348601%2F1%2Foriginal.20260730-031326?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=1772fce34bd3cc3abe3ad14406adfff0"
+        tags:
+          - "booking-required"
+        raw: "**Italian Long Lunch at Cucina Vivo, The Star Gold Coast** — Sat 5 Dec 2026, Cucina Vivo, 1 Casino Drive, Broadbeach
+
+
+          Celebrate with an afternoon of mouth-watering Italian food, live entertainment and bubbles"
+        summary: "Italian long lunch with live entertainment and bubbles at Cucina Vivo in The Star, Broadbeach."
+        confidence: "medium"
+      - id: "food-drink/eventbrite-gold-coast-food-drink#80392eba42"
+        sourceId: "food-drink/eventbrite-gold-coast-food-drink"
+        title: "Breaking Bread CHRISTMAS EDITION – I Love Robina – Green Fields"
+        occurrence:
+          kind: "single"
+          date: "2026-12-09"
+        status: "scheduled"
+        venue:
+          name: "Green Fields Bar + Restaurant"
+          area: "Robina"
+          address:
+            street: "94 Laver Drive"
+            locality: "Robina"
+            postcode: "4226"
+            country: "AU"
+        url: "https://www.eventbrite.com.au/e/breaking-bread-christmas-edition-i-love-robina-green-fields-tickets-2003482512126"
+        image: "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195903596%2F2166738576873%2F1%2Foriginal.20261015-214146?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=da5bc37f47e4ef418387197ea6ec44bb"
+        tags:
+          - "christmas"
+          - "community"
+          - "booking-required"
+        raw: "**Breaking Bread CHRISTMAS EDITION – I Love Robina – Green Fields** — Wed 9 Dec 2026, Green Fields Bar + Restaurant, 94 Laver Drive, Robina
+
+
+          A community event organised by I Love Robina to bring people together to enjoy food, wine, support local and make new friends."
+        summary: "Christmas edition of I Love Robina's Breaking Bread community dinner, for food, wine and meeting new people."
+        confidence: "medium"
+      - id: "food-drink/eventbrite-gold-coast-food-drink#07fcb26838"
+        sourceId: "food-drink/eventbrite-gold-coast-food-drink"
+        title: "Christmas Cupcake Wreath Class (Gold Coast)"
+        occurrence:
+          kind: "single"
+          date: "2026-12-19"
+          startTime: "09:00"
+        status: "scheduled"
+        venue:
+          name: "Gold Coast Cake Supplies"
+          area: "Ashmore"
+          address:
+            street: "165 Currumburra Road"
+            locality: "Ashmore"
+            postcode: "4214"
+            country: "AU"
+        url: "https://www.eventbrite.com.au/e/christmas-cupcake-wreath-class-gold-coast-tickets-2002187166713"
+        image: "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1194256816%2F1844940237003%2F1%2Foriginal.20260924-055217?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=cd4a8cf5a9911e696a02bd02f3078bb8"
+        tags:
+          - "christmas"
+          - "workshop"
+          - "hands-on"
+          - "booking-required"
+        raw: "**Christmas Cupcake Wreath Class (Gold Coast)** — Sat, Dec 19, 9:00 AM, Gold Coast Cake Supplies, 165 Currumburra Road, Ashmore
+
+
+          Learn how to make a stunning floral Christmas Cupcake Wreath."
+        summary: "Hands-on class decorating a floral Christmas cupcake wreath."
+        confidence: "high"
+      - id: "food-drink/eventbrite-gold-coast-food-drink#5fa2c5f673"
+        sourceId: "food-drink/eventbrite-gold-coast-food-drink"
+        title: "Matcha & Ceramic Painting Workshop - Gold Coast"
+        occurrence:
+          kind: "single"
+          date: "2026-12-20"
+          startTime: "10:00"
+        status: "scheduled"
+        venue:
+          name: "Broadbeach Cultural Centre (within Broadbeach Cultural Precinct)"
+          area: "Mermaid Waters"
+          address:
+            street: "61 Sunshine Boulevard"
+            locality: "Mermaid Waters"
+            postcode: "4218"
+            country: "AU"
+        url: "https://www.eventbrite.com.au/e/matcha-ceramic-painting-workshop-gold-coast-tickets-2005053455861"
+        image: "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198276003%2F2987887485634%2F1%2Foriginal.20261118-211823?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.505&fp-y=0.37&s=cd22ccd14f4af7d572cb26d9800330ae"
+        tags:
+          - "workshop"
+          - "painting"
+          - "hands-on"
+          - "booking-required"
+        raw: "**Matcha & Ceramic Painting Workshop - Gold Coast** — Sun, Dec 20, 10:00 AM + 3 more, Broadbeach Cultural Centre, 61 Sunshine Boulevard, Mermaid Waters
+
+
+          Learn to make your own matcha latte, then paint a ceramic matcha bowl or mug to take home. A relaxed, creative experience."
+        summary: "Make a matcha latte, then paint a ceramic matcha bowl or mug to take home."
+        confidence: "high"
+      - id: "food-drink/eventbrite-gold-coast-food-drink#8a1c68c624"
+        sourceId: "food-drink/eventbrite-gold-coast-food-drink"
+        title: "Christmas Day Penthouse Buffet, The Island Gold Coast"
+        occurrence:
+          kind: "single"
+          date: "2026-12-25"
+          startTime: "11:00"
+        status: "scheduled"
+        venue:
+          name: "The Island Gold Coast"
+          area: "Surfers Paradise"
+          address:
+            street: "3128 Surfers Paradise Boulevard"
+            locality: "Surfers Paradise"
+            postcode: "4217"
+            country: "AU"
+        url: "https://www.eventbrite.com.au/e/christmas-day-penthouse-buffet-the-island-gold-coast-tickets-1998468782927"
+        image: "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F834944709%2F455764586884%2F1%2Foriginal.20240827-071137?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C9000%2C4500&s=1bf14bf73fcda71ddc57eb98284d1ff9"
+        tags:
+          - "christmas"
+          - "booking-required"
+        raw: "**Christmas Day Penthouse Buffet, The Island Gold Coast** — Fri, Dec 25, 11:00 AM + 1 more, The Island Gold Coast, 3128 Surfers Paradise Boulevard
+
+
+          Soak up panoramic views of Surfers Paradise from The Island Penthouse this Christmas."
+        summary: "Christmas Day buffet in The Island's penthouse with views over Surfers Paradise."
+        confidence: "high"
+      - id: "food-drink/eventbrite-gold-coast-food-drink#04a8b97cdb"
+        sourceId: "food-drink/eventbrite-gold-coast-food-drink"
+        title: "Christmas Day Family Buffet, The Island Gold Coast"
+        occurrence:
+          kind: "single"
+          date: "2026-12-25"
+          startTime: "11:00"
+        status: "scheduled"
+        venue:
+          name: "The Island Gold Coast"
+          area: "Surfers Paradise"
+          address:
+            street: "3128 Surfers Paradise Boulevard"
+            locality: "Surfers Paradise"
+            postcode: "4217"
+            country: "AU"
+        url: "https://www.eventbrite.com.au/e/christmas-day-family-buffet-the-island-gold-coast-tickets-1998467676618"
+        image: "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F834931079%2F455764586884%2F1%2Foriginal.20240827-062548?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C9000%2C4500&s=c2a90237d8929510cb5fbf7b5c650317"
+        tags:
+          - "christmas"
+          - "family"
+          - "booking-required"
+        raw: "**Christmas Day Family Buffet, The Island Gold Coast** — Fri, Dec 25, 11:00 AM + 1 more, The Island Gold Coast, 3128 Surfers Paradise Boulevard
+
+
+          Celebrate Christmas Day with loved ones at The Island Gold Coast."
+        summary: "Family Christmas Day buffet at The Island Gold Coast, Surfers Paradise."
+        confidence: "high"
+    notes: "The browse page carries only 8 events (JSON-LD and rendered list agree; ?page=2 returns the same 8). Recorded 6. Skipped: \"Foodies & New Friends: Dinner with Strangers\" (a singles/social dinner with no stated venue) and a Brazilian samba night at Flavours Broadbeach (music rather than food). Times are from the rendered cards where printed; the Matcha workshop and Christmas buffets show \"+N more\" sessions, and only the first is recorded. Event pages not opened, so no prices."
+  - sourceId: "food-drink/queensland-food-drink-events"
+    fetch:
+      ok: false
+      url: "https://www.queensland.com/au/en/things-to-do/events/food-and-drink"
+      status: 200
+      error: "Listings are rendered client-side: the static HTML returns 200 but holds no events (52 characters of text); WebFetch gets 403."
+    events: []
+    notes: "Needs an API route or another approach; no structured endpoint was found in this run."

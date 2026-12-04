@@ -105,7 +105,9 @@ export function priceLabel(event: SnapshotEvent): string | undefined {
   if (event.price.free) return "Free";
   if (event.price.text) return event.price.text;
   if (event.price.min === undefined) return undefined;
-  const symbol = event.price.currency === "EUR" ? "€" : event.price.currency === "USD" ? "$" : "£";
+  // A dollar is "$" to the reader it is shown to: an Australian site lists
+  // Australian prices, so "A$" would be noise.
+  const symbol = { EUR: "€", USD: "$", AUD: "$", GBP: "£" }[event.price.currency ?? "GBP"];
   if (event.price.max !== undefined && event.price.max !== event.price.min) {
     return `${symbol}${event.price.min}–${symbol}${event.price.max}`;
   }

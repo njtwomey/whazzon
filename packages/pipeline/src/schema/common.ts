@@ -73,7 +73,7 @@ export const PostalAddress = z
 
 export type PostalAddress = z.infer<typeof PostalAddress>;
 
-export const Currency = z.enum(["GBP", "EUR", "USD"]);
+export const Currency = z.enum(["GBP", "EUR", "USD", "AUD"]);
 
 /**
  * How often stage 2 revisits a source. `daily` is expensive — reserve it for

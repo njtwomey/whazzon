@@ -1,0 +1,1736 @@
+schema: "whazzon.harvest/1"
+locationId: "au-gold-coast"
+date: "2026-12-04"
+category: "markets"
+harvestedAt: "2026-12-04T21:55:47Z"
+prompt:
+  name: "stage2-harvest"
+  version: "5"
+model: "claude-opus-5-5"
+observations:
+  - sourceId: "markets/miami-marketta"
+    fetch:
+      ok: true
+      url: "https://www.miamimarketta.com/"
+      status: 200
+    events:
+      - id: "markets/miami-marketta#3cfebd1318"
+        sourceId: "markets/miami-marketta"
+        title: "Love Me Again Markets"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+          startTime: "08:00"
+          endTime: "12:00"
+        status: "scheduled"
+        price:
+          free: true
+          text: "FREE ENTRY"
+        tags:
+          - "market"
+          - "food-drink"
+          - "free-entry"
+        raw: "**SAT 5 DEC** — Love Me Again Markets - 8AM - 12PM
+
+
+          Join us for a morning of pre-loved fashion, good food and coffee, music and great times.
+
+
+          FREE ENTRY"
+        summary: "A Saturday-morning pre-loved fashion market in the Marketta laneway, with coffee, food and music."
+        confidence: "high"
+      - id: "markets/miami-marketta#1053bcddf5"
+        sourceId: "markets/miami-marketta"
+        title: "Marketta Street Food Night Market"
+        subcategory: "Night Market"
+        occurrence:
+          kind: "recurring"
+          pattern: "Wednesday to Saturday from 5pm"
+          startTime: "17:00"
+        status: "scheduled"
+        url: "https://www.miamimarketta.com/night-market"
+        price:
+          free: true
+          text: "Free entry"
+        tags:
+          - "street-food"
+          - "live-music"
+          - "free-entry"
+          - "weekly"
+        raw: "From Wednesday to Saturday from 5pm, we open our doors for free – no bookings needed. Wander down our street food alley, catch some live music...
+
+
+          **STREET FOOD OPEN** — Marketta Street Food - taste the flavours of the world all in Miami on the Gold Coast. Free local music from 5pm. Please note venue is fully undercover. FREE ENTRY"
+        summary: "Miami's undercover street-food laneway, open free Wednesday to Saturday evenings with food stalls from around the world and free local live music from 5pm."
+        confidence: "high"
+    notes: "Homepage \"What's on November + December\" block read; it currently lists only Sat 5 Dec items. Two ticketed gigs on it (Royale With Cheese: Rage Against the 90s, Sat 5 Dec; a Fleetwood Mac tribute, Sun 6 Dec) were left for the music category. The December trading-hours calendar is an image (DEC+2026.png) and was not read. Also fetched /night-market for the street-food description. Opening hours: the page text says Wednesday to Saturday from 5pm, while its LocalBusiness JSON-LD lists only We/Fr/Sa 17:00-22:00; the text is recorded."
+  - sourceId: "markets/surfers-paradise-beachfront-markets"
+    fetch:
+      ok: true
+      url: "https://www.surfersparadisemarkets.com.au/"
+      status: 200
+    events:
+      - id: "markets/surfers-paradise-beachfront-markets#cd002e1bd9"
+        sourceId: "markets/surfers-paradise-beachfront-markets"
+        title: "Surfers Paradise Beachfront Markets"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Wednesday, Friday and Saturday, 4pm - 9pm"
+          startTime: "16:00"
+        status: "scheduled"
+        timesText: "4PM - 9PM"
+        price:
+          free: true
+          text: "Free Entry"
+        tags:
+          - "outdoor"
+          - "crafts"
+          - "free-entry"
+          - "weekly"
+          - "live-music"
+        raw: "Open every Wednesday, Friday and Saturday
+
+          4PM - 9PM
+
+          *Please check our socials for any changes to trading
+
+
+          Set alongside the famous Surfers Paradise Esplanade... artisan and iconic Australian goods, fresh produce (in season), gourmet provisions, handmade wares... Free Parking, Free Entry, Pet Friendly (On leash), Live Music, Kids Activities."
+        summary: "Beachfront evening market on the Surfers Paradise foreshore since 1995: artisan goods, handmade wares, gourmet food, live music and kids' activities, three nights a week."
+        confidence: "high"
+      - id: "markets/surfers-paradise-beachfront-markets#22ac8b5580"
+        sourceId: "markets/surfers-paradise-beachfront-markets"
+        title: "Flicks and Fireworks Markets"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Sunday in December"
+          start: "2026-12-06"
+          end: "2026-12-31"
+        status: "scheduled"
+        tags:
+          - "christmas"
+          - "outdoor"
+          - "seasonal"
+          - "family"
+        raw: "Flicks and Fireworks Markets Every Sunday in December"
+        summary: "Extra Sunday-evening editions of the beachfront market through December, alongside the foreshore's outdoor movies and fireworks."
+        confidence: "medium"
+    notes: "Single-page site: weekly schedule plus a one-line \"Flicks and Fireworks Markets Every Sunday in December\" banner with no dates or times. The catalogue hint's 6, 13, 20 Dec is not printed on the page; the Sunday run is recorded only as the page states it."
+  - sourceId: "markets/carrara-markets"
+    fetch:
+      ok: true
+      url: "https://www.carraramarkets.com.au/"
+      status: 200
+    events:
+      - id: "markets/carrara-markets#e08da5e178"
+        sourceId: "markets/carrara-markets"
+        title: "Carrara Markets"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Saturday & Sunday, 8am to 3pm"
+          startTime: "08:00"
+        status: "scheduled"
+        timesText: "8am to 3pm"
+        price:
+          free: true
+          text: "Free Entry & Free Parking"
+        tags:
+          - "market"
+          - "weekly"
+          - "family"
+          - "free-entry"
+        raw: "Carrara Markets Open Every
+
+          SATURDAY & SUNDAY 8am to 3pm
+
+          Free Entry & Free Parking
+
+
+          Family attractions: Rollerama, Carrara Mini Golf, Baby Animal Farm, Pony Rides, Face Painting, Bungy Trampoline. Sorry No Dogs permitted at Carrara Markets."
+        summary: "The Gold Coast's largest weekend market, with hundreds of stalls plus mini golf, roller skating and kids' rides; free entry and parking."
+        confidence: "high"
+      - id: "markets/carrara-markets#186da1e705"
+        sourceId: "markets/carrara-markets"
+        title: "Car Boot Sale at Carrara Markets"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Sunday morning"
+        status: "scheduled"
+        url: "https://www.carraramarkets.com.au/car-boot-sundays"
+        tags:
+          - "market"
+          - "weekly"
+        raw: "Car Boot Sale at Carrara Markets every Sunday morning"
+        summary: "Sunday-morning car boot sale held alongside the main market."
+        confidence: "high"
+    notes: "Homepage plus /whats-on-calendar and /whats-on read. The calendar's only 'special event' is Rollerama, now a permanent roller-skating attraction rather than an event; nothing dated is listed. The /blog-feed.xml in the hint was not tried."
+  - sourceId: "markets/burleigh-farmers-market"
+    fetch:
+      ok: true
+      url: "https://www.burleighmarket.com.au/"
+      status: 200
+    events:
+      - id: "markets/burleigh-farmers-market#50e1b2f92d"
+        sourceId: "markets/burleigh-farmers-market"
+        title: "Burleigh Farmers Market"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Saturday from 7am - 12 noon, 'rain, hail or shine'"
+          startTime: "07:00"
+        status: "scheduled"
+        timesText: "7am - 12 noon"
+        price:
+          free: true
+          text: "Free entry and free parking"
+        tags:
+          - "farmers"
+          - "live-music"
+          - "weekly"
+          - "free-entry"
+        raw: "Open every Saturday from 7am - 12 noon* 'rain, hail or shine'
+
+
+          Fresh farm produce, organic fruit and vegetables, gourmet and global foods, meat, fish, deli products... fresh flowers, plants, arts and crafts, antiques, collectibles... With live entertainment every Saturday showcasing a great selection of local talent and pre-lived rack sales on the last Saturday of each month."
+        summary: "Saturday-morning community farmers market in the Burleigh Heads State School grounds: produce, deli, plants and crafts, live local music, and pre-loved rack sales on the last Saturday of the month."
+        confidence: "high"
+    notes: "Homepage gives the schedule only; event updates are on Facebook, not fetched. The council listing (markets/whats-on-gold-coast-markets) shows a shortened 7-11am market on Thursday 24 December."
+  - sourceId: "markets/palm-beach-farmers-market"
+    fetch:
+      ok: true
+      url: "https://themarketcogc.com.au/markets/palm-beach-farmers-market/"
+      status: 200
+    events:
+      - id: "markets/palm-beach-farmers-market#6809883f9e"
+        sourceId: "markets/palm-beach-farmers-market"
+        title: "Palm Beach Farmers' Market"
+        occurrence:
+          kind: "recurring"
+          pattern: "Saturday 6:00am - 11:30am"
+          startTime: "06:00"
+        status: "scheduled"
+        timesText: "6:00am - 11:30am"
+        image: "https://themarketcogc.com.au/wp-content/uploads/2019/01/Bradkay-PBFarmMarkets179OR.jpg"
+        tags:
+          - "farmers"
+          - "weekly"
+        raw: "Operating times
+
+          Saturday
+
+          6:00am - 11:30am
+
+
+          Location: Palm Beach Currumbin State High School, Thrower Drive, Palm Beach QLD 4223. Dogs are not permitted where food is prepared or stored."
+        summary: "Early Saturday farmers market at Palm Beach Currumbin State High School, run by The Market Co. GC."
+        confidence: "high"
+  - sourceId: "markets/helensvale-farmers-market"
+    fetch:
+      ok: true
+      url: "http://www.helensvalefarmersmarket.com.au/"
+      status: 200
+    events:
+      - id: "markets/helensvale-farmers-market#eb6c945450"
+        sourceId: "markets/helensvale-farmers-market"
+        title: "Helensvale Farmers Market"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Saturday from 6am til 11am"
+          startTime: "06:00"
+        status: "scheduled"
+        timesText: "6am til 11am"
+        tags:
+          - "farmers"
+          - "live-music"
+          - "weekly"
+        raw: "The Helensvale Farmers Market is open every Saturday from 6am til 11am at the Helensvale State High School (243 Discovery Drive, Helensvale). Quality farm fresh produce from local farmers... a huge range of global foods, artisans and beautiful products.
+
+
+          Gig Guide: 12th November - Chloe Behrens; 19th November - TBA; 26th November - Hayden John"
+        summary: "Saturday-morning farmers market at Helensvale State High School: local produce, global foods and artisans, with a local musician most weeks."
+        confidence: "high"
+    notes: "The homepage Gig Guide still shows only 12, 19 and 26 November (one TBA) and has not been updated for December, so no musician is recorded. The site's meta description says \"6am till 11pm\", an evident typo for the 11am printed in the body."
+  - sourceId: "markets/hota-farmers-artisan-market"
+    fetch:
+      ok: true
+      url: "https://goodwillprojects.com.au/markets/hota/"
+      status: 200
+    events:
+      - id: "markets/hota-farmers-artisan-market#c56f19f073"
+        sourceId: "markets/hota-farmers-artisan-market"
+        title: "HOTA Farmers & Artisan Markets"
+        occurrence:
+          kind: "recurring"
+          pattern: "Open every Sunday 6.00 AM – 11.30 AM"
+          startTime: "06:00"
+        status: "scheduled"
+        timesText: "6.00 AM – 11.30 AM"
+        image: "https://goodwillprojects.com.au/wp-content/uploads/2022/03/111A4956.jpg"
+        tags:
+          - "farmers"
+          - "weekly"
+          - "live-music"
+        raw: "HOTA Markets
+
+          Open every Sunday
+
+          6.00 AM – 11.30 AM
+
+          135 Bundall Road, Surfers Paradise, QLD
+
+
+          From 6am to 11:30am each Sunday HOTA comes alive with in-season farm-fresh produce (with plenty of organic fruit and veg options), delicious artisan foods, boutique fashion and handcrafted wears. All nestled against the backdrop of Evendale Lake."
+        summary: "Sunday-morning farmers and artisan market by Evendale Lake at HOTA: farm-fresh produce, artisan food, fashion and handmade goods, with live music."
+        confidence: "high"
+      - id: "markets/hota-farmers-artisan-market#4022f711f8"
+        sourceId: "markets/hota-farmers-artisan-market"
+        title: "HOTA Christmas Twilight Market"
+        occurrence:
+          kind: "single"
+          date: "2026-12-19"
+          startTime: "16:00"
+          endTime: "21:00"
+        status: "scheduled"
+        url: "https://www.facebook.com/share/19Gf828ZiX/"
+        tags:
+          - "christmas"
+          - "one-night"
+          - "outdoor"
+          - "seasonal"
+        raw: "**HOTA Christmas Twilight Market**
+
+          Saturday, 19th December 2026
+
+          4.00pm to 9.00pm
+
+          135 Bundall Road, Surfers Paradise
+
+          OPEN RAIN HAIL OR SHINE
+
+          * please check social media for updates to trading"
+        summary: "A one-evening Christmas edition of the HOTA market, held rain, hail or shine."
+        confidence: "high"
+  - sourceId: "markets/organic-gold-coast-farmers-market"
+    fetch:
+      ok: true
+      url: "https://gcorganicmarket.com/"
+      status: 200
+    events:
+      - id: "markets/organic-gold-coast-farmers-market#c11641305e"
+        sourceId: "markets/organic-gold-coast-farmers-market"
+        title: "Gold Coast Organic Farmers Market"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Sunday from 06:00 AM to 11:30 AM"
+          startTime: "06:00"
+        status: "scheduled"
+        timesText: "6:00AM - 11:30AM"
+        tags:
+          - "farmers"
+          - "weekly"
+        raw: "Every Sunday from 06:00 AM to 11:30 AM, this totally unique Market provides an extensive and complete range of the freshest, absolutely straight from the farm, guaranteed Certified Organically grown seasonal (and interstate) vegetables and fruit.
+
+
+          Merrimac State High School oval | Parking is virtually right at the Market, and is plentiful."
+        summary: "The area's only certified-organic growers' market, on the Merrimac State High School oval every Sunday morning; summer stone fruit and mangoes are in now."
+        confidence: "high"
+    notes: "Homepage plus /feed/ fetched. The WordPress feed is dead for events: its newest post is from February 2015. The homepage Facebook widget confirms the market is open this Sunday. Opening hours are printed both as \"6:00AM - 1130AM\" and \"06:00 AM to 11:30 AM\"."
+  - sourceId: "markets/the-coastal-markets"
+    fetch:
+      ok: true
+      url: "https://thecoastalmarkets.com.au/"
+      status: 200
+    events:
+      - id: "markets/the-coastal-markets#9b6ccf775a"
+        sourceId: "markets/the-coastal-markets"
+        title: "The Coastal Markets – Broadbeach"
+        occurrence:
+          kind: "recurring"
+          pattern: "1st and 3rd Sunday of the month 8am - 2pm"
+          startTime: "08:00"
+        status: "scheduled"
+        venue:
+          name: "Kurrawa Park"
+          area: "Broadbeach"
+        price:
+          free: true
+          text: "Free Entry"
+        tags:
+          - "crafts"
+          - "outdoor"
+          - "free-entry"
+          - "live-music"
+        raw: "**Broadbeach Markets** — Open 1st and 3rd Sunday of the month 8am - 2pm. Kurrawa Park on the beachfront opposite of the Oasis and Oracle Shopping centres. Open Rain, Hail or Shine."
+        summary: "Beachfront handmade and artisan market in Kurrawa Park, Broadbeach, on the first and third Sundays."
+        confidence: "high"
+      - id: "markets/the-coastal-markets#e2fbc69a62"
+        sourceId: "markets/the-coastal-markets"
+        title: "The Coastal Markets – Coolangatta"
+        occurrence:
+          kind: "recurring"
+          pattern: "2nd Sunday of the month (and 4th Sunday of the month if there are 5 Sundays in the month) 8am - 2pm"
+          startTime: "08:00"
+        status: "scheduled"
+        venue:
+          name: "Queen Elizabeth Park"
+          area: "Coolangatta"
+        price:
+          free: true
+          text: "Free Entry"
+        tags:
+          - "crafts"
+          - "outdoor"
+          - "free-entry"
+          - "live-music"
+        raw: "**Coolangatta Markets** — Open 2nd Sunday of the month (and 4th Sunday of the month if there are 5 Sundays in the month) 8am - 2pm. Queen Elizabeth Park off Marine Parade, on the beachfront, opposite The Strand Shopping Centre."
+        summary: "Beachfront handmade and artisan market in Queen Elizabeth Park, Coolangatta, on the second Sunday (plus the fourth in five-Sunday months)."
+        confidence: "high"
+      - id: "markets/the-coastal-markets#d2023fd7b4"
+        sourceId: "markets/the-coastal-markets"
+        title: "The Coastal Markets – Burleigh Heads"
+        occurrence:
+          kind: "recurring"
+          pattern: "Last Sunday of the month 8am - 2pm"
+          startTime: "08:00"
+        status: "scheduled"
+        venue:
+          name: "Justins Park"
+          area: "Burleigh Heads"
+        price:
+          free: true
+          text: "Free Entry"
+        tags:
+          - "crafts"
+          - "outdoor"
+          - "free-entry"
+          - "live-music"
+        raw: "**Burleigh Heads Markets** — Open last Sunday of the month 8am - 2pm. Justins park off The Esplanade running from First to Third Avenues."
+        summary: "Beachfront handmade and artisan market in Justins Park, Burleigh Heads, on the last Sunday of the month."
+        confidence: "high"
+    notes: "Three schedules on one page, recorded as one recurring row each with its own location. Next dates (from the council listing): Broadbeach 6 and 20 Dec, 3 and 17 Jan; Coolangatta 13 Dec, 10 and 24 Jan; Burleigh 27 Dec and 31 Jan. The page's own header still reads \"Surfers Paradise Beachfront Markets\" because it is a copy of that site's template."
+  - sourceId: "markets/dreamworld-night-market"
+    fetch:
+      ok: true
+      url: "https://www.dreamworldnightmarket.com.au/upcoming-events"
+      status: 200
+    events:
+      - id: "markets/dreamworld-night-market#e64e3ecb39"
+        sourceId: "markets/dreamworld-night-market"
+        title: "Dreamworld Night Market"
+        occurrence:
+          kind: "recurring"
+          pattern: "5pm - 9pm, Friday & Saturday"
+          startTime: "17:00"
+        status: "scheduled"
+        timesText: "5pm - 9pm"
+        url: "https://www.dreamworldnightmarket.com.au/"
+        price:
+          free: false
+          text: "$2 or FREE for kids under 13 & Passholders"
+          min: 0
+          max: 2
+          currency: "AUD"
+        tags:
+          - "street-food"
+          - "live-music"
+          - "family"
+          - "weekly"
+        raw: "The ONLY night market in a theme park. With food trucks, live tunes, family entertainment & ticketed events... Dreamworld Night Market entry is just $2 or FREE for kids & Dreamworld passholders! 🕔 5pm - 9pm, Friday & Saturday"
+        summary: "Weekend night market inside Dreamworld: rotating food trucks, free live music, kids' entertainment and a few rides, for $2 entry."
+        confidence: "high"
+      - id: "markets/dreamworld-night-market#22af1813b2"
+        sourceId: "markets/dreamworld-night-market"
+        title: "Christmas at Night Market"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Friday and Saturday from 27 November until 19 December"
+          start: "2026-11-27"
+          end: "2026-12-19"
+          startTime: "17:00"
+        status: "scheduled"
+        timesText: "5pm - 9pm; Santa photos 5:45pm and 7:15pm; Christmas Storybook Show 6.00pm and 7.00pm"
+        url: "https://www.dreamworldnightmarket.com.au/christmas-at-night-market"
+        image: "https://images.prismic.io/night-market/3GQl1A6_PCZoOYuX_DWNMChristmasAssets-_WEB720x500.jpg"
+        price:
+          free: false
+          text: "$2, or FREE for kids under 13 and Passholders"
+          min: 0
+          max: 2
+          currency: "AUD"
+        tags:
+          - "christmas"
+          - "family"
+          - "kids"
+          - "seasonal"
+        raw: "**Christmas at Night Market** — Fri & Sat | 27 November - 19 December
+
+
+          Santa and Mrs Claus ... photo opportunities at 5:45pm and 7:15pm! Kenny & Belinda's Christmas Storybook Show with two magical performances at 6.00pm and 7.00pm at the Dreamworld Theatre. Roving Christmas characters, festive tunes, FREE face painting."
+        summary: "Four festive weekends at the night market: Santa and Mrs Claus, a Christmas storybook stage show, roving characters and free face painting."
+        confidence: "high"
+      - id: "markets/dreamworld-night-market#90fe1337e0"
+        sourceId: "markets/dreamworld-night-market"
+        title: "IPW Wrestling: Santa Rumble"
+        subcategory: "IPW Wrestling"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+          startTime: "18:00"
+          endTime: "21:00"
+        status: "scheduled"
+        url: "https://www.dreamworldnightmarket.com.au/ipw-wrestling"
+        image: "https://images.prismic.io/night-market/_DL2G_T7pg2cahjQ_SantaRumble.jpg"
+        tags:
+          - "wrestling"
+          - "christmas"
+          - "family"
+          - "spectator"
+        raw: "**IPW Wrestling** — Saturday 5 December | 6pm - 9pm
+
+
+          Join us on Saturday, December 5th for another IPW showdown! With all of the high-flying, hard-hitting, family-friendly action you know and love all capped off with the Main Event Santa Rumble match. [Secure your tickets](https://www.stickytickets.com.au/y75ovy/santa_rumble__live_pro_wrestling.aspx)"
+        summary: "Family-friendly live pro wrestling at the night market, ending with a Santa Rumble main event; tickets are sold separately."
+        confidence: "high"
+      - id: "markets/dreamworld-night-market#0b9a37a016"
+        sourceId: "markets/dreamworld-night-market"
+        title: "Wiggly Sound System"
+        occurrence:
+          kind: "single"
+          date: "2026-12-11"
+          startTime: "18:00"
+        status: "sold-out"
+        timesText: "6pm (doors 5:30pm), 30-minute show"
+        url: "https://www.dreamworldnightmarket.com.au/wiggles-sound-system"
+        image: "https://images.prismic.io/night-market/-u8W0OoPlMtuSE10_WigglesRavePartyxDNM1080x1080.jpg"
+        price:
+          free: true
+          text: "Free ticketed event with Dreamworld Night Market entry"
+        tags:
+          - "kids"
+          - "family"
+          - "live-music"
+          - "one-night"
+        raw: "**Wiggly Sound System** — Friday 11 December | 6pm. Location: Dreamworld Exhibition Centre. Doors open at 5:30pm. John Wiggle and Tsehay Wiggle, alongside the Tree of Wisdom, Dorothy the Dinosaur, Wags the Dog, and Captain Feathersword for a lively 30-minute show. Tickets: free ticketed event with Night Market entry. **SOLD OUT**"
+        summary: "A 30-minute Wiggles show for fans of every age in the Dreamworld Exhibition Centre; the free tickets have all gone."
+        confidence: "high"
+      - id: "markets/dreamworld-night-market#0e2657f187"
+        sourceId: "markets/dreamworld-night-market"
+        title: "Line Dancing"
+        occurrence:
+          kind: "single"
+          date: "2026-12-18"
+          startTime: "17:30"
+          endTime: "20:30"
+        status: "scheduled"
+        timesText: "5:30–6:30pm beginner lesson; 6:30–6:45pm demo; 6:45–7:30pm improver lesson; 7:30–8:30pm request hour"
+        url: "https://www.dreamworldnightmarket.com.au/line-dancing-dnm"
+        image: "https://images.prismic.io/night-market/aioD9QeQX7-eXMSw_LineDancingatDWNM-992x790.jpg"
+        price:
+          free: true
+          text: "FREE for passholders & kids and included with your $2 entry"
+        tags:
+          - "dance"
+          - "beginners"
+          - "drop-in"
+        raw: "**Line Dancing** — Friday 18 December | 5:30pm. Free line dancing in the Dreamworld Exhibition Centre. 5:30 – 6:30pm Beginner Line Dancing Lesson; 6:30 – 6:45pm Performance Team & Demo Dancing; 6:45 – 7:30pm Improver Line Dancing Lesson; 7:30 – 8:30pm Request Hour."
+        summary: "Free line-dancing night with beginner and improver lessons, a demo team and a request hour, included in market entry."
+        confidence: "high"
+      - id: "markets/dreamworld-night-market#cf8d64eacc"
+        sourceId: "markets/dreamworld-night-market"
+        title: "The Christmas Sweaters"
+        subcategory: "Live Tunes"
+        occurrence:
+          kind: "single"
+          date: "2026-12-04"
+          startTime: "17:00"
+        status: "scheduled"
+        url: "https://www.dreamworldnightmarket.com.au/what-s-on"
+        tags:
+          - "live-music"
+          - "christmas"
+          - "free-entry"
+        raw: "LIVE TUNES on the Main Stage — FRI from 5pm: The Christmas Sweaters"
+        summary: "Friday's free live act on the night market's Main Street stage."
+        confidence: "medium"
+      - id: "markets/dreamworld-night-market#fc48eba819"
+        sourceId: "markets/dreamworld-night-market"
+        title: "Bootlickit"
+        subcategory: "Live Tunes"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+          startTime: "17:00"
+        status: "scheduled"
+        url: "https://www.dreamworldnightmarket.com.au/what-s-on"
+        tags:
+          - "live-music"
+          - "free-entry"
+        raw: "LIVE TUNES on the Main Stage — SAT from 5pm: Bootlickit"
+        summary: "Saturday's free live act on the night market's Main Street stage."
+        confidence: "medium"
+      - id: "markets/dreamworld-night-market#cb77bb2099"
+        sourceId: "markets/dreamworld-night-market"
+        title: "Old Skool Car Show"
+        occurrence:
+          kind: "undated"
+          note: "Stay tuned...next event announcement coming soon!"
+        status: "scheduled"
+        url: "https://www.dreamworldnightmarket.com.au/old-skool-car-show"
+        image: "https://images.prismic.io/night-market/aZuov8FoBIGEgoeL_FridayNightCarShowAssets-992x790DWNMSpotlightImage.jpg"
+        tags:
+          - "spectator"
+        raw: "**Old Skool Car Show** — Stay tuned...next event announcement coming soon!"
+        summary: "A recurring classic-car night at the market; the next date has not been announced."
+        confidence: "medium"
+    notes: "Read the homepage, /what-s-on (this weekend's line-up), /upcoming-events and the event pages for Christmas, IPW Wrestling, Wiggly Sound System and Line Dancing (6 fetches). 'Old Skool Car Show' and 'Kings of Comedy' are listed as \"next event announcement coming soon\" and are recorded as undated. The /wiggles-sound-system URL is what the site links from its 'Wiggly Sound System' card."
+  - sourceId: "markets/sanctuary-markets"
+    fetch:
+      ok: true
+      url: "https://www.marketsdownunder.com/sanctuary-markets"
+      status: 200
+    events:
+      - id: "markets/sanctuary-markets#1afce06d4d"
+        sourceId: "markets/sanctuary-markets"
+        title: "Sanctuary Markets"
+        occurrence:
+          kind: "recurring"
+          pattern: "Fridays 4:00pm to 9:00pm"
+          startTime: "16:00"
+        status: "scheduled"
+        timesText: "4:00pm to 9:00pm"
+        tags:
+          - "street-food"
+          - "live-music"
+          - "weekly"
+          - "family"
+        raw: "Operating Hours: Fridays 4:00pm to 9:00pm. Located at the Currumbin Wildlife Sanctuary, on the Village Green (corner Tomewin St & Teemangum St). International foods — Thai, Vietnamese, Japanese, Brazilian, Turkish, Venezuelan, South African and Chilean — craft stalls, a produce market, a licensed bar with Burleigh Brewery beers and Sirromet wines, and local musicians. No pets."
+        summary: "Friday-night international street-food and craft market on the Village Green at Currumbin Wildlife Sanctuary, with a bar and live local music."
+        confidence: "high"
+  - sourceId: "markets/emerald-lakes-twilight-market"
+    fetch:
+      ok: true
+      url: "https://www.marketsdownunder.com/emerald-lakes-market"
+      status: 200
+    events:
+      - id: "markets/emerald-lakes-twilight-market#32c09d7a7a"
+        sourceId: "markets/emerald-lakes-twilight-market"
+        title: "Emerald Lakes Twilight Market"
+        occurrence:
+          kind: "recurring"
+          pattern: "Thursday 3:00pm to 7:00pm"
+          startTime: "15:00"
+        status: "scheduled"
+        timesText: "3:00pm to 7:00pm"
+        tags:
+          - "food-drink"
+          - "weekly"
+          - "live-music"
+        raw: "Emerald Lakes Twilight Market Of A Thursday. Operating Hours: Thursday 3:00pm to 7:00pm. The Boulevard, Emerald Lakes, Carrara (next to Emmanuel College in Birmingham Road). Fresh produce, boutique Arts 'n' Craft, live entertainment and international take-away cuisine."
+        summary: "Thursday-afternoon gourmet food, produce and craft market on The Boulevard at Emerald Lakes, with live entertainment."
+        confidence: "high"
+    notes: "Page says Thursday 3:00pm to 7:00pm; the Big Volcano listing says 3pm-7.30pm."
+  - sourceId: "markets/the-village-markets-burleigh"
+    fetch:
+      ok: false
+      url: "https://thevillagemarkets.co/"
+      status: 403
+      error: "Cloudflare 403 to curl with a browser user-agent (HTTP/1.1) and to WebFetch"
+    events: []
+    notes: "Still walled. Big Volcano lists The Village Markets at Burleigh Heads State School on the 1st and 3rd Sunday, 8.30am - 1pm AEST; the council listing has no card for them this month. No Christmas edition could be confirmed."
+  - sourceId: "markets/tamborine-mountain-country-markets"
+    fetch:
+      ok: true
+      url: "https://tamborinemountainshowgrounds.com/"
+      status: 200
+    events:
+      - id: "markets/tamborine-mountain-country-markets#1c432581e4"
+        sourceId: "markets/tamborine-mountain-country-markets"
+        title: "Tamborine Mountain Country Markets"
+        occurrence:
+          kind: "recurring"
+          pattern: "Second Sunday of EACH month (7am - 1:00pm)"
+          startTime: "07:00"
+        status: "scheduled"
+        timesText: "7am - 1:00pm"
+        image: "https://tamborinemountainshowgrounds.com/wp-content/uploads/2024/08/Tamborine-Markets-LOGO-.png"
+        tags:
+          - "market"
+          - "crafts"
+          - "farmers"
+          - "family"
+        raw: "Tamborine Mountain Country Markets are on every second Sunday of the month (7am - 1:00pm). Fresh food, handcrafted goods, entertainment. No DOGS allowed (Registered Service Dogs Welcome)."
+        summary: "Monthly hinterland country market at the Tamborine Mountain Showgrounds: fresh food, handcrafts and entertainment."
+        confidence: "high"
+    notes: "Showgrounds homepage says 7am - 1:00pm; Visit Tamborine Mountain and Big Volcano say 7.30am. The page's own time is recorded. Next market is Sunday 13 December 2026 (the second Sunday)."
+  - sourceId: "markets/visit-tamborine-mountain-markets"
+    fetch:
+      ok: true
+      url: "https://visittamborinemountain.com.au/markets-on-tamborine-mountain/"
+      status: 200
+    events:
+      - id: "markets/visit-tamborine-mountain-markets#5a35ea93ee"
+        sourceId: "markets/visit-tamborine-mountain-markets"
+        title: "Tamborine Local Producers' Markets"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Sunday, 8.00am to 12.00pm"
+          startTime: "08:00"
+        status: "scheduled"
+        venue:
+          name: "The Green Shed"
+          area: "Tamborine Mountain"
+        url: "https://facebook.com/tamborinemountaingreenshed/"
+        tags:
+          - "farmers"
+          - "weekly"
+        raw: "**Tamborine Local Producers' Markets** — Every Sunday, 8.00am to 12.00pm. 'The Green Shed', 67-87 Holt Road (TMSHS), Mount Tamborine Qld 4272. 0447 960 070."
+        summary: "Weekly Sunday-morning local producers' market at the Green Shed on Holt Road, Tamborine Mountain."
+        confidence: "high"
+      - id: "markets/visit-tamborine-mountain-markets#915a3e0391"
+        sourceId: "markets/visit-tamborine-mountain-markets"
+        title: "Tamborine Mountain Country Markets"
+        occurrence:
+          kind: "recurring"
+          pattern: "2nd Sunday of the Month, 7.30am to 1.30pm"
+          startTime: "07:30"
+        status: "scheduled"
+        venue:
+          sourceId: "markets/tamborine-mountain-country-markets"
+        tags:
+          - "market"
+          - "crafts"
+          - "farmers"
+        raw: "**Tamborine Mountain Country Markets** — 2nd Sunday of the Month, 7.30am to 1.30pm. 386-398 Main Western Road, Tamborine Mountain QLD 4272."
+        summary: "The monthly country market at the showgrounds, as the visitor centre lists it."
+        confidence: "medium"
+      - id: "markets/visit-tamborine-mountain-markets#bdf17cd8f8"
+        sourceId: "markets/visit-tamborine-mountain-markets"
+        title: "Tamborine Mountain State School Markets"
+        occurrence:
+          kind: "recurring"
+          pattern: "Last Sunday of the month, 7.00am to 1.00pm"
+          startTime: "07:00"
+        status: "scheduled"
+        venue:
+          name: "Tamborine Mountain State School"
+          area: "Tamborine Mountain"
+        url: "https://tmssmarkets.com"
+        tags:
+          - "market"
+          - "crafts"
+          - "community"
+        raw: "**Tamborine Mountain State School Markets** — Last Sunday of the month, 7.00am to 1.00pm. Cnr Curtis and Long Roads, Tamborine Mountain Qld 4272."
+        summary: "Monthly school fundraising market with crafts, bric-a-brac, food and produce on the last Sunday."
+        confidence: "high"
+    notes: "Read via WebFetch: curl with a browser user-agent got HTTP 502 twice, so the curl failure persists. The Country Markets entry links to /tamborine-mountain-country-markets-2/ on the showgrounds site, which is a 404 (already noted in the catalogue). Big Volcano says the State School Markets do not run in April or December, so the next one is probably Sunday 31 January 2027. Not confirmed here."
+  - sourceId: "markets/christmas-markets-gc"
+    fetch:
+      ok: true
+      url: "https://www.christmasmarketsgc.com.au/"
+      status: 200
+    events:
+      - id: "markets/christmas-markets-gc#8db8500561"
+        sourceId: "markets/christmas-markets-gc"
+        title: "Christmas Markets GC"
+        occurrence:
+          kind: "run"
+          start: "2026-12-18"
+          end: "2026-12-20"
+        status: "scheduled"
+        timesText: "4-10pm each night"
+        image: "https://www.christmasmarketsgc.com.au/uploads/2/2/5/7/22576858/1000015639_orig.png"
+        price:
+          free: true
+          text: "free to come along"
+        tags:
+          - "christmas"
+          - "outdoor"
+          - "family"
+          - "seasonal"
+          - "multi-day"
+        raw: "**14th Annual Christmas Markets GC** — Three nights of festive fun at the... Broadwater Parklands, 4-10pm Dec 18-20.
+
+
+          A menagerie of unique gifts, Yuletide treats and real Christmas trees among shimmering lights... Santa's Grotto, children's activities and rides, Christmas carols, roaming entertainers, gold coin gift wrapping. And best of all, its free to come along!"
+        summary: "Three-night not-for-profit Christmas market in Broadwater Parklands, with gifts, festive food, real Christmas trees, Santa's grotto, kids' rides and carols."
+        confidence: "high"
+    notes: "Also read /whats-on.html and /entertainment.html (\"2026 entertainment TBA\"). The homepage gives no address beyond Broadwater Parklands. The council listing places it on Marine Parade, Southport, 4-10pm each night."
+  - sourceId: "markets/mudgeeraba-twilight-christmas-markets"
+    fetch:
+      ok: true
+      url: "https://www.whatsongoldcoast.au/All-events/Mudgeeraba-Twilight-Christmas-Markets"
+      status: 200
+    events:
+      - id: "markets/mudgeeraba-twilight-christmas-markets#82300e6e36"
+        sourceId: "markets/mudgeeraba-twilight-christmas-markets"
+        title: "Mudgeeraba Twilight Christmas Markets"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+          startTime: "15:00"
+          endTime: "19:00"
+        status: "scheduled"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/mudgeeraba-twilight-christmas-markets/gccc-whats-on-image.png"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "christmas"
+          - "community"
+          - "free-entry"
+          - "fundraiser"
+          - "crafts"
+        raw: "Saturday, 05 December 2026 | 03:00 PM - 07:00 PM. Mudgeeraba Showground, 115 Mudgeeraba Road, Worongary. Price: Free.
+
+
+          Run entirely by the local community, for the local community... local artists, craftspeople and food producers... raising much-needed funds for local community organisations. Art, craft, jewellery, fashion, toys, giftware, cakes, local produce and street food; Santa Claus, live music and traditional Christmas Carollers from the Mudgeeraba Uniting Church. On-site car parking for a gold coin donation."
+        summary: "Volunteer-run twilight Christmas market at Mudgeeraba Showground: local makers' gifts, baking and street food, carollers and Santa, raising money for local groups."
+        confidence: "high"
+  - sourceId: "markets/whats-on-gold-coast-markets"
+    fetch:
+      ok: true
+      url: "https://www.whatsongoldcoast.au/All-events?dlv_GC%20CL%20Events%20Listing%20Full%20Width%20Grid=(dd_OC%20Event%20Categories=Markets)(dd_OC%20Composite%20Date=0d)"
+      status: 200
+    events:
+      - id: "markets/whats-on-gold-coast-markets#cd6b161912"
+        sourceId: "markets/whats-on-gold-coast-markets"
+        title: "Burleigh Market"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Saturday, 07:00 AM to 12:00 PM"
+          start: "2026-12-05"
+          end: "2027-04-24"
+          startTime: "07:00"
+        status: "scheduled"
+        timesText: "07:00 AM to 12:00 PM; Thursday 24 December 07:00 AM to 11:00 AM"
+        venue:
+          sourceId: "markets/burleigh-farmers-market"
+        url: "https://www.whatsongoldcoast.au/All-events/Burleigh-Market"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/burleigh-market/img_8697.jpeg"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "farmers"
+          - "weekly"
+          - "free-entry"
+          - "live-music"
+        raw: "**Burleigh Market** — 05 Dec 2026, 21 more dates. A community farmers market with a difference. Do your weekly shop, dig through our arts, crafts and plants or grab a coffee while listening to local artists.
+
+
+          Occurrences listed: Saturdays 05 December 2026 to 24 April 2027, 07:00 AM to 12:00 PM, plus 24 December 2026, 07:00 AM to 11:00 AM."
+        summary: "The Saturday Burleigh farmers market, listed weekly into April, with an extra Christmas Eve (Thursday) morning market."
+        confidence: "high"
+      - id: "markets/whats-on-gold-coast-markets#898ca96cb7"
+        sourceId: "markets/whats-on-gold-coast-markets"
+        title: "Mudgeeraba Twilight Christmas Markets"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+          startTime: "15:00"
+          endTime: "19:00"
+        status: "scheduled"
+        venue:
+          sourceId: "markets/mudgeeraba-twilight-christmas-markets"
+        url: "https://www.whatsongoldcoast.au/All-events/Mudgeeraba-Twilight-Christmas-Markets"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/mudgeeraba-twilight-christmas-markets/gccc-whats-on-image.png"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "christmas"
+          - "community"
+          - "free-entry"
+        raw: "**Mudgeeraba Twilight Christmas Markets** — 05 Dec 2026, Worongary. Run entirely by community volunteers, the 2026 Mudgeeraba Twilight Christmas Markets will be held at the beautiful Mudgeeraba Showgrounds."
+        summary: "Volunteer-run twilight Christmas market at Mudgeeraba Showground."
+        confidence: "high"
+      - id: "markets/whats-on-gold-coast-markets#d495881581"
+        sourceId: "markets/whats-on-gold-coast-markets"
+        title: "Pacific Pines Christmas Carols"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+          startTime: "16:00"
+          endTime: "20:00"
+        status: "scheduled"
+        venue:
+          name: "Pacific Pines Central Park"
+          area: "Pacific Pines"
+        url: "https://www.whatsongoldcoast.au/All-events/Pacific-Pines-Christmas-Carols"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/pacific-pines-christmas-carols/ppcc-pic.png"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "christmas"
+          - "family"
+          - "free-entry"
+          - "live-music"
+          - "community"
+        raw: "**Pacific Pines Christmas Carols** — Saturday, 05 December 2026 | 04:00 PM - 08:00 PM. Pacific Pines Central Park, 149 Pacific Pines Boulevard. Free, no tickets needed.
+
+
+          Live music and carols, Santa, free face painting and kids' activities, food trucks, market stalls and a spectacular fireworks finale."
+        summary: "Free community carols in Pacific Pines Central Park with Santa, food trucks, market stalls and a fireworks finale."
+        confidence: "high"
+      - id: "markets/whats-on-gold-coast-markets#4363b88c9b"
+        sourceId: "markets/whats-on-gold-coast-markets"
+        title: "Tugun Lights Up"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+          startTime: "16:00"
+          endTime: "20:00"
+        status: "scheduled"
+        venue:
+          name: "Toolona Street"
+          area: "Tugun"
+        url: "https://www.whatsongoldcoast.au/All-events/Tugun-Lights-Up"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/5/events/tugun-lights-up/tugun-lights-up-2021_event-stills-00104.jpg"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "christmas"
+          - "community"
+          - "family"
+          - "free-entry"
+        raw: "**Tugun Lights Up** — Saturday, 05 December 2026 | 04:00 PM - 08:00 PM. Toolona Street, Tugun. Free.
+
+
+          Light up the night at Tugun's thirteenth annual celebration! Dine under the stars at local cafés or restaurants, check out local business offerings or visit the Christmas market stalls. Children's entertainment, with Santa making a special appearance."
+        summary: "Tugun's 13th annual street Christmas night on Toolona Street: market stalls, local eateries, kids' entertainment and Santa."
+        confidence: "high"
+      - id: "markets/whats-on-gold-coast-markets#5532ad573c"
+        sourceId: "markets/whats-on-gold-coast-markets"
+        title: "Surfers Paradise Beachfront Markets"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Wednesday, Friday and Saturday from 4pm to 9pm"
+          startTime: "16:00"
+        status: "scheduled"
+        venue:
+          sourceId: "markets/surfers-paradise-beachfront-markets"
+        url: "https://www.whatsongoldcoast.au/All-events/Surfers-Paradise-Beachfront-Markets"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/10/events/surfers-paradise-beachfront-markets/image_6483441-1.jpg"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "outdoor"
+          - "weekly"
+          - "free-entry"
+        raw: "**Surfers Paradise Beachfront Markets** — 05 Dec 2026, 50 more dates. A free, family-friendly outdoor shopping experience by the beachside, every Wednesday, Friday and Saturday from 4pm to 9pm."
+        summary: "The Surfers Paradise beachfront evening market, three nights a week."
+        confidence: "high"
+      - id: "markets/whats-on-gold-coast-markets#e6b314f63e"
+        sourceId: "markets/whats-on-gold-coast-markets"
+        title: "Christmas at Frascott"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+          startTime: "17:00"
+          endTime: "20:00"
+        status: "scheduled"
+        venue:
+          name: "Frascott Park"
+          area: "Varsity Lakes"
+        url: "https://www.whatsongoldcoast.au/All-events/Christmas-at-Frascott"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/4/events/christmas-at-frascott/0n0a0160.jpg"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "christmas"
+          - "family"
+          - "free-entry"
+          - "community"
+        raw: "**Christmas at Frascott** — Saturday, 05 December 2026 | 05:00 PM - 08:00 PM. Frascott Park, Mattocks Road, Varsity Lakes. Free.
+
+
+          Beginning at 5pm with market stalls, trackless train rides, kids entertainment, food trucks and more! Santa Claus arriving alongside special Christmas character and school performances, finishing with a spectacular live laser show."
+        summary: "Free Varsity Lakes Christmas evening with market stalls, food trucks, a trackless train, Santa and a laser-show finale."
+        confidence: "high"
+      - id: "markets/whats-on-gold-coast-markets#4481c7138e"
+        sourceId: "markets/whats-on-gold-coast-markets"
+        title: "Dreamworld Night Market"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Friday and Saturday evening"
+          startTime: "17:00"
+        status: "scheduled"
+        venue:
+          sourceId: "markets/dreamworld-night-market"
+        url: "https://www.whatsongoldcoast.au/All-events/Dreamworld-Night-Market-62d0efd316f416de60fa4005"
+        image: "https://www.whatsongoldcoast.au/files/content/events/v/20/all-events/dreamworld-night-market-62d0efd316f416de60fa4005/mainimage.jpg"
+        tags:
+          - "street-food"
+          - "weekly"
+          - "family"
+        raw: "**Dreamworld Night Market** — 05 Dec 2026, 32 more dates, Coomera. Held every Friday and Saturday evening inside Dreamworld: a rotating lineup of street food vendors, live music, entertainment and family-friendly activities."
+        summary: "The weekend night market inside Dreamworld."
+        confidence: "high"
+      - id: "markets/whats-on-gold-coast-markets#a59f5b527e"
+        sourceId: "markets/whats-on-gold-coast-markets"
+        title: "HOTA Farmers and Artisan Market"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Sunday morning"
+          startTime: "06:00"
+        status: "scheduled"
+        venue:
+          sourceId: "markets/hota-farmers-artisan-market"
+        url: "https://www.whatsongoldcoast.au/All-events/HOTA-Farmers-and-Artisan-Market-60deb811cdcec11c46c40065"
+        image: "https://www.whatsongoldcoast.au/files/content/events/v/3/all-events/hota-farmers-and-artisan-market-60deb811cdcec11c46c40065/mainimage.jpg"
+        tags:
+          - "farmers"
+          - "weekly"
+        raw: "**HOTA Farmers and Artisan Market** — 06 Dec 2026, 50 more dates. The HOTA Markets are one of the Gold Coast's most vibrant community markets, held every Sunday morning, in the iconic HOTA precinct."
+        summary: "The Sunday farmers and artisan market at HOTA."
+        confidence: "high"
+      - id: "markets/whats-on-gold-coast-markets#e4f0a2bbaa"
+        sourceId: "markets/whats-on-gold-coast-markets"
+        title: "Carrara Markets Car Boot Sale"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Sunday morning"
+        status: "scheduled"
+        venue:
+          sourceId: "markets/carrara-markets"
+        url: "https://www.whatsongoldcoast.au/All-events/Carrara-Markets-Car-Boot-Sale-5ee186dcef56931323e5e481"
+        image: "https://www.whatsongoldcoast.au/files/content/events/v/3/all-events/carrara-markets-car-boot-sale-5ee186dcef56931323e5e481/mainimage.jpg"
+        tags:
+          - "market"
+          - "weekly"
+        raw: "**Carrara Markets Car Boot Sale** — 06 Dec 2026, 50 more dates. Carrara Markets is famous for its Sunday morning Car Boot Sale!..."
+        summary: "Carrara Markets' Sunday-morning car boot sale."
+        confidence: "high"
+      - id: "markets/whats-on-gold-coast-markets#622e3f6e18"
+        sourceId: "markets/whats-on-gold-coast-markets"
+        title: "The Coastal Markets – Broadbeach"
+        occurrence:
+          kind: "recurring"
+          pattern: "First and third Sunday of each month, 08:00 AM to 02:00 PM"
+          start: "2026-12-06"
+          end: "2027-05-16"
+          startTime: "08:00"
+        status: "scheduled"
+        timesText: "Next: 6 and 20 Dec, 3 and 17 Jan"
+        venue:
+          name: "Kurrawa Park"
+          area: "Broadbeach"
+        url: "https://www.whatsongoldcoast.au/All-events/The-Coastal-Markets-Broadbeach"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/the-coastal-markets-broadbeach/crowd-5.png"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "crafts"
+          - "outdoor"
+          - "free-entry"
+        raw: "**The Coastal Markets – Broadbeach** — 06 Dec 2026, 12 more dates. Hundreds of vendors on the first and third Sunday of each month. Occurrences listed 06 December 2026 to 16 May 2027, 08:00 AM to 02:00 PM."
+        summary: "The Broadbeach beachfront artisan market, twice a month."
+        confidence: "high"
+      - id: "markets/whats-on-gold-coast-markets#e04b8ab581"
+        sourceId: "markets/whats-on-gold-coast-markets"
+        title: "Alicia Street Christmas Fair"
+        occurrence:
+          kind: "single"
+          date: "2026-12-06"
+          startTime: "16:30"
+          endTime: "19:30"
+        status: "scheduled"
+        venue:
+          name: "Alicia Street"
+          area: "Southport"
+        url: "https://www.whatsongoldcoast.au/All-events/Alicia-Street-Christmas-Fair"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/5/events/alicia-street-christmas-fair/al1a5d1.jpg"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "christmas"
+          - "family"
+          - "live-music"
+          - "free-entry"
+          - "community"
+        raw: "**Alicia Street Christmas Fair** — Sunday, 06 December 2026 | 04:30 PM - 07:30 PM. 28 Alicia Street, Southport. Free.
+
+
+          Live music, market stalls, inflatable fun, local restaurant specials, games, activities and a visit from Santa Claus! Organised by Division 6 Councillor Brooke Patterson."
+        summary: "Free Southport street Christmas fair with live music, market stalls, inflatables and Santa."
+        confidence: "high"
+      - id: "markets/whats-on-gold-coast-markets#c8184e99a8"
+        sourceId: "markets/whats-on-gold-coast-markets"
+        title: "Carols on the Lawn & Christmas Market at Sanctuary Cove"
+        occurrence:
+          kind: "single"
+          date: "2026-12-10"
+          startTime: "16:00"
+          endTime: "20:00"
+        status: "scheduled"
+        timesText: "Christmas Market 4pm - 8pm; Carols on the Lawn 5pm - 8pm; Fireworks 8pm"
+        venue:
+          name: "Marina Lawns, Sanctuary Cove"
+          area: "Hope Island"
+        url: "https://www.whatsongoldcoast.au/All-events/Carols-on-the-Lawn-and-Christmas-Market-at-Sanctuary-Cove"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/2/events/carols-on-the-lawn-and-christmas-market-at-sanctuary-cove/untitled-design-16.png"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "christmas"
+          - "family"
+          - "free-entry"
+          - "outdoor"
+        raw: "**Carols on the Lawn & Christmas Market at Sanctuary Cove** — Thursday, 10 December 2026 | 04:00 PM - 08:00 PM. Marina Lawns, Sanctuary Cove, Hope Island. Free.
+
+
+          Sanctuary Cove's first Christmas Market, featuring festive gifts, handmade treasures, Christmas decorations and seasonal delights. Christmas Market: 4pm - 8pm. Carols on the Lawn: 5pm - 8pm. Fireworks Finale: 8pm."
+        summary: "Waterfront carols with Sanctuary Cove's first Christmas market and an 8pm fireworks finale over the marina."
+        confidence: "high"
+      - id: "markets/whats-on-gold-coast-markets#a04ec69ead"
+        sourceId: "markets/whats-on-gold-coast-markets"
+        title: "Broadwater Christmas Twilight"
+        occurrence:
+          kind: "single"
+          date: "2026-12-12"
+          startTime: "15:00"
+          endTime: "21:00"
+        status: "scheduled"
+        venue:
+          name: "The Great Lawn, Broadwater Parklands"
+          area: "Southport"
+        url: "https://www.whatsongoldcoast.au/All-events/Broadwater-Christmas-Twilight"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/broadwater-christmas-twilight/untitled-design-13.png"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "christmas"
+          - "family"
+          - "free-entry"
+          - "crafts"
+          - "outdoor"
+        raw: "**Broadwater Christmas Twilight** — Saturday, 12 December 2026 | 03:00 PM - 09:00 PM. The Great Lawn, Broadwater Parklands, Marine Parade, Southport. Free.
+
+
+          The ultimate one stop Christmas shop to find unique, handcrafted gifts, artisan creations and local treasures... live holiday music, food, roving entertainment, free face painting, free messy play, a jumping castle (small fee applies) and a visit from Santa. Contact: Broadwater Pavilion Markets."
+        summary: "Twilight Christmas market of handmade gifts on the Great Lawn, with holiday music, food, free kids' activities and Santa."
+        confidence: "high"
+      - id: "markets/whats-on-gold-coast-markets#63720ef618"
+        sourceId: "markets/whats-on-gold-coast-markets"
+        title: "The Coastal Markets – Coolangatta"
+        occurrence:
+          kind: "recurring"
+          pattern: "Second Sunday of each month, plus the fourth when a month has five Sundays, 08:00 AM to 02:00 PM"
+          start: "2026-12-13"
+          end: "2027-05-23"
+          startTime: "08:00"
+        status: "scheduled"
+        timesText: "Next: 13 Dec, 10 and 24 Jan"
+        venue:
+          name: "Queen Elizabeth Park"
+          area: "Coolangatta"
+        url: "https://www.whatsongoldcoast.au/All-events/The-Coastal-Markets-Coolangatta"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/the-coastal-markets-coolangatta/crowd-2.png"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "crafts"
+          - "outdoor"
+          - "free-entry"
+        raw: "**The Coastal Markets – Coolangatta** — 13 Dec 2026, 7 more dates. Occurrences listed: 13 December 2026, 10 January, 24 January, 14 February, 14 March, 11 April, 09 May, 23 May 2027, 08:00 AM to 02:00 PM. Queen Elizabeth Park, 60 Marine Parade, Coolangatta."
+        summary: "The Coolangatta beachfront artisan market, monthly plus fifth-Sunday extras."
+        confidence: "high"
+      - id: "markets/whats-on-gold-coast-markets#41bc3f5392"
+        sourceId: "markets/whats-on-gold-coast-markets"
+        title: "Studio 8 Art Market"
+        occurrence:
+          kind: "single"
+          date: "2026-12-13"
+          startTime: "09:00"
+          endTime: "15:00"
+        status: "scheduled"
+        venue:
+          name: "Studio 8 Currumbin"
+          area: "Currumbin Waters"
+        url: "https://www.whatsongoldcoast.au/All-events/Studio-8-Art-Market"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/studio-8-art-market/kellie-in-studio-lrge-3.jpg"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "crafts"
+          - "christmas"
+          - "free-entry"
+        raw: "**Studio 8 Art Market** — Sunday, 13 December 2026 | 09:00 AM - 03:00 PM. Studio 8 Currumbin, Unit 8, 5 Traders Way, Currumbin Waters. Free.
+
+
+          A celebration of local creatives, makers and artists, showcasing original artworks, affordable pieces, handmade treasures, ceramics, gifts and more... in the lead-up to Christmas."
+        summary: "Pre-Christmas art and makers' market at a Currumbin Waters studio: original art, ceramics and handmade gifts."
+        confidence: "high"
+      - id: "markets/whats-on-gold-coast-markets#c1b5716550"
+        sourceId: "markets/whats-on-gold-coast-markets"
+        title: "Creative Salon: Summer Edition"
+        occurrence:
+          kind: "single"
+          date: "2026-12-13"
+          startTime: "15:00"
+          endTime: "18:00"
+        status: "scheduled"
+        venue:
+          name: "Better Days Studio and Mermaid Beach studios"
+          area: "Mermaid Beach"
+        url: "https://www.whatsongoldcoast.au/All-events/Creative-Salon-Summer-Edition"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/creative-salon-summer-edition/creativesalonwesellprints.jpg"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "open-studios"
+          - "exhibition"
+          - "free-entry"
+          - "christmas"
+        raw: "**Creative Salon: Summer Edition** — Sunday, 13 December 2026 | 03:00 PM - 06:00 PM. Starts at Better Days Studio, Cronulla Avenue and Karen Avenue, Mermaid Beach. Free.
+
+
+          A self-guided art trail through galleries, artist studios and creative businesses: 19 Karen Gallery (live painting by Caitlyn Taylor), David Smouha Studio stockroom exhibition, Claudio Kirac Studio, Better Days Studio Group, Jodi Phillips Fine Jewellery, The Sweet Fine Artist Studio (Gelli printing demo), We Sell Prints, The Borrowed Nursery, Isabelle Quinn collection launch."
+        summary: "Sunday-afternoon self-guided trail through Mermaid Beach galleries and studios, with live painting, demos and art and gifts for sale."
+        confidence: "high"
+      - id: "markets/whats-on-gold-coast-markets#6e8e6966a9"
+        sourceId: "markets/whats-on-gold-coast-markets"
+        title: "Christmas Markets GC"
+        occurrence:
+          kind: "run"
+          start: "2026-12-18"
+          end: "2026-12-20"
+        status: "scheduled"
+        timesText: "04:00 PM - 10:00 PM each night"
+        venue:
+          sourceId: "markets/christmas-markets-gc"
+        url: "https://www.whatsongoldcoast.au/All-events/Christmas-Markets-GC-2"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/christmas-markets-gc-2/242003350_4318194628296395_7167963058315476038_n.jpg"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "christmas"
+          - "family"
+          - "free-entry"
+          - "multi-day"
+        raw: "**Christmas Markets GC** — 18, 19 and 20 December 2026, 04:00 PM - 10:00 PM. Broadwater Parklands, Marine Parade, Southport. Free.
+
+
+          Santa flies into the Broadwater Parklands for free photos at his Grotto! Rides, sideshow alley, Christmas shopping, food and festive fun for the whole family! Now celebrating its 14th year... Santa's helicopter arrival, inflatables, roaming characters and live Christmas carols."
+        summary: "The three-night Broadwater Parklands Christmas market, with Santa's helicopter arrival, free grotto photos, rides and carols."
+        confidence: "high"
+      - id: "markets/whats-on-gold-coast-markets#5235f0dba0"
+        sourceId: "markets/whats-on-gold-coast-markets"
+        title: "Local Southport Christmas Family Funday"
+        occurrence:
+          kind: "single"
+          date: "2026-12-19"
+          startTime: "09:00"
+          endTime: "14:00"
+        status: "scheduled"
+        venue:
+          name: "Village Heart, Local Southport"
+          area: "Southport"
+        url: "https://www.whatsongoldcoast.au/All-events/Local-Southport-Christmas-Family-Funday"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/local-southport-christmas-family-funday/facebook-event-2160-x-1080-px.png"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "christmas"
+          - "family"
+          - "free-entry"
+          - "community"
+        raw: "**Local Southport Christmas Family Funday** — Saturday, 19 December 2026 | 09:00 AM - 02:00 PM. Village Heart, 23 Village Boulevard, Southport. Free.
+
+
+          Jumping castle, free face painting and balloon twisting, live music, a free mat Pilates session, market stalls and food trucks."
+        summary: "Free daytime Christmas fun day with market stalls, food trucks, live music and kids' activities."
+        confidence: "high"
+      - id: "markets/whats-on-gold-coast-markets#4909d07a97"
+        sourceId: "markets/whats-on-gold-coast-markets"
+        title: "Christmas at Greenheart"
+        occurrence:
+          kind: "single"
+          date: "2026-12-19"
+          startTime: "16:00"
+          endTime: "20:00"
+        status: "scheduled"
+        venue:
+          name: "Greenheart Robina Parklands"
+          area: "Robina"
+        url: "https://www.whatsongoldcoast.au/All-events/Christmas-at-Greenheart"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/2/events/christmas-at-greenheart/carols-fw.jpg"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "christmas"
+          - "family"
+          - "free-entry"
+          - "community"
+        raw: "**Christmas at Greenheart** — Saturday, 19 December 2026 | 04:00 PM - 08:00 PM. Greenheart Robina Parklands, Stadium Drive, Robina. Free.
+
+
+          Christmas markets, food trucks, free family activities, face painting, Christmas crafts. From 5pm live performances from local dance studios, community groups, musicians and choirs, a visit from Santa, and a fireworks finale."
+        summary: "Second-year Robina Christmas evening with markets, food trucks, kids' crafts, local performers, Santa and fireworks."
+        confidence: "high"
+      - id: "markets/whats-on-gold-coast-markets#c1c4132768"
+        sourceId: "markets/whats-on-gold-coast-markets"
+        title: "HOTA Christmas Twilight Markets"
+        occurrence:
+          kind: "single"
+          date: "2026-12-19"
+          startTime: "16:00"
+          endTime: "21:00"
+        status: "scheduled"
+        venue:
+          sourceId: "markets/hota-farmers-artisan-market"
+        url: "https://www.whatsongoldcoast.au/All-events/HOTA-Christmas-Twilight-Markets-63227d482f2593b447ffde72"
+        image: "https://www.whatsongoldcoast.au/files/content/events/v/19/all-events/hota-christmas-twilight-markets-63227d482f2593b447ffde72/mainimage.jpg"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "christmas"
+          - "one-night"
+          - "free-entry"
+        raw: "**HOTA Christmas Twilight Markets** — Saturday, 19 December 2026 | 04:00 PM - 09:00 PM. HOTA Precinct, 135 Bundall Road. Free.
+
+
+          Artisans, makers and gourmet delights; live tunes and roving performers; Santa meet and greet; kids' activations. Free tickets can be registered for to go into the draw to win a gourmet hamper."
+        summary: "HOTA's one-night Christmas twilight market with makers, gourmet food, roving performers and Santa."
+        confidence: "high"
+      - id: "markets/whats-on-gold-coast-markets#98fef82f96"
+        sourceId: "markets/whats-on-gold-coast-markets"
+        title: "The Coastal Markets – Burleigh Heads"
+        occurrence:
+          kind: "recurring"
+          pattern: "Last Sunday of each month, 08:00 AM to 02:00 PM"
+          start: "2026-12-27"
+          end: "2027-04-25"
+          startTime: "08:00"
+        status: "scheduled"
+        timesText: "Next: 27 Dec, 31 Jan"
+        venue:
+          name: "Justins Park"
+          area: "Burleigh Heads"
+        url: "https://www.whatsongoldcoast.au/All-events/The-Coastal-Markets-Burleigh-Heads"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/the-coastal-markets-burleigh-heads/crowd-5.png"
+        price:
+          free: true
+          text: "Free"
+        tags:
+          - "crafts"
+          - "outdoor"
+          - "free-entry"
+        raw: "**The Coastal Markets – Burleigh Heads** — 27 Dec 2026, 4 more dates: 31 January, 28 February, 28 March, 25 April 2027, 08:00 AM to 02:00 PM. Justins Park, The Esplanade, Burleigh Heads."
+        summary: "The Burleigh Heads beachfront artisan market on the last Sunday of the month."
+        confidence: "high"
+      - id: "markets/whats-on-gold-coast-markets#757f934115"
+        sourceId: "markets/whats-on-gold-coast-markets"
+        title: "Antique, Collectable, Record & Coin Fair"
+        occurrence:
+          kind: "run"
+          start: "2027-01-08"
+          end: "2027-01-09"
+        status: "scheduled"
+        timesText: "Fri 8 Jan 5:30pm - 9:00pm; Sat 9 Jan 9:00am - 3:00pm"
+        venue:
+          name: "Carrara Indoor Sports Stadium"
+          area: "Carrara"
+        url: "https://www.whatsongoldcoast.au/All-events/Antique-Collectable-Record-and-Coin-Fair"
+        image: "https://www.whatsongoldcoast.au/files/content/mycity/v/1/events/antique-collectable-record-and-coin-fair/gc-promo-photo.png"
+        price:
+          free: false
+          text: "Adults: $10 | Children under 14: free"
+          min: 0
+          max: 10
+          currency: "AUD"
+        tags:
+          - "market"
+          - "multi-day"
+        raw: "**Antique, Collectable, Record & Coin Fair** — Friday 08 January 2027 05:30 PM - 09:00 PM; Saturday 09 January 2027 09:00 AM - 03:00 PM. Carrara Indoor Sports Stadium, 296 Nerang Broadbeach Road. Adults: $10 | Children under 14: free.
+
+
+          Aussie Fairs Collectormania... antiques, vintage and estate jewellery, china, pottery, coloured and uranium glass, records, coins, banknotes, stamps, toys, memorabilia, art, homewares. EFTPOS only."
+        summary: "Aussie Fairs' Collectormania brings antiques, records, coins, jewellery and memorabilia dealers to Carrara for a Friday night and a Saturday."
+        confidence: "high"
+      - id: "markets/whats-on-gold-coast-markets#4f4f052bc4"
+        sourceId: "markets/whats-on-gold-coast-markets"
+        title: "Botanical Bazaar"
+        occurrence:
+          kind: "single"
+          date: "2027-08-07"
+          startTime: "09:00"
+          endTime: "16:00"
+        status: "scheduled"
+        venue:
+          name: "Nerang Country Paradise Parklands"
+          area: "Nerang"
+        url: "https://www.whatsongoldcoast.au/All-events/Botanical-Bazaar-6aa9f9c4bfdfa12774495fcb"
+        image: "https://www.whatsongoldcoast.au/files/content/events/v/3/all-events/botanical-bazaar-6aa9f9c4bfdfa12774495fcb/mainimage.jpg"
+        price:
+          free: false
+          text: "From $0 to $20"
+          min: 0
+          max: 20
+          currency: "AUD"
+        tags:
+          - "festival"
+          - "plant-sale"
+          - "talk"
+          - "workshop"
+          - "nature"
+        raw: "**Botanical Bazaar** — Saturday, 07 August 2027 | 09:00 AM - 04:00 PM. Nerang Country Paradise Parklands, 74 Billabirra Crescent, Nerang. From $0 to $20.
+
+
+          The Gold Coast's premier Gardening and Sustainability Festival: around 90 green exhibitors and local artisans, celebrity gardeners' talks (Sophie Thomson, Costa Georgiadis), 30 workshops, live music, Kid's Hub and market stalls."
+        summary: "Gardening and sustainability festival with Gardening Australia presenters, 90 exhibitors, workshops and plant stalls."
+        confidence: "medium"
+    notes: "All 23 results read across three pages. Pages 2 and 3 load by an ASP.NET postback; the resulting URLs append (pageindex=2) and (pageindex=3) to the filter, e.g. ...(dd_OC%20Composite%20Date=0d)(pageindex=2). One-off cards were opened for times, place and price (16 detail fetches). Catalogued markets carry venue.sourceId. Times are AEST (UTC+10). The Botanical Bazaar listing gives only 7 Aug 2027 although its copy calls it \"a relaxing weekend\", hence medium confidence."
+  - sourceId: "markets/big-volcano-markets"
+    fetch:
+      ok: true
+      url: "https://www.bigvolcano.com.au/active/markets.htm"
+      status: 200
+    events:
+      - id: "markets/big-volcano-markets#64183bdd48"
+        sourceId: "markets/big-volcano-markets"
+        title: "Cooly Community Markets"
+        occurrence:
+          kind: "recurring"
+          pattern: "Thursday 7.00am - 11.00am AEST"
+          startTime: "07:00"
+        status: "scheduled"
+        timesText: "7.00am - 11.00am AEST"
+        venue:
+          name: "Goodwin Park"
+          area: "Coolangatta"
+        tags:
+          - "farmers"
+          - "weekly"
+          - "live-music"
+        raw: "**Cooly Community Markets** - Goodwin Park, Coolangatta. Thursday 7.00am - 11.00am AEST. Fresh seasonal fruits and veges, meats, baked goods, live music, and kids activities."
+        summary: "Thursday-morning community produce market in Goodwin Park, Coolangatta, with live music and kids' activities."
+        confidence: "medium"
+      - id: "markets/big-volcano-markets#a9dac169a4"
+        sourceId: "markets/big-volcano-markets"
+        title: "Kingscliff Night Markets"
+        occurrence:
+          kind: "recurring"
+          pattern: "First Friday of every month, 5-9pm Summer"
+          startTime: "17:00"
+        status: "scheduled"
+        timesText: "4-8:30pm Winter | 5-9pm Summer (NSW time)"
+        venue:
+          name: "Rowan Robinson Park"
+          area: "Kingscliff (NSW)"
+        tags:
+          - "street-food"
+          - "crafts"
+          - "live-music"
+        raw: "**Kingscliff Night Markets**, Rowan Robinson Park. First Friday of every month, 4-8:30pm Winter | 5-9pm Summer. Local businesses, food, arts, crafts, music and childrens activities."
+        summary: "Monthly Friday-night market by the beach in Kingscliff: food, arts and crafts, music and kids' activities."
+        confidence: "medium"
+      - id: "markets/big-volcano-markets#b2871dfd78"
+        sourceId: "markets/big-volcano-markets"
+        title: "Tweed Food Truck Night Market"
+        occurrence:
+          kind: "recurring"
+          pattern: "2nd & 4th Friday 4-8pm (Sept - May only)"
+          startTime: "16:00"
+        status: "scheduled"
+        timesText: "4-8pm (NSW time)"
+        venue:
+          name: "Jack Evans Boat Harbour"
+          area: "Tweed Heads (NSW)"
+        tags:
+          - "street-food"
+          - "live-music"
+          - "seasonal"
+        raw: "**Tweed Food Truck Night Market**, Jack Evans Boat Harbour. 2nd & 4th Friday 4-8pm (Sept - May only.) Street food, arts, crafts, live entertainment."
+        summary: "Fortnightly Friday food-truck night market at Jack Evans Boat Harbour, Tweed Heads, in the warmer months."
+        confidence: "medium"
+      - id: "markets/big-volcano-markets#a1510f9bd1"
+        sourceId: "markets/big-volcano-markets"
+        title: "Jack Evans Boat Harbour Market"
+        occurrence:
+          kind: "recurring"
+          pattern: "1st Saturday, 9am - 2pm"
+          startTime: "09:00"
+        status: "scheduled"
+        timesText: "9am - 2pm (NSW time)"
+        venue:
+          name: "Jack Evans Boat Harbour"
+          area: "Tweed Heads (NSW)"
+        tags:
+          - "farmers"
+          - "crafts"
+        raw: "**Jack Evans Boat Harbour Market**, Jack Evans Boat Harbour, Tweed Heads. 1st Saturday 9am - 2pm. Farm fresh produce, delicious artisan foods, boutique fashion and handcrafted wear."
+        summary: "Monthly Saturday harbourside market in Tweed Heads with farm produce, artisan food, fashion and handmade goods."
+        confidence: "medium"
+      - id: "markets/big-volcano-markets#c719920bb0"
+        sourceId: "markets/big-volcano-markets"
+        title: "Tweed Community Markets"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Sunday, 7am - 12noon"
+          startTime: "07:00"
+        status: "scheduled"
+        timesText: "7am - 12noon (NSW time)"
+        venue:
+          name: "Recreation Street"
+          area: "Tweed Heads (NSW)"
+        tags:
+          - "market"
+          - "weekly"
+          - "crafts"
+        raw: "**Tweed Markets Community Markets**, Recreation Street. Every Sunday, 7am - 12noon. Arts and crafts, bric a brac, food."
+        summary: "Weekly Sunday community market on Recreation Street, Tweed Heads: crafts, bric-a-brac and food."
+        confidence: "medium"
+      - id: "markets/big-volcano-markets#a478df4b37"
+        sourceId: "markets/big-volcano-markets"
+        title: "Kingscliff Lions Beachside Markets"
+        occurrence:
+          kind: "recurring"
+          pattern: "2nd and 4th Saturday 8am - 1pm"
+          startTime: "08:00"
+        status: "scheduled"
+        timesText: "8am - 1pm (NSW time)"
+        venue:
+          name: "Jack Bayliss Park"
+          area: "Kingscliff (NSW)"
+        tags:
+          - "market"
+          - "crafts"
+          - "outdoor"
+        raw: "**Kingscliff Lions Beachside Markets**, Jack Bayliss Park. 2nd and 4th Saturday 8am -1pm. Gourmet food, produce, craft, artwork, fashion, jewellery, flowers, gifts and food stalls."
+        summary: "Twice-monthly Lions Club beachside market in Kingscliff with food, produce, craft, art and gifts."
+        confidence: "medium"
+      - id: "markets/big-volcano-markets#80c9edd2c6"
+        sourceId: "markets/big-volcano-markets"
+        title: "Salt Beach Markets"
+        occurrence:
+          kind: "recurring"
+          pattern: "3rd Saturday 8am - 2pm"
+          startTime: "08:00"
+        status: "scheduled"
+        timesText: "8am - 2pm (NSW time)"
+        venue:
+          name: "Salt Village"
+          area: "Kingscliff (NSW)"
+        tags:
+          - "market"
+          - "crafts"
+        raw: "**Salt Beach Markets** - Salt Village, Kingscliff. 3rd Saturday 8am - 2pm. Small business, designers, creators, gifts, music, food vans."
+        summary: "Monthly Saturday designers' and makers' market in Salt Village, Kingscliff."
+        confidence: "medium"
+      - id: "markets/big-volcano-markets#86de3389a8"
+        sourceId: "markets/big-volcano-markets"
+        title: "Makers & Finders Market"
+        occurrence:
+          kind: "recurring"
+          pattern: "3rd Saturday 9am - 2pm"
+          startTime: "09:00"
+        status: "scheduled"
+        timesText: "9am - 2pm (NSW time)"
+        venue:
+          name: "Knox Park"
+          area: "Murwillumbah (NSW)"
+        tags:
+          - "crafts"
+          - "market"
+        raw: "**Makers & Finders Market** - Knox Park, Murwillumbah. 3rd Saturday 9am - 2pm. Hand-made, Vintage, Design + Community."
+        summary: "Monthly handmade, vintage and design market in Knox Park, Murwillumbah."
+        confidence: "medium"
+      - id: "markets/big-volcano-markets#925d74295d"
+        sourceId: "markets/big-volcano-markets"
+        title: "Murwillumbah Farmers Markets"
+        occurrence:
+          kind: "recurring"
+          pattern: "Wednesday 7am-11am"
+          startTime: "07:00"
+        status: "scheduled"
+        timesText: "7am-11am (NSW time)"
+        venue:
+          name: "Murwillumbah Showground"
+          area: "Murwillumbah (NSW)"
+        tags:
+          - "farmers"
+          - "weekly"
+        raw: "**Murwillumbah Farmers Markets** - Murwillumbah Showground. Wednesday 7am-11am. Local produce, plastic bag free, covered market."
+        summary: "Weekly Wednesday-morning covered farmers market at Murwillumbah Showground."
+        confidence: "medium"
+      - id: "markets/big-volcano-markets#ac5fc5237f"
+        sourceId: "markets/big-volcano-markets"
+        title: "Murwillumbah Showground Market"
+        occurrence:
+          kind: "recurring"
+          pattern: "4th Sunday, (except December) 8.30am-1pm"
+          startTime: "08:30"
+        status: "scheduled"
+        timesText: "8.30am-1pm (NSW time)"
+        venue:
+          name: "Murwillumbah Showground"
+          area: "Murwillumbah (NSW)"
+        tags:
+          - "farmers"
+          - "market"
+        raw: "**Murwillumbah Showground Market** IT'S BACK. 4th Sunday, (except December) 8.30am-1pm. Farmers and Growers, Pre-loved and Collectibles, Food Trucks and Bakers, Artisan Products and Plant Lovers, Car Boot and more."
+        summary: "Monthly showground market of growers, pre-loved goods, food trucks, plants and a car boot sale; no December market, next on the fourth Sunday of January."
+        confidence: "medium"
+      - id: "markets/big-volcano-markets#b11111a0d1"
+        sourceId: "markets/big-volcano-markets"
+        title: "Lavelle Street Markets"
+        occurrence:
+          kind: "recurring"
+          pattern: "Sunday 6.30am - 12 noon"
+          startTime: "06:30"
+        status: "scheduled"
+        timesText: "6.30am - 12 noon"
+        venue:
+          name: "Lavelle Street"
+          area: "Nerang"
+        tags:
+          - "farmers"
+          - "weekly"
+          - "crafts"
+        raw: "**Lavelle Street Markets**, Nerang, QLD. Sunday 6.30am - 12 noon. Farmers produce, arts, crafts."
+        summary: "Sunday-morning produce and craft market on Lavelle Street, Nerang."
+        confidence: "medium"
+      - id: "markets/big-volcano-markets#a4743a11d3"
+        sourceId: "markets/big-volcano-markets"
+        title: "Rotary Club CCT Car Boot Sale"
+        occurrence:
+          kind: "recurring"
+          pattern: "2nd Sunday 6am - 10.00am"
+          startTime: "06:00"
+        status: "scheduled"
+        timesText: "6am - 10.00am"
+        venue:
+          name: "Stockland Shopping Centre Car Park"
+          area: "West Burleigh"
+        tags:
+          - "market"
+          - "fundraiser"
+        raw: "**Rotary Club CCT**, Stockland Shopping Centre Car Park, West Burleigh. 2nd Sunday 6am - 10.00am. 2nd hand Car Boot sale."
+        summary: "Monthly Rotary car boot sale in the Stockland Burleigh Heads car park."
+        confidence: "medium"
+      - id: "markets/big-volcano-markets#1958bce881"
+        sourceId: "markets/big-volcano-markets"
+        title: "Mudgeeraba Village Markets"
+        occurrence:
+          kind: "recurring"
+          pattern: "2nd Sunday of month, 9am-1pm"
+          startTime: "09:00"
+        status: "scheduled"
+        timesText: "9am-1pm"
+        venue:
+          name: "Mudgeeraba Memorial Hall"
+          area: "Mudgeeraba"
+        tags:
+          - "market"
+          - "community"
+        raw: "**Mudgeeraba Village Markets**, Mudgeeraba Memorial Hall. 2nd Sunday of month, 9am-1pm. Rain, hail or shine."
+        summary: "Monthly village market at Mudgeeraba Memorial Hall."
+        confidence: "medium"
+      - id: "markets/big-volcano-markets#a09e85238f"
+        sourceId: "markets/big-volcano-markets"
+        title: "Canungra Village Markets"
+        occurrence:
+          kind: "recurring"
+          pattern: "Second Sunday in month 7am -12 noon"
+          startTime: "07:00"
+        status: "scheduled"
+        timesText: "7am -12 noon"
+        venue:
+          name: "Canungra"
+          area: "Canungra"
+        tags:
+          - "market"
+          - "farmers"
+        raw: "**Canungra Village Markets**, QLD. Second Sunday in month 7am -12 noon. Fresh produce, arts, crafts, bric a brac, Car boot sales on the Grass."
+        summary: "Monthly hinterland village market in Canungra with produce, crafts and a car boot sale."
+        confidence: "medium"
+      - id: "markets/big-volcano-markets#4231bfdd85"
+        sourceId: "markets/big-volcano-markets"
+        title: "Beechmont Country Markets"
+        occurrence:
+          kind: "recurring"
+          pattern: "3rd Sunday 8am - 12 noon"
+          startTime: "08:00"
+        status: "scheduled"
+        timesText: "8am - 12 noon"
+        venue:
+          name: "Beechmont"
+          area: "Beechmont"
+        tags:
+          - "market"
+          - "crafts"
+        raw: "**Beechmont Country Markets**, QLD. 3rd Sunday 8am - 12 noon. arts, crafts, bric a brac, food, produce."
+        summary: "Monthly hinterland country market at Beechmont: crafts, bric-a-brac, food and produce."
+        confidence: "medium"
+      - id: "markets/big-volcano-markets#3d0a0e0f37"
+        sourceId: "markets/big-volcano-markets"
+        title: "Tamborine Community Country Markets"
+        occurrence:
+          kind: "recurring"
+          pattern: "3rd Sunday, 8am to 1pm"
+          startTime: "08:00"
+        status: "scheduled"
+        timesText: "8am to 1pm"
+        venue:
+          name: "Tamborine Memorial Hall grounds"
+          area: "Tamborine"
+        tags:
+          - "market"
+          - "crafts"
+          - "community"
+        raw: "**Tamborine Community Country Markets**, Tamborine Memorial Hall grounds. 3rd Sunday, 8am to 1pm. Homemade, handmade, homegrown, recycled, bric-a-brac, plants, antiques and much more."
+        summary: "Monthly community country market at Tamborine village's Memorial Hall: handmade, homegrown, plants and antiques."
+        confidence: "medium"
+      - id: "markets/big-volcano-markets#f1f9886ad9"
+        sourceId: "markets/big-volcano-markets"
+        title: "Tamborine Mountain Showground Local Produce Market"
+        occurrence:
+          kind: "recurring"
+          pattern: "Sunday 7am - 12noon"
+          startTime: "07:00"
+        status: "scheduled"
+        timesText: "7am - 12noon"
+        venue:
+          name: "Tamborine Mountain Showground"
+          area: "Tamborine Mountain"
+        tags:
+          - "farmers"
+          - "weekly"
+        raw: "**Tamborine Mountain Showground Local Produce Market**, QLD. Sunday 7am - 12noon. Local fresh fruit & vegies, preserves, plants, honey, coffee etc."
+        summary: "Weekly Sunday local-produce market at the Tamborine Mountain Showground."
+        confidence: "low"
+      - id: "markets/big-volcano-markets#80a16a391e"
+        sourceId: "markets/big-volcano-markets"
+        title: "Springbrook Mountain Markets"
+        occurrence:
+          kind: "recurring"
+          pattern: "Last Sunday of month 10am - 3pm"
+          startTime: "10:00"
+        status: "scheduled"
+        timesText: "10am - 3pm"
+        venue:
+          name: "Fudge Shop"
+          area: "Springbrook"
+        tags:
+          - "market"
+          - "crafts"
+          - "farmers"
+        raw: "**Springbrook Mountain Markets**, Fudge Shop, QLD. Last Sunday of month 10am - 3pm. arts, crafts, local artists, farmers market, food."
+        summary: "Monthly market on Springbrook mountain with local artists, crafts and farm produce."
+        confidence: "medium"
+    notes: "Page \"updated on: 1 October, 2026\". Kept only Coolangatta and Tweed Heads, Kingscliff, Murwillumbah, Nerang, Mudgeeraba, Burleigh, Springbrook, Canungra, Beechmont and Tamborine entries. Byron, Ballina, Lismore, Nimbin, Kyogle, Pottsville, Uki, Chillingham and others are skipped as out of area. Also skipped: entries duplicating catalogued sources (Emerald Lakes, Sanctuary, Palm Beach, Miami Organic = Organic GC, The Village Markets, Tamborine Mountain Country Markets, Tamborine Mountain State School Markets). Stale entries: \"Coolangatta Beachfront Fair\" (2nd Sunday, 0402 448 139) and \"Burleigh Heads Art and Craft Market\" (last Sunday) are the old Art and Craft on the Coast markets, closed on 28 Feb 2026 and replaced by The Coastal Markets, so they are not recorded. NSW entries (Tweed Heads, Kingscliff, Murwillumbah) run on NSW summer time (UTC+11); times are recorded as printed, in local wall-clock. All rows are medium confidence: this is a secondary directory."

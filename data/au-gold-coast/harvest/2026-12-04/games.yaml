@@ -1,0 +1,882 @@
+schema: "whazzon.harvest/1"
+locationId: "au-gold-coast"
+date: "2026-12-04"
+category: "games"
+harvestedAt: "2026-12-04T21:54:52Z"
+prompt:
+  name: "stage2-harvest"
+  version: "5"
+model: "claude-opus-5-5"
+observations:
+  - sourceId: "games/gold-coast-chess-club"
+    fetch:
+      ok: true
+      url: "https://www.goldcoastchessclub.com.au/events"
+      status: 200
+    events:
+      - id: "games/gold-coast-chess-club#610ad1c528"
+        sourceId: "games/gold-coast-chess-club"
+        title: "2026 Mudgeeraba Triple Crown Championship"
+        occurrence:
+          kind: "run"
+          start: "2026-10-29"
+          end: "2026-12-10"
+        status: "scheduled"
+        timesText: "Thursdays, 7:00 pm (29 Oct 2026, 7:00 pm – 10 Dec 2026, 11:00 pm)"
+        venue:
+          name: "Mudgeeraba Showgrounds"
+          address:
+            street: "115 Mudgeeraba Rd"
+            city: "Worongary"
+            postcode: "4213"
+            country: "Australia"
+        url: "https://www.goldcoastchessclub.com.au/event-details-registration/2026-mudgeeraba-triple-crown-championship"
+        tags:
+          - "chess"
+          - "fixture"
+          - "booking-required"
+        raw: "**Mudgeeraba Triple Crown Championship** / Mudgeeraba Showgrounds — 29 Oct 2026, 7:00 pm – 10 Dec 2026, 11:00 pm. Mudgeeraba Showgrounds, 115 Mudgeeraba Rd, Worongary QLD 4213.
+
+
+          Three time controls. Seven weeks. One Champion."
+        summary: "The club's seven-week Thursday-night championship played across three time controls; its final round falls on 10 December."
+        confidence: "high"
+      - id: "games/gold-coast-chess-club#15e5eb2590"
+        sourceId: "games/gold-coast-chess-club"
+        title: "Gold Coast Chess Club – The Grand Reunion 2026"
+        occurrence:
+          kind: "single"
+          date: "2026-12-17"
+          startTime: "18:30"
+          endTime: "22:30"
+        status: "scheduled"
+        venue:
+          name: "Mudgeeraba Showgrounds"
+          address:
+            street: "115 Mudgeeraba Rd"
+            city: "Worongary"
+            postcode: "4213"
+            country: "Australia"
+        url: "https://www.goldcoastchessclub.com.au/event-details-registration/gold-coast-chess-club-the-grand-reunion-2026"
+        tags:
+          - "chess"
+          - "christmas"
+          - "community"
+          - "party"
+          - "booking-required"
+        raw: "**Gold Coast Chess Club – The Grand Reunion 2026** / Mudgeeraba Showgrounds — 17 Dec 2026, 6:30 pm – 10:30 pm
+
+
+          Old friends. New rivals. Timeless games. Join us for a special evening celebrating 35 years of Gold Coast Chess Club history. Reconnect with former members, meet the next generation of players, share stories and enjoy a unique social chess arena as we bring our 2026 calendar to a close."
+        summary: "A social chess evening marking the club's 35th year: former members, current players and juniors at the boards, closing the 2026 calendar."
+        confidence: "high"
+      - id: "games/gold-coast-chess-club#481ef1bec2"
+        sourceId: "games/gold-coast-chess-club"
+        title: "Junior Club"
+        occurrence:
+          kind: "recurring"
+          pattern: "Tuesdays, 5:00-6:30 PM, in 8-week terms"
+          startTime: "17:00"
+        status: "scheduled"
+        timesText: "Tuesdays 5:00-6:30 PM"
+        venue:
+          name: "Upper Coomera Centre"
+          address:
+            street: "90 Reserve Road"
+            city: "Upper Coomera"
+            postcode: "4209"
+            country: "Australia"
+        url: "https://www.goldcoastchessclub.com.au/junior-club"
+        price:
+          free: false
+          text: "$100 per term (8 weeks of lessons). Club members get 20% discount."
+          min: 100
+          max: 100
+          currency: "AUD"
+        tags:
+          - "chess"
+          - "kids"
+          - "courses"
+          - "weekly"
+        raw: "**Junior Club** — Location: Tuesdays - Upper Coomera Centre, 90 Reserve Road. When: 5:00-6:30 PM. Who: Open to all juniors. What: A mixture of chess lectures, instruction and QJ rated games in a fun and supportive environment. Trophies awarded at the end of each term. Cost: $100 per term (8 weeks of lessons). Club members get 20% discount. No make up lessons."
+        summary: "Weekly junior chess coaching and rated games in eight-week terms; the page gives no 2027 term dates, so check before turning up over the summer holidays."
+        confidence: "medium"
+      - id: "games/gold-coast-chess-club#787222cbe4"
+        sourceId: "games/gold-coast-chess-club"
+        title: "Gold Coast Chess Club nights"
+        occurrence:
+          kind: "recurring"
+          pattern: "Tuesdays - Upper Coomera Centre; Fridays - Gold Coast Bridge Club"
+        status: "scheduled"
+        tags:
+          - "chess"
+          - "weekly"
+          - "community"
+        raw: "Tuesdays - Upper Coomera Centre, 90 Reserve Road, Upper Coomera, QLD 4209
+
+
+          Fridays - Gold Coast Bridge Club, 2883 Gold Coast Highway, Surfers Paradise, QLD 4217"
+        summary: "The club's regular playing nights, Tuesdays at Upper Coomera and Fridays at the Gold Coast Bridge Club in Surfers Paradise; the site prints no start times."
+        confidence: "medium"
+    notes: "Read with curl and a browser user-agent: it answered 200 with the Wix events list server-rendered, so the \"curl gets a 403\" hint did not hold today. /junior-club also read (200); it gives no 2027 term dates. Club nights carry no session times on the site, only the two weekday venues in the footer."
+  - sourceId: "games/chess-association-of-queensland"
+    fetch:
+      ok: true
+      url: "https://caq.org.au/"
+      status: 200
+    events: []
+    notes: "Home page \"Upcoming Tournaments\" lists only the Gold Coast Open (8-12 Jul 2026, already past, not recorded) and the 2026 Christmas Special (12-13 Dec, Grace Lutheran College, Rothwell — outside the Gold Coast radius). No Gold Coast fixture in the forward list yet; the 2027 Gold Coast Open is not announced."
+  - sourceId: "games/gardiner-chess"
+    fetch:
+      ok: true
+      url: "https://gardinerchess.com.au/events/"
+      status: 200
+    events:
+      - id: "games/gardiner-chess#bb36b410da"
+        sourceId: "games/gardiner-chess"
+        title: "Gold Coast Summer Holiday Program"
+        occurrence:
+          kind: "run"
+          start: "2026-12-14"
+          end: "2026-12-16"
+        status: "scheduled"
+        timesText: "8:30am – 4:00pm daily (Mon 14th – Wed 16th Dec)"
+        venue:
+          name: "Somerset College"
+          address:
+            street: "Somerset Drive"
+            city: "Mudgeeraba"
+            country: "Australia"
+        url: "https://portal.iclasspro.com/gardinerchess/camp-details/1145"
+        price:
+          free: false
+          text: "$70 per day, $130 for two days, or $180 for all three days"
+          min: 70
+          max: 180
+          currency: "AUD"
+        tags:
+          - "chess"
+          - "kids"
+          - "school-holidays"
+          - "booking-required"
+        raw: "**14 Dec 2026 Gold Coast Summer Holiday Program** — Somerset College (Mudgeeraba), 8:30 am - 4:00 pm
+
+
+          Students will learn new strategies, play over famous games of chess, take on challenging puzzles, and play tournament-style games. Coaching is available for all levels from beginner through to tournament player. WHEN Monday 14th December — Wednesday 16th December. COST $70 per day, $130 for two days, or $180 for all three days. Spaces are limited — register early to avoid missing out!"
+        summary: "Three-day chess holiday camp for school-age players of every level, with coaching, puzzles and tournament games; book one, two or all three days."
+        confidence: "high"
+      - id: "games/gardiner-chess#f06cf42724"
+        sourceId: "games/gardiner-chess"
+        title: "2026 Gold Coast Summer Holiday Cup"
+        occurrence:
+          kind: "single"
+          date: "2026-12-17"
+          startTime: "10:00"
+          endTime: "16:00"
+        status: "scheduled"
+        timesText: "Registration from 9:30am | Round 1 @ 10:00am | Finish @ 4:00pm"
+        venue:
+          name: "Somerset College (Gallus Classrooms Upstairs)"
+          address:
+            street: "Somerset Drive"
+            city: "Mudgeeraba"
+            country: "Australia"
+        url: "https://portal.iclasspro.com/gardinerchess/camp-details/1142"
+        price:
+          free: false
+          text: "$45 per player"
+          min: 45
+          max: 45
+          currency: "AUD"
+        tags:
+          - "chess"
+          - "kids"
+          - "school-holidays"
+          - "fixture"
+          - "booking-required"
+        raw: "**17 Dec 2026 Gold Coast Summer Holiday Cup** — Somerset College (Mudgeeraba) 10:00 am - 4:00 pm
+
+
+          The Cup days provide a great opportunity for students to put into practice what they have been learning at the holiday programs, or for new students to come along and just enjoy a tournament experience! Students will play a minimum of 7 rounds across the day. Important: No entries on the day. Registration closes on Wednesday 16th December."
+        summary: "One-day junior chess tournament of at least seven rounds, rounding off the holiday programme; entries close 16 December, none on the day."
+        confidence: "high"
+    notes: "Also read /events/full-events-list/ (200); it runs only to 18 Dec 2026, with no January 2027 programme published yet. Brisbane South/North programmes and the Brisbane South Christmas Cup skipped as outside the area. Register links go to the iClassPro portal (camp-details/1145 for the Gold Coast programme, 1142 for the Gold Coast Cup)."
+  - sourceId: "games/gold-coast-board-games-club"
+    fetch:
+      ok: true
+      url: "https://www.meetup.com/gold-coast-board-games-club/events/"
+      status: 200
+    events:
+      - id: "games/gold-coast-board-games-club#a267c54cc5"
+        sourceId: "games/gold-coast-board-games-club"
+        title: "Saturday Board Games Night at The Old Post Office, Mudgeeraba"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+          startTime: "18:00"
+          endTime: "22:00"
+        status: "scheduled"
+        venue:
+          name: "Mudgeeraba Old Post Office"
+          address:
+            street: "57 Railway St"
+            city: "Mudgeeraba"
+            postcode: "4213"
+            country: "Australia"
+        url: "https://www.meetup.com/gold-coast-board-games-club/events/317308394/"
+        image: "https://secure.meetupstatic.com/photos/event/8/3/3/8/highres_250713592.jpeg"
+        price:
+          free: false
+          text: "Cost: $2.00"
+          min: 2
+          max: 2
+          currency: "AUD"
+        tags:
+          - "board-games"
+          - "community"
+          - "drop-in"
+        raw: "**Saturday Board Games Night at The Old Post Office, Mudgeeraba** — 6:00 PM to 10:00 PM. Mudgeeraba Old Post Office, 57 Railway St, Mudgeeraba.
+
+
+          Come meet new people and play board games!! Bring your favourite board games and teach us how to play them, or jump into a game with other people and learn how to play their favourite games. Cost: $2.00. Venue: Free parking behind the building, Toilets, Kitchenette, Air-conditioning. Food & Drink: Feel free to bring drinks and snacks."
+        summary: "Fortnightly Saturday board-games night in Mudgeeraba's old post office: bring a game to teach or join someone else's table, $2 entry."
+        confidence: "high"
+      - id: "games/gold-coast-board-games-club#89f78bde7e"
+        sourceId: "games/gold-coast-board-games-club"
+        title: "Saturday Board Games Night at The Old Post Office, Mudgeeraba"
+        occurrence:
+          kind: "single"
+          date: "2026-12-19"
+          startTime: "18:00"
+          endTime: "22:00"
+        status: "scheduled"
+        venue:
+          name: "Mudgeeraba Old Post Office"
+          address:
+            street: "57 Railway St"
+            city: "Mudgeeraba"
+            postcode: "4213"
+            country: "Australia"
+        url: "https://www.meetup.com/gold-coast-board-games-club/events/317510590/"
+        image: "https://secure.meetupstatic.com/photos/event/8/3/3/8/highres_250713592.jpeg"
+        price:
+          free: false
+          text: "Cost: $2.00"
+          min: 2
+          max: 2
+          currency: "AUD"
+        tags:
+          - "board-games"
+          - "community"
+          - "drop-in"
+        raw: "**Saturday Board Games Night at The Old Post Office, Mudgeeraba** — 6:00 PM to 10:00 PM. Mudgeeraba Old Post Office, 57 Railway St, Mudgeeraba.
+
+
+          Come meet new people and play board games!! Bring your favourite board games and teach us how to play them, or jump into a game with other people and learn how to play their favourite games. Cost: $2.00. Venue: Free parking behind the building, Toilets, Kitchenette, Air-conditioning. Food & Drink: Feel free to bring drinks and snacks."
+        summary: "Fortnightly Saturday board-games night in Mudgeeraba's old post office: bring a game to teach or join someone else's table, $2 entry."
+        confidence: "high"
+      - id: "games/gold-coast-board-games-club#2b3435750e"
+        sourceId: "games/gold-coast-board-games-club"
+        title: "Saturday Board Games Night at The Old Post Office, Mudgeeraba"
+        occurrence:
+          kind: "single"
+          date: "2027-01-02"
+          startTime: "18:00"
+          endTime: "22:00"
+        status: "scheduled"
+        venue:
+          name: "Mudgeeraba Old Post Office"
+          address:
+            street: "57 Railway St"
+            city: "Mudgeeraba"
+            postcode: "4213"
+            country: "Australia"
+        url: "https://www.meetup.com/gold-coast-board-games-club/events/317696677/"
+        image: "https://secure.meetupstatic.com/photos/event/8/3/3/8/highres_250713592.jpeg"
+        price:
+          free: false
+          text: "Cost: $2.00"
+          min: 2
+          max: 2
+          currency: "AUD"
+        tags:
+          - "board-games"
+          - "community"
+          - "drop-in"
+        raw: "**Saturday Board Games Night at The Old Post Office, Mudgeeraba** — 6:00 PM to 10:00 PM. Mudgeeraba Old Post Office, 57 Railway St, Mudgeeraba.
+
+
+          Come meet new people and play board games!! Bring your favourite board games and teach us how to play them, or jump into a game with other people and learn how to play their favourite games. Cost: $2.00. Venue: Free parking behind the building, Toilets, Kitchenette, Air-conditioning. Food & Drink: Feel free to bring drinks and snacks."
+        summary: "Fortnightly Saturday board-games night in Mudgeeraba's old post office: bring a game to teach or join someone else's table, $2 entry."
+        confidence: "high"
+    notes: "Read with curl and a browser user-agent; dates from the embedded __NEXT_DATA__ Apollo state. Three upcoming dates are published (5 Dec, 19 Dec, 2 Jan), each recorded as its own single since Meetup lists them as separate events with their own pages; past events back to July skipped. Venue in the data is \"Mudgeeraba Old Post Office, 57 Railway St\" (the hint says 57A)."
+  - sourceId: "games/gold-coast-board-games-meetup"
+    fetch:
+      ok: true
+      url: "https://www.meetup.com/gold-coast-board-games-meetup/events/"
+      status: 200
+    events:
+      - id: "games/gold-coast-board-games-meetup#e186d723bc"
+        sourceId: "games/gold-coast-board-games-meetup"
+        title: "Saturday Afternoon Board Games"
+        occurrence:
+          kind: "single"
+          date: "2026-12-12"
+          startTime: "12:30"
+          endTime: "15:30"
+        status: "scheduled"
+        venue:
+          name: "Robina Library"
+          address:
+            street: "Robina Town Centre Drive"
+            city: "Robina"
+            postcode: "4230"
+            country: "Australia"
+        url: "https://www.meetup.com/gold-coast-board-games-meetup/events/317436149/"
+        image: "https://secure.meetupstatic.com/photos/event/c/d/b/a/highres_531952666.jpeg"
+        price:
+          free: false
+          text: "Gold coin or PayID donations are appreciated"
+        ageRestriction: "18+"
+        tags:
+          - "board-games"
+          - "community"
+          - "18-plus"
+        raw: "**Saturday Afternoon Board Games** — 12:30 PM to 3:30 PM, Robina Library.
+
+
+          Enjoy board games and card games while getting to meet new people and make friends. 18+ only. Cost: Gold coin or PayID donations are appreciated and help towards Meetup costs. What to bring: Any board games or card games you would like to play."
+        summary: "Adults-only afternoon of board and card games at Robina Library, run fortnightly by a social Meetup group; gold-coin donation."
+        confidence: "high"
+    notes: "Read with curl and a browser user-agent; embedded event data. Only one upcoming date published (Sat 12 Dec 2026); the rest are past. The venue IS in the page data: Robina Library, Robina Town Centre Drive, Robina — the hint saying it is not can be updated."
+  - sourceId: "games/gold-coast-bridge-club"
+    fetch:
+      ok: true
+      url: "https://www.goldcoastbridgeclub.com/regular-sessions-"
+      status: 200
+    events:
+      - id: "games/gold-coast-bridge-club#a28c53e4b6"
+        sourceId: "games/gold-coast-bridge-club"
+        title: "Duplicate bridge sessions"
+        occurrence:
+          kind: "recurring"
+          pattern: "Regular sessions are held daily from Monday to Saturday and Thursday night"
+        status: "scheduled"
+        timesText: "Mon 12:20pm-4:00pm (open & under 50 MPs); Tue 10:20am-2:00pm (open & under 200 MPs); Wed 12:20pm-4:00pm; Thu 9:20am-1:00pm (open & under 75 MPs); Thu 6:45pm-9:45pm; Fri 12:20pm-4:00pm; Sat 12:20pm-4:00pm (open & under 100 MPs)"
+        url: "https://www.goldcoastbridgeclub.com/regular-sessions-"
+        price:
+          free: false
+          text: "Member: $9 if MyABF bridge credits or $12 by EFTPOS. Visitor: $12, except Thursday night, when visitors pay members price. Youth players (25 and under): full-time students free, others half price."
+          min: 9
+          max: 12
+          currency: "AUD"
+        tags:
+          - "bridge"
+          - "weekly"
+          - "drop-in"
+        raw: "**Regular Sessions (including Table Fees)** — All our sessions are open to all players, unless otherwise stated.
+
+
+          Monday 12:20pm - 4:00pm Open and Under 50 MPs. Tuesday 10:20am - 2:00pm Two divisions - open & under 200 MPs. Wednesday 12:20pm - 4:00pm Open. Thursday 9:20am - 1:00pm Two divisions - open and under 75 MPs; 6:45pm-9:45pm Open. The ONLY evening bridge session at the Gold Coast. Friday 12:20pm - 4:00pm Open. Saturday 12:20pm - 4:00pm Two divisions - open & under 100 MPs.
+
+
+          Table Fees Member: $9 if MyABF bridge credits or $12 by EFTPOS. Visitor: $12. The club is cash-free."
+        summary: "Duplicate bridge every day Monday to Saturday, with graded divisions for newer players; visitors welcome at $12 a table."
+        confidence: "high"
+      - id: "games/gold-coast-bridge-club#4cde85d583"
+        sourceId: "games/gold-coast-bridge-club"
+        title: "Thursday night bridge"
+        occurrence:
+          kind: "recurring"
+          pattern: "Thursday 6:45pm-9:45pm"
+          startTime: "18:45"
+        status: "scheduled"
+        url: "https://www.goldcoastbridgeclub.com/regular-sessions-"
+        price:
+          free: false
+          text: "Visitors pay members price on Thursday night ($9 with MyABF credits or $12 by EFTPOS)"
+          min: 9
+          max: 12
+          currency: "AUD"
+        tags:
+          - "bridge"
+          - "weekly"
+          - "drop-in"
+        raw: "Thursday 6:45pm-9:45pm Open. **The ONLY evening bridge session at the Gold Coast.** ... except Thursday night, when visitors pay members price."
+        summary: "The Gold Coast's only evening bridge session, an open duplicate game on Thursdays at which visitors pay the members' rate."
+        confidence: "high"
+    notes: "Home page and /events-requiring-registration- also read (200). The latter carries no dated events itself; it points to the MyABF calendar (https://www.myabf.com.au/events/) for registration events — a candidate `booking` route. /calendar is client-side and was not read. The Gold Coast New Year's Teams Congress (3 Jan 2027, at this club) was found through the Queensland Bridge Association and is recorded there. The /events-requiring-registration- fetch took about ten minutes to answer; the host is slow."
+  - sourceId: "games/surfers-paradise-bridge-club"
+    fetch:
+      ok: true
+      url: "https://www.surfbdge.com/"
+      status: 200
+    events:
+      - id: "games/surfers-paradise-bridge-club#f6e369c2b3"
+        sourceId: "games/surfers-paradise-bridge-club"
+        title: "Duplicate bridge sessions"
+        occurrence:
+          kind: "recurring"
+          pattern: "duplicate sessions six days a week"
+        status: "scheduled"
+        price:
+          free: false
+          text: "Members' table fees as low as $8.00 per session. Visitors pay $10.00 a session. Refreshments and tea/coffee included."
+          min: 8
+          max: 10
+          currency: "AUD"
+        tags:
+          - "bridge"
+          - "weekly"
+          - "drop-in"
+        raw: "Enjoy a game of bridge in a friendly, social atmosphere. The club offers duplicate sessions six days a week for the experienced players or introductory sessions and supervised sessions for those wanting to learn the game. We welcome new members and visitors. ... Members' table fees as low as $8.00 per session. Visitors pay $10.00 a session."
+        summary: "Duplicate bridge six days a week at one of Queensland's largest clubs, with restricted sections for less experienced players; visitors $10."
+        confidence: "high"
+      - id: "games/surfers-paradise-bridge-club#e56287a7fe"
+        sourceId: "games/surfers-paradise-bridge-club"
+        title: "Supervised session"
+        occurrence:
+          kind: "recurring"
+          pattern: "EVERY FRIDAY 9.00 am -11.30 am"
+          startTime: "09:00"
+        status: "scheduled"
+        tags:
+          - "bridge"
+          - "beginners"
+          - "weekly"
+        raw: "SUPERVISED SESSION: A supervised session will be conducted EVERY FRIDAY 9.00 am -11.30 am. This will include a mini lesson and guidance with bidding and play to help build confidence and skills. No partner needed."
+        summary: "A Friday-morning learners' game with a mini lesson and help on bidding and play; no partner needed."
+        confidence: "high"
+      - id: "games/surfers-paradise-bridge-club#b4889581f8"
+        sourceId: "games/surfers-paradise-bridge-club"
+        title: "Red Point X-Imp Pairs (2)"
+        occurrence:
+          kind: "single"
+          date: "2026-12-09"
+        status: "scheduled"
+        tags:
+          - "bridge"
+          - "fixture"
+        raw: "9-Dec-26 Red Point X-Imp Pairs (2)"
+        summary: "Second heat of the club's red-masterpoint cross-IMP pairs."
+        confidence: "high"
+      - id: "games/surfers-paradise-bridge-club#99dea259e5"
+        sourceId: "games/surfers-paradise-bridge-club"
+        title: "Club Christmas Party"
+        occurrence:
+          kind: "single"
+          date: "2026-12-12"
+        status: "scheduled"
+        tags:
+          - "bridge"
+          - "christmas"
+          - "party"
+        raw: "12-Dec-26 Club Christmas Party"
+        summary: "The bridge club's Christmas party."
+        confidence: "high"
+      - id: "games/surfers-paradise-bridge-club#8f18fe0b7d"
+        sourceId: "games/surfers-paradise-bridge-club"
+        title: "Red Point Eclectic (1)"
+        occurrence:
+          kind: "single"
+          date: "2027-01-08"
+        status: "scheduled"
+        tags:
+          - "bridge"
+          - "fixture"
+        raw: "8-Jan-27 Red Point Eclectic (1)"
+        summary: "First session of the club's red-masterpoint eclectic competition."
+        confidence: "high"
+      - id: "games/surfers-paradise-bridge-club#581052605e"
+        sourceId: "games/surfers-paradise-bridge-club"
+        title: "Red Point Eclectic (2)"
+        occurrence:
+          kind: "single"
+          date: "2027-01-15"
+        status: "scheduled"
+        tags:
+          - "bridge"
+          - "fixture"
+        raw: "15-Jan-27 Red Point Eclectic (2)"
+        summary: "Second session of the red-masterpoint eclectic."
+        confidence: "high"
+      - id: "games/surfers-paradise-bridge-club#5fa79b2c5f"
+        sourceId: "games/surfers-paradise-bridge-club"
+        title: "GNOT SPBC heats"
+        occurrence:
+          kind: "run"
+          start: "2027-01-11"
+          end: "2027-01-25"
+        status: "scheduled"
+        timesText: "Jan 11, 18 & 25"
+        tags:
+          - "bridge"
+          - "fixture"
+        raw: "SPBC GNOT: GNOTS - Jan 11,18 & 25 See Notice Board for Entry Details
+
+
+          11-Jan-27 GNOT SPBC Day 1 ... 18-Jan-27 GNOT SPBC Day 2"
+        summary: "The club's three-day heat of the national Grand National Open Teams (GNOT); entry details on the club notice board."
+        confidence: "high"
+    notes: "Home page \"COMING EVENTS\" and \"BREAKING NEWS\" read. Closures on 25 and 26 Dec 2026 and 1 Jan 2027 are noted on the page and not recorded as events. No start times are printed for the dated events. The Sessions page is mentioned but not linked in the server HTML, so session times were not read."
+  - sourceId: "games/broadwater-bridge-club"
+    fetch:
+      ok: false
+      url: "https://broadwater.bridgeaustralia.org/"
+      status: 403
+      error: "403 Forbidden (Cloudflare) to both curl with a browser user-agent and WebFetch"
+    events: []
+    notes: "Still behind Cloudflare, as when catalogued. No alternative listing for this club was found; its dated events, if any, may appear in the MyABF calendar (https://www.myabf.com.au/events/) or the Queensland Bridge Association \"Coming Events\" list."
+  - sourceId: "games/helensvale-bridge-club"
+    fetch:
+      ok: false
+      url: "https://helensvale.bridgeaustralia.org/"
+      status: 403
+      error: "403 Forbidden (Cloudflare) to both curl with a browser user-agent and WebFetch"
+    events: []
+    notes: "Still behind Cloudflare, as when catalogued. No alternative listing for this club was found; its dated events, if any, may appear in the MyABF calendar (https://www.myabf.com.au/events/) or the Queensland Bridge Association \"Coming Events\" list."
+  - sourceId: "games/mudgeeraba-bridge-club"
+    fetch:
+      ok: false
+      url: "https://mudgeeraba.bridgeaustralia.org/"
+      status: 403
+      error: "403 Forbidden (Cloudflare) to both curl with a browser user-agent and WebFetch"
+    events: []
+    notes: "Still behind Cloudflare, as when catalogued. No alternative listing for this club was found; its dated events, if any, may appear in the MyABF calendar (https://www.myabf.com.au/events/) or the Queensland Bridge Association \"Coming Events\" list."
+  - sourceId: "games/sanctuary-cove-bridge-club"
+    fetch:
+      ok: false
+      url: "https://sanctuarycove.bridgeaustralia.org/"
+      status: 403
+      error: "403 Forbidden (Cloudflare) to both curl with a browser user-agent and WebFetch"
+    events: []
+    notes: "Still behind Cloudflare, as when catalogued. No alternative listing for this club was found; its dated events, if any, may appear in the MyABF calendar (https://www.myabf.com.au/events/) or the Queensland Bridge Association \"Coming Events\" list."
+  - sourceId: "games/tamborine-mountain-bridge-club"
+    fetch:
+      ok: false
+      url: "https://tamborine.bridgeaustralia.org/"
+      status: 403
+      error: "403 Forbidden (Cloudflare) to both curl with a browser user-agent and WebFetch"
+    events: []
+    notes: "Still behind Cloudflare, as when catalogued. No alternative listing for this club was found; its dated events, if any, may appear in the MyABF calendar (https://www.myabf.com.au/events/) or the Queensland Bridge Association \"Coming Events\" list."
+  - sourceId: "games/queensland-bridge-association"
+    fetch:
+      ok: true
+      url: "https://qldbridge.com.au/"
+      status: 200
+    events:
+      - id: "games/queensland-bridge-association#7158e990cc"
+        sourceId: "games/queensland-bridge-association"
+        title: "Gold Coast New Year's Teams Congress"
+        subcategory: "Gold Coast Teams"
+        occurrence:
+          kind: "single"
+          date: "2027-01-03"
+          startTime: "09:30"
+        status: "scheduled"
+        timesText: "9:00 for 9:30 start. QLD Time"
+        venue:
+          sourceId: "games/gold-coast-bridge-club"
+        url: "https://qldbridge.com.au/wp-content/uploads/2026/06/GCBC-Jan-3-Flyer.pdf"
+        price:
+          free: false
+          text: "$30.00 per player or $120.00 per team of 4, 5 or 6 Players. Enter and pay on MyABF"
+          min: 30
+          max: 120
+          currency: "AUD"
+        tags:
+          - "bridge"
+          - "new-year"
+          - "fixture"
+          - "booking-required"
+        raw: "**Jan 3 2027 Gold Coast Teams** [Entry form]
+
+
+          Gold Coast New Year's Teams Congress, Sunday, January 3, 2027, 9:00 for 9:30 start. Venue: Gold Coast Bridge Club, 2883 Gold Coast Highway, Surfers Paradise. Entry: $30.00 per player or $120.00 per team of 4, 5 or 6 Players. Enter and pay on MyABF. Closing Date: Thursday, December 31, 2026. Format: Swiss Teams, 2 sessions, scored via IMPs and converted to VP. Maximum of 32 teams."
+        summary: "A one-day Swiss teams congress to open the bridge year, with prize money and drinks at the close; entries via MyABF by 31 December."
+        confidence: "high"
+    notes: "Home page \"Upcoming Events\" read; only the Gold Coast Teams (3 Jan 2027) is inside the radius — Redland, Sunshine Coast, QBA Christmas Pairs, QCBC, Northern Suburbs and Toowoomba events skipped. The entry-form PDF linked from the listing was read for the title, time and price. The 2027 calendar PDF was not read."
+  - sourceId: "games/good-games-robina"
+    fetch:
+      ok: true
+      url: "https://events.goodgames.com.au/events/"
+      status: 200
+    events:
+      - id: "games/good-games-robina#77a287f47b"
+        sourceId: "games/good-games-robina"
+        title: "Gundam – Constructed – Saturday Gundam Tournaments"
+        occurrence:
+          kind: "recurring"
+          pattern: "Saturday Gundam Tournaments"
+          start: "2026-12-05"
+          startTime: "14:00"
+        status: "scheduled"
+        timesText: "2:00 PM - 5:00 PM"
+        url: "https://events.goodgames.com.au/event/gundam-constructed-saturday-gundam-tournaments/2026-12-05/"
+        price:
+          free: false
+          text: "$15"
+          min: 15
+          max: 15
+          currency: "AUD"
+        tags:
+          - "trading-cards"
+          - "fixture"
+        raw: "**Gundam – Constructed – Saturday Gundam Tournaments** — Good Games Robina, Shop 5059 Robina Town Centre. 5th December @ 2:00 PM - 5:00 PM AEST. $15"
+        summary: "Saturday-afternoon constructed tournament for the Gundam card game at the Robina Good Games store."
+        confidence: "medium"
+      - id: "games/good-games-robina#94a37b641f"
+        sourceId: "games/good-games-robina"
+        title: "Magic The Gathering – Commander – Saturday Night Commander"
+        occurrence:
+          kind: "recurring"
+          pattern: "Saturday Night Commander"
+          start: "2026-12-05"
+          startTime: "17:00"
+        status: "scheduled"
+        timesText: "5:00 PM - 10:00 PM"
+        url: "https://events.goodgames.com.au/event/magic-the-gathering-commander-saturday-night-commander/2026-12-05/"
+        tags:
+          - "trading-cards"
+          - "drop-in"
+        raw: "**Magic The Gathering – Commander – Saturday Night Commander** — Good Games Robina, Shop 5059 Robina Town Centre. Dec 5, 5:00 PM - 10:00 PM."
+        summary: "Saturday-evening casual Magic: The Gathering Commander games at Good Games Robina."
+        confidence: "medium"
+      - id: "games/good-games-robina#6de27220fa"
+        sourceId: "games/good-games-robina"
+        title: "Pokemon – Sunday Play Session"
+        occurrence:
+          kind: "recurring"
+          pattern: "Sunday Play Session"
+          start: "2026-12-06"
+          startTime: "11:00"
+        status: "scheduled"
+        timesText: "11:00 AM - 2:00 PM"
+        url: "https://events.goodgames.com.au/event/pokemon-sunday-play-session/2026-12-06/"
+        image: "https://events.goodgames.com.au/wp-content/uploads/2025/01/Pokemon_Trading_Card_Game_logo.svg.png"
+        tags:
+          - "trading-cards"
+          - "family"
+          - "drop-in"
+        raw: "**Pokemon – Sunday Play Session** — Good Games Robina, Shop 5059 Robina Town Centre. Dec 6, 11:00 AM - 2:00 PM."
+        summary: "Sunday-morning Pokémon Trading Card Game play session at Good Games Robina."
+        confidence: "medium"
+    notes: "curl cannot reach events.goodgames.com.au (HTTP/2 stream error, and --http1.1 failed too); WebFetch read /events/ and /events/page/2/. The calendar shows only a few days ahead (24 events across all stores), so only three Robina events were listed: Sat 5 and Sun 6 Dec. Their titles name a weekday, so they are written as recurring from the listed date, unverified as weekly (confidence medium). No events for \"Good Games Gold Coast\". The Tribe API (/wp-json/tribe/events/v1/events) answers JSON via WebFetch but is too large to read whole; with a store filter it could be a useful `api` route if confirmed."
+  - sourceId: "games/supanova-gold-coast"
+    fetch:
+      ok: true
+      url: "https://www.supanova.com.au/events/gold-coast-2027/event-home/"
+      status: 200
+    events:
+      - id: "games/supanova-gold-coast#767f8bb625"
+        sourceId: "games/supanova-gold-coast"
+        title: "Supanova Comic Con & Gaming – Gold Coast 2027"
+        occurrence:
+          kind: "run"
+          start: "2027-04-10"
+          end: "2027-04-11"
+        status: "scheduled"
+        timesText: "Sat: 10am-6pm Sun: 10am-6pm"
+        venue:
+          name: "Gold Coast Convention & Exhibition Centre"
+          address:
+            street: "Gold Coast Hwy"
+            city: "Broadbeach"
+            postcode: "4218"
+            country: "Australia"
+        url: "https://www.supanova.com.au/events/gold-coast-2027/event-home/"
+        tags:
+          - "festival"
+          - "multi-day"
+          - "sci-fi"
+          - "booking-required"
+        raw: "**Supanova 2027 - Gold Coast** — WHEN AND WHERE! 10-11 April, 2027. Sat: 10am-6pm Sun: 10am-6pm. Gold Coast Convention & Exhibition Centre, Gold Coast Hwy, Broadbeach QLD 4218. Gold Coast & Melbourne Tickets on sale NOW!"
+        summary: "Two-day pop-culture and gaming convention with celebrity guests, cosplay and gaming at the Broadbeach convention centre; tickets on sale."
+        confidence: "high"
+    notes: "/events/ read first (200), then the Gold Coast 2027 event home for times. Ticket prices are on /ticket-info/, not read."
+  - sourceId: "games/meetup-gold-coast-games"
+    fetch:
+      ok: true
+      url: "https://www.meetup.com/en-AU/find/?location=au--gold-coast&source=EVENTS&keywords=board%20games"
+      status: 200
+    events:
+      - id: "games/meetup-gold-coast-games#dcaf5f2e3a"
+        sourceId: "games/meetup-gold-coast-games"
+        title: "Social Fun: let's play Board Games at Broadbeach Library!!"
+        occurrence:
+          kind: "single"
+          date: "2026-12-12"
+          startTime: "12:30"
+        status: "scheduled"
+        venue:
+          name: "Broadbeach Library Meeting Room"
+          address:
+            street: "61 Sunshine Boulevard"
+            city: "Mermaid Waters"
+            country: "Australia"
+        url: "https://www.meetup.com/gold-coast-active-and-social-meetup-group/events/317571240/"
+        image: "https://secure.meetupstatic.com/photos/event/7/8/a/e/highres_531990894.jpeg"
+        tags:
+          - "board-games"
+          - "community"
+        raw: "**Social Fun: let’s play Board Games at Broadbeach Library!!** — Sat 12 Dec 2026, 12:30 PM. Broadbeach Library Meeting Room, 61 Sunshine Boulevard. Gold Coast Active and Social Meetup Group."
+        summary: "A social group's afternoon of board games in the Broadbeach Library meeting room."
+        confidence: "high"
+      - id: "games/meetup-gold-coast-games#1614a19888"
+        sourceId: "games/meetup-gold-coast-games"
+        title: "Saturday Board Games Night at The Old Post Office, Mudgeeraba"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+          startTime: "18:00"
+          endTime: "22:00"
+        status: "scheduled"
+        venue:
+          sourceId: "games/gold-coast-board-games-club"
+        url: "https://www.meetup.com/gold-coast-board-games-club/events/317308394/"
+        image: "https://secure.meetupstatic.com/photos/event/8/3/3/8/highres_250713592.jpeg"
+        price:
+          free: false
+          text: "Cost: $2.00"
+          min: 2
+          max: 2
+          currency: "AUD"
+        tags:
+          - "board-games"
+          - "community"
+          - "drop-in"
+        raw: "**Saturday Board Games Night at The Old Post Office, Mudgeeraba** — 6:00 PM to 10:00 PM. Mudgeeraba Old Post Office, 57 Railway St, Mudgeeraba.
+
+
+          Come meet new people and play board games!! Bring your favourite board games and teach us how to play them, or jump into a game with other people and learn how to play their favourite games. Cost: $2.00. Venue: Free parking behind the building, Toilets, Kitchenette, Air-conditioning. Food & Drink: Feel free to bring drinks and snacks."
+        summary: "Fortnightly Saturday board-games night in Mudgeeraba's old post office: bring a game to teach or join someone else's table, $2 entry."
+        confidence: "high"
+      - id: "games/meetup-gold-coast-games#3a3fbb3acf"
+        sourceId: "games/meetup-gold-coast-games"
+        title: "Saturday Board Games Night at The Old Post Office, Mudgeeraba"
+        occurrence:
+          kind: "single"
+          date: "2026-12-19"
+          startTime: "18:00"
+          endTime: "22:00"
+        status: "scheduled"
+        venue:
+          sourceId: "games/gold-coast-board-games-club"
+        url: "https://www.meetup.com/gold-coast-board-games-club/events/317510590/"
+        image: "https://secure.meetupstatic.com/photos/event/8/3/3/8/highres_250713592.jpeg"
+        price:
+          free: false
+          text: "Cost: $2.00"
+          min: 2
+          max: 2
+          currency: "AUD"
+        tags:
+          - "board-games"
+          - "community"
+          - "drop-in"
+        raw: "**Saturday Board Games Night at The Old Post Office, Mudgeeraba** — 6:00 PM to 10:00 PM. Mudgeeraba Old Post Office, 57 Railway St, Mudgeeraba.
+
+
+          Come meet new people and play board games!! Bring your favourite board games and teach us how to play them, or jump into a game with other people and learn how to play their favourite games. Cost: $2.00. Venue: Free parking behind the building, Toilets, Kitchenette, Air-conditioning. Food & Drink: Feel free to bring drinks and snacks."
+        summary: "Fortnightly Saturday board-games night in Mudgeeraba's old post office: bring a game to teach or join someone else's table, $2 entry."
+        confidence: "high"
+      - id: "games/meetup-gold-coast-games#83f2abf515"
+        sourceId: "games/meetup-gold-coast-games"
+        title: "Saturday Board Games Night at The Old Post Office, Mudgeeraba"
+        occurrence:
+          kind: "single"
+          date: "2027-01-02"
+          startTime: "18:00"
+          endTime: "22:00"
+        status: "scheduled"
+        venue:
+          sourceId: "games/gold-coast-board-games-club"
+        url: "https://www.meetup.com/gold-coast-board-games-club/events/317696677/"
+        image: "https://secure.meetupstatic.com/photos/event/8/3/3/8/highres_250713592.jpeg"
+        price:
+          free: false
+          text: "Cost: $2.00"
+          min: 2
+          max: 2
+          currency: "AUD"
+        tags:
+          - "board-games"
+          - "community"
+          - "drop-in"
+        raw: "**Saturday Board Games Night at The Old Post Office, Mudgeeraba** — 6:00 PM to 10:00 PM. Mudgeeraba Old Post Office, 57 Railway St, Mudgeeraba.
+
+
+          Come meet new people and play board games!! Bring your favourite board games and teach us how to play them, or jump into a game with other people and learn how to play their favourite games. Cost: $2.00. Venue: Free parking behind the building, Toilets, Kitchenette, Air-conditioning. Food & Drink: Feel free to bring drinks and snacks."
+        summary: "Fortnightly Saturday board-games night in Mudgeeraba's old post office: bring a game to teach or join someone else's table, $2 entry."
+        confidence: "high"
+      - id: "games/meetup-gold-coast-games#71d55ac348"
+        sourceId: "games/meetup-gold-coast-games"
+        title: "Saturday Afternoon Board Games"
+        occurrence:
+          kind: "single"
+          date: "2026-12-12"
+          startTime: "12:30"
+          endTime: "15:30"
+        status: "scheduled"
+        venue:
+          sourceId: "games/gold-coast-board-games-meetup"
+        url: "https://www.meetup.com/gold-coast-board-games-meetup/events/317436149/"
+        image: "https://secure.meetupstatic.com/photos/event/c/d/b/a/highres_531952666.jpeg"
+        ageRestriction: "18+"
+        tags:
+          - "board-games"
+          - "community"
+          - "18-plus"
+        raw: "**Saturday Afternoon Board Games** — Sat 12 Dec 2026, 12:30 PM, Robina Library. Gold Coast Board Games Meetup."
+        summary: "Adults-only afternoon of board and card games at Robina Library; gold-coin donation."
+        confidence: "high"
+      - id: "games/meetup-gold-coast-games#c542279a50"
+        sourceId: "games/meetup-gold-coast-games"
+        title: "Gold Coast Christmas Eve Game Show | $3,000 in Prizes!"
+        occurrence:
+          kind: "single"
+          date: "2026-12-24"
+          startTime: "18:00"
+        status: "scheduled"
+        venue:
+          sourceId: "nightlife/the-cavill-hotel"
+        url: "https://www.meetup.com/gold-coast-laughter-meetup-group/events/317394018/"
+        image: "https://secure.meetupstatic.com/photos/event/2/2/7/3/highres_537308819.jpeg"
+        tags:
+          - "christmas"
+          - "quiz"
+          - "party"
+        raw: "**Gold Coast Christmas Eve Game Show | $3,000 in Prizes!** — Thu 24 Dec 2026, 6:00 PM. The Cavill Hotel, 46 Cavill Ave, Surfers Paradise QLD 4217."
+        summary: "A Christmas Eve game show at the Cavill Hotel in Surfers Paradise with $3,000 in prizes."
+        confidence: "high"
+      - id: "games/meetup-gold-coast-games#7cd40b31ec"
+        sourceId: "games/meetup-gold-coast-games"
+        title: "Wednesday Night Quizzame Trivia at Mermaid Beach Tavern"
+        occurrence:
+          kind: "recurring"
+          pattern: "Wednesday Night"
+          start: "2026-12-09"
+          startTime: "18:45"
+        status: "scheduled"
+        venue:
+          name: "Mermaid Beach Tavern"
+          address:
+            street: "2500 Gold Coast Hwy"
+            city: "Mermaid Beach"
+            country: "Australia"
+        url: "https://www.meetup.com/tribe-social/events/317649426/"
+        image: "https://secure.meetupstatic.com/photos/event/2/4/0/a/highres_525069226.jpeg"
+        tags:
+          - "quiz"
+          - "weekly"
+        raw: "**Wednesday Night Quizzame Trivia at Mermaid Beach Tavern** — 6:45 PM, Mermaid Beach Tavern, 2500 Gold Coast Hway. Listed for 9, 16, 23, 30 Dec 2026 and 6 Jan 2027."
+        summary: "A social group's team table at the weekly Wednesday trivia night at Mermaid Beach Tavern."
+        confidence: "high"
+    notes: "Read with curl; events from the embedded Apollo state. Kept the board-game events (the two board-game groups' dates, with venue.sourceId per the hint) plus a weekly trivia night and a Christmas Eve game show. Skipped loose matches that are not games (dinners, walks, golf, lawn bowls, Toastmasters, a Christmas Carol theatre trip)."
+  - sourceId: "games/eventbrite-gold-coast-board-games"
+    fetch:
+      ok: true
+      url: "https://www.eventbrite.com.au/d/australia--gold-coast/board-games/"
+      status: 200
+    events: []
+    notes: "First page of results (JSON-LD) read: every event was outside the radius — Brisbane (Fortitude Valley, East Brisbane, Woolloongabba, Jindalee), Capalaba, Ipswich, Toowoomba (Sadliers Crossing) and Caloundra. Nothing recorded."

@@ -1,0 +1,780 @@
+schema: "whazzon.harvest/1"
+locationId: "au-gold-coast"
+date: "2026-12-04"
+category: "surf"
+harvestedAt: "2026-12-04T21:54:23Z"
+prompt:
+  name: "stage2-harvest"
+  version: "5"
+model: "claude-opus-5-5"
+observations:
+  - sourceId: "surf/wsl-gold-coast-pro"
+    fetch:
+      ok: true
+      url: "https://www.worldsurfleague.com/events/2027/ct?all=1"
+      status: 200
+    events:
+      - id: "surf/wsl-gold-coast-pro#ec0c9c6035"
+        sourceId: "surf/wsl-gold-coast-pro"
+        title: "Bonsoy Gold Coast Pro"
+        subcategory: "Championship Tour Event 02"
+        occurrence:
+          kind: "run"
+          start: "2027-04-24"
+          end: "2027-05-04"
+        status: "scheduled"
+        timesText: "Waiting period; competition days are called each morning on conditions"
+        tags:
+          - "surfing"
+          - "spectator"
+          - "outdoor"
+          - "multi-day"
+        raw: "**Apr 24 - May 4** — **Bonsoy Gold Coast Pro** — Gold Coast, Queensland, Australia. Championship Tour, Event 02, Upcoming."
+        summary: "The World Surf League Championship Tour comes to Snapper Rocks: the second stop of the 2027 men's and women's tour, run on the best days of an eleven-day waiting period."
+        confidence: "high"
+    notes: "Only the Gold Coast entry taken from the 2027 CT schedule. The page still says \"Full 2027 CT schedule will be announced prior to December 24, 2026\", so re-check after then. No per-event link or image is present in the fetched HTML (links are JS-injected)."
+  - sourceId: "surf/gold-coast-open"
+    fetch:
+      ok: true
+      url: "https://surfingqueensland.org/2027goldcoastopen"
+      status: 200
+    events:
+      - id: "surf/gold-coast-open#a63352920c"
+        sourceId: "surf/gold-coast-open"
+        title: "2027 Gold Coast Open (WSL QS 4,000)"
+        occurrence:
+          kind: "run"
+          start: "2027-02-17"
+          end: "2027-02-21"
+        status: "scheduled"
+        timesText: "Five days; contest waiting period"
+        tags:
+          - "surfing"
+          - "spectator"
+          - "festival"
+          - "outdoor"
+          - "live-music"
+          - "wellbeing"
+        raw: "**50 YEARS OF THE STUBBIES** — The 2027 Gold Coast Open marks 50 years since the 1977 Stubbies Classic at Burleigh Heads. Catch five days of WSL QS 4000 surfing on the same iconic point break.
+
+
+          **BURLEIGH HEADS — 17 - 21 FEBRUARY 2027**
+
+
+          Sunrise yoga & Wellness: Start your morning at Burleigh with sunrise yoga, and enjoy a range of wellness experiences throughout the event, including breathwork sessions and pilates.
+
+
+          TUNES ON BURLEIGH: Enjoy live music on Burleigh Hill, with the artist lineup to be revealed as the event draws closer.
+
+
+          GROUP SURFING SESSIONS: Join us on the beach at the Gold Coast Open for group surfing and swim sessions to kickstart your morning."
+        summary: "Five days of World Surf League Qualifying Series surfing on Burleigh Point, marking 50 years since the 1977 Stubbies Classic, with live music on Burleigh Hill, sunrise yoga and morning group surf sessions alongside."
+        confidence: "high"
+      - id: "surf/gold-coast-open#6291caa543"
+        sourceId: "surf/gold-coast-open"
+        title: "Stubbies Classic 50th anniversary documentary — free screening"
+        occurrence:
+          kind: "single"
+          date: "2027-02-19"
+        status: "scheduled"
+        timesText: "Friday night"
+        price:
+          free: true
+          text: "free"
+        tags:
+          - "screening"
+          - "documentary"
+          - "free-entry"
+          - "outdoor"
+        raw: "**FREE DOCUMENTARY SCREENING** — Head to Burleigh Hill on Friday night for a free outdoor screening of the new documentary celebrating 50 years since the 1977 Stubbies Classic."
+        summary: "An outdoor screening on Burleigh Hill of a new documentary about the 1977 Stubbies Classic, the contest that invented man-on-man surfing, on the Friday of the Gold Coast Open."
+        confidence: "medium"
+      - id: "surf/gold-coast-open#e25831ee7b"
+        sourceId: "surf/gold-coast-open"
+        title: "Stubbies 50-Year Lunch"
+        occurrence:
+          kind: "undated"
+          note: "Part of the 2027 Gold Coast Open (17-21 February 2027); no date or time given"
+        status: "scheduled"
+        tags:
+          - "talk"
+          - "heritage"
+          - "food-drink"
+        raw: "**STUBBIES 50-YEAR LUNCH** — Celebrate with Peter Drouyn and original 1977 competitors, hearing about the event that changed surf history from the people that were there."
+        summary: "A lunch with Peter Drouyn and surfers from the original 1977 Stubbies Classic, telling the story of the contest from the inside."
+        confidence: "medium"
+    notes: "Canva-built page: the body is not in the visible HTML, but the text sits in the embedded page JSON and was read from there (WebFetch sees only the title). Dates also confirmed on worldsurfleague.com/events/2027/qs?all=1 (\"Feb 17 - 21 Gold Coast Open, Burleigh Heads, QS 4,000\"). The page lists a Stubbies 50-year lunch with no date, and live music, sunrise yoga and group surf sessions running through the event; those are folded into the main run rather than split out. \"Book a ticket\" has no price shown."
+  - sourceId: "surf/world-club-championship"
+    fetch:
+      ok: true
+      url: "https://worldclubchampionship.com.au/"
+      status: 200
+    events:
+      - id: "surf/world-club-championship#428e17a13a"
+        sourceId: "surf/world-club-championship"
+        title: "2027 World Club Championship"
+        occurrence:
+          kind: "run"
+          start: "2027-02-12"
+          end: "2027-02-14"
+        status: "scheduled"
+        url: "https://worldclubchampionship.com.au/"
+        image: "https://worldclubchampionship.com.au/wp-content/uploads/2021/11/wcc-homepage-about-fanning2.jpg"
+        tags:
+          - "surfing"
+          - "spectator"
+          - "outdoor"
+          - "multi-day"
+        raw: "**12th - 14th FEB, 2027** — Snapper Rocks, Gold Coast.
+
+
+          The 2027 World Club Championship hits Snapper Rocks, uniting 40 of the world's best boardriders clubs for three epic days of surfing. Debuting a four-surfer format — Open Men's, Open Women's, Junior (U20) & Master (40+)."
+        summary: "Forty boardriders clubs from Australia, Hawaii, the US, Japan, Europe and New Zealand surf as teams at Snapper Rocks over three days, with a new four-surfer format mixing open, junior and masters."
+        confidence: "high"
+    notes: "Homepage carries the dates; no separate event page. No price printed on the page (the catalogue hint says free to watch; not repeated here as the page did not say it)."
+  - sourceId: "surf/australian-boardriders-battle"
+    fetch:
+      ok: true
+      url: "https://surfingaustralia.com/award-winning-nrma-insurance-australian-boardriders-battle-grand-final-returns-for-2027/"
+      status: 200
+    events:
+      - id: "surf/australian-boardriders-battle#da6e232ac6"
+        sourceId: "surf/australian-boardriders-battle"
+        title: "NRMA Insurance Australian Boardriders Battle Grand Final"
+        occurrence:
+          kind: "run"
+          start: "2027-03-13"
+          end: "2027-03-14"
+        status: "scheduled"
+        url: "https://surfingaustralia.com/award-winning-nrma-insurance-australian-boardriders-battle-grand-final-returns-for-2027/"
+        image: "https://assets.surfinginaustralia.com/wp-content/uploads/sites/6/2026/11/09150546/ANDY4995-1024x683.jpg"
+        tags:
+          - "surfing"
+          - "spectator"
+          - "outdoor"
+          - "multi-day"
+        raw: "Australia's premier club surfing competition, the NRMA Insurance Australian Boardriders Battle (ABB) Grand Final, will return to Burleigh Heads on the Gold Coast on **13–14 March 2027**, following a groundbreaking 2026 edition."
+        summary: "The national final of club surfing: the best boardriders clubs from around Australia surf as teams at Burleigh Heads, whose headland makes a natural amphitheatre for spectators."
+        confidence: "high"
+    notes: "Announcement article (9 Nov 2026); no dedicated 2027 event page found yet. The Surfing Queensland 2026 calendar sheet gave 7-8 March for the 2026 edition; the organiser's 13-14 March 2027 is recorded."
+  - sourceId: "surf/surfing-queensland"
+    fetch:
+      ok: true
+      url: "https://docs.google.com/spreadsheets/d/e/2PACX-1vT9SguXrlm1pausgQgQwK0bm0Oio1c4gCjTqMEbt-RN26kbNB2GkIXnQWo36E9Aw4WpRxdx1NCusI0w/pubhtml"
+      status: 200
+    events:
+      - id: "surf/surfing-queensland#25737d2739"
+        sourceId: "surf/surfing-queensland"
+        title: "Club Wyndham Surf Challenge"
+        occurrence:
+          kind: "single"
+          date: "2026-12-04"
+        status: "scheduled"
+        venue:
+          name: "Gold Coast (beach not given)"
+        tags:
+          - "surfing"
+          - "community"
+        raw: "DECEMBER | 4 | Club Wyndam Surf Challenge | Gold Coast | CONFIRMED | Surfing Queensland"
+        summary: "A Surfing Queensland-run corporate surf challenge somewhere on the Gold Coast; the calendar gives no beach or entry details."
+        confidence: "medium"
+    notes: "/events/ is a menu with no listings; harvested the linked \"2026 Event Calendar\" Google Sheet (read through its ?output=csv export). It covers calendar 2026 only, so only one Gold Coast row is still ahead (4 Dec); Cooee Grommet Pro 12-14 Dec is on the Sunshine Coast and was left out. No 2027 calendar is published yet; the 2027 Gold Coast Open is recorded under surf/gold-coast-open. The site footer also links a cloudfront \"Event Calendar\" PDF that was not opened. Liveheats not tried (JS-only)."
+  - sourceId: "surf/burleigh-boardriders"
+    fetch:
+      ok: true
+      url: "https://burleighboardriders.com.au/"
+      status: 200
+    events:
+      - id: "surf/burleigh-boardriders#7a62cb2dfd"
+        sourceId: "surf/burleigh-boardriders"
+        title: "Burleigh Boardriders Single Fin Festival"
+        occurrence:
+          kind: "run"
+          start: "2027-01-08"
+          end: "2027-01-10"
+        status: "scheduled"
+        url: "https://www.instagram.com/p/DghOGDhvKC0/"
+        tags:
+          - "surfing"
+          - "spectator"
+          - "festival"
+          - "school-holidays"
+          - "heritage"
+        raw: "30 years and still single.
+
+
+          Three days at the Point. 8th, 9th & 10th January 2027.
+
+
+          Entries open to the public on December 21st.
+
+
+          Presented by Burleigh Boardriders, @billabong_australia & @gageroadsbrewco
+
+
+          See you on the hill."
+        summary: "The 30th Single Fin Festival: three days of retro single-fin surfing on Burleigh Point, watched from the hill; public entries open 21 December."
+        confidence: "medium"
+    notes: "/calendar/ was also fetched: its table has no year and the page was last modified 31 Jul 2025 (April 12-13 ABB etc. are 2025 dates), so nothing was taken from it. The Single Fin Festival dates come from the Instagram post embedded in the homepage feed (alt text). The Surfing Queensland 2026 sheet lists the 2026 edition as 10-11 Jan, so this is a fresh 2027 announcement. Suggest a hint that the homepage Instagram feed, not /calendar/, is where announcements land."
+  - sourceId: "surf/currumbin-alley-boardriders"
+    fetch:
+      ok: false
+      url: "https://liveheats.com.au/alleyboardriders"
+      status: 200
+      error: "Liveheats JavaScript app shell: \"You need to enable JavaScript to use Liveheats.\" No event text readable"
+    events: []
+    notes: "As expected from the hint. The Surfing Queensland 2026 sheet lists an \"Alley Tag Team\" (25 Jul 2026, past). Low yield; consider retiring or finding a club website."
+  - sourceId: "surf/slsq-whats-on"
+    fetch:
+      ok: true
+      url: "https://lifesaving.com.au/whats-on"
+      status: 200
+    events:
+      - id: "surf/slsq-whats-on#4884982851"
+        sourceId: "surf/slsq-whats-on"
+        title: "Queensland Interbranch Championships"
+        occurrence:
+          kind: "run"
+          start: "2026-12-05"
+          end: "2026-12-06"
+        status: "scheduled"
+        timesText: "8:00 am - 5:00 pm"
+        venue:
+          name: "Burleigh Heads Mowbray Park SLSC (Sat, beach) and Palm Beach Currumbin Aquatic Centre (Sun, pool)"
+        url: "https://lifesaving.com.au/events/2026-interbranch-championships"
+        image: "https://lifesaving.com.au/app/uploads/750_5490-SLSQ-5CG1262B9H-SLSQ-5CG1262B9H-SLSQ-5CG1262B9H-SLSQ-5CG1262B9H-768x512.jpg"
+        tags:
+          - "surf-life-saving"
+          - "spectator"
+          - "fixture"
+        raw: "The Queensland Interbranch Championships will bring together teams from Point Danger, South Coast, Sunshine Coast and Queensland Country for two days of surf and pool competition on **5–6 December 2026**.
+
+
+          Saturday 5 December: Burleigh Heads Mowbray Park SLSC
+
+
+          Sunday 6 December: Palm Beach Currumbin Aquatic Centre"
+        summary: "Branch teams from across Queensland meet for surf life saving competition: beach events at Burleigh Heads on Saturday, pool rescue at Palm Beach on Sunday."
+        confidence: "high"
+      - id: "surf/slsq-whats-on#2f470c26e9"
+        sourceId: "surf/slsq-whats-on"
+        title: "Queensland Beach Series Round 3 & Beach Stormers Round 3"
+        occurrence:
+          kind: "single"
+          date: "2026-12-12"
+        status: "scheduled"
+        venue:
+          name: "Tweed Heads & Coolangatta SLSC"
+        url: "https://lifesaving.com.au/events/2026-27-beach-competition"
+        image: "https://lifesaving.com.au/app/uploads/Northcliffe-Senior-Day-2-Media-2-1-e1791252779327-768x318.jpg"
+        tags:
+          - "surf-life-saving"
+          - "spectator"
+          - "fixture"
+        raw: "12 December – Queensland Beach Series Round 3 & Beach Stormers Round 3
+
+
+          (Season calendar PDF: \"12 QLD Beach Series - RD 2, Tweed Heads & Coolangatta\")"
+        summary: "Beach sprints and beach flags, under-11s to open, in a round of the state beach series that doubles as a Beach Stormers round."
+        confidence: "medium"
+      - id: "surf/slsq-whats-on#9ab87fe1b8"
+        sourceId: "surf/slsq-whats-on"
+        title: "South Coast Branch Surf Rescue Championships"
+        occurrence:
+          kind: "single"
+          date: "2027-01-16"
+        status: "scheduled"
+        venue:
+          name: "Mermaid Beach"
+        url: "https://lifesaving.com.au/app/uploads/Surf-Sport-Calendar-2627-2.pdf"
+        tags:
+          - "surf-life-saving"
+          - "spectator"
+          - "school-holidays"
+        raw: "JANUARY — 16 SCB Surf Rescue Championships, Mermaid Beach"
+        summary: "South Coast Branch clubs compete in surf rescue events — board, tube and patrol scenarios — at Mermaid Beach."
+        confidence: "medium"
+      - id: "surf/slsq-whats-on#fcc5144917"
+        sourceId: "surf/slsq-whats-on"
+        title: "QLD Cup Round 2 — Surf Boats"
+        occurrence:
+          kind: "single"
+          date: "2027-01-16"
+        status: "scheduled"
+        venue:
+          name: "Burleigh Heads"
+        url: "https://lifesaving.com.au/app/uploads/Surf-Sport-Calendar-2627-2.pdf"
+        tags:
+          - "surf-life-saving"
+          - "spectator"
+          - "school-holidays"
+        raw: "JANUARY — 16 QLD Cup RD 2 - Surf Boats, Burleigh Heads"
+        summary: "Surf boat crews race through the break at Burleigh Heads in the second round of the Queensland Cup."
+        confidence: "medium"
+      - id: "surf/slsq-whats-on#61ff6dea60"
+        sourceId: "surf/slsq-whats-on"
+        title: "Super Series Round 2 — Surf Boats"
+        occurrence:
+          kind: "single"
+          date: "2027-01-17"
+        status: "scheduled"
+        venue:
+          name: "Burleigh Heads"
+        url: "https://lifesaving.com.au/app/uploads/Surf-Sport-Calendar-2627-2.pdf"
+        tags:
+          - "surf-life-saving"
+          - "spectator"
+          - "school-holidays"
+        raw: "JANUARY — 17 Super Series RD 2 - Surf Boats, Burleigh Heads"
+        summary: "A second day of surf boat racing at Burleigh Heads, this time a Super Series round."
+        confidence: "medium"
+      - id: "surf/slsq-whats-on#f2ff8d0817"
+        sourceId: "surf/slsq-whats-on"
+        title: "Point Danger Branch Surf Rescue Champs & Senior Branch Championships"
+        occurrence:
+          kind: "single"
+          date: "2027-01-22"
+        status: "scheduled"
+        venue:
+          name: "Bilinga"
+        url: "https://lifesaving.com.au/app/uploads/Surf-Sport-Calendar-2627-2.pdf"
+        tags:
+          - "surf-life-saving"
+          - "spectator"
+          - "school-holidays"
+        raw: "JANUARY — 22 PDB Surf Rescue Champs & Senior Branch, Bilinga"
+        summary: "The southern Gold Coast clubs' branch championships in surf rescue and senior events, on the beach at Bilinga."
+        confidence: "medium"
+      - id: "surf/slsq-whats-on#bd9dd5b004"
+        sourceId: "surf/slsq-whats-on"
+        title: "State Surf Boat Selection Event"
+        occurrence:
+          kind: "single"
+          date: "2027-01-30"
+        status: "scheduled"
+        venue:
+          name: "Kirra"
+        url: "https://lifesaving.com.au/app/uploads/Surf-Sport-Calendar-2627-2.pdf"
+        tags:
+          - "surf-life-saving"
+          - "spectator"
+        raw: "JANUARY — 30 State Board Riding, TBC / State Surf Boat Selection Event, Kirra"
+        summary: "Surf boat crews race at Kirra for selection to the Queensland state team."
+        confidence: "low"
+      - id: "surf/slsq-whats-on#7647d1b180"
+        sourceId: "surf/slsq-whats-on"
+        title: "Point Danger Branch Youth Championships"
+        occurrence:
+          kind: "run"
+          start: "2027-02-13"
+          end: "2027-02-14"
+        status: "scheduled"
+        venue:
+          name: "Point Danger Branch (beach not given)"
+        url: "https://lifesaving.com.au/app/uploads/Surf-Sport-Calendar-2627-2.pdf"
+        tags:
+          - "surf-life-saving"
+          - "young-people"
+          - "spectator"
+        raw: "FEBRUARY — 13-14 PDB Youth Championships, Point Danger"
+        summary: "Youth surf life saving championships for the Point Danger Branch clubs of the southern Gold Coast."
+        confidence: "medium"
+      - id: "surf/slsq-whats-on#48a052169c"
+        sourceId: "surf/slsq-whats-on"
+        title: "Symal Youth Surf Life Saving State Championships"
+        occurrence:
+          kind: "run"
+          start: "2027-03-11"
+          end: "2027-03-14"
+        status: "scheduled"
+        venue:
+          name: "North Kirra SLSC"
+        url: "https://lifesaving.com.au/events/state-championships-2027"
+        image: "https://lifesaving.com.au/app/uploads/WEB-BANNER-600-X-200-3-4-768x384.png"
+        tags:
+          - "surf-life-saving"
+          - "young-people"
+          - "spectator"
+          - "food-drink"
+        raw: "The 2027 Symal Youth Surf Life Saving State Championships will take place from **11–14 March**, followed by the Senior and Masters State Championships from 19–21 March, with both events held at **North Kirra Surf Life Saving Club**. Spectators can soak up the atmosphere, explore our festival zone with food vendors on site, purchase exclusive championship merch."
+        summary: "Queensland's youth surf life saving titles at North Kirra: four days of beach, board, ski and swim racing with a spectator festival zone and food vendors."
+        confidence: "high"
+      - id: "surf/slsq-whats-on#ba5bfd8ea5"
+        sourceId: "surf/slsq-whats-on"
+        title: "Senior and Masters Surf Life Saving State Championships"
+        occurrence:
+          kind: "run"
+          start: "2027-03-19"
+          end: "2027-03-21"
+        status: "scheduled"
+        venue:
+          name: "North Kirra SLSC"
+        url: "https://lifesaving.com.au/events/state-championships-2027"
+        image: "https://lifesaving.com.au/app/uploads/WEB-BANNER-600-X-200-3-4-768x384.png"
+        tags:
+          - "surf-life-saving"
+          - "spectator"
+          - "food-drink"
+        raw: "The 2027 Symal Youth Surf Life Saving State Championships will take place from 11–14 March, followed by the **Senior and Masters State Championships from 19–21 March**, with both events held at North Kirra Surf Life Saving Club."
+        summary: "The open and masters state titles in surf sports at North Kirra, with a festival zone for spectators."
+        confidence: "high"
+    notes: "Read /whats-on, its three event pages (state-championships-2027, 2026-27-beach-competition, 2026-interbranch-championships) and the season PDF linked from /whats-on/surf-sports (https://lifesaving.com.au/app/uploads/Surf-Sport-Calendar-2627-2.pdf). Only Gold Coast and Tweed venues kept; Sunshine Coast, NQ and interstate carnivals dropped. The PDF and the beach-competition page disagree on the round number for 12 Dec (PDF \"RD 2\", page \"Round 3\"); recorded by the page's wording with the PDF's venue. The state championships page prints \"Thursday 11 March 2027 - Sunday 22 March 2026\" and \"2:00 pm - 5:00 pm\", which look like template errors; the body text's 11-14 and 19-21 March is used. The PDF puts State Surf Rescue (26-28 Feb) at Dicky Beach on the Sunshine Coast, not the Gold Coast as the Kirra SLSC page says, so it is not recorded. PDB Youth Championships listed as 13-14 Feb here (Kirra SLSC says 12-14)."
+  - sourceId: "surf/coolangatta-gold"
+    fetch:
+      ok: false
+      url: "https://sls.com.au/coolangattagold/"
+      status: 403
+      error: "Cloudflare \"Just a moment...\" challenge to curl with a browser user-agent; WebFetch also 403"
+    events: []
+    notes: "Genuine wall, as the catalogue notes say. The event is October (2026 edition 17-18 Oct, past), so nothing is lost this run. Kirra SLSC and the SLSQ season PDF both carry the date when the 2027 edition is set."
+  - sourceId: "surf/kirra-slsc"
+    fetch:
+      ok: true
+      url: "https://www.kirrasurflifesavingclub.com.au/carnivals"
+      status: 200
+    events:
+      - id: "surf/kirra-slsc#d77c277cea"
+        sourceId: "surf/kirra-slsc"
+        title: "Combined Point Danger Branch Surf Rescue Champs & Senior Champs"
+        occurrence:
+          kind: "run"
+          start: "2027-01-22"
+          end: "2027-01-23"
+        status: "scheduled"
+        venue:
+          name: "Bilinga"
+        tags:
+          - "surf-life-saving"
+          - "spectator"
+          - "school-holidays"
+        raw: "JANUARY 2027 — 22/23 - Combined PDB Surf Rescue Champs & Senior Champs @ BIL"
+        summary: "Branch championships for the southern Gold Coast surf clubs in surf rescue and senior events, at Bilinga beach."
+        confidence: "medium"
+      - id: "surf/kirra-slsc#7a3b3c3bc3"
+        sourceId: "surf/kirra-slsc"
+        title: "Point Danger Branch Youth Champs"
+        occurrence:
+          kind: "run"
+          start: "2027-02-12"
+          end: "2027-02-14"
+        status: "scheduled"
+        venue:
+          name: "Venue TBC (Point Danger Branch)"
+        tags:
+          - "surf-life-saving"
+          - "young-people"
+          - "spectator"
+        raw: "FEBRUARY 2027 — 12-14 - PDB Youth Champs @ TBC"
+        summary: "Youth surf life saving championships for the Point Danger Branch clubs; venue still to be confirmed."
+        confidence: "medium"
+      - id: "surf/kirra-slsc#655b9988a0"
+        sourceId: "surf/kirra-slsc"
+        title: "QLD Surf Rescue Champs"
+        occurrence:
+          kind: "run"
+          start: "2027-02-26"
+          end: "2027-02-28"
+        status: "scheduled"
+        venue:
+          name: "Gold Coast (beach not given)"
+        tags:
+          - "surf-life-saving"
+          - "spectator"
+        raw: "FEBRUARY 2027 — 26-28 - QLD Surf Rescue Champs @ GC"
+        summary: "The state surf rescue championships, listed by Kirra SLSC as on the Gold Coast (the SLSQ calendar places them at Dicky Beach)."
+        confidence: "low"
+      - id: "surf/kirra-slsc#b8ea13ec81"
+        sourceId: "surf/kirra-slsc"
+        title: "PDB U8-U10 Carnival"
+        occurrence:
+          kind: "single"
+          date: "2027-03-06"
+        status: "scheduled"
+        venue:
+          name: "Venue TBC (Point Danger Branch)"
+        tags:
+          - "surf-life-saving"
+          - "kids"
+          - "family"
+        raw: "MARCH 2027 — 06 - PDB U8-U10 Carnival @ TBC"
+        summary: "A nippers carnival for the youngest age groups (under-8 to under-10) from the Point Danger Branch clubs."
+        confidence: "medium"
+      - id: "surf/kirra-slsc#3a17a2322a"
+        sourceId: "surf/kirra-slsc"
+        title: "QLD Youth Champs"
+        occurrence:
+          kind: "run"
+          start: "2027-03-11"
+          end: "2027-03-14"
+        status: "scheduled"
+        venue:
+          name: "North Kirra SLSC"
+        tags:
+          - "surf-life-saving"
+          - "young-people"
+          - "spectator"
+        raw: "MARCH 2027 — 11-14 - QLD Youth Champs @ NKI"
+        summary: "Queensland's youth surf life saving state championships, held just up the beach at North Kirra."
+        confidence: "high"
+      - id: "surf/kirra-slsc#b8134f77b9"
+        sourceId: "surf/kirra-slsc"
+        title: "QLD Senior Champs"
+        occurrence:
+          kind: "run"
+          start: "2027-03-19"
+          end: "2027-03-21"
+        status: "scheduled"
+        venue:
+          name: "North Kirra SLSC"
+        tags:
+          - "surf-life-saving"
+          - "spectator"
+        raw: "MARCH 2027 — 19-21 - QLD Senior Champs @ NKI"
+        summary: "The senior state surf life saving championships at North Kirra."
+        confidence: "high"
+    notes: "Page states \"Some of these dates may change.\" Club Champs (6 Dec 2026, 14 Feb 2027) are internal club events and were left out, as were the Aussies at SSCB in April (not Gold Coast). Past rows (Oct/Nov 2026) dropped. Disagreements with the SLSQ season PDF: Kirra gives PDB Youth Champs as 12-14 Feb (SLSQ 13-14 Feb) and QLD Surf Rescue Champs 26-28 Feb \"@ GC\" (SLSQ PDF says Dicky Beach, Sunshine Coast); recorded as Kirra prints them."
+  - sourceId: "surf/rainbow-bay-slsc"
+    fetch:
+      ok: true
+      url: "https://www.rainbowbayslsc.com.au/surf-sports/carnivals/"
+      status: 200
+    events:
+      - id: "surf/rainbow-bay-slsc#6053194725"
+        sourceId: "surf/rainbow-bay-slsc"
+        title: "Oceans 38 Round #2"
+        occurrence:
+          kind: "single"
+          date: "2026-12-12"
+        status: "scheduled"
+        venue:
+          name: "Coolangatta SLSC"
+        image: "https://www.rainbowbayslsc.com.au/site/wp-content/uploads/SLSQ-Point-Danger-Branch-2627-Calendar-Summary_Page_1-1500x1061.jpg"
+        tags:
+          - "surf-life-saving"
+          - "spectator"
+        raw: "DECEMBER 2026 — 12 - Oceans 38 Rd #2 @ CLG"
+        summary: "The second round of the Oceans 38 series of surf sports racing, hosted at Coolangatta."
+        confidence: "medium"
+      - id: "surf/rainbow-bay-slsc#1ce24a91d6"
+        sourceId: "surf/rainbow-bay-slsc"
+        title: "Combined PDB Surf Rescue Champs & Senior Champs"
+        occurrence:
+          kind: "run"
+          start: "2027-01-22"
+          end: "2027-01-23"
+        status: "scheduled"
+        venue:
+          name: "Bilinga"
+        image: "https://www.rainbowbayslsc.com.au/site/wp-content/uploads/SLSQ-Point-Danger-Branch-2627-Calendar-Summary_Page_1-1500x1061.jpg"
+        tags:
+          - "surf-life-saving"
+          - "spectator"
+          - "school-holidays"
+        raw: "JANUARY 2027 — 22/23 - Combined PDB Surf Rescue Champs & Senior Champs @ BIL"
+        summary: "Point Danger Branch championships in surf rescue and senior events at Bilinga."
+        confidence: "medium"
+      - id: "surf/rainbow-bay-slsc#2d06d4ce2e"
+        sourceId: "surf/rainbow-bay-slsc"
+        title: "PDB Youth Champs"
+        occurrence:
+          kind: "run"
+          start: "2027-02-12"
+          end: "2027-02-14"
+        status: "scheduled"
+        venue:
+          name: "Venue TBC (Point Danger Branch)"
+        image: "https://www.rainbowbayslsc.com.au/site/wp-content/uploads/SLSQ-Point-Danger-Branch-2627-Calendar-Summary_Page_1-1500x1061.jpg"
+        tags:
+          - "surf-life-saving"
+          - "young-people"
+          - "spectator"
+        raw: "FEBRUARY 2027 — 12-14 - PDB Youth Champs @ TBC"
+        summary: "Youth championships for the Point Danger Branch surf clubs; venue to be confirmed."
+        confidence: "medium"
+      - id: "surf/rainbow-bay-slsc#d4405fed27"
+        sourceId: "surf/rainbow-bay-slsc"
+        title: "QLD Surf Rescue Champs"
+        occurrence:
+          kind: "run"
+          start: "2027-02-26"
+          end: "2027-02-28"
+        status: "scheduled"
+        venue:
+          name: "Venue not given"
+        image: "https://www.rainbowbayslsc.com.au/site/wp-content/uploads/SLSQ-Point-Danger-Branch-2627-Calendar-Summary_Page_1-1500x1061.jpg"
+        tags:
+          - "surf-life-saving"
+          - "spectator"
+        raw: "FEBRUARY 2027 — 26-28 - QLD Surf Rescue Champs"
+        summary: "The Queensland surf rescue championships; this calendar gives no venue (the SLSQ season PDF says Dicky Beach)."
+        confidence: "low"
+      - id: "surf/rainbow-bay-slsc#0b3da7267c"
+        sourceId: "surf/rainbow-bay-slsc"
+        title: "PDB U8-U10 Carnival"
+        occurrence:
+          kind: "single"
+          date: "2027-03-06"
+        status: "scheduled"
+        venue:
+          name: "Tallebudgera"
+        image: "https://www.rainbowbayslsc.com.au/site/wp-content/uploads/SLSQ-Point-Danger-Branch-2627-Calendar-Summary_Page_1-1500x1061.jpg"
+        tags:
+          - "surf-life-saving"
+          - "kids"
+          - "family"
+        raw: "MARCH 2027 — 06 - PDB U8-U10 Carnival @ TAL"
+        summary: "A nippers carnival for under-8s to under-10s from the Point Danger Branch clubs, at Tallebudgera."
+        confidence: "medium"
+      - id: "surf/rainbow-bay-slsc#ba3111dde8"
+        sourceId: "surf/rainbow-bay-slsc"
+        title: "QLD Youth Champs"
+        occurrence:
+          kind: "run"
+          start: "2027-03-11"
+          end: "2027-03-14"
+        status: "scheduled"
+        venue:
+          name: "North Kirra SLSC"
+        image: "https://www.rainbowbayslsc.com.au/site/wp-content/uploads/SLSQ-Point-Danger-Branch-2627-Calendar-Summary_Page_1-1500x1061.jpg"
+        tags:
+          - "surf-life-saving"
+          - "young-people"
+          - "spectator"
+        raw: "MARCH 2027 — 11-14 - QLD Youth Champs @ NKI"
+        summary: "The state youth surf life saving championships at North Kirra."
+        confidence: "high"
+      - id: "surf/rainbow-bay-slsc#2b28375561"
+        sourceId: "surf/rainbow-bay-slsc"
+        title: "QLD Senior Champs"
+        occurrence:
+          kind: "run"
+          start: "2027-03-19"
+          end: "2027-03-21"
+        status: "scheduled"
+        venue:
+          name: "North Kirra SLSC"
+        image: "https://www.rainbowbayslsc.com.au/site/wp-content/uploads/SLSQ-Point-Danger-Branch-2627-Calendar-Summary_Page_1-1500x1061.jpg"
+        tags:
+          - "surf-life-saving"
+          - "spectator"
+        raw: "MARCH 2027 — 19-21 - QLD Senior Champs @ NKI"
+        summary: "The senior state surf life saving championships at North Kirra."
+        confidence: "high"
+    notes: "The calendar is an image, \"SLSQ Point Danger Branch 26/27 Calendar Summary\" (https://www.rainbowbayslsc.com.au/site/wp-content/uploads/SLSQ-Point-Danger-Branch-2627-Calendar-Summary_Page_1-1500x1061.jpg), read visually. Only the SURF SPORTS column was taken; meetings, courses and patrol logs are members' admin. Dropped: Interbranch 5/6 Dec \"@ SCB\" (SLSQ's own page puts it at Burleigh/Palm Beach; recorded under surf/slsq-whats-on), Aussies at SSCB in April (not Gold Coast). This calendar has Oceans 38 Rd #2 on 12 Dec at Coolangatta, where Kirra SLSC shows it as 22 Nov @ TBC. Abbreviations: CLG Coolangatta, BIL Bilinga, TAL Tallebudgera, NKI North Kirra."
+  - sourceId: "surf/kurrawa-slsc"
+    fetch:
+      ok: true
+      url: "https://www.kurrawasurf.com.au/surf-lifesaving-home"
+      status: 200
+    events: []
+    notes: "Homepage and the surf life saving landing page (/surf-lifesaving-home) fetched; neither lists any events or carnivals. Nothing to record. The SLSQ season PDF placed a past \"Young Guns Water (U11-U13)\" at Kurrawa in October. Candidate for retirement as a harvest source, or keep only as a venue for venue.sourceId."
+  - sourceId: "surf/oceanswims-gold-coast"
+    fetch:
+      ok: true
+      url: "https://oceanswims.com/region/gold-coast/"
+      status: 200
+    events:
+      - id: "surf/oceanswims-gold-coast#41a911c208"
+        sourceId: "surf/oceanswims-gold-coast"
+        title: "Cooly Classic"
+        occurrence:
+          kind: "single"
+          date: "2027-05-16"
+        status: "scheduled"
+        venue:
+          name: "Coolangatta"
+        url: "https://oceanswims.com/event/cooly-classic-ocean-swim/"
+        image: "https://oceanswims.com/wp-content/uploads/2023/06/cooly-classic-ocean-swim.jpg"
+        tags:
+          - "ocean-swim"
+          - "mass-participation"
+          - "outdoor"
+        raw: "**Cooly Classic** — Sun, 16 May 2027 — Recommended — QLD"
+        summary: "The Cooly Classic ocean swim from Snapper Rocks toward Kirra, listed on the national ocean-swim calendar."
+        confidence: "high"
+      - id: "surf/oceanswims-gold-coast#6cff93a0cb"
+        sourceId: "surf/oceanswims-gold-coast"
+        title: "Swimrun Australia: Gold Coast"
+        occurrence:
+          kind: "single"
+          date: "2027-09-04"
+        status: "scheduled"
+        venue:
+          name: "Miami"
+        url: "https://oceanswims.com/event/swimrun-australia-gold-coast/"
+        image: "https://oceanswims.com/wp-content/uploads/2025/05/sra-gc-hero-02-1024x683.jpg"
+        tags:
+          - "mass-participation"
+          - "outdoor"
+          - "running"
+        raw: "**Swimrun Australia: Gold Coast** — Sat, 4 Sep 2027"
+        summary: "A swimrun race alternating ocean swims and beach runs along the southern Gold Coast."
+        confidence: "high"
+    notes: "Two results, as at verification. Nothing in December-January."
+  - sourceId: "surf/cooly-classic"
+    fetch:
+      ok: true
+      url: "https://worldseriesswims.com.au/cooly-classic/"
+      status: 200
+    events:
+      - id: "surf/cooly-classic#f3c4936e64"
+        sourceId: "surf/cooly-classic"
+        title: "Cooly Classic Ocean Swim Festival"
+        occurrence:
+          kind: "run"
+          start: "2027-05-15"
+          end: "2027-05-16"
+        status: "scheduled"
+        url: "https://worldseriesswims.com.au/cooly-classic/"
+        image: "https://worldseriesswims.com.au/wp-content/themes/WSS24/images/Cooly-Classic-Logo.png"
+        tags:
+          - "ocean-swim"
+          - "mass-participation"
+          - "outdoor"
+          - "booking-required"
+        raw: "**The Cooly Classic Ocean Swim Festival** — May 15-16, 2027 | Coolangatta, Gold Coast — 2027 ENTRIES NOW OPEN!
+
+
+          Your Start line, Snapper Rocks, is one of the world's most famous surf breaks. Then, your course is a straight line to Kirra Beach. There are four distances, from 1km to 5km (Cooly 5.0, Cooly 3.0, Cooly Classic 2.0, Cooly 1000) plus Junior Giants (1000m) for ages 10-16."
+        summary: "Ocean swims of 1km to 5km starting at Snapper Rocks, with the 2km point-to-point to Kirra as the main event and a 1km junior race for 10-16s; entries open."
+        confidence: "high"
+    notes: "No per-race start times or prices on the page, so the swims are one run as the hint asks."
+  - sourceId: "surf/swimrun-gold-coast"
+    fetch:
+      ok: true
+      url: "https://swimrun.com.au/events/gold-coast/"
+      status: 200
+    events:
+      - id: "surf/swimrun-gold-coast#1225a42aef"
+        sourceId: "surf/swimrun-gold-coast"
+        title: "Swimrun Australia — Gold Coast"
+        occurrence:
+          kind: "single"
+          date: "2027-09-04"
+        status: "scheduled"
+        url: "https://swimrun.com.au/events/gold-coast/"
+        tags:
+          - "running"
+          - "outdoor"
+          - "mass-participation"
+        raw: "**GOLD COAST — 4 SEP 2027** — Entries open in May 2027.
+
+
+          An epic coastal classic: ocean swims, gentle creek crossings, cruizy beach runs, and scenic boardwalks, with the Surfers Paradise skyline as your backdrop. Distances: Enduro 20.0 (17+ years), Experience 12.0 (15+), Discovery 5.0 (13+). Rainbow Bay is the gateway to the Enduro."
+        summary: "Swim-and-run race along the southern Gold Coast in three distances, from a 5km Discovery to the 20km Enduro starting at Rainbow Bay; entries open May 2027."
+        confidence: "high"
+    notes: "Stroke 'n Stride (Pizzey Park, Miami) is a winter series marked COMPLETED, with no summer dates. A \"Swimrun Basics\" session is listed for \"4 SEP 2027 TBC\" and was not recorded separately. Entries for the race open in May 2027."
+  - sourceId: "surf/sessions-surf-festival"
+    fetch:
+      ok: true
+      url: "https://sessionssurffestival.com/gold-coast/overview"
+      status: 200
+    events: []
+    notes: "Page still describes the 2026 festival (23-30 May 2026, past). No 2027 dates announced; nothing recorded."
+  - sourceId: "surf/surf-world-gold-coast"
+    fetch:
+      ok: true
+      url: "https://www.surfworldgoldcoast.com.au/events"
+      status: 200
+    events: []
+    notes: "Newest entry is \"30 May 2026 Kirra Eagle Event\" (a write-up); no future-dated items. Nothing recorded."

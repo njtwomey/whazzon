@@ -1,0 +1,2969 @@
+schema: "whazzon.harvest/1"
+locationId: "au-gold-coast"
+date: "2026-12-04"
+category: "nightlife"
+harvestedAt: "2026-12-04T21:59:31Z"
+prompt:
+  name: "stage2-harvest"
+  version: "5"
+model: "claude-opus-5-5"
+observations:
+  - sourceId: "nightlife/the-bedroom"
+    fetch:
+      ok: true
+      url: "https://bedroomgc.au/events/"
+      status: 200
+    events:
+      - id: "nightlife/the-bedroom#b394928567"
+        sourceId: "nightlife/the-bedroom"
+        title: "Spilt Milk Official After Party"
+        occurrence:
+          kind: "single"
+          date: "2026-12-13"
+          startTime: "21:00"
+        status: "scheduled"
+        timesText: "Doors from 9pm"
+        url: "https://bedroomgc.au/events/spilt-milk-official-after-party/"
+        image: "https://bedroomgc.au/wp-content/uploads/2026/12/Spilt-Milk-After-Party-Poster.png"
+        tags:
+          - "club-night"
+          - "dj"
+          - "party"
+          - "one-night"
+        raw: "**SPILT MILK OFFICIAL AFTER PARTY AT BEDROOM 🥛**
+
+
+          SUNDAY 13 DECEMBER | DOORS FROM 9PM
+
+
+          Heading to Spilt Milk? The party doesn’t stop when the festival ends. Head straight to Bedroom for the official after party and keep the energy going for the ultimate Sunday session!
+
+
+          FT. WILLO | DALLAS WHITE | BENNY CUE | ROJO"
+        summary: "The official after-party for the Spilt Milk festival, carrying the Sunday on into the night with DJs Willo, Dallas White, Benny Cue and Rojo."
+        description: "SUNDAY 13 DECEMBER | DOORS FROM 9PM
+
+
+          Heading to Spilt Milk? The party doesn’t stop when the festival ends. Head straight to Bedroom for the official after party and keep the energy going for the ultimate Sunday session!
+
+
+          FT. WILLO | DALLAS WHITE | BENNY CUE | ROJO
+
+
+          Haven’t secured your festival tickets yet? Head to the Spilt Milk website to grab yours now."
+        confidence: "high"
+      - id: "nightlife/the-bedroom#0f1c8611bc"
+        sourceId: "nightlife/the-bedroom"
+        title: "New Year's Eve at Bedroom"
+        occurrence:
+          kind: "single"
+          date: "2026-12-31"
+        status: "scheduled"
+        url: "https://bedroomgc.au/events/new-years-eve/"
+        image: "https://bedroomgc.au/wp-content/uploads/2026/11/BEDROOM_NYE_2026_SQUARE.jpg"
+        tags:
+          - "new-year"
+          - "club-night"
+          - "dj"
+          - "booking-required"
+          - "18-plus"
+        raw: "**New Year’s Eve** — COUNTDOWN DOWN, PLAY UP AT THE BEDROOM!
+
+
+          Get ready for an unforgettable night and ring in 2027 at Bedroom Nightclub! Limited number of tickets will be dropped per release. BOOK NOW to avoid disappointment!
+
+
+          Ensure all guests have photo ID as it is required to enter the venue."
+        summary: "Ticketed New Year’s Eve countdown at the strip’s biggest commercial club, with tickets released in limited drops."
+        confidence: "medium"
+      - id: "nightlife/the-bedroom#cef81d3279"
+        sourceId: "nightlife/the-bedroom"
+        title: "Bedroom Mondays"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Monday"
+          startTime: "21:00"
+        status: "scheduled"
+        timesText: "9pm – 3am"
+        url: "https://bedroomgc.au/events/mondays/"
+        tags:
+          - "club-night"
+          - "dj"
+          - "weekly"
+          - "late-night"
+        raw: "**Mondays** — Every Monday
+
+
+          Dj’s on rotation, a pumping dance floor and plenty of space to chill out."
+        summary: "Monday night club session with rotating DJs."
+        confidence: "high"
+      - id: "nightlife/the-bedroom#66f31cda9d"
+        sourceId: "nightlife/the-bedroom"
+        title: "Bedroom Tuesdays"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Tuesday"
+          startTime: "21:00"
+        status: "scheduled"
+        timesText: "9pm – 3am"
+        url: "https://bedroomgc.au/events/tuesdays/"
+        tags:
+          - "club-night"
+          - "dj"
+          - "weekly"
+          - "late-night"
+        raw: "**Tuesdays** — Every Tuesday
+
+
+          Turn your Tuesday into a party, right here at Bedroom."
+        summary: "Tuesday club night with DJs, open 9pm to 3am."
+        confidence: "high"
+      - id: "nightlife/the-bedroom#d26565ed8c"
+        sourceId: "nightlife/the-bedroom"
+        title: "Bedroom Wednesdays"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Wednesday"
+          startTime: "21:00"
+        status: "scheduled"
+        timesText: "9pm – 3am"
+        url: "https://bedroomgc.au/events/wednesdays/"
+        tags:
+          - "club-night"
+          - "dj"
+          - "weekly"
+          - "late-night"
+        raw: "**Wednesdays** — Every Wednesday
+
+
+          Did someone say midweek sesh? If you’re looking for a reason to party, it’s right here! Join the fun as the Gold Coast’s best DJs bring you all your favourite dancefloor favourites."
+        summary: "Midweek club night with local DJs playing dancefloor favourites."
+        confidence: "high"
+      - id: "nightlife/the-bedroom#90a496ff35"
+        sourceId: "nightlife/the-bedroom"
+        title: "Uni Night"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Thursday"
+          startTime: "21:00"
+        status: "scheduled"
+        timesText: "9pm – 3am"
+        url: "https://bedroomgc.au/events/uni-night/"
+        tags:
+          - "club-night"
+          - "dj"
+          - "weekly"
+          - "late-night"
+          - "young-people"
+        raw: "**Uni Night** — Every Thursday
+
+
+          MAJOR Student benefits + exclusive offers from every Thursday at Bedroom."
+        summary: "Thursday student night with offers for uni students."
+        confidence: "high"
+      - id: "nightlife/the-bedroom#b1a6d14fe2"
+        sourceId: "nightlife/the-bedroom"
+        title: "Bedroom Fridays"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Friday"
+          startTime: "21:00"
+        status: "scheduled"
+        timesText: "9pm – 3am"
+        url: "https://bedroomgc.au/events/fridays/"
+        image: "https://bedroomgc.au/wp-content/uploads/2023/04/BEDROOM-FRIDAYS.png"
+        tags:
+          - "club-night"
+          - "dj"
+          - "weekly"
+          - "late-night"
+        raw: "**Fridays** — Every Friday
+
+
+          After-work drinks turn into late nights. DJs, pool tables & bottle service available."
+        summary: "Friday night that runs from after-work drinks into a late club night, with DJs, pool tables and bottle service."
+        confidence: "high"
+      - id: "nightlife/the-bedroom#214a7b86bc"
+        sourceId: "nightlife/the-bedroom"
+        title: "Bedroom Saturdays"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Saturday"
+          startTime: "21:00"
+        status: "scheduled"
+        timesText: "9pm – 3am"
+        url: "https://bedroomgc.au/events/saturdays/"
+        tags:
+          - "club-night"
+          - "dj"
+          - "weekly"
+          - "late-night"
+        raw: "**Saturdays** — Every Saturday
+
+
+          Don’t sleep on it! Saturdays are notorious for three things: a packed dancefloor, the best DJ’s on the Gold Coast, and the best vibe you’ll find on the strip."
+        summary: "The main Saturday night on the strip: packed dancefloor and local DJs."
+        confidence: "high"
+      - id: "nightlife/the-bedroom#7c3a076415"
+        sourceId: "nightlife/the-bedroom"
+        title: "Hospo Nights"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Sunday"
+          startTime: "21:00"
+        status: "scheduled"
+        timesText: "9pm – 3am"
+        url: "https://bedroomgc.au/events/hospo-nights/"
+        tags:
+          - "club-night"
+          - "dj"
+          - "weekly"
+          - "late-night"
+        raw: "**Hospo Nights** — Every Sunday
+
+
+          Work in hospitality? Enjoy major VIP entitlements all night from 9pm!"
+        summary: "Sunday night for hospitality workers, with VIP perks from 9pm."
+        confidence: "high"
+    notes: "Read /events/ and opened the three one-off event pages plus the Fridays page (4 extra fetches). \"Class Dismissed\" was the Schoolies week beginning Sun 22 Nov 2026 and has passed, so it is not recorded. The listing page prints no dates for one-offs; the NYE page gives no date beyond the title and no times."
+  - sourceId: "nightlife/tempo"
+    fetch:
+      ok: true
+      url: "https://tempoclub.au/events/"
+      status: 200
+    events:
+      - id: "nightlife/tempo#0b3b267598"
+        sourceId: "nightlife/tempo"
+        title: "Nexus NYE 12 Hours Rave"
+        subcategory: "NEW YEAR'S EVENT"
+        occurrence:
+          kind: "single"
+          date: "2026-12-31"
+          startTime: "21:00"
+          endTime: "09:00"
+        status: "scheduled"
+        timesText: "9pm – 9am"
+        url: "https://tempoclub.au/events/new-years-event/"
+        image: "https://tempoclub.au/wp-content/uploads/2026/11/NEXUS-SQUARE-1_1-1.jpg"
+        tags:
+          - "new-year"
+          - "techno"
+          - "club-night"
+          - "late-night"
+          - "18-plus"
+        raw: "**NEW YEAR’S EVENT** — NYE 💥 12 HOURS RAVE
+
+
+          THURSDAY 31st DECEMBER | 9pm – 9am
+
+
+          NYE 2026 is officially on and our annual 12hr rave is back❗️ Whether you have spent NYE with us before or this is your first one, round up your crew and get ready to close out 2026 the way we know, and start 2027 the way we deserve 😈
+
+
+          [TICKETS](https://www.moshtix.com.au/v2/event/nexus-nye-12-hours-rave/202397)"
+        summary: "Tempo’s annual twelve-hour techno rave from 9pm on New Year’s Eve through to 9am on New Year’s Day."
+        confidence: "high"
+      - id: "nightlife/tempo#3545090b13"
+        sourceId: "nightlife/tempo"
+        title: "Friday at Tempo"
+        subcategory: "FRIDAY"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Friday | Doors Open 10pm"
+          startTime: "22:00"
+        status: "scheduled"
+        timesText: "Friday: 10pm – 6am"
+        url: "https://tempoclub.au/events/friday-tempo/"
+        image: "https://tempoclub.au/wp-content/uploads/2024/09/NEXUS-FRIDAY-1.jpg"
+        tags:
+          - "techno"
+          - "club-night"
+          - "weekly"
+          - "late-night"
+        raw: "**FRIDAY** — Every Friday | Doors Open 10pm"
+        summary: "Weekly Friday techno night at the self-styled home of techno on the Gold Coast, open 10pm to 6am."
+        confidence: "high"
+      - id: "nightlife/tempo#195478a0a8"
+        sourceId: "nightlife/tempo"
+        title: "Nexus Saturday"
+        subcategory: "SATURDAY"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Saturday | Doors Open 10pm"
+          startTime: "22:00"
+        status: "scheduled"
+        timesText: "Saturday: 10pm – 7am"
+        url: "https://tempoclub.au/events/nexus/"
+        image: "https://tempoclub.au/wp-content/uploads/2023/05/NEXUS-SATURDAY-1.jpg"
+        tags:
+          - "techno"
+          - "club-night"
+          - "weekly"
+          - "late-night"
+        raw: "**SATURDAY** — Every Saturday | Doors Open 10pm"
+        summary: "Weekly Saturday Nexus techno night, running from 10pm to 7am."
+        confidence: "high"
+    notes: "Read /events/ and the three event pages. The NYE page links to Moshtix for tickets (moshtix.com.au/v2/event/nexus-nye-12-hours-rave/202397); Moshtix was not fetched. No price on the venue pages."
+  - sourceId: "nightlife/havana-rnb"
+    fetch:
+      ok: true
+      url: "https://havanarnb.com.au/events/"
+      status: 200
+    events:
+      - id: "nightlife/havana-rnb#aa719d2d2a"
+        sourceId: "nightlife/havana-rnb"
+        title: "New Year's Eve at Havana"
+        occurrence:
+          kind: "single"
+          date: "2026-12-31"
+        status: "scheduled"
+        url: "https://havanarnb.com.au/events/new-years-eve-at-havana/"
+        image: "https://havanarnb.com.au/wp-content/uploads/2026/11/HAVANA_NYE_2026_SQUARE.png"
+        tags:
+          - "new-year"
+          - "club-night"
+          - "hip-hop"
+          - "booking-required"
+        raw: "**New Year’s Eve at HAVANA** — BREAK INTO 2027 AT THE HOME OF RNB!
+
+
+          Celebrate the year in steeze, with the finest DJs, drinks and dance tunes. There is nowhere else you’d rather be, than the home of RNB🔥
+
+
+          Limited number of tickets will be dropped per release. BOOK NOW to avoid disappointment!"
+        summary: "New Year’s Eve RnB and hip-hop party with the club’s DJs; tickets released in limited drops."
+        confidence: "medium"
+      - id: "nightlife/havana-rnb#a7ee3c693a"
+        sourceId: "nightlife/havana-rnb"
+        title: "Spilt Milk Official After Party"
+        occurrence:
+          kind: "single"
+          date: "2026-12-13"
+          startTime: "21:00"
+        status: "scheduled"
+        timesText: "Doors from 9pm"
+        url: "https://havanarnb.com.au/events/spilt-milk-official-after-party/"
+        image: "https://havanarnb.com.au/wp-content/uploads/2026/12/Spilt-Milk-Havana-After-Party.png"
+        tags:
+          - "club-night"
+          - "hip-hop"
+          - "dj"
+          - "one-night"
+        raw: "**SPILT MILK OFFICIAL AFTER PARTY** 🥛
+
+
+          SUNDAY 13 DECEMBER | DOORS FROM 9PM
+
+
+          Heading to Spilt Milk? Keep your Sunday going long after the festival ends. We’re taking the official after party to Havana with a stacked lineup and the best of R&B and hip hop all night long.
+
+
+          FT. FOKAS | RELLA | SURYAH | COLDEED"
+        summary: "R&B and hip-hop after-party for the Spilt Milk festival, with Fokas, Rella, Suryah and Coldeed."
+        description: "SUNDAY 13 DECEMBER | DOORS FROM 9PM
+
+
+          Heading to Spilt Milk? Keep your Sunday going long after the festival ends. We’re taking the official after party to Havana with a stacked lineup and the best of R&B and hip hop all night long.
+
+
+          FT. FOKAS | RELLA | SURYAH | COLDEED
+
+
+          Haven’t secured your festival tickets yet? Head to the Spilt Milk website to grab yours now."
+        confidence: "high"
+      - id: "nightlife/havana-rnb#0a037e8b0b"
+        sourceId: "nightlife/havana-rnb"
+        title: "Havana Fridays"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Friday"
+          startTime: "21:00"
+        status: "scheduled"
+        timesText: "Friday: 9pm – 3am"
+        url: "https://havanarnb.com.au/events/fridays/"
+        image: "https://havanarnb.com.au/wp-content/uploads/2023/07/Havana-Fridays.jpg"
+        tags:
+          - "club-night"
+          - "hip-hop"
+          - "dj"
+          - "weekly"
+        raw: "**Fridays** — Every Friday
+
+
+          Round up your crew and get ready to party as RnB goes head-to-head with Hip Hop in the ultimate music show down. Dropping the best of the beats, get yourself to the dance floor to support your favourites, all night long."
+        summary: "Weekly Friday night where RnB goes head-to-head with hip-hop on the dancefloor, 9pm to 3am."
+        confidence: "high"
+      - id: "nightlife/havana-rnb#50d6eddb34"
+        sourceId: "nightlife/havana-rnb"
+        title: "Havana Saturdays"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Saturday"
+          startTime: "21:00"
+        status: "scheduled"
+        timesText: "Saturday: 9pm – 3am"
+        url: "https://havanarnb.com.au/events/saturdays/"
+        image: "https://havanarnb.com.au/wp-content/uploads/2025/02/Havana-Saturdays.jpg"
+        tags:
+          - "club-night"
+          - "hip-hop"
+          - "dj"
+          - "weekly"
+        raw: "**Saturdays** — Every Saturday
+
+
+          Live life like a VIP and indulge in our exclusive VIP Booth packages. Private seating, premium bottle service and front row seats to the action and the dance floor, treat yourself and your squad to an unforgettable night out."
+        summary: "Weekly Saturday RnB and hip-hop club night, with VIP booth packages and bottle service, 9pm to 3am."
+        confidence: "high"
+    notes: "Read /events/ and opened the four event pages. The NYE page prints no date beyond its title and no times. Address on every page footer: 26 Orchid Ave, Surfers Paradise QLD 4217 (same as The Bedroom) — the catalogue has no street address for Havana and could take it from here."
+  - sourceId: "nightlife/mamacita"
+    fetch:
+      ok: true
+      url: "https://mamacitanightclub.com/"
+      status: 200
+    events: []
+    notes: "The homepage is a client-rendered shell (2 KB): only the page title and a JSON-LD NightClub block (3–15 Orchid Avenue; open Fri, Sat, Sun 21:00–03:00) are readable. No programme visible, so no events recorded. Opening hours are not an event and were not turned into one."
+  - sourceId: "nightlife/elsewhere"
+    fetch:
+      ok: true
+      url: "https://www.elsewherebar.com/events?format=json"
+      status: 200
+    events:
+      - id: "nightlife/elsewhere#1f8d66db59"
+        sourceId: "nightlife/elsewhere"
+        title: "John Course"
+        occurrence:
+          kind: "single"
+          date: "2026-12-04"
+          startTime: "21:00"
+          endTime: "03:30"
+        status: "scheduled"
+        timesText: "Fri 2026-12-04 21:00 – 03:30"
+        url: "https://www.elsewherebar.com/events/john-course"
+        image: "https://images.squarespace-cdn.com/content/v1/5ee690b3da5ceb45cfbb8d0f/1796287448279-9UP9XR013BQ44XTK75H2/John+Course+014.jpg"
+        tags:
+          - "house"
+          - "dj"
+          - "club-night"
+          - "late-night"
+        raw: "**John course** — Fri 4 Dec, 21:00–03:30
+
+
+          Having been part of the house music scene since its emergence in Australia, John first came to prominence by winning the Victorian leg of the DMC turntablist competition — a feat he repeated two years in a row.
+
+
+          Moving from his turntablist roots, he embraced house music from the start and was listed in DJ Mag’s first-ever Top 100 Global DJs list. He went on to start a successful music label, produce original music, host a nationwide dance music radio show and present his own webcast for over 60 Saturday nights during the COVID-19 isolation period."
+        summary: "Veteran Australian house DJ John Course — a DMC turntablist champion turned label boss and Ministry of Sound Classical regular — plays a late club set."
+        confidence: "high"
+      - id: "nightlife/elsewhere#3e8d6a2959"
+        sourceId: "nightlife/elsewhere"
+        title: "Sixten"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+          startTime: "21:00"
+          endTime: "03:30"
+        status: "scheduled"
+        timesText: "Sat 2026-12-05 21:00 – 03:30"
+        url: "https://www.elsewherebar.com/events/sixten"
+        image: "https://images.squarespace-cdn.com/content/v1/5ee690b3da5ceb45cfbb8d0f/1794999434702-7IPAFX7L960LSEBOT6KA/DSC01097_6803.JPG"
+        tags:
+          - "house"
+          - "dj"
+          - "club-night"
+          - "late-night"
+        raw: "**sixten** — Sat 5 Dec, 21:00–03:30
+
+
+          20-year-old, Naarm-based DJ and Producer Sixten is consistently pumping energy into
+
+
+          dancefloors as well as Soundcloud playlists with high-octane sets that lift the spirit of club-goers"
+        summary: "Naarm-based 20-year-old DJ and producer Sixten, playing high-energy house with 90s and French-touch flavour."
+        confidence: "high"
+      - id: "nightlife/elsewhere#05c1c83a95"
+        sourceId: "nightlife/elsewhere"
+        title: "secondspace u18"
+        occurrence:
+          kind: "single"
+          date: "2026-12-10"
+          startTime: "22:00"
+        status: "scheduled"
+        timesText: "Thu 10 Dec from 22:00 (listed end 12 Dec 03:30)"
+        url: "https://www.elsewherebar.com/events/secondspace-u18"
+        image: "https://images.squarespace-cdn.com/content/v1/5ee690b3da5ceb45cfbb8d0f/1795766158735-07FO3H4MP63KSKO6P4K4/codie+poster+2.jpg"
+        tags:
+          - "young-people"
+          - "dj"
+          - "electronic"
+          - "one-night"
+        raw: "**secondspace u18** — Thu 10 Dec, 22:00–03:30
+
+
+          SecondSpace is a under 18 focused event that is designed to give teenagers a professional, safe, and exciting experience without the adult environment.
+
+
+          The goal with second space is creating a space where the younger group of people can create new communities, connect with their friends, enjoy great music, and make new friends. The event features high valued and high quality DJs, immersive visuals and a planned out function where young teenagers can experience a real nightclub while staying appropriate for the younger audience."
+        summary: "An under-18 club night: proper DJs, visuals and a real nightclub setting for teenagers, without the adult environment."
+        confidence: "medium"
+      - id: "nightlife/elsewhere#8e0ca14afa"
+        sourceId: "nightlife/elsewhere"
+        title: "RTK Tarantino"
+        occurrence:
+          kind: "single"
+          date: "2026-12-11"
+          startTime: "21:00"
+          endTime: "03:30"
+        status: "scheduled"
+        timesText: "Fri 2026-12-11 21:00 – 03:30"
+        url: "https://www.elsewherebar.com/events/rtk-tarantino"
+        image: "https://images.squarespace-cdn.com/content/v1/5ee690b3da5ceb45cfbb8d0f/1793877601148-Q1SU6YZG0GTDMBDYT3UP/Live+with+silva+bumpa+.JPEG"
+        tags:
+          - "house"
+          - "dj"
+          - "club-night"
+          - "late-night"
+        raw: "**RTK TARANTINO** — Fri 11 Dec, 21:00–03:30
+
+
+          [RTK Tarantino is a producer from Bermondsey, South East London, whose sound is heavily influenced by garage and house music. His new unique take on this style has seen his music supported by some of the biggest names in the underground scene from Enzo Siragusa, Ben UFO, Dr Banana & Josh Baker. That's just to name a few.](https://www.instagram.com/rtk_tarantino/?hl=en)
+
+
+          He started producing music a decade ago under a different name but debuted as Al:chemi in 2022 with his EP “Virtual Reality”, featuring tracks from himself & Nic David, as the duo Al:Chemi."
+        summary: "Bermondsey producer RTK Tarantino brings his garage-tinged house to the club."
+        confidence: "high"
+      - id: "nightlife/elsewhere#1d2e1c3204"
+        sourceId: "nightlife/elsewhere"
+        title: "Torren Foot"
+        occurrence:
+          kind: "single"
+          date: "2026-12-12"
+          startTime: "21:00"
+          endTime: "03:30"
+        status: "scheduled"
+        timesText: "Sat 2026-12-12 21:00 – 03:30"
+        url: "https://www.elsewherebar.com/events/torrenfoot2026"
+        image: "https://images.squarespace-cdn.com/content/v1/5ee690b3da5ceb45cfbb8d0f/1795767715536-7BUHGF5MRUV2ORDXEQO3/TorrenFoot_PressShots_16x9.jpg"
+        tags:
+          - "house"
+          - "dj"
+          - "club-night"
+          - "headliner"
+        raw: "**Torren Foot** — Sat 12 Dec, 21:00–03:30
+
+
+          Torren Foot is a DJ & record producer raised on the working docks of Melbourne’s inner west and is currently one of Australia’s most in-demand touring artists.
+
+
+          Renowned for his distinct palette of house music and a street-forward aesthetic, Torren has seen consistent support from industry titans like Charli XCX, Seth Troxler, Jamie Jones, Calvin Harris, Dom Dolla, Honey Dijon, Boys Noize and John Summit."
+        summary: "ARIA-nominated Melbourne house DJ and producer Torren Foot, one of the country’s busiest touring club acts."
+        confidence: "high"
+      - id: "nightlife/elsewhere#f658c34eac"
+        sourceId: "nightlife/elsewhere"
+        title: "parents night 2026"
+        occurrence:
+          kind: "single"
+          date: "2026-12-18"
+          startTime: "20:00"
+          endTime: "22:00"
+        status: "scheduled"
+        timesText: "Fri 2026-12-18 20:00 – 22:00"
+        url: "https://www.elsewherebar.com/events/parentsnight2026"
+        image: "https://images.squarespace-cdn.com/content/v1/5ee690b3da5ceb45cfbb8d0f/1795000070591-BG0OJFABW2CY2M96ZE5J/mia+2_.png"
+        price:
+          free: true
+          text: "complimentary entry with parent 8pm - 10pm"
+        tags:
+          - "christmas"
+          - "family"
+          - "dj"
+          - "free-entry"
+        raw: "**parents night 2026** — Fri 18 Dec, 20:00–22:00
+
+
+          fun for the whole family.
+
+
+          we are proud to invite you and your parents, aunties, uncles or significant guardians to join us in the social club Friday December 18."
+        summary: "The bar’s annual parents night on its Christmas party evening: bring at least one parent or guardian, free entry 8–10pm."
+        confidence: "high"
+      - id: "nightlife/elsewhere#51c7771b48"
+        sourceId: "nightlife/elsewhere"
+        title: "Hasvat Informant"
+        occurrence:
+          kind: "single"
+          date: "2026-12-19"
+          startTime: "21:00"
+          endTime: "03:30"
+        status: "scheduled"
+        timesText: "Sat 2026-12-19 21:00 – 03:30"
+        url: "https://www.elsewherebar.com/events/hasvatinformant"
+        image: "https://images.squarespace-cdn.com/content/v1/5ee690b3da5ceb45cfbb8d0f/1796284071958-N7KW3VX71OK3D8CMBBTM/HI+PRESS+SHOT+6.jpg"
+        tags:
+          - "techno"
+          - "dj"
+          - "club-night"
+          - "late-night"
+        raw: "**hasvat informant** — Sat 19 Dec, 21:00–03:30
+
+
+          Hasvat Informant is for the deep listeners. The Naarm/Melbourne-based producer and DJ wields a powerful yet subtle type of techno that’s dark and delicate, coaxing dancers into burrowing hollows with rhythmically dexterous sets. Though he’s no stranger to outdoor gigs, he revels playing intimate club settings where he can lose himself in the booth, the dance floor and the sonic worlds that he evokes. As a former sound and light technician, Hasvat Informant’s attraction to immersive dance floor moments stems from his fascination with AV and throws back to formative club experiences as a teen.
+
+
+          The self-taught artist instinctively feels his way through production, earning him appearances on several notable international labels, including as a regular contributor to Mama Snake’s ‘Amniote Editions’. He pulls inspiration from sound itself and begins each production by exploring a certain timbre; unpacking distinct identifying features to anchor and grip each track. This sense of discovery extends to his own creativity as he now turns to write music defined by sonic characteristics less so genres, all whilst balancing studio time with showcase performances locally and internationally."
+        summary: "Melbourne producer Hasvat Informant plays dark, delicate techno for deep listeners in an intimate club setting."
+        confidence: "high"
+      - id: "nightlife/elsewhere#139c309ee5"
+        sourceId: "nightlife/elsewhere"
+        title: "Marten Lou"
+        occurrence:
+          kind: "single"
+          date: "2026-12-20"
+          startTime: "21:00"
+          endTime: "03:30"
+        status: "scheduled"
+        timesText: "Sun 2026-12-20 21:00 – 03:30"
+        url: "https://www.elsewherebar.com/events/martenlou"
+        image: "https://images.squarespace-cdn.com/content/v1/5ee690b3da5ceb45cfbb8d0f/1795769441542-U817WVY9XCPSV7KYEMTE/Marten+Lou+w+Supports.png"
+        tags:
+          - "house"
+          - "dj"
+          - "club-night"
+          - "one-night"
+        raw: "**marten lou** — Sun 20 Dec, 21:00–03:30
+
+
+          [@martenlou](https://www.instagram.com/martenlou/)[GER] is making his Gold Coast debut, serving all things melodic & afro house to Elsewhere for a special Sunday night session ❤️‍🔥
+
+
+          Joining the German heavyweight, we’ve got a handpicked selection of Goldy’s finest local talent on support 😌"
+        summary: "German DJ Marten Lou makes his Gold Coast debut with a Sunday-night set of melodic and afro house, with local support."
+        confidence: "high"
+      - id: "nightlife/elsewhere#5e1d4298ae"
+        sourceId: "nightlife/elsewhere"
+        title: "NYE 2027 – drinks till 5am"
+        occurrence:
+          kind: "single"
+          date: "2026-12-31"
+          startTime: "21:00"
+          endTime: "05:00"
+        status: "scheduled"
+        timesText: "Thu 2026-12-31 21:00 – 05:00"
+        url: "https://www.elsewherebar.com/events/nye2027"
+        image: "https://images.squarespace-cdn.com/content/v1/5ee690b3da5ceb45cfbb8d0f/1795767910122-W1VQ1AT2T7HUWI07XWNL/4x5.jpg"
+        price:
+          free: false
+          text: "no tickets - door only from 9pm"
+        tags:
+          - "new-year"
+          - "dj"
+          - "late-night"
+          - "club-night"
+        raw: "**nye 2027 - drinks ‘till 5am** — Thu 31 Dec, 21:00–05:00
+
+
+          It’s time to meet the next one.
+
+
+          Time travel into 2027 with friends, music & atmosphere you trust, serving you gladly, from the present to the future."
+        summary: "New Year’s Eve with no tickets: door entry from 9pm and the bar open until sunrise at 5am."
+        confidence: "high"
+      - id: "nightlife/elsewhere#ae2b7028a3"
+        sourceId: "nightlife/elsewhere"
+        title: "Dusky — Signals Tour"
+        occurrence:
+          kind: "single"
+          date: "2027-01-01"
+          startTime: "21:00"
+          endTime: "03:30"
+        status: "scheduled"
+        timesText: "Fri 2027-01-01 21:00 – 03:30"
+        url: "https://www.elsewherebar.com/events/dusky"
+        image: "https://images.squarespace-cdn.com/content/v1/5ee690b3da5ceb45cfbb8d0f/1787133920226-ETEB0TCJTO6K5H2LZ3Y1/728279727_1580566800104251_949517773165554962_n.jpg"
+        tags:
+          - "electronic"
+          - "dj"
+          - "tour"
+          - "headliner"
+        raw: "**DUSKY // signals tour, gold coast** — Fri 1 Jan, 21:00–03:30
+
+
+          London duo [Dusky , aka Nick Harriman and Alfie Granger-Howell, have spent over a decade together making music. They met at sixth form in Camden, Harriman going on to study music production while Granger-Howell studied composition. Bonding over a shared love of pirate radio and the 90s electronica and happy hardcore that soundtracked their adolescence, they began experimenting with production and DJing. Before too long, they released some tracks with Anjunadeep as Solarity, before settling into their musical identity as Dusky.](https://www.instagram.com/Duskymusic/)
+
+
+          Dusky has further cultivated their sound and artistic sensibilities, setting up their own record label 17 steps in 2014. This year marks the label’s decade anniversary: no mean feat for a niche underground label. 17 Steps was mainly used as a home for their own music - since then, it has grown into a home for up-and-coming artists. The label has since put out releases and remixes from the likes of Nathan Micay, LTJ Bukem, Interplanetary Criminal, Denham Audio and Shed."
+        summary: "London duo Dusky bring their Signals tour to the Gold Coast on New Year’s Day night."
+        confidence: "high"
+    notes: "Read the Squarespace events collection as JSON (/events?format=json), which carries start and end times that the RSS route does not; worth adding as an api route. The upcoming list holds 9 events through Fri 1 Jan 2027; John Course (Fri 4 Dec, tonight) had already moved to the \"past\" list by fetch time and is included. The RSS feed has no event dates. The secondspace u18 entry ends \"12 Dec 03:30\", two days after it starts, which looks like a data-entry slip; recorded as one night on 10 Dec. No prices in the collection data."
+  - sourceId: "nightlife/cali-beach"
+    fetch:
+      ok: true
+      url: "https://www.calibeach.com.au/cali-beach-club/events/"
+      status: 200
+    events:
+      - id: "nightlife/cali-beach#05afed87d9"
+        sourceId: "nightlife/cali-beach"
+        title: "Cali After Dark"
+        occurrence:
+          kind: "recurring"
+          pattern: "Fridays and Saturdays, plus daily 28–30 Dec and New Year’s Day"
+          start: "2026-12-04"
+          startTime: "17:00"
+        status: "scheduled"
+        timesText: "from 5pm"
+        url: "https://www.calibeach.com.au/event/cali-after-dark-101/"
+        image: "https://www.calibeach.com.au/wp-content/uploads/2025/08/Cali-After-Dark.jpg"
+        tags:
+          - "dj"
+          - "weekly"
+          - "late-night"
+          - "outdoor"
+        raw: "**Cali After Dark** — Fri 4, Sat 5, Fri 11, Sat 12, Fri 18, Sat 19, Sat 26, Mon 28, Tue 29, Wed 30 Dec 2026; Fri 1, Sat 2, Fri 8, Sat 9 Jan 2027 — 17:00
+
+
+          When the sun sets the entertainment doesn’t stop. Cali After Dark sees the venue transform into a night time oasis amongst the illuminated backdrop of the stunning Gold Coast skyline."
+        summary: "The rooftop pool club’s evening session: DJs, cocktail terrace and poolside booths against the Surfers skyline, from 5pm on Fridays and Saturdays and nightly over the holidays."
+        confidence: "high"
+      - id: "nightlife/cali-beach#77bf0f9fa7"
+        sourceId: "nightlife/cali-beach"
+        title: "Cali Day Club"
+        occurrence:
+          kind: "recurring"
+          pattern: "Saturdays, plus daily 28–30 Dec"
+          start: "2026-12-05"
+        status: "scheduled"
+        url: "https://www.calibeach.com.au/event/cali-day-club-53/"
+        tags:
+          - "dj"
+          - "weekly"
+          - "outdoor"
+          - "party"
+        raw: "**Cali Day Club** — Sat 5, 12, 19, 26, Mon 28, Tue 29, Wed 30 Dec 2026; Sat 2, Sat 9 Jan 2027"
+        summary: "Daytime pool party at the rooftop beach club, every Saturday and daily in the week after Christmas."
+        confidence: "high"
+      - id: "nightlife/cali-beach#a6e104f034"
+        sourceId: "nightlife/cali-beach"
+        title: "Sunday Sesh"
+        occurrence:
+          kind: "recurring"
+          pattern: "Sundays"
+          start: "2026-12-06"
+        status: "scheduled"
+        url: "https://www.calibeach.com.au/event/sunday-sesh-62/"
+        tags:
+          - "dj"
+          - "weekly"
+          - "outdoor"
+        raw: "**Sunday Sesh** — Cali Beach Club — Sun 6, 13, 27 Dec 2026; Sun 3, 10 Jan 2027"
+        summary: "Sunday afternoon session at the pool club, most Sundays through the summer."
+        confidence: "high"
+      - id: "nightlife/cali-beach#f18dbc8ab9"
+        sourceId: "nightlife/cali-beach"
+        title: "BRESH | Pool Party Edition"
+        occurrence:
+          kind: "single"
+          date: "2026-12-20"
+          startTime: "14:00"
+          endTime: "22:00"
+        status: "scheduled"
+        timesText: "2PM – 10PM"
+        url: "https://www.calibeach.com.au/event/sunday-sesh-64/"
+        image: "https://www.calibeach.com.au/wp-content/uploads/2026/01/BRESH-SQUARE.png"
+        tags:
+          - "party"
+          - "dj"
+          - "outdoor"
+          - "one-night"
+          - "tour"
+        raw: "**BRESH | Pool Party Edition** — Sun 20 Dec 2026
+
+
+          THE MOST BEAUTIFUL PARTY IN THE WORLD RETURNS TO GOLD COAST! 💖🌍 We’re back in Gold Coast with another POOL PARTY edition! Save the date and get ready to party all day long till the sun falls, surrounded by music, glitter, good vibes, and your favorite people.
+
+
+          🗓️ Sunday, December 20th | ⏰ 2PM – 10PM
+
+
+          TICKETS HERE: [BRESH | GOLD COAST](https://site.fourvenues.com/en/bresh-australia/events/bresh---the-most-beautiful-party-in-the-world---gold-coast-20-12-2026-FOPO)"
+        summary: "The touring Argentine party brand BRESH brings its glitter-strewn pool-party edition to the rooftop for an afternoon into evening."
+        confidence: "high"
+      - id: "nightlife/cali-beach#bf7de0932e"
+        sourceId: "nightlife/cali-beach"
+        title: "Cali New Year’s Eve Day"
+        subcategory: "Cali Day Club"
+        occurrence:
+          kind: "single"
+          date: "2026-12-31"
+        status: "scheduled"
+        url: "https://www.calibeach.com.au/event/nye-day-club-2026/"
+        tags:
+          - "new-year"
+          - "dj"
+          - "outdoor"
+          - "party"
+        raw: "**Cali New Year’s Eve Day** — Cali Day Club — Thu 31 Dec 2026"
+        summary: "A New Year’s Eve day-club pool party ahead of the evening white party."
+        confidence: "medium"
+      - id: "nightlife/cali-beach#64e18b911d"
+        sourceId: "nightlife/cali-beach"
+        title: "New Year’s Eve 2026"
+        occurrence:
+          kind: "single"
+          date: "2026-12-31"
+          startTime: "19:00"
+        status: "scheduled"
+        url: "https://www.calibeach.com.au/event/new-years-eve-2026/"
+        image: "https://www.calibeach.com.au/wp-content/uploads/2026/09/CALI-NYE-WHITE-PARTY-SQUARE.png"
+        price:
+          free: false
+          text: "EARLY BIRD – $59 | SOLD OUT! FIRST RELEASE – $75 | SOLD OUT! SECOND RELEASE – $109 | NOW LIVE! FINAL RELEASE – $179"
+          min: 109
+          max: 179
+          currency: "AUD"
+        tags:
+          - "new-year"
+          - "party"
+          - "dj"
+          - "booking-required"
+          - "outdoor"
+        raw: "**New Year’s Eve 2026** — Thu 31 Dec 2026, 19:00
+
+
+          Join us for the biggest NYE white party on the Gold Coast this NYE! Welcome the New Year in true Euro Summer style, surrounded by a vibrant coastal-chic atmosphere. Enjoy DJs spinning all night, roving entertainment, and fireworks from the beach.
+
+
+          EARLY BIRD – $59 | SOLD OUT!
+
+          FIRST RELEASE – $75 | SOLD OUT!
+
+          ✅ SECOND RELEASE – $109 | NOW LIVE! ✅
+
+          FINAL RELEASE – $179"
+        summary: "Euro-summer-style white party for New Year’s Eve on the rooftop pool deck, with DJs all night, roving entertainers and a view of the beach fireworks."
+        description: "Join us for the biggest NYE white party on the Gold Coast this NYE!
+
+
+          Welcome the New Year in true Euro Summer style, surrounded by a vibrant coastal-chic atmosphere. Enjoy DJs spinning all night, roving entertainment, and fireworks from the beach.
+
+
+          With plenty of general seating areas available throughout the venue, there’s options for everyone!
+
+
+          Want to experience the night in true VIP style? Reserve one of our Poolside Lounges, Deck Daybeds, Booths or go all out with a Cabana!
+
+
+          We can’t wait to celebrate the end of 2026 and bring in the new year with you at Cali Beach!
+
+
+          - EARLY BIRD – $59 | SOLD OUT!
+
+          - FIRST RELEASE – $75 | SOLD OUT!
+
+          - ✅ SECOND RELEASE – $109 | NOW LIVE! ✅
+
+          - FINAL RELEASE – $179"
+        confidence: "high"
+      - id: "nightlife/cali-beach#34fc9ac283"
+        sourceId: "nightlife/cali-beach"
+        title: "New Year’s Day"
+        occurrence:
+          kind: "single"
+          date: "2027-01-01"
+        status: "scheduled"
+        url: "https://www.calibeach.com.au/event/new-years-day-2027/"
+        tags:
+          - "new-year"
+          - "dj"
+          - "outdoor"
+          - "party"
+        raw: "**New Year’s Day** — Fri 1 Jan 2027"
+        summary: "New Year’s Day session at the rooftop pool club."
+        confidence: "medium"
+    notes: "Read the events page (32 dated sessions, Fri 4 Dec 2026 – Sun 10 Jan 2027) and opened three event pages (NYE, BRESH, one Cali After Dark) for times and prices. The weekly strands are collapsed into recurring events; during the holiday week (Mon 28 – Wed 30 Dec) Day Club and After Dark also run daily, noted in the pattern. Sunday Sesh on 20 Dec is replaced by BRESH. Day Club and Sunday Sesh pages were not opened, so they carry no times."
+  - sourceId: "nightlife/lulu-rooftop"
+    fetch:
+      ok: true
+      url: "https://lulurooftopbar.com.au/whats-on/"
+      status: 200
+    events:
+      - id: "nightlife/lulu-rooftop#5a0fc22e06"
+        sourceId: "nightlife/lulu-rooftop"
+        title: "Christmas Eve Throwbacks"
+        occurrence:
+          kind: "single"
+          date: "2026-12-24"
+        status: "scheduled"
+        url: "https://lulurooftopbar.com.au/events/christmas-eve-throwbacks/"
+        image: "https://lulurooftopbar.com.au/wp-content/uploads/2026/11/LULU-XmasThrowbacks_WEBTILE-595x842.jpg"
+        tags:
+          - "christmas"
+          - "dj"
+          - "party"
+          - "one-night"
+        raw: "**Christmas Eve Throwbacks** — Thursday, 24th December
+
+
+          Old school anthems, all night long."
+        summary: "Christmas Eve on the rooftop with DJs playing old-school anthems all night."
+        confidence: "high"
+      - id: "nightlife/lulu-rooftop#5bb1898cbf"
+        sourceId: "nightlife/lulu-rooftop"
+        title: "Lulu New Year’s Eve: Into the Future"
+        occurrence:
+          kind: "single"
+          date: "2026-12-31"
+          startTime: "20:00"
+          endTime: "03:00"
+        status: "scheduled"
+        timesText: "31 December | 8pm–3am"
+        url: "https://tickets.avclive.com.au/outlet/event/338c3763-06c0-4fb7-ac8a-83b75b96bbb4"
+        image: "https://lulurooftopbar.com.au/wp-content/uploads/2026/11/NYE-DJ-LINE-UP-FB-EVENT-1-1290x570.png"
+        price:
+          free: false
+          text: "First Release from $140"
+          min: 140
+          currency: "AUD"
+        tags:
+          - "new-year"
+          - "dj"
+          - "party"
+          - "booking-required"
+        raw: "**INTO THE FUTURE** — 📅 31 December | 8pm–3am
+
+
+          The future starts at Lulu Rooftop. Welcome 2027 with rooftop fireworks views, DJs and roaming canapes and a 3-hour beverage package. Dance your way into the new year above the city.
+
+
+          ✨ 3-hour Beverage package & roaming canapes
+
+          🥂 First Release from $140
+
+
+          LINEUP: CORY HOTLINE, NOAH ZLATKO, KAYTY BANKS, ANGEL DE MIGUEL, NIGHT RIDER"
+        summary: "Rooftop New Year’s Eve with five DJs, fireworks views, roaming canapés and a three-hour drinks package, 8pm to 3am."
+        confidence: "high"
+      - id: "nightlife/lulu-rooftop#85b8c6026c"
+        sourceId: "nightlife/lulu-rooftop"
+        title: "Hottest 100 Listening Party"
+        occurrence:
+          kind: "single"
+          date: "2027-01-23"
+        status: "scheduled"
+        url: "https://lulurooftopbar.com.au/events/hottest100/"
+        image: "https://lulurooftopbar.com.au/wp-content/uploads/2025/10/JVGCR_Wednesday-Fiesta-595x842.jpg"
+        tags:
+          - "party"
+          - "one-night"
+          - "pop"
+        raw: "**Hottest 100 Listening Party** — Saturday, 23 January
+
+
+          Your Hottest 100 plans are sorted!"
+        summary: "A rooftop party for the countdown of triple j’s Hottest 100."
+        confidence: "medium"
+      - id: "nightlife/lulu-rooftop#f6fbc5fc3a"
+        sourceId: "nightlife/lulu-rooftop"
+        title: "Sunset Soul Wednesdays"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Wednesday"
+          startTime: "18:00"
+        status: "scheduled"
+        timesText: "DJs 6pm till late"
+        url: "https://lulurooftopbar.com.au/events/sunset-soul-wednesdays/"
+        image: "https://lulurooftopbar.com.au/wp-content/uploads/2026/10/a59e0b0f-df0f-4f99-a2b3-963394fac582-595x842.jpg"
+        tags:
+          - "soul"
+          - "dj"
+          - "weekly"
+        raw: "**Sunset Soul Wednesdays** — Weekly what's on
+
+
+          WEDNESDAY & THURSDAY DJS 6PM TILL LATE"
+        summary: "Wednesday sunset DJ sets with a soulful lean on the rooftop."
+        confidence: "medium"
+      - id: "nightlife/lulu-rooftop#f8bfdf24b6"
+        sourceId: "nightlife/lulu-rooftop"
+        title: "Throwback Thursdays"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Thursday"
+          startTime: "18:00"
+        status: "scheduled"
+        timesText: "DJs 6pm till late"
+        url: "https://lulurooftopbar.com.au/events/throwback-thursdays/"
+        image: "https://lulurooftopbar.com.au/wp-content/uploads/2026/03/LULU-ThrowbackThurs_WEBTILE-595x842.jpg"
+        tags:
+          - "dj"
+          - "weekly"
+          - "party"
+        raw: "**Throwback Thursdays** — Weekly what's on
+
+
+          WEDNESDAY & THURSDAY DJS 6PM TILL LATE"
+        summary: "Thursday night of throwback anthems with DJs from 6pm."
+        confidence: "medium"
+      - id: "nightlife/lulu-rooftop#984ef709c6"
+        sourceId: "nightlife/lulu-rooftop"
+        title: "RnB Fridays"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Friday"
+          startTime: "14:00"
+        status: "scheduled"
+        timesText: "DJs 2pm till late"
+        url: "https://lulurooftopbar.com.au/events/rnb-fridays/"
+        image: "https://lulurooftopbar.com.au/wp-content/uploads/2026/01/WEB-4-595x842.png"
+        tags:
+          - "dj"
+          - "weekly"
+          - "hip-hop"
+        raw: "**RnB Fridays** — Weekly what's on
+
+
+          FRIDAY & SATURDAY DJS 2PM TILL LATE"
+        summary: "Friday RnB on the rooftop, with DJs from the afternoon into the night."
+        confidence: "medium"
+      - id: "nightlife/lulu-rooftop#019eb90c41"
+        sourceId: "nightlife/lulu-rooftop"
+        title: "Saturday Rooftop Sessions"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Saturday"
+          startTime: "14:00"
+        status: "scheduled"
+        timesText: "DJs 2pm till late"
+        url: "https://lulurooftopbar.com.au/events/saturday-rooftop-sessions/"
+        image: "https://lulurooftopbar.com.au/wp-content/uploads/2026/11/LULU-SatRooftop_WEBTILE-595x842.jpg"
+        tags:
+          - "dj"
+          - "weekly"
+          - "party"
+        raw: "**Saturday Rooftop Sessions** — Weekly what's on
+
+
+          FRIDAY & SATURDAY DJS 2PM TILL LATE"
+        summary: "Saturday rooftop session with DJs from 2pm till late."
+        confidence: "medium"
+    notes: "Read /whats-on/ and /new-years-eve/ (2 fetches). Left out offers and dining (Friendsmas Bottomless Brunch 27 Dec, No Set Spend on Sundays, brunches, lunches, paint & sip, cocktail masterclass) per the hint; Lulu Schoolies HQ (21 Nov – 6 Dec) is a Schoolies promotion and was also left out. Weekly strand pages were not opened, so their times come from the page-wide DJ schedule (\"Wednesday & Thursday DJs 6pm till late; Friday & Saturday DJs 2pm till late; Sunday DJs 1pm to 4pm & 6pm till late\")."
+  - sourceId: "nightlife/the-island-rooftop"
+    fetch:
+      ok: true
+      url: "https://theislandgoldcoast.com.au/whats-on/"
+      status: 200
+    events:
+      - id: "nightlife/the-island-rooftop#baa35e70e3"
+        sourceId: "nightlife/the-island-rooftop"
+        title: "New Year's Eve at The Island"
+        occurrence:
+          kind: "single"
+          date: "2026-12-31"
+          startTime: "20:00"
+          endTime: "00:30"
+        status: "scheduled"
+        timesText: "Doors open from 7pm; packages 8pm to 12:30am"
+        url: "https://theislandgoldcoast.com.au/new-years-eve/"
+        image: "https://theislandgoldcoast.com.au/wp-content/uploads/2025/11/The-Island-Gold-Coast-New-Years-Eve.jpg"
+        price:
+          free: false
+          text: "Island Rooftop & Pool Deck Party from $189 p/person; Private Booth $259; Penthouse VIP Party from $229; Access All Areas Golden Ticket from $299; NYE at Goldie's from $25"
+          min: 25
+          max: 299
+          currency: "AUD"
+        tags:
+          - "new-year"
+          - "party"
+          - "dj"
+          - "live-music"
+          - "booking-required"
+        raw: "**New Year's Eve** — Take your pick of show-stopping celebrations filled with live music, luxe drinks, decadent canapés and a party made for gods, goddesses and glitter-lovers alike.
+
+
+          - **Island Rooftop & Pool Deck Party** — Feat. Live Band 'J-Funk' & DJs. From 8pm to 12:30am, 4.5 hours of drinks and canapés. Doors open from 7pm. Tickets from $189 p/person; Private Booth $259 p/person.
+
+          - **The Island Penthouse VIP Party** — Feat. 'Piano Man' in a 360° Live Piano Show, Level 12. Tickets from $229 p/person.
+
+          - **Access All Areas** Golden Ticket — tickets from $299 p/person.
+
+          - **NYE at Goldie's** — Feat. DJs & Live Musos. Tickets from $25 p/person.
+
+
+          [BUY TICKETS](https://www.eventbrite.com/e/new-years-eve-the-island-gold-coast-tickets-2004468824212?aff=oddtdtcreator)"
+        summary: "Several New Year’s Eve parties across the hotel: funk band J-Funk and DJs on the rooftop and pool deck, a piano show in the penthouse, and a cheaper DJ party at Goldie’s, with drinks packages from 8pm to 12:30am."
+        confidence: "high"
+      - id: "nightlife/the-island-rooftop#d73feba081"
+        sourceId: "nightlife/the-island-rooftop"
+        title: "Salsa City"
+        occurrence:
+          kind: "recurring"
+          pattern: "EVERY THURSDAY | 7PM – Late"
+          startTime: "19:00"
+        status: "scheduled"
+        timesText: "7PM – Late"
+        url: "https://theislandgoldcoast.com.au/salsa-city/"
+        image: "https://theislandgoldcoast.com.au/wp-content/uploads/2026/08/The-Island-Gold-Coast_Salsa-City_16x9.jpg"
+        price:
+          free: true
+          text: "Free entry, walk-ins welcome."
+        tags:
+          - "world"
+          - "live-music"
+          - "dance"
+          - "weekly"
+          - "free-entry"
+        raw: "**Salsa City** — Latin nights under the stars
+
+
+          Salsa City brings live Latin music to The Island Rooftop every Thursday, with a trio featuring local legend DJ Richie playing salsa, bachata, merengue and more overlooking Surfers Paradise.
+
+
+          EVERY THURSDAY | 7PM – Late — Free entry, walk-ins welcome."
+        summary: "Free weekly Latin night on the rooftop: a live trio with DJ Richie playing salsa, bachata and merengue for dancing over Surfers Paradise."
+        confidence: "high"
+      - id: "nightlife/the-island-rooftop#02809dd6db"
+        sourceId: "nightlife/the-island-rooftop"
+        title: "Margs & Margs Friday"
+        occurrence:
+          kind: "recurring"
+          pattern: "every Friday"
+        status: "scheduled"
+        url: "https://theislandgoldcoast.com.au/margs-margs-friday/"
+        tags:
+          - "dj"
+          - "weekly"
+          - "food-drink"
+        raw: "**Margs & Margs Friday** — Two ways to marg every Friday at the Island Rooftop. Choose from our curated Olmeca Altos margaritas (to match your slice) and wood-fired Margherita pizzas for just $15. Resident DJs + live tunes carry you…"
+        summary: "Friday rooftop night with resident DJs, margaritas and $15 margherita pizzas."
+        confidence: "high"
+    notes: "Read /whats-on/ and opened /new-years-eve/ and /salsa-city/ (3 fetches). Kept the rooftop nightlife only, per the hint: left out Duelling Pianos (Saturdays at Goldie's sports bar), Super Bowl LXI, lunches, the Christmas Day lunch and competitions. Hey Felicia! Christmas Drag Spectacular (a drag-and-dine show) is listed without a date on the index and was not opened; it probably belongs to another category. The Margs & Margs Friday card was not opened, so it has no times. Hotel address on every page: 3128 Surfers Paradise Blvd, Surfers Paradise QLD 4217 (catalogue has none)."
+  - sourceId: "nightlife/stingray-lounge"
+    fetch:
+      ok: true
+      url: "https://www.qthotels.com/gold-coast/venues/stingray-lounge/"
+      status: 200
+    events:
+      - id: "nightlife/stingray-lounge#ee4c8a9c55"
+        sourceId: "nightlife/stingray-lounge"
+        title: "Resident DJ at Stingray"
+        occurrence:
+          kind: "recurring"
+          pattern: "every Friday and Saturday night from 6pm till late"
+          startTime: "18:00"
+        status: "scheduled"
+        timesText: "from 6pm till late"
+        url: "https://www.qthotels.com/gold-coast/venues/stingray-lounge/"
+        tags:
+          - "dj"
+          - "weekly"
+          - "late-night"
+        raw: "Stingray's resident DJ performs every Friday and Saturday night from 6pm till late and is available for special events upon request."
+        summary: "The QT hotel lounge bar’s resident DJ plays Friday and Saturday nights from 6pm."
+        confidence: "medium"
+    notes: "The QT page is a venue description with no calendar. It does say, in its functions copy, that the resident DJ plays every Friday and Saturday from 6pm and mentions weekly \"Taco Tuesday and Rumba Caliente Fridays\" (not recorded as events, no detail). The NYE \"House of Indulgence\" party named in the hint is not on this page; it was not looked for elsewhere on the QT site."
+  - sourceId: "nightlife/the-cavill-hotel"
+    fetch:
+      ok: true
+      url: "https://thecavillhotel.com.au/whats-on/"
+      status: 200
+    events:
+      - id: "nightlife/the-cavill-hotel#e72217ae21"
+        sourceId: "nightlife/the-cavill-hotel"
+        title: "ACDC Tribute: Let There Be Rock"
+        occurrence:
+          kind: "single"
+          date: "2026-12-19"
+        status: "scheduled"
+        url: "https://thecavillhotel.com.au/events/acdc-tribute/"
+        image: "https://thecavillhotel.com.au/wp-content/uploads/2026/10/WEB-POSTER-19-595x842.jpg"
+        tags:
+          - "tribute-act"
+          - "rock"
+          - "live-music"
+          - "one-night"
+        raw: "**ACDC Tribute** — Saturday 19th December
+
+
+          Let There Be Rock is an electrifying AC/DC tribute celebrating the band’s iconic sound, high-voltage energy and rebellious spirit. Featuring powerhouse vocals from Rob McMullan, the show delivers classic hits from both the Bon Scott and Brian Johnson eras, including T.N.T., Dirty Deeds Done Dirt Cheap, Hells Bells and Thunderstruck."
+        summary: "AC/DC tribute band Let There Be Rock, fronted by Rob McMullan, playing hits from the Bon Scott and Brian Johnson eras."
+        confidence: "high"
+      - id: "nightlife/the-cavill-hotel#3ffb257bf9"
+        sourceId: "nightlife/the-cavill-hotel"
+        title: "KIDS NYE at The Cavill Hotel"
+        occurrence:
+          kind: "single"
+          date: "2026-12-31"
+          startTime: "17:00"
+        status: "scheduled"
+        timesText: "From 5pm"
+        url: "https://thecavillhotel.com.au/events/kids-nye-at-the-cavill-hotel/"
+        image: "https://thecavillhotel.com.au/wp-content/uploads/2025/09/JVCAV-KidsNYE_WEBTILE-1-595x842.jpg"
+        tags:
+          - "new-year"
+          - "family"
+          - "kids"
+        raw: "**KIDS NYE at The Cavill Hotel** — Thursday 31 December | From 5pm
+
+
+          Celebrate new years with the whole family at The Cavill Hotel! There will be plenty of fun for the kids including FREE face painting & live entertainment!"
+        summary: "An early family New Year’s Eve at the pub, with free face painting and live entertainment for children from 5pm."
+        confidence: "high"
+      - id: "nightlife/the-cavill-hotel#acf04b55cb"
+        sourceId: "nightlife/the-cavill-hotel"
+        title: "Wednesday Music Bingo"
+        occurrence:
+          kind: "recurring"
+          pattern: "every Wednesday"
+        status: "scheduled"
+        url: "https://thecavillhotel.com.au/events/wednesday-bingo/"
+        image: "https://thecavillhotel.com.au/wp-content/uploads/2025/01/MusicBingo-Sep-Cavill-Website-595x842.png"
+        tags:
+          - "games"
+          - "weekly"
+        raw: "**Wednesday Music Bingo** — Weekly Specials"
+        summary: "Weekly music bingo night at the Cavill Avenue pub."
+        confidence: "medium"
+      - id: "nightlife/the-cavill-hotel#56f0c5413f"
+        sourceId: "nightlife/the-cavill-hotel"
+        title: "Monday Pool Comp"
+        occurrence:
+          kind: "recurring"
+          pattern: "every Monday"
+        status: "scheduled"
+        url: "https://thecavillhotel.com.au/events/monday-pool-comp/"
+        image: "https://thecavillhotel.com.au/wp-content/uploads/2026/10/JVCAV-PoolComp-Web-595x842.png"
+        tags:
+          - "games"
+          - "weekly"
+        raw: "**Monday Pool Comp** — Weekly Specials"
+        summary: "Weekly Monday pool competition."
+        confidence: "medium"
+      - id: "nightlife/the-cavill-hotel#4316c88bd4"
+        sourceId: "nightlife/the-cavill-hotel"
+        title: "Poker Thursday"
+        occurrence:
+          kind: "recurring"
+          pattern: "every Thursday"
+        status: "scheduled"
+        url: "https://thecavillhotel.com.au/events/poker-thursday/"
+        image: "https://thecavillhotel.com.au/wp-content/uploads/2025/02/CAV-Poker-Web-595x842.jpg"
+        tags:
+          - "games"
+          - "weekly"
+        raw: "**Poker Thursday** — Weekly Specials"
+        summary: "Weekly Thursday poker night."
+        confidence: "medium"
+    notes: "Read /whats-on/ (1 fetch). Left out food deals (lunch specials, Parmy Night, Burger Night, Tradie Club), Free Pool and \"No Set Spend on Sundays\". The Eventbrite-sold after-parties mentioned in the hint do not appear on this page."
+  - sourceId: "nightlife/cocktails-nightclub"
+    fetch:
+      ok: false
+      url: "https://www.facebook.com/Cocktails.Surfers"
+      status: 400
+      error: "Facebook returned HTTP 400 to a browser user-agent; the page is unreadable to a fetcher."
+    events: []
+    notes: "No programme readable. Whether the club still trades remains unconfirmed."
+  - sourceId: "nightlife/yot-club"
+    fetch:
+      ok: true
+      url: "https://yotclub.com.au/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-04"
+      status: 200
+    events:
+      - id: "nightlife/yot-club#25d5db2d3f"
+        sourceId: "nightlife/yot-club"
+        title: "R&B Nights | Gold Coast"
+        subcategory: "Gold Coast R&B Friday"
+        occurrence:
+          kind: "single"
+          date: "2026-12-11"
+          startTime: "19:00"
+          endTime: "22:00"
+        status: "scheduled"
+        timesText: "19:00–22:00"
+        url: "https://yotclub.com.au/event/rb-nights-gold-coast-24/"
+        image: "https://yotclub.com.au/wp-content/uploads/2025/01/RnB-Nights-Yot-Club-Alize.jpg"
+        tags:
+          - "hip-hop"
+          - "dj"
+          - "party"
+          - "booking-required"
+        raw: "**R&B Nights | Gold Coast** — Fri 2026-12-11 19:00–22:00, YOT Club Gold Coast"
+        summary: "A three-hour R&B party cruise on the Broadwater, with DJs on board the floating club."
+        confidence: "high"
+      - id: "nightlife/yot-club#233a448113"
+        sourceId: "nightlife/yot-club"
+        title: "YOT Beach Club | Gold Coast"
+        subcategory: "Gold Coast Saturday Day"
+        occurrence:
+          kind: "single"
+          date: "2026-12-12"
+          startTime: "12:30"
+          endTime: "15:30"
+        status: "scheduled"
+        timesText: "12:30–15:30"
+        url: "https://yotclub.com.au/event/yot-beach-club-gold-coast-47/"
+        image: "https://yotclub.com.au/wp-content/uploads/2024/07/YOT-Club-Day-sold-out.jpg"
+        tags:
+          - "dj"
+          - "party"
+          - "outdoor"
+          - "booking-required"
+        raw: "**YOT Beach Club | Gold Coast** — Sat 2026-12-12 12:30–15:30, YOT Club Gold Coast"
+        summary: "Afternoon day-club cruise on the Broadwater: DJs, drinks and a party boat in the sun."
+        confidence: "high"
+      - id: "nightlife/yot-club#00edce2e73"
+        sourceId: "nightlife/yot-club"
+        title: "YOT Night Club | Gold Coast"
+        subcategory: "Gold Coast Saturday Night"
+        occurrence:
+          kind: "single"
+          date: "2026-12-12"
+          startTime: "18:00"
+          endTime: "21:00"
+        status: "scheduled"
+        timesText: "18:00–21:00"
+        url: "https://yotclub.com.au/event/yot-night-club-gold-coast-43/"
+        image: "https://yotclub.com.au/wp-content/uploads/2024/11/YOT-Club-Night.jpg"
+        tags:
+          - "dj"
+          - "club-night"
+          - "party"
+          - "booking-required"
+        raw: "**YOT Night Club | Gold Coast** — Sat 2026-12-12 18:00–21:00, YOT Club Gold Coast"
+        summary: "Evening party cruise on the Broadwater, the floating club’s Saturday-night session with DJs."
+        confidence: "high"
+      - id: "nightlife/yot-club#edb37deeb0"
+        sourceId: "nightlife/yot-club"
+        title: "Sunday Spritz | Gold Coast"
+        subcategory: "Gold Coast Sunday Afternoon"
+        occurrence:
+          kind: "single"
+          date: "2026-12-27"
+          startTime: "12:30"
+          endTime: "15:30"
+        status: "scheduled"
+        timesText: "12:30–15:30"
+        url: "https://yotclub.com.au/event/sunday-spritz-gold-coast-25/"
+        image: "https://yotclub.com.au/wp-content/uploads/2026/05/THIS-APEROL-SPRITZ.jpg"
+        tags:
+          - "dj"
+          - "party"
+          - "outdoor"
+          - "booking-required"
+        raw: "**Sunday Spritz | Gold Coast** — Sun 2026-12-27 12:30–15:30, YOT Club Gold Coast"
+        summary: "Sunday-afternoon spritz cruise on the Broadwater with DJs."
+        confidence: "high"
+      - id: "nightlife/yot-club#700890827a"
+        sourceId: "nightlife/yot-club"
+        title: "NYE White & Shimmer 2026 | GOLD COAST"
+        occurrence:
+          kind: "single"
+          date: "2026-12-31"
+          startTime: "20:30"
+          endTime: "00:30"
+        status: "scheduled"
+        timesText: "20:30–00:30"
+        url: "https://yotclub.com.au/event/nye-white-party-2026-gold-coast/"
+        image: "https://yotclub.com.au/wp-content/uploads/2026/09/YOT-Club-NYE-26-1920x1080-v3.jpg"
+        tags:
+          - "new-year"
+          - "party"
+          - "dj"
+          - "booking-required"
+        raw: "**NYE White & Shimmer 2026 | GOLD COAST** — Thu 2026-12-31 20:30–00:30, YOT Club Gold Coast"
+        summary: "New Year’s Eve white-and-shimmer dress-code party cruise on the Broadwater, 8:30pm to 12:30am."
+        confidence: "high"
+      - id: "nightlife/yot-club#fddc90d48e"
+        sourceId: "nightlife/yot-club"
+        title: "YOT Beach Club | Gold Coast"
+        subcategory: "Gold Coast Saturday Day"
+        occurrence:
+          kind: "single"
+          date: "2027-01-02"
+          startTime: "12:30"
+          endTime: "15:30"
+        status: "scheduled"
+        timesText: "12:30–15:30"
+        url: "https://yotclub.com.au/event/yot-beach-club-gold-coast-48/"
+        image: "https://yotclub.com.au/wp-content/uploads/2024/11/YOT-Club-Day.jpg"
+        tags:
+          - "dj"
+          - "party"
+          - "outdoor"
+          - "booking-required"
+        raw: "**YOT Beach Club | Gold Coast** — Sat 2027-01-02 12:30–15:30, YOT Club Gold Coast"
+        summary: "Afternoon day-club cruise on the Broadwater: DJs, drinks and a party boat in the sun."
+        confidence: "high"
+      - id: "nightlife/yot-club#e6f2aa6d04"
+        sourceId: "nightlife/yot-club"
+        title: "YOT Night Club | Gold Coast"
+        subcategory: "Gold Coast Saturday Night"
+        occurrence:
+          kind: "single"
+          date: "2027-01-02"
+          startTime: "18:00"
+          endTime: "21:00"
+        status: "scheduled"
+        timesText: "18:00–21:00"
+        url: "https://yotclub.com.au/event/yot-night-club-gold-coast-44/"
+        image: "https://yotclub.com.au/wp-content/uploads/2024/11/YOT-Club-Night.jpg"
+        tags:
+          - "dj"
+          - "club-night"
+          - "party"
+          - "booking-required"
+        raw: "**YOT Night Club | Gold Coast** — Sat 2027-01-02 18:00–21:00, YOT Club Gold Coast"
+        summary: "Evening party cruise on the Broadwater, the floating club’s Saturday-night session with DJs."
+        confidence: "high"
+      - id: "nightlife/yot-club#babe502a66"
+        sourceId: "nightlife/yot-club"
+        title: "Cowboy Cruise | Gold Coast"
+        occurrence:
+          kind: "single"
+          date: "2027-01-23"
+          startTime: "12:00"
+          endTime: "16:00"
+        status: "scheduled"
+        timesText: "12:00–16:00"
+        url: "https://yotclub.com.au/event/cowboy-cruise-gold-coast/"
+        image: "https://yotclub.com.au/wp-content/uploads/2026/11/cowboy-cruise-gold-coast-2027.jpg"
+        tags:
+          - "country"
+          - "live-music"
+          - "dance"
+          - "party"
+          - "one-night"
+        raw: "**Cowboy Cruise | Gold Coast** — Sat 2027-01-23 12:00–16:00, YOT Club Gold Coast
+
+
+          For the first time ever, YOT Club is going country. Ringers Western and Volando Tequila present the Cowboy Cruise, with the Don Rogers Band live on deck, DJs, live line dancing tutorials and giveaways all afternoon."
+        summary: "A country-themed afternoon cruise: the Don Rogers Band live on deck, DJs, line-dancing lessons and giveaways."
+        confidence: "high"
+      - id: "nightlife/yot-club#8e182aee08"
+        sourceId: "nightlife/yot-club"
+        title: "YOT Night Club | Gold Coast"
+        subcategory: "Gold Coast Saturday Night"
+        occurrence:
+          kind: "single"
+          date: "2027-01-23"
+          startTime: "18:00"
+          endTime: "21:00"
+        status: "scheduled"
+        timesText: "18:00–21:00"
+        url: "https://yotclub.com.au/event/yot-night-club-gold-coast-45/"
+        image: "https://yotclub.com.au/wp-content/uploads/2024/11/YOT-Club-Night.jpg"
+        tags:
+          - "dj"
+          - "club-night"
+          - "party"
+          - "booking-required"
+        raw: "**YOT Night Club | Gold Coast** — Sat 2027-01-23 18:00–21:00, YOT Club Gold Coast"
+        summary: "Evening party cruise on the Broadwater, the floating club’s Saturday-night session with DJs."
+        confidence: "high"
+      - id: "nightlife/yot-club#a490b04840"
+        sourceId: "nightlife/yot-club"
+        title: "Sunday Spritz | Gold Coast"
+        subcategory: "Gold Coast Sunday Afternoon"
+        occurrence:
+          kind: "single"
+          date: "2027-01-24"
+          startTime: "12:30"
+          endTime: "15:30"
+        status: "scheduled"
+        timesText: "12:30–15:30"
+        url: "https://yotclub.com.au/event/sunday-spritz-gold-coast-26/2027-01-24/"
+        image: "https://yotclub.com.au/wp-content/uploads/2026/05/THIS-APEROL-SPRITZ.jpg"
+        tags:
+          - "dj"
+          - "party"
+          - "outdoor"
+          - "booking-required"
+        raw: "**Sunday Spritz | Gold Coast** — Sun 2027-01-24 12:30–15:30, YOT Club Gold Coast"
+        summary: "Sunday-afternoon spritz cruise on the Broadwater with DJs."
+        confidence: "high"
+      - id: "nightlife/yot-club#b2c90b86ea"
+        sourceId: "nightlife/yot-club"
+        title: "R&B Nights | Gold Coast"
+        subcategory: "Gold Coast R&B Friday"
+        occurrence:
+          kind: "single"
+          date: "2027-01-29"
+          startTime: "19:00"
+          endTime: "22:00"
+        status: "scheduled"
+        timesText: "19:00–22:00"
+        url: "https://yotclub.com.au/event/rb-nights-gold-coast-25/2027-01-29/"
+        image: "https://yotclub.com.au/wp-content/uploads/2025/01/RnB-Nights-Yot-Club-Alize.jpg"
+        tags:
+          - "hip-hop"
+          - "dj"
+          - "party"
+          - "booking-required"
+        raw: "**R&B Nights | Gold Coast** — Fri 2027-01-29 19:00–22:00, YOT Club Gold Coast"
+        summary: "A three-hour R&B party cruise on the Broadwater, with DJs on board the floating club."
+        confidence: "high"
+      - id: "nightlife/yot-club#9d56cc3ce9"
+        sourceId: "nightlife/yot-club"
+        title: "YOT Beach Club | Gold Coast"
+        subcategory: "Gold Coast Saturday Day"
+        occurrence:
+          kind: "single"
+          date: "2027-01-30"
+          startTime: "12:30"
+          endTime: "15:30"
+        status: "scheduled"
+        timesText: "12:30–15:30"
+        url: "https://yotclub.com.au/event/yot-beach-club-gold-coast-49/2027-01-30/"
+        image: "https://yotclub.com.au/wp-content/uploads/2024/11/YOT-Club-Day.jpg"
+        tags:
+          - "dj"
+          - "party"
+          - "outdoor"
+          - "booking-required"
+        raw: "**YOT Beach Club | Gold Coast** — Sat 2027-01-30 12:30–15:30, YOT Club Gold Coast"
+        summary: "Afternoon day-club cruise on the Broadwater: DJs, drinks and a party boat in the sun."
+        confidence: "high"
+      - id: "nightlife/yot-club#9e593d555c"
+        sourceId: "nightlife/yot-club"
+        title: "YOT Night Club | Gold Coast"
+        subcategory: "Gold Coast Saturday Night"
+        occurrence:
+          kind: "single"
+          date: "2027-01-30"
+          startTime: "18:00"
+          endTime: "21:00"
+        status: "scheduled"
+        timesText: "18:00–21:00"
+        url: "https://yotclub.com.au/event/yot-night-club-gold-coast-46/"
+        image: "https://yotclub.com.au/wp-content/uploads/2024/11/YOT-Club-Night.jpg"
+        tags:
+          - "dj"
+          - "club-night"
+          - "party"
+          - "booking-required"
+        raw: "**YOT Night Club | Gold Coast** — Sat 2027-01-30 18:00–21:00, YOT Club Gold Coast"
+        summary: "Evening party cruise on the Broadwater, the floating club’s Saturday-night session with DJs."
+        confidence: "high"
+      - id: "nightlife/yot-club#c2debe55a5"
+        sourceId: "nightlife/yot-club"
+        title: "R&B Nights | Gold Coast"
+        subcategory: "Gold Coast R&B Friday"
+        occurrence:
+          kind: "single"
+          date: "2027-02-19"
+          startTime: "19:00"
+          endTime: "22:00"
+        status: "scheduled"
+        timesText: "19:00–22:00"
+        url: "https://yotclub.com.au/event/rb-nights-gold-coast-25/2027-02-19/"
+        image: "https://yotclub.com.au/wp-content/uploads/2025/01/RnB-Nights-Yot-Club-Alize.jpg"
+        tags:
+          - "hip-hop"
+          - "dj"
+          - "party"
+          - "booking-required"
+        raw: "**R&B Nights | Gold Coast** — Fri 2027-02-19 19:00–22:00, YOT Club Gold Coast"
+        summary: "A three-hour R&B party cruise on the Broadwater, with DJs on board the floating club."
+        confidence: "high"
+      - id: "nightlife/yot-club#7445e16fbd"
+        sourceId: "nightlife/yot-club"
+        title: "YOT Beach Club | Gold Coast"
+        subcategory: "Gold Coast Saturday Day"
+        occurrence:
+          kind: "single"
+          date: "2027-02-20"
+          startTime: "12:30"
+          endTime: "15:30"
+        status: "scheduled"
+        timesText: "12:30–15:30"
+        url: "https://yotclub.com.au/event/yot-beach-club-gold-coast-49/2027-02-20/"
+        image: "https://yotclub.com.au/wp-content/uploads/2024/11/YOT-Club-Day.jpg"
+        tags:
+          - "dj"
+          - "party"
+          - "outdoor"
+          - "booking-required"
+        raw: "**YOT Beach Club | Gold Coast** — Sat 2027-02-20 12:30–15:30, YOT Club Gold Coast"
+        summary: "Afternoon day-club cruise on the Broadwater: DJs, drinks and a party boat in the sun."
+        confidence: "high"
+      - id: "nightlife/yot-club#e7d24366c5"
+        sourceId: "nightlife/yot-club"
+        title: "YOT Beach Club | Gold Coast"
+        subcategory: "Gold Coast Saturday Day"
+        occurrence:
+          kind: "single"
+          date: "2027-02-27"
+          startTime: "12:30"
+          endTime: "15:30"
+        status: "scheduled"
+        timesText: "12:30–15:30"
+        url: "https://yotclub.com.au/event/yot-beach-club-gold-coast-49/2027-02-27/"
+        image: "https://yotclub.com.au/wp-content/uploads/2024/11/YOT-Club-Day.jpg"
+        tags:
+          - "dj"
+          - "party"
+          - "outdoor"
+          - "booking-required"
+        raw: "**YOT Beach Club | Gold Coast** — Sat 2027-02-27 12:30–15:30, YOT Club Gold Coast"
+        summary: "Afternoon day-club cruise on the Broadwater: DJs, drinks and a party boat in the sun."
+        confidence: "high"
+      - id: "nightlife/yot-club#ed8161822f"
+        sourceId: "nightlife/yot-club"
+        title: "Sunday Spritz | Gold Coast"
+        subcategory: "Gold Coast Sunday Afternoon"
+        occurrence:
+          kind: "single"
+          date: "2027-02-28"
+          startTime: "12:30"
+          endTime: "15:30"
+        status: "scheduled"
+        timesText: "12:30–15:30"
+        url: "https://yotclub.com.au/event/sunday-spritz-gold-coast-26/2027-02-28/"
+        image: "https://yotclub.com.au/wp-content/uploads/2026/05/THIS-APEROL-SPRITZ.jpg"
+        tags:
+          - "dj"
+          - "party"
+          - "outdoor"
+          - "booking-required"
+        raw: "**Sunday Spritz | Gold Coast** — Sun 2027-02-28 12:30–15:30, YOT Club Gold Coast"
+        summary: "Sunday-afternoon spritz cruise on the Broadwater with DJs."
+        confidence: "high"
+    notes: "Read the Events Calendar REST API (34 events, 4 Dec 2026 – 28 Feb 2027, Brisbane and Gold Coast). Kept only the 17 whose venue is \"YOT Club Gold Coast\"; the 17 Brisbane cruises are out of area. The Gold Coast sessions are not weekly — the boat alternates with Brisbane — so each dated cruise is recorded as its own event rather than as a recurring one. The API gives no prices and, apart from the Cowboy Cruise, no description."
+  - sourceId: "nightlife/the-star-gold-coast-bars"
+    fetch:
+      ok: false
+      url: "https://www.star.com.au/goldcoast/bars"
+      status: 200
+      error: "Page is client-rendered: curl (browser user-agent) and WebFetch both received only the title \"Bars and Nightlife Broadbeach | The Star Gold Coast\"; no programme readable."
+    events: []
+    notes: "Same result as at cataloguing. The Star's NYE and Christmas-ball events surface through Eventbrite and Experience Gold Coast instead."
+  - sourceId: "nightlife/niecon-plaza-nightlife"
+    fetch:
+      ok: true
+      url: "https://nieconplaza.com.au/niecon-nightlife/"
+      status: 200
+    events: []
+    notes: "curl failed (exit 56, connection reset even with --http1.1); read via WebFetch. The page describes Love Nightlife, Amnesiia and The Envy Hotel with no dates, times or prices, so no events."
+  - sourceId: "nightlife/gennari-group"
+    fetch:
+      ok: true
+      url: "https://gennarigroup.com.au/whats-on"
+      status: 200
+    events:
+      - id: "nightlife/gennari-group#a4ad658de7"
+        sourceId: "nightlife/gennari-group"
+        title: "New Year’s Eve at La Luna Beach Club with Yolanda Be Cool"
+        occurrence:
+          kind: "single"
+          date: "2026-12-31"
+          startTime: "20:00"
+        status: "scheduled"
+        timesText: "Thursday 31 December | 8pm"
+        venue:
+          name: "La Luna Beach Club"
+          area: "Main Beach"
+        url: "https://gennarigroup.com.au/events/new-years-eve-at-la-luna-beach-club"
+        image: "https://images.squarespace-cdn.com/content/v1/6715c7294bb9347fe1d9b5da/1795406832500-2KDU4FGL2QDW7NYID0NJ/LaLunaNYE2026_556.jpg"
+        price:
+          free: false
+          text: "First Release – $289pp (first 30 tickets); Second Release – $325pp; Private cabanas from $4,700"
+          min: 289
+          max: 325
+          currency: "AUD"
+        tags:
+          - "new-year"
+          - "dj"
+          - "party"
+          - "booking-required"
+          - "outdoor"
+        raw: "**New Year’s Eve at La Luna Beach Club** — Thursday 31 December | 8pm
+
+
+          Celebrate New Year's Eve in true La Luna style. Join us at La Luna Beach Club on the Gold Coast for an unforgettable night of waterfront celebrations, live entertainment, spectacular fireworks and a headline performance by Yolanda Be Cool.
+
+
+          GENERAL ADMISSION: First Release – $289pp (limited to the first 30 tickets); Second Release – $325pp. Includes entry, canapés, live BBQ station, 3-hour beverage package, live entertainment featuring Yolanda Be Cool, New Year's Eve fireworks."
+        summary: "Waterfront New Year’s Eve at the Marina Mirage beach club, headlined by Australian dance duo Yolanda Be Cool, with canapés, a three-hour drinks package and fireworks."
+        description: "Celebrate New Year's Eve in true La Luna style. Join us at La Luna Beach Club on the Gold Coast for an unforgettable night of waterfront celebrations, live entertainment, spectacular fireworks and a headline performance by Yolanda Be Cool.
+
+
+          Welcome 2027 with an evening of music, flowing drinks and delicious canapés, all set against the stunning backdrop of our Mediterranean-inspired beach club.
+
+
+          **GENERAL ADMISSION:**
+
+
+          - First Release – $289pp. Limited to the first 30 tickets.
+
+          - Second Release – $325pp. Available once First Release sells out.
+
+
+          All General Admission tickets include: entry to La Luna Beach Club; canapés; live BBQ station; 3-hour beverage package including wine, spritz and sparkling; live entertainment featuring Yolanda Be Cool; New Year's Eve fireworks.
+
+
+          **PRIVATE CABANAS – FROM $4,700.** Elevate your New Year's Eve celebrations with an exclusive poolside cabana experience, complete with charcuterie, canapés and vodka."
+        confidence: "high"
+      - id: "nightlife/gennari-group#0bf6ae359d"
+        sourceId: "nightlife/gennari-group"
+        title: "New Year's Eve at Roosevelt Lounge"
+        occurrence:
+          kind: "single"
+          date: "2026-12-31"
+        status: "scheduled"
+        venue:
+          name: "The Roosevelt Lounge"
+          area: "Broadbeach"
+        url: "https://gennarigroup.com.au/events/roosevelt-lounge-new-years-eve-broadbeach-2026"
+        image: "https://images.squarespace-cdn.com/content/v1/6715c7294bb9347fe1d9b5da/1794276518984-DVF69YTE88VKS6H8XHAN/6X5A0085.JPG"
+        tags:
+          - "new-year"
+          - "booking-required"
+        raw: "**New Year's Eve at Roosevelt Lounge** — December 31
+
+
+          No set plans, just a night worth celebrating. Step into The Roosevelt Lounge this New Year's Eve and celebrate the final night of 2026 in timeless style… expertly crafted cocktails, an intimate atmosphere and the unmistakable charm of our 1920s-inspired lounge. Reservations are recommended."
+        summary: "A cocktail-bar New Year’s Eve in the 1920s-styled Broadbeach lounge; reservations recommended."
+        confidence: "high"
+      - id: "nightlife/gennari-group#44bc20a467"
+        sourceId: "nightlife/gennari-group"
+        title: "New Year’s Eve at The Loose Moose"
+        occurrence:
+          kind: "single"
+          date: "2026-12-31"
+        status: "scheduled"
+        venue:
+          name: "The Loose Moose"
+          area: "Broadbeach"
+        url: "https://gennarigroup.com.au/events/loose-moose-new-years-eve-broadbeach-2026"
+        image: "https://images.squarespace-cdn.com/content/v1/6715c7294bb9347fe1d9b5da/1794274560779-64XX6HH4OCU28RL5V9M6/LooseMoose_September_2025-15.jpg"
+        tags:
+          - "new-year"
+          - "drop-in"
+        raw: "**New Year’s Eve at The Loose Moose** — December 31
+
+
+          Round up your crew and send off 2026 at The Loose Moose! We're keeping things classic this New Year's Eve in Broadbeach, with great food, cold beers and plenty of good times. Bookings are available for groups of 6 or more, with smaller groups welcome to walk in."
+        summary: "A no-fuss pub New Year’s Eve in Broadbeach; walk-ins welcome, bookings for groups of six or more."
+        confidence: "high"
+      - id: "nightlife/gennari-group#d5b877f73d"
+        sourceId: "nightlife/gennari-group"
+        title: "Saturday Session"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Saturday | 9 pm - late"
+          startTime: "21:00"
+        status: "scheduled"
+        venue:
+          name: "The Loose Moose"
+          area: "Broadbeach"
+        url: "https://gennarigroup.com.au/events/saturday-session-loose-moose"
+        image: "https://images.squarespace-cdn.com/content/v1/6715c7294bb9347fe1d9b5da/1749444438891-6TP7O3CILXIVPAR0DMFI/Loose+Moose+January_-95.jpg"
+        tags:
+          - "dj"
+          - "weekly"
+          - "late-night"
+        raw: "**Saturday Session** — The Loose Moose — Every Saturday | 9 pm - late
+
+
+          Live DJ sessions"
+        summary: "Saturday-night DJ sessions at the Broadbeach pub, 9pm till late."
+        confidence: "high"
+      - id: "nightlife/gennari-group#44ef191511"
+        sourceId: "nightlife/gennari-group"
+        title: "Sunday Session with M.D.M"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Sunday | 2pm - 6pm"
+          startTime: "14:00"
+        status: "scheduled"
+        venue:
+          name: "The Loose Moose"
+          area: "Broadbeach"
+        url: "https://gennarigroup.com.au/events/sunday-sess-loose-moose"
+        image: "https://images.squarespace-cdn.com/content/v1/6715c7294bb9347fe1d9b5da/1736284049730-0Z9W6X8QVUYJUAU4IY3Q/Moose+Sunday+Sesh+.jpg"
+        tags:
+          - "live-music"
+          - "weekly"
+        raw: "**Sunday Session** — The Loose Moose — Every Sunday | 2pm - 6pm
+
+
+          Live Music by M.D.M"
+        summary: "Sunday afternoon live music from M.D.M at The Loose Moose."
+        confidence: "high"
+      - id: "nightlife/gennari-group#025e84a432"
+        sourceId: "nightlife/gennari-group"
+        title: "Live DJ Friday + Saturday"
+        occurrence:
+          kind: "recurring"
+          pattern: "Friday + Saturday | From 8pm"
+          startTime: "20:00"
+        status: "scheduled"
+        venue:
+          name: "The Roosevelt Lounge"
+          area: "Broadbeach"
+        url: "https://gennarigroup.com.au/events/live-music-roosevelt-lounge"
+        image: "https://images.squarespace-cdn.com/content/v1/6715c7294bb9347fe1d9b5da/1736241480674-58P2MW2CLPDLPJSEF3ZX/Roosevelt+Fri+%2B+Sat+Live+Music.jpg"
+        tags:
+          - "dj"
+          - "weekly"
+        raw: "**Live DJ Friday + Saturday** — Roosevelt Lounge — Friday + Saturday | From 8pm
+
+
+          Different DJ every Friday + Saturday"
+        summary: "A different DJ every Friday and Saturday night at the Broadbeach cocktail lounge, from 8pm."
+        confidence: "high"
+      - id: "nightlife/gennari-group#7325a4f5b2"
+        sourceId: "nightlife/gennari-group"
+        title: "DJs & Live Music Line Up"
+        occurrence:
+          kind: "recurring"
+          pattern: "Friday - Sunday"
+        status: "scheduled"
+        venue:
+          name: "La Luna Beach Club"
+          area: "Main Beach"
+        url: "https://gennarigroup.com.au/events/djs-live-music-line-up"
+        image: "https://images.squarespace-cdn.com/content/v1/6715c7294bb9347fe1d9b5da/1736285450157-E67VM080RQGK4L5MZK6Y/LLBC+DJs+%26+Live+Music+Line+Up+%282%29.jpg"
+        tags:
+          - "dj"
+          - "live-music"
+          - "weekly"
+          - "outdoor"
+        raw: "**DJs & Live Music Line Up** — La Luna Beach Club — Friday - Sunday
+
+
+          Experience the spirit of Euro summer"
+        summary: "Weekend DJs and live music at the Marina Mirage beach club, Friday to Sunday."
+        confidence: "high"
+      - id: "nightlife/gennari-group#0fd92fa909"
+        sourceId: "nightlife/gennari-group"
+        title: "Sunday Session with 33Red"
+        occurrence:
+          kind: "recurring"
+          pattern: "Every Sunday | 1pm - 5 pm"
+          startTime: "13:00"
+        status: "scheduled"
+        venue:
+          name: "Koi Broadbeach"
+          area: "Broadbeach"
+        url: "https://gennarigroup.com.au/events/sunday-session-gold-coast-33red"
+        image: "https://images.squarespace-cdn.com/content/v1/6715c7294bb9347fe1d9b5da/1738887463538-VXHWDTNWD1U0DWKIWL7H/Koi+September-14_11zon.jpg"
+        tags:
+          - "live-music"
+          - "weekly"
+        raw: "**Sunday Session** — Koi Broadbeach — Every Sunday | 1pm - 5 pm
+
+
+          Live music by 33Red"
+        summary: "Sunday afternoon live music from 33Red at Koi Broadbeach."
+        confidence: "high"
+    notes: "Read /whats-on and /new-years-eve-gold-coast-2026, and the three NYE event pages that are parties rather than dinners via Squarespace ?format=json (5 fetches). Card dates on /whats-on are publish dates, not event dates, as the hint says. Left out set menus, lunch offers, oyster/seafood specials, golden-hour and sundown drinks offers, Industry Night and Thirstdays, and the NYE dinners at Koi ($175 four-course), Maggie Choo and MĀRE. None of the group's venues is catalogued separately, so each event carries venue.name."
+  - sourceId: "nightlife/hairy-marys"
+    fetch:
+      ok: true
+      url: "https://www.hairymarys.com.au/whats-on"
+      status: 200
+    events:
+      - id: "nightlife/hairy-marys#cc50a8560f"
+        sourceId: "nightlife/hairy-marys"
+        title: "CHRISTMAS Markets"
+        occurrence:
+          kind: "single"
+          date: "2026-12-13"
+          startTime: "12:00"
+          endTime: "17:00"
+        status: "scheduled"
+        timesText: "12:00 pm – 5:00 pm"
+        url: "https://www.hairymarys.com.au/events-list/brekkie-club-day-party-zfhw2"
+        image: "https://images.squarespace-cdn.com/content/v1/641a908fb435eb4d37ac1816/f0a8a119-5fd2-47f5-8b75-a8abd2aec94f/Christmas+Market+Stallholders2.png"
+        tags:
+          - "christmas"
+          - "market"
+          - "lgbtq"
+          - "community"
+        raw: "**CHRISTMAS Markets** — 13 December 2026, 12:00 pm – 5:00 pm"
+        summary: "A Christmas vendor market at the queer-owned Mermaid Beach café and bar, Sunday afternoon."
+        confidence: "high"
+      - id: "nightlife/hairy-marys#bf2bb6b88f"
+        sourceId: "nightlife/hairy-marys"
+        title: "Trivia Night"
+        occurrence:
+          kind: "recurring"
+          pattern: "Wednesday"
+        status: "scheduled"
+        url: "https://www.hairymarys.com.au/whats-on"
+        image: "https://images.squarespace-cdn.com/content/v1/641a908fb435eb4d37ac1816/ab3409fa-2cba-4f54-9702-94b3d6d479eb/Trivia_IMG_8009_HiRes_Kincade.jpg"
+        tags:
+          - "quiz"
+          - "weekly"
+          - "lgbtq"
+        raw: "**Wednesday** — Test your knowledge at our weekly Trivia night. Food specials all night. And your chance to win a meat tray!"
+        summary: "Weekly Wednesday trivia with food specials and a meat-tray prize."
+        confidence: "high"
+      - id: "nightlife/hairy-marys#c4d4292dd4"
+        sourceId: "nightlife/hairy-marys"
+        title: "Open Stage Night"
+        occurrence:
+          kind: "recurring"
+          pattern: "Thursday"
+        status: "scheduled"
+        url: "https://www.hairymarys.com.au/whats-on"
+        image: "https://images.squarespace-cdn.com/content/v1/641a908fb435eb4d37ac1816/98b9d78c-ab22-4ad3-a6a8-a8e0805dd8b5/3%40digitals.by.dinh.jpg"
+        tags:
+          - "open-mic"
+          - "lgbtq"
+          - "weekly"
+          - "performance"
+        raw: "**Thursday** — Enjoy a cheap meai and some stellar entertainment. Our ppen stage night gives local LGBTQIA+ artists and pefrofmeers a cance to showcase thier talents in front of a live audientce."
+        summary: "Thursday open stage for local LGBTQIA+ artists and performers, with cheap meals."
+        confidence: "high"
+      - id: "nightlife/hairy-marys#888b307e5c"
+        sourceId: "nightlife/hairy-marys"
+        title: "Friday & Saturday DJs and Shows"
+        occurrence:
+          kind: "recurring"
+          pattern: "Friday & Saturday"
+          startTime: "19:00"
+        status: "scheduled"
+        timesText: "Cheap eats from 5pm, with DJs & shows from 7pm"
+        url: "https://www.hairymarys.com.au/whats-on"
+        image: "https://images.squarespace-cdn.com/content/v1/641a908fb435eb4d37ac1816/8ef8460a-8b0a-49c0-8d8f-51a6f21a8111/2601+HairyMarys+2nd+Birthday_1120_Web.jpg"
+        tags:
+          - "lgbtq"
+          - "dj"
+          - "drag"
+          - "weekly"
+        raw: "**Friday & Saturday** — Because everyone loves to unwind & let loose. Cheap eats from 5pm, with DJs & shows from 7pm. Plus special events - see our calendar for details."
+        summary: "Weekend nights at the city’s main LGBTQIA+ bar: DJs and shows from 7pm, cheap eats from 5pm."
+        confidence: "high"
+    notes: "Read /whats-on (1 fetch): the weekly line-up plus an events list holding one special event. The page footer gives the address \"7 Surfers Ave, Mermaid Beach, Gold Coast, QLD 4218\", which the catalogue left out as unseen; it can now be added. The Christmas Markets entry links to /events-list/brekkie-club-day-party-zfhw2, a recycled slug, taken verbatim. The Sunday markets and monthly comedy afternoon are mentioned without dates and are not recorded separately."
+  - sourceId: "nightlife/friends-of-friends"
+    fetch:
+      ok: true
+      url: "https://www.friendsof.com.au/whats-on"
+      status: 200
+    events:
+      - id: "nightlife/friends-of-friends#0f429f9063"
+        sourceId: "nightlife/friends-of-friends"
+        title: "Masquerade by the Sea"
+        subcategory: "Special"
+        occurrence:
+          kind: "single"
+          date: "2026-12-31"
+          startTime: "20:30"
+          endTime: "00:30"
+        status: "scheduled"
+        timesText: "8:30PM - 12:30AM"
+        venue:
+          name: "Rick Shores"
+          area: "Burleigh Heads"
+        url: "https://www.friendsof.com.au/happenings/masquerade-by-the-sea"
+        image: "https://cdn.prod.website-files.com/6a8fa3ac49ef10d178ce9cc6/6ae7be36f5c14a1cf50bc0d3_RS_NYE_27_6.%20WEB.jpg"
+        price:
+          free: false
+          text: "$450 per person: includes canapés & 4-hour beverage package"
+          min: 450
+          max: 450
+          currency: "AUD"
+        tags:
+          - "new-year"
+          - "dj"
+          - "party"
+          - "booking-required"
+          - "disco"
+        raw: "**Masquerade by the Sea** — Thursday 31 December, 8:30PM - 12:30AM
+
+
+          Raise a glass to the last night of 2026, right on the water's edge. Come nightfall, Rick Shores transforms. The dining room makes way for a dance floor, where DJ Shimmy sets the tempo beneath the disco ball.
+
+
+          $450 per person: includes canapés & 4-hour beverage package. DJ Shimmy spinning all night. This is a standing event. Limited tickets available."
+        summary: "Rick Shores turns its Burleigh dining room into a masked dance floor for New Year’s Eve, with DJ Shimmy under a disco ball, canapés and four hours of drinks."
+        confidence: "high"
+      - id: "nightlife/friends-of-friends#8bd6f92205"
+        sourceId: "nightlife/friends-of-friends"
+        title: "Noche De Sueño"
+        subcategory: "Special"
+        occurrence:
+          kind: "single"
+          date: "2026-12-31"
+          startTime: "20:30"
+          endTime: "00:30"
+        status: "scheduled"
+        timesText: "8:30pm - 12:30am"
+        venue:
+          name: "Sueño"
+          area: "Mermaid Beach"
+        url: "https://www.friendsof.com.au/happenings/new-years-eve-sueno"
+        image: "https://cdn.prod.website-files.com/6a8fa3ac49ef10d178ce9cc6/6ad98a6939088c5636147194_Suen%CC%83o%20NYE%2027_4.%20WEB.jpg"
+        price:
+          free: false
+          text: "Tickets 290pp: includes canapés & 4-hour beverage package"
+          min: 290
+          max: 290
+          currency: "AUD"
+        tags:
+          - "new-year"
+          - "dj"
+          - "party"
+          - "booking-required"
+          - "outdoor"
+        raw: "**Noche De Sueño** — Thursday 31 December, 8:30pm - 12:30am
+
+
+          Start 2027 on the rooftop. Noche De Sueño takes over Sueño for an open-air countdown and a four-hour beverage package… The DJ is spinning until late, so sip, mingle and dance your way into 2027.
+
+
+          Tickets 290pp: includes canapés & 4-hour beverage package."
+        summary: "An open-air rooftop countdown above Norté in Mermaid Beach, with a DJ, roaming canapés and a four-hour drinks package — the one night the bar clears room to dance."
+        confidence: "high"
+    notes: "Read /whats-on and the two Gold Coast NYE party pages (3 fetches). Kept the Gold Coast DJ parties only. Left out Brisbane venues (Central, Marlowe, Southside — out of area), Nochevieja Norté (a candlelit NYE dinner), and Gold Coast dining and drinks offers (Sueño Sunday Sesíon and weekend brunch, Sunset Hour, Norté steak night, BYO Mondays, chef's table). The listings now live under /happenings/<slug>."
+  - sourceId: "nightlife/burleigh-pavilion"
+    fetch:
+      ok: true
+      url: "https://www.thepavburleigh.com/whats-on"
+      status: 200
+    events:
+      - id: "nightlife/burleigh-pavilion#b323addf21"
+        sourceId: "nightlife/burleigh-pavilion"
+        title: "PAV FEST"
+        occurrence:
+          kind: "run"
+          start: "2026-12-30"
+          end: "2027-01-03"
+        status: "scheduled"
+        timesText: "30th Dec – 3rd Jan"
+        url: "https://www.thepavburleigh.com/events/pav-fest"
+        image: "https://cdn.prod.website-files.com/6abd5a40fdd51468c28439bc/6b10e7ad92d04ee42041b554_Pav_Fest_Lineup_2400.webp"
+        tags:
+          - "festival"
+          - "dj"
+          - "new-year"
+          - "multi-day"
+          - "outdoor"
+        raw: "**PAV FEST** — DJ Set — 30th Dec – 3rd Jan
+
+
+          Five days. Five headlining artists. A lineup built to see out the year and start the next one the right way."
+        summary: "Five days of beachfront DJ sets at The Pav over New Year, with a different headliner each day: Winston Surfshirt, Nimino, Barney Cools, Caleb Jackson and Alex Hayes."
+        description: "From 30th December to 3rd January, PAVFEST takes over The Pav with five days straight of live music, international headlining DJs and our favourite local residents, who will be bringing the venue to life every night.
+
+
+          With a different headlining act taking over each day, PAVFEST is your reason to make The Pav part of every day of your summer. Whether you're joining us for sunset drinks, a long lunch or staying until the last track, expect big energy, ocean views and five days of unforgettable summer sessions.
+
+
+          PAVFEST made its debut last year and set the bar high. This year, we're coming back bigger, louder and ready to do it all again."
+        confidence: "high"
+      - id: "nightlife/burleigh-pavilion#d1c2fe693f"
+        sourceId: "nightlife/burleigh-pavilion"
+        title: "Winston Surfshirt (DJ Set)"
+        subcategory: "PAV FEST"
+        occurrence:
+          kind: "single"
+          date: "2026-12-30"
+        status: "scheduled"
+        url: "https://www.thepavburleigh.com/events/winston-surfshirt"
+        image: "https://cdn.prod.website-files.com/6abd5a40fdd51468c28439bc/6b10d91730a0af0a0b20fa72_Winston_Surfshirt_Pav_Fest_2400.webp"
+        tags:
+          - "dj"
+          - "festival"
+          - "outdoor"
+        raw: "**Winston Surfshirt** — DJ Set — Wednesday 30th December
+
+
+          Winston Surfshirt kicks us off for the first day of PAVFEST!"
+        summary: "Sydney’s Winston Surfshirt opens PAV FEST with a DJ set on the beachfront."
+        confidence: "high"
+      - id: "nightlife/burleigh-pavilion#c2630464ad"
+        sourceId: "nightlife/burleigh-pavilion"
+        title: "Nimino — Burleigh Pavilion NYE 2026"
+        subcategory: "PAV FEST"
+        occurrence:
+          kind: "single"
+          date: "2026-12-31"
+          startTime: "18:00"
+        status: "scheduled"
+        timesText: "From 6PM"
+        url: "https://www.thepavburleigh.com/events/nimino"
+        image: "https://cdn.prod.website-files.com/6abd5a40fdd51468c28439bc/6b10dd47b5f54ed58170cafe_Nimino_NYE_Burleigh_Pavilion_2400.webp"
+        tags:
+          - "new-year"
+          - "dj"
+          - "headliner"
+          - "booking-required"
+        raw: "**Nimino** — DJ Set — 31st December 2026 | From 6PM
+
+
+          We're bringing one of the world's most exciting producers to Australian shores, with Nimino headlining The Pav this NYE. His hits 'I Only Smoke When I Drink', 'Better' and 'Beside of Me' have made him a festival staple from Coachella to Leeds Fest. NYE tickets are on sale now! [Buy Tickets](https://events.humanitix.com/burleigh-pavilion-nye-2026)"
+        summary: "UK producer Nimino headlines New Year’s Eve at the beachfront pavilion, from 6pm; ticketed."
+        description: "We're bringing one of the world's most exciting producers to Australian shores, with Nimino headlining The Pav this NYE.
+
+
+          His hits 'I Only Smoke When I Drink', 'Better' and 'Beside of Me' have made him a festival staple from Coachella to Leeds Fest, and hearing them live as the clock ticks over will be something special.
+
+
+          Expect a big, hands-in-the-air way to see in the new year.
+
+
+          NYE tickets are on sale now!"
+        confidence: "high"
+      - id: "nightlife/burleigh-pavilion#bac58c2d53"
+        sourceId: "nightlife/burleigh-pavilion"
+        title: "Barney Cools (DJ Set)"
+        subcategory: "PAV FEST"
+        occurrence:
+          kind: "single"
+          date: "2027-01-01"
+        status: "scheduled"
+        url: "https://www.thepavburleigh.com/events/barney-cools"
+        image: "https://cdn.prod.website-files.com/6abd5a40fdd51468c28439bc/6b10e154b5f54ed58171403a_BCools_Pav_Fest_NYD_2400.webp"
+        tags:
+          - "dj"
+          - "festival"
+          - "outdoor"
+          - "new-year"
+        raw: "**Barney Cools** — DJ Set — New Year's Day
+
+
+          The B. Cools boys are back for a sunset session on New Year's Day!"
+        summary: "A New Year’s Day sunset DJ session from the Barney Cools crew."
+        confidence: "high"
+      - id: "nightlife/burleigh-pavilion#76ec96bec5"
+        sourceId: "nightlife/burleigh-pavilion"
+        title: "Caleb Jackson (DJ Set)"
+        subcategory: "PAV FEST"
+        occurrence:
+          kind: "single"
+          date: "2027-01-02"
+        status: "scheduled"
+        url: "https://www.thepavburleigh.com/events/caleb-jackson"
+        image: "https://cdn.prod.website-files.com/6abd5a40fdd51468c28439bc/6b10e38df2d627ea2cececf6_Caleb_Jackson_Pav_Fest_2400.webp"
+        tags:
+          - "dj"
+          - "festival"
+          - "outdoor"
+        raw: "**Caleb Jackson** — DJ Set — Saturday 2nd January
+
+
+          Caleb Jackson makes his return at The Pav for the first Saturday of the year!"
+        summary: "Caleb Jackson returns to The Pav for the first Saturday of 2027."
+        confidence: "high"
+      - id: "nightlife/burleigh-pavilion#65e24c17bd"
+        sourceId: "nightlife/burleigh-pavilion"
+        title: "Alex Hayes (DJ Set)"
+        subcategory: "PAV FEST"
+        occurrence:
+          kind: "single"
+          date: "2027-01-03"
+        status: "scheduled"
+        url: "https://www.thepavburleigh.com/events/alex-hayes"
+        image: "https://cdn.prod.website-files.com/6abd5a40fdd51468c28439bc/6b10e2a78835d2ee03182e46_Alex_Hayes_Pav_Fest_2400.webp"
+        tags:
+          - "dj"
+          - "festival"
+          - "outdoor"
+        raw: "**Alex Hayes** — DJ Set — Sunday 3rd January
+
+
+          Alex Hayes is a crowd favourite and has you covered to close out PAVFEST!"
+        summary: "Crowd favourite Alex Hayes closes PAV FEST with a Sunday DJ set."
+        confidence: "high"
+    notes: "Read /whats-on and opened the PAV FEST and Nimino pages (3 fetches). The index has two cards for NYE (\"BURLEIGH PAVILION NYE 2026\" and \"Nimino\") describing the same night; recorded once, as Nimino, linking the Nimino page. Tickets via Humanitix (events.humanitix.com/burleigh-pavilion-nye-2026); no price on the venue pages. Other DJ-set pages were not opened."
+  - sourceId: "nightlife/naami"
+    fetch:
+      ok: true
+      url: "https://www.naami.com.au/"
+      status: 200
+    events:
+      - id: "nightlife/naami#a6e7f81dc7"
+        sourceId: "nightlife/naami"
+        title: "Friday & Saturday DJs at Naami"
+        occurrence:
+          kind: "recurring"
+          pattern: "Friday & Saturday — cocktails from 6pm, DJs from 9pm"
+          startTime: "21:00"
+        status: "scheduled"
+        timesText: "Open Fri-Sat, 6pm-late; DJs from 9pm"
+        url: "https://www.naami.com.au/"
+        tags:
+          - "dj"
+          - "weekly"
+          - "late-night"
+          - "drop-in"
+        raw: "📍 47 James St, Burleigh Heads | 🕒 Open Fri-Sat, 6pm-late
+
+
+          We pour easy-drinking, well-made cocktails from 6pm every session… By 9pm the DJs are on, the beer garden fills up, and Naami moves from bar to Burleigh's best-kept party secret."
+        summary: "The James Street cocktail bar turns into a party on Friday and Saturday nights, with DJs from 9pm in the laneway and beer garden; walk-ins only."
+        confidence: "high"
+    notes: "Homepage only; the site has no events calendar. The Friday/Saturday DJ nights are recorded as one recurring event."
+  - sourceId: "nightlife/justin-lane"
+    fetch:
+      ok: true
+      url: "https://justinlane.com.au/whats-on/"
+      status: 200
+    events:
+      - id: "nightlife/justin-lane#f043106d0c"
+        sourceId: "nightlife/justin-lane"
+        title: "#pizzaparty on the rooftop"
+        occurrence:
+          kind: "recurring"
+          pattern: "weekly #pizzaparty on the rooftop (day not stated)"
+        status: "scheduled"
+        url: "https://justinlane.com.au/home/"
+        tags:
+          - "dj"
+          - "weekly"
+          - "food-drink"
+        raw: "See which DJ is spinning for our weekly #pizzaparty on the rooftop."
+        summary: "A weekly rooftop pizza party with a guest DJ at the Burleigh pizzeria and bar; check the venue’s Instagram for the night."
+        confidence: "low"
+    notes: "curl failed (exit 56, connection reset even with --http1.1); read via WebFetch, plus the NYE card page and /home/ (3 fetches). The eight What's On cards carry no dates. New Year's Eve 2026 (Thu 31 Dec, bookings from 4pm, $130 food-and-drinks or $80 food-only, two-hour sittings) is a dinner sitting with no DJ named, so it is left out per the hint, as are the lasagne night, tequila dinner and long lunches. The homepage names a weekly rooftop #pizzaparty with a DJ but gives no day or time."
+  - sourceId: "nightlife/burleigh-block-party"
+    fetch:
+      ok: true
+      url: "https://tickets.oztix.com.au/outlet/event/88080101-c0d6-4b2b-9727-679d4578be64"
+      status: 200
+    events:
+      - id: "nightlife/burleigh-block-party#16b5483c95"
+        sourceId: "nightlife/burleigh-block-party"
+        title: "Burleigh Block Party feat. The Jungle Giants (DJ Set) + Bag Raiders"
+        occurrence:
+          kind: "single"
+          date: "2026-12-27"
+          startTime: "16:00"
+        status: "scheduled"
+        timesText: "Sunday, 27 December 2026 4:00 pm"
+        venue:
+          name: "Burleigh Town Hotel"
+          area: "West Burleigh"
+        url: "https://tickets.oztix.com.au/outlet/event/88080101-c0d6-4b2b-9727-679d4578be64"
+        image: "https://assets.oztix.com.au/image/cbf6b504-61fb-42b3-8cff-8dfa72f15e50.png?width=600&height=300&format=webp&quality=78"
+        price:
+          free: false
+          text: "Early Bird - 18+ $25 (Allocation Exhausted); 1st Release - 18+ $35 (Allocation Exhausted); 2nd Release - 18+ $45"
+          min: 45
+          max: 45
+          currency: "AUD"
+        ageRestriction: "18+"
+        tags:
+          - "dj"
+          - "party"
+          - "18-plus"
+          - "electronic"
+          - "house"
+        raw: "Sunny Side Up presents **BURLEIGH BLOCK PARTY feat. Jungle Giants (DJ Set) + Bag Raiders + Josh Butler (UK) + Switch Disco (UK) + locals** — Burleigh Town Hotel (West Burleigh, QLD), Sunday, 27 December 2026 4:00 pm, 18 Plus
+
+
+          We're closing out 2026 with one massive summer party at Burleigh Town Hotel! Headlined by THE JUNGLE GIANTS (DJ SET), joined by Australian dance favourites BAG RAIDERS, UK house heavyweight JOSH BUTLER, international hitmakers SWITCH DISCO (UK) and a stacked lineup of local DJs! Expect huge tunes, summer vibes, multiple stages and an absolutely massive end-of-year party!"
+        summary: "Post-Christmas 18+ day party across several stages at the Burleigh Town Hotel: The Jungle Giants (DJ set), Bag Raiders, Josh Butler and Switch Disco with local DJs."
+        confidence: "high"
+    notes: "Oztix event page read with a browser user-agent. Early Bird ($25) and 1st Release ($35) are exhausted; 2nd Release $45 on sale. The URL is this edition's ticket page and will go stale after 27 Dec."
+  - sourceId: "nightlife/kirra-beach-house"
+    fetch:
+      ok: true
+      url: "https://www.eventbrite.com/o/kirra-beach-house-111005006611"
+      status: 200
+    events:
+      - id: "nightlife/kirra-beach-house#d92b06e38e"
+        sourceId: "nightlife/kirra-beach-house"
+        title: "Kirra Beach House Annual NYE White Party"
+        occurrence:
+          kind: "single"
+          date: "2026-12-31"
+          startTime: "18:00"
+        status: "scheduled"
+        timesText: "Thu, Dec 31 • 6:00 PM"
+        url: "https://www.eventbrite.com/e/kirra-beach-house-annual-nye-white-party-tickets-2003951811814?aff=ebdsoporgprofile"
+        image: "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197234030%2F2447991515851%2F1%2Foriginal.20261104-044856?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=e583100c9de53f3617283afeac317744"
+        tags:
+          - "new-year"
+          - "party"
+          - "dj"
+          - "booking-required"
+        raw: "**Kirra Beach House Annual NYE White Party** — Thu, Dec 31 • 6:00 PM — Kirra Beach House"
+        summary: "The oceanfront Kirra venue’s annual all-white New Year’s Eve party, from 6pm."
+        confidence: "high"
+    notes: "Eventbrite organiser page lists one upcoming event; price only on the event page (\"Check ticket price on event\"), which was not opened. The organiser profile links the venue site as https://kirrabeachhouse.com/ (.com, not the .com.au that failed TLS at cataloguing) — worth checking and adding as the homepage."
+  - sourceId: "nightlife/artesian-hospitality"
+    fetch:
+      ok: true
+      url: "https://artesiancorp.com/venues/"
+      status: 200
+    events: []
+    notes: "Venues directory only: Gold Coast nightlife venues are Bedroom, Cali Beach, Fig 'n' Fox and Havana (all but Fig 'n' Fox catalogued; TEMPO not on this page). Brisbane venues (TAMA, The Gatsby, The Tax Office) are out of area. No events here; /news-events/ was not fetched. The venue sources carry the programmes."
+  - sourceId: "nightlife/popperz"
+    fetch:
+      ok: false
+      url: "https://www.instagram.com/popperznightclub/"
+      status: 200
+      error: "Instagram returned only its login shell to a browser user-agent; no posts or dates readable."
+    events: []
+    notes: "Popperz did not appear in the Eventbrite nightlife results or on Hairy Mary's page this run, so whether it still runs is still unconfirmed."
+  - sourceId: "nightlife/ministry-of-sound-summer-dance-festival"
+    fetch:
+      ok: true
+      url: "https://mosfestival.com.au/gold-coast/"
+      status: 200
+    events:
+      - id: "nightlife/ministry-of-sound-summer-dance-festival#4d4e42434a"
+        sourceId: "nightlife/ministry-of-sound-summer-dance-festival"
+        title: "MOS Summer Dance Festival — Gold Coast"
+        occurrence:
+          kind: "single"
+          date: "2026-12-04"
+          startTime: "16:00"
+          endTime: "22:00"
+        status: "scheduled"
+        timesText: "4pm–10pm"
+        venue:
+          name: "HOTA, Home of the Arts"
+          area: "Surfers Paradise"
+        url: "https://mosfestival.com.au/gold-coast/"
+        image: "https://mosfestival.com.au/wp-content/uploads/2026/06/Gold-Coast-Poster.jpg"
+        tags:
+          - "festival"
+          - "electronic"
+          - "dance"
+          - "outdoor"
+          - "dj"
+        raw: "**MOS Summer Dance Festival (Gold Coast)** — Friday 4th Dec 2026, 4pm
+
+
+          Ministry of Sound returns to HOTA for its biggest-ever Gold Coast show."
+        summary: "Ministry of Sound’s early-summer dance festival across three stages of the HOTA precinct, including the Ministry of Sound Orchestra’s CLASSICAL set."
+        confidence: "high"
+    notes: "curl could not connect (exit 56); read via WebFetch. The 2026 edition is today, Fri 4 Dec. No prices on the page (VIP and Premium Admission tiers are mentioned). No 2027 date yet."
+  - sourceId: "nightlife/resident-advisor-gold-coast"
+    fetch:
+      ok: false
+      url: "https://ra.co/events/au/goldcoast"
+      status: 403
+      error: "403 bot challenge to curl with a browser user-agent, as at cataloguing; listings unreadable."
+    events: []
+  - sourceId: "nightlife/eventbrite-gold-coast-nightlife"
+    fetch:
+      ok: true
+      url: "https://www.eventbrite.com.au/d/australia--gold-coast/nightlife--events/"
+      status: 200
+    events:
+      - id: "nightlife/eventbrite-gold-coast-nightlife#4d39925191"
+        sourceId: "nightlife/eventbrite-gold-coast-nightlife"
+        title: "BAILE RAVE - AFTER PARTY - THE CAVILL HOTEL - Saturday 5 December 9:30PM"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+          startTime: "21:30"
+        status: "scheduled"
+        venue:
+          sourceId: "nightlife/the-cavill-hotel"
+        url: "https://www.eventbrite.com.au/e/baile-rave-after-party-the-cavill-hotel-saturday-5-december-930pm-tickets-2005215826516"
+        image: "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198900173%2F2357883228453%2F1%2Foriginal.20261130-094439?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=9380dc4e0fdcc2b0f71dfa9581987234"
+        tags:
+          - "club-night"
+          - "dj"
+          - "party"
+          - "world"
+        raw: "**BAILE RAVE - AFTER PARTY - THE CAVILL HOTEL - Saturday 5 December 9:30PM** — Sat 2026-12-05 — The Cavill Hotel
+
+
+          Gold Coast, voltamos pra casa com a nossa MAIOR EDIÇÃO DO ANO! THE CAVILL HOTEL - Entrada com desconto pra todo mundo até as 22h30!"
+        summary: "Brazilian \"Baile Rave\" after-party at the Cavill Hotel — the promoters’ biggest edition of the year, with discounted entry before 10:30pm."
+        confidence: "high"
+      - id: "nightlife/eventbrite-gold-coast-nightlife#5ba6f8517d"
+        sourceId: "nightlife/eventbrite-gold-coast-nightlife"
+        title: "YARDCHELLA 2026 – TYGVL Christmas Party"
+        occurrence:
+          kind: "single"
+          date: "2026-12-19"
+        status: "scheduled"
+        venue:
+          name: "Precinct Brewing"
+          area: "Miami"
+        url: "https://www.eventbrite.com/e/yardchella-2026-tygvl-christmas-party-tickets-2004341722046"
+        image: "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197285911%2F961869894263%2F1%2Foriginal.20261104-191449?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.491&fp-y=0.502&s=3b9ec259a5a358c750c3fccec67cc5d4"
+        tags:
+          - "christmas"
+          - "party"
+          - "dj"
+          - "brewery"
+        raw: "**YARDCHELLA 2026 – TYGVL Christmas Party** — Sat 2026-12-19 — Precinct Brewing
+
+
+          One big year, one unreal community and one big PARTY ! Join us for great times,  festival vibes and YARDCHELLA 2026."
+        summary: "An end-of-year Christmas party with festival-style vibes at a Miami brewery."
+        confidence: "high"
+      - id: "nightlife/eventbrite-gold-coast-nightlife#c81b07d7ab"
+        sourceId: "nightlife/eventbrite-gold-coast-nightlife"
+        title: "DOPAMINE BOAT PARTY"
+        occurrence:
+          kind: "single"
+          date: "2026-12-12"
+        status: "scheduled"
+        venue:
+          name: "Muriel Henchman Drive boat ramp"
+          area: "Main Beach"
+        url: "https://www.eventbrite.com.au/e/dopamine-boat-party-tickets-2005364459080"
+        image: "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198725745%2F1632478412493%2F1%2Foriginal.20261126-061122?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.495&fp-y=0.591&s=b8fb5424922f297b23a649ebe3af1bf5"
+        tags:
+          - "techno"
+          - "dj"
+          - "party"
+          - "one-night"
+        raw: "**DOPAMINE BOAT PARTY** — Sat 2026-12-12 — Muriel Henchman Drive
+
+
+          DOPAMINE — A new frequency on the Gold Coast. Old-school trance, raw techno and European rave culture. The future sounds like the past."
+        summary: "A boat party of old-school trance, raw techno and European rave sounds, departing Main Beach."
+        confidence: "high"
+      - id: "nightlife/eventbrite-gold-coast-nightlife#d74d730604"
+        sourceId: "nightlife/eventbrite-gold-coast-nightlife"
+        title: "NYE 2026: SAINTS & SINNERS – Mermaid Beach, Ft. Spankie Jackzon"
+        occurrence:
+          kind: "single"
+          date: "2026-12-31"
+        status: "scheduled"
+        venue:
+          sourceId: "nightlife/hairy-marys"
+        url: "https://www.eventbrite.com.au/e/nye-2026-saints-sinners-mermaid-beach-ft-spankie-jackzon-tickets-2004341535488"
+        image: "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198377617%2F2487669974331%2F1%2Foriginal.20261120-080200?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=4503f9ee50e480b173cfc95e5a21f1d7"
+        tags:
+          - "new-year"
+          - "lgbtq"
+          - "drag"
+          - "dj"
+          - "party"
+        raw: "**NYE 2026: SAINTS & SINNERS – Mermaid Beach, Ft. Spankie Jackzon** — Thu 2026-12-31 — Hairy Mary's
+
+
+          Ring in 2027 at Hairy Mary’s - Mermaid Beach’s wildest NYE party with big beats, bold performances and midnight chaos - Drag, DJ's, & more!"
+        summary: "Saints & Sinners New Year’s Eve at the queer Mermaid Beach bar, with drag star Spankie Jackzon, DJs and performances through midnight."
+        confidence: "high"
+      - id: "nightlife/eventbrite-gold-coast-nightlife#8d974290f8"
+        sourceId: "nightlife/eventbrite-gold-coast-nightlife"
+        title: "Afro Gold"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+        status: "scheduled"
+        venue:
+          sourceId: "nightlife/mamacita"
+        url: "https://www.eventbrite.com.au/e/afro-gold-tickets-2004341629770"
+        image: "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197235571%2F541097530239%2F1%2Foriginal.png?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C940%2C470&s=fd3a480e0d0fdee335fa12948ea401a2"
+        tags:
+          - "club-night"
+          - "dj"
+          - "world"
+          - "one-night"
+        raw: "**Afro Gold** — Sat 2026-12-05 — Mamacita Nightclub
+
+
+          Afro Gold celebra la música, la cultura y la energía afro en una experiencia en persona llena de ritmo y buena vibra."
+        summary: "Afro Gold: a night of Afro music, culture and dance at Mamacita on Orchid Avenue."
+        confidence: "high"
+      - id: "nightlife/eventbrite-gold-coast-nightlife#5cc6c84116"
+        sourceId: "nightlife/eventbrite-gold-coast-nightlife"
+        title: "DIZEM QUE O AMOR ATRAI"
+        occurrence:
+          kind: "single"
+          date: "2026-12-23"
+        status: "scheduled"
+        venue:
+          name: "Tap That Brewery & Keghouse"
+          area: "Burleigh Heads"
+        url: "https://www.eventbrite.com.au/e/dizem-que-o-amor-atrai-tickets-2005523557949"
+        image: "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198771473%2F373423432473%2F1%2Foriginal.20261127-064848?h=200&w=300&auto=format%2Ccompress&q=75&sharp=10&s=6ef909b9c2aca51e59d103f48169b591"
+        tags:
+          - "dj"
+          - "world"
+          - "christmas"
+          - "one-night"
+        raw: "**DIZEM QUE O AMOR ATRAI** — Wed 2026-12-23 — Tap That Brewery & Keghouse
+
+
+          A Braziian Vinyl Night"
+        summary: "A Brazilian vinyl night at a Burleigh brewery, two days before Christmas."
+        confidence: "high"
+      - id: "nightlife/eventbrite-gold-coast-nightlife#afb51465b2"
+        sourceId: "nightlife/eventbrite-gold-coast-nightlife"
+        title: "New Year's Eve 2026 at Kaktus - A Golden Affair"
+        occurrence:
+          kind: "single"
+          date: "2026-12-31"
+        status: "scheduled"
+        venue:
+          name: "Kaktus Bar"
+          area: "Southport"
+        url: "https://www.eventbrite.com.au/e/new-years-eve-2026-at-kaktus-a-golden-affair-tickets-2004805380862"
+        image: "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197900268%2F490239154345%2F1%2Foriginal.20261113-055657?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.51&fp-y=0.076&s=f8b1ce361b5566cf39a92bd9525fa6c5"
+        tags:
+          - "new-year"
+          - "party"
+          - "dj"
+        raw: "**New Year's Eve 2026 at Kaktus - A Golden Affair** — Thu 2026-12-31 — Kaktus Bar
+
+
+          Turn the dial to fiesta. Ring in the New Year at Kaktus with bold flavours, big energy and a room built for midnight magic."
+        summary: "A golden-themed Mexican fiesta for New Year’s Eve at Kaktus Bar in Southport."
+        confidence: "high"
+      - id: "nightlife/eventbrite-gold-coast-nightlife#8a304972f4"
+        sourceId: "nightlife/eventbrite-gold-coast-nightlife"
+        title: "New Year's Eve 2026 at Sharks"
+        occurrence:
+          kind: "single"
+          date: "2026-12-31"
+        status: "scheduled"
+        venue:
+          name: "Southport Sharks"
+          area: "Southport"
+        url: "https://www.eventbrite.com.au/e/new-years-eve-2026-at-sharks-tickets-2004797237505"
+        image: "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197899055%2F490239154345%2F1%2Foriginal.20261113-051015?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=29cfeded3143f34d7a388a2c41402593"
+        tags:
+          - "new-year"
+          - "party"
+          - "live-music"
+          - "classic"
+        raw: "**New Year's Eve 2026 at Sharks** — Thu 2026-12-31 — Southport Sharks
+
+
+          Party on at a NYE throwback like no other at Sharks, with live entertainment from Charlie Bravo, plus seafood buffet, fireworks and more!"
+        summary: "A throwback New Year’s Eve party at Southport Sharks with covers band Charlie Bravo, a seafood buffet and fireworks."
+        confidence: "high"
+      - id: "nightlife/eventbrite-gold-coast-nightlife#d2001ced94"
+        sourceId: "nightlife/eventbrite-gold-coast-nightlife"
+        title: "Gold Coast Yacht Party | NYE 2026"
+        occurrence:
+          kind: "single"
+          date: "2026-12-31"
+        status: "scheduled"
+        venue:
+          name: "Marina Mirage (1 Muriel Henchman Drive)"
+          area: "Main Beach"
+        url: "https://www.eventbrite.com.au/e/gold-coast-yacht-party-nye-2026-tickets-2002192916912"
+        image: "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1194400317%2F240571679688%2F1%2Foriginal.20260926-000244?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f39e3e6535ee6ab2b72e6964ca93eb8f"
+        tags:
+          - "new-year"
+          - "party"
+          - "dj"
+          - "booking-required"
+        raw: "**Gold Coast Yacht Party | NYE 2026** — Thu 2026-12-31 — 1 Muriel Henchman Dr
+
+
+          The Biggest Night Of The Year On A Superyacht For New Years Eve 2026"
+        summary: "A New Year’s Eve party aboard a superyacht departing Main Beach."
+        confidence: "high"
+      - id: "nightlife/eventbrite-gold-coast-nightlife#c2576dceb1"
+        sourceId: "nightlife/eventbrite-gold-coast-nightlife"
+        title: "New Year's Eve at Garden Kitchen & Bar | The Lawn"
+        occurrence:
+          kind: "single"
+          date: "2026-12-31"
+        status: "scheduled"
+        venue:
+          sourceId: "nightlife/the-star-gold-coast-bars"
+        url: "https://www.eventbrite.com.au/e/new-years-eve-at-garden-kitchen-bar-the-lawn-tickets-2001422175604"
+        image: "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F584333679%2F835974734123%2F1%2Foriginal.20221024-011828?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C241%2C2048%2C1024&s=2827d2fc4ba2a960349201baf1984fe3"
+        tags:
+          - "new-year"
+          - "party"
+          - "dj"
+          - "outdoor"
+        raw: "**New Year's Eve at Garden Kitchen & Bar | The Lawn** — Thu 2026-12-31 — Garden Kitchen & Bar
+
+
+          The Gold Coast's Most Iconic Party Location"
+        summary: "New Year’s Eve on the lawn at The Star’s Garden Kitchen & Bar, billed as the Gold Coast’s most iconic party spot."
+        confidence: "high"
+      - id: "nightlife/eventbrite-gold-coast-nightlife#f157a89ab9"
+        sourceId: "nightlife/eventbrite-gold-coast-nightlife"
+        title: "Darude - HYPE Tour at Aviary Rooftop Bar"
+        occurrence:
+          kind: "single"
+          date: "2027-01-22"
+        status: "scheduled"
+        venue:
+          name: "Aviary Rooftop Bar"
+          area: "Southport"
+        url: "https://www.eventbrite.com.au/e/darude-hype-tour-at-aviary-rooftop-bar-tickets-2005066759653"
+        image: "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198299083%2F490239154345%2F1%2Foriginal.20261119-051535?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=02b2cd429e73d6526958fa85535cf687"
+        tags:
+          - "electronic"
+          - "dj"
+          - "headliner"
+          - "tour"
+        raw: "**Darude - HYPE Tour at Aviary Rooftop Bar** — Fri 2027-01-22 — Aviary Rooftop Bar
+
+
+          Fresh off the landmark Storm 25 world tour, Darude is heading to Aviary Rooftop Bar for a night of non-stop dance energy!"
+        summary: "Finnish trance producer Darude (\"Sandstorm\") plays the Aviary rooftop on his HYPE tour."
+        confidence: "high"
+      - id: "nightlife/eventbrite-gold-coast-nightlife#d224638df3"
+        sourceId: "nightlife/eventbrite-gold-coast-nightlife"
+        title: "NYE 2026 at Aviary Rooftop Bar | A Court Of Stars & Shadows"
+        occurrence:
+          kind: "single"
+          date: "2026-12-31"
+        status: "scheduled"
+        venue:
+          name: "Aviary Rooftop Bar"
+          area: "Southport"
+        url: "https://www.eventbrite.com.au/e/nye-2026-at-aviary-rooftop-bar-a-court-of-stars-shadows-tickets-2004805557390"
+        image: "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198725585%2F490239154345%2F1%2Foriginal.20261126-060255?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=da42af9d278f16a301f9d35b20779db9"
+        tags:
+          - "new-year"
+          - "party"
+          - "dj"
+        raw: "**NYE 2026 at Aviary Rooftop Bar | A Court Of Stars & Shadows** — Thu 2026-12-31 — Aviary Rooftop Bar
+
+
+          Aviary is your enchanted playground for the final night of 2026 — where mystery meets elegance, and midnight becomes magic."
+        summary: "A fantasy-themed New Year’s Eve, \"A Court of Stars & Shadows\", on the Aviary rooftop in Southport."
+        confidence: "high"
+      - id: "nightlife/eventbrite-gold-coast-nightlife#f62a623f6c"
+        sourceId: "nightlife/eventbrite-gold-coast-nightlife"
+        title: "Boxing Day Bash"
+        occurrence:
+          kind: "single"
+          date: "2026-12-26"
+        status: "scheduled"
+        venue:
+          name: "Superbar"
+          area: "Coolangatta"
+        url: "https://www.eventbrite.com.au/e/boxing-day-bash-tickets-2004854953134"
+        image: "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198242800%2F3013455253900%2F1%2Foriginal.20261118-143028?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.511&fp-y=0.161&s=3ac87336c88117e73059959452ec0fe6"
+        tags:
+          - "party"
+          - "one-night"
+          - "christmas"
+        raw: "**Boxing Day Bash** — Sat 2026-12-26 — Superbar
+
+
+          boxing day bash fest"
+        summary: "A Boxing Day party at Superbar in Coolangatta."
+        confidence: "high"
+      - id: "nightlife/eventbrite-gold-coast-nightlife#48c7e1fc40"
+        sourceId: "nightlife/eventbrite-gold-coast-nightlife"
+        title: "ENTER PROD PRESENTS GROOVE DISTRICT"
+        occurrence:
+          kind: "single"
+          date: "2027-01-16"
+        status: "scheduled"
+        venue:
+          name: "Croatian Sports Centre Gold Coast"
+          area: "Carrara"
+        url: "https://www.eventbrite.com.au/e/enter-prod-presents-groove-district-tickets-2005497660489"
+        image: "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198894981%2F2012192987843%2F1%2Foriginal.20261130-071453?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=d696d45d5d2e128a9e96c1fcbe28986f"
+        tags:
+          - "house"
+          - "dj"
+          - "electronic"
+          - "one-night"
+        raw: "**ENTER PROD PRESENTS GROOVE DISTRICT** — Sat 2027-01-16 — Croatian Sports Centre Gold Coast
+
+
+          Step into Groove District. International and local DJs, infectious underground grooves and the power of a Funktion-One sound system."
+        summary: "Groove District: international and local DJs playing underground grooves on a Funktion-One rig in Carrara."
+        confidence: "high"
+      - id: "nightlife/eventbrite-gold-coast-nightlife#7f6b681f19"
+        sourceId: "nightlife/eventbrite-gold-coast-nightlife"
+        title: "Surfers Paradise New Year's Eve Party 2027 | NYE Bar Crawl"
+        occurrence:
+          kind: "single"
+          date: "2026-12-31"
+        status: "scheduled"
+        venue:
+          name: "Various bars (TBA)"
+          area: "Surfers Paradise"
+        url: "https://www.eventbrite.ca/e/surfers-paradise-new-years-eve-party-2027-nye-bar-crawl-tickets-2004691447083"
+        image: "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197737060%2F1328730326083%2F1%2Foriginal.20261111-020844?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=437088ff50a136c52b45dac7878c6d3e"
+        ageRestriction: "18+"
+        tags:
+          - "new-year"
+          - "party"
+          - "18-plus"
+        raw: "**Surfers Paradise New Year's Eve Party 2027 | NYE Bar Crawl** — Thu 2026-12-31 — TBA
+
+
+          Surfers Paradise New Year's Eve party and bar crawl: one wristband, multiple bars, no cover, one big midnight countdown. Thu, Dec 31. 18+"
+        summary: "A wristband New Year’s Eve bar crawl around Surfers Paradise with no cover charges and a shared midnight countdown; venues to be announced."
+        confidence: "high"
+      - id: "nightlife/eventbrite-gold-coast-nightlife#8dc335836d"
+        sourceId: "nightlife/eventbrite-gold-coast-nightlife"
+        title: "Gold Coast New Year's Eve Party 2027 | NYE Bar Crawl | The Countdown Crawl"
+        occurrence:
+          kind: "single"
+          date: "2026-12-31"
+        status: "scheduled"
+        venue:
+          name: "Various bars (TBA)"
+        url: "https://www.eventbrite.ca/e/gold-coast-new-years-eve-party-2027-nye-bar-crawl-the-countdown-crawl-tickets-2004694454077"
+        image: "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197741740%2F1328730326083%2F1%2Foriginal.20261111-035223?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=dc87f331824e2c868a4143733657a5b5"
+        ageRestriction: "18+"
+        tags:
+          - "new-year"
+          - "party"
+          - "18-plus"
+        raw: "**Gold Coast New Year's Eve Party 2027 | NYE Bar Crawl | The Countdown Crawl** — Thu 2026-12-31 — TBA
+
+
+          Gold Coast New Year's Eve party and bar crawl: one wristband, multiple bars, no cover, one big midnight countdown to 2027. Thu, Dec 31. 18+"
+        summary: "\"The Countdown Crawl\": a wristband NYE bar crawl across several Gold Coast bars; venues to be announced."
+        confidence: "high"
+      - id: "nightlife/eventbrite-gold-coast-nightlife#69b0d09571"
+        sourceId: "nightlife/eventbrite-gold-coast-nightlife"
+        title: "90s & 00s Club Classics - Over 30s - DayClubbing - Gold Coast"
+        occurrence:
+          kind: "single"
+          date: "2027-09-04"
+          startTime: "15:00"
+        status: "scheduled"
+        timesText: "3pm to 8pm"
+        venue:
+          name: "Retro's Surfers Paradise"
+          area: "Surfers Paradise"
+        url: "https://www.eventbrite.com/e/90s-00s-club-classics-over-30s-dayclubbing-gold-coast-tickets-2004208276908"
+        image: "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1190854888%2F3010572927870%2F1%2Foriginal.20260812-010845?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=8c7635b37513dac80b78ac5ef80cf365"
+        ageRestriction: "Over 30s"
+        tags:
+          - "dj"
+          - "party"
+          - "classic"
+          - "pop"
+        raw: "**90s & 00s Club Classics - Over 30s - DayClubbing - Gold Coast** — Sat 2027-09-04 — Retro's Surfers Paradise
+
+
+          DayJam Gold Coast at Retro's Surfers Paradise. 90s and 00s club classics and singalongs, 3pm to 8pm. Over 30s."
+        summary: "An over-30s day-club session of 90s and 00s club classics and singalongs at Retro’s, 3pm to 8pm."
+        confidence: "high"
+      - id: "nightlife/eventbrite-gold-coast-nightlife#0a7ddc6d8c"
+        sourceId: "nightlife/eventbrite-gold-coast-nightlife"
+        title: "Men At Work - Male Revue | Mermaid Beach | Gold Coast"
+        occurrence:
+          kind: "single"
+          date: "2026-12-11"
+        status: "scheduled"
+        venue:
+          sourceId: "nightlife/hairy-marys"
+        url: "https://www.eventbrite.com.au/e/men-at-work-male-revue-mermaid-beach-gold-coast-tickets-2005489055752"
+        image: "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198714169%2F2487669974331%2F1%2Foriginal.20261125-233308?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=76afe0e28ed2b9ca792ba1bea4278b15"
+        tags:
+          - "lgbtq"
+          - "cabaret"
+          - "dj"
+          - "one-night"
+        raw: "**Men At Work - Male Revue | Mermaid Beach | Gold Coast** — Fri 2026-12-11 — Hairy Mary's
+
+
+          Mermaid Beach's hottest male revue is here. Live dancers, DJ & surprises you didn't plan for!"
+        summary: "A male revue night at Hairy Mary’s with live dancers and a DJ."
+        confidence: "high"
+    notes: "Read pages 1–3 of the nightlife category via the JSON-LD ItemList (60 items; 3 fetches). Kept 18 club nights, DJ and dance parties, queer nights and NYE parties in the Gold Coast area. Left out: duplicates of venue sources harvested directly (YOT Club R&B Nights 11 Dec, Kirra Beach House NYE, The Island NYE); game shows, bingo (including NYE Bingo Loco at The Star), trivia, speed dating and singles nights; the NYE drone show VIP packages (recorded under gcVIP); a male revue in Southport, a fantasy ball (Jul 2027), a fight night, model awards, comedy, a dance-school showcase, and live-band gigs (Pig 'n' Whistle 26 Dec, SPEC bar 26 Dec) that belong to music; and everything in Brisbane, Logan and Murwillumbah. The listing JSON gives dates without times, so most rows have no start time."
+  - sourceId: "nightlife/experience-gold-coast-entertainment"
+    fetch:
+      ok: true
+      url: "https://experiencegoldcoast.com/events/entertainment"
+      status: 200
+    events:
+      - id: "nightlife/experience-gold-coast-entertainment#1e83372a49"
+        sourceId: "nightlife/experience-gold-coast-entertainment"
+        title: "Not So Silent Night Christmas Ball at The Star Gold Coast"
+        occurrence:
+          kind: "single"
+          date: "2026-12-05"
+          startTime: "18:00"
+          endTime: "23:30"
+        status: "scheduled"
+        timesText: "Saturday, 5 December 2026 6.00pm - 11.30pm"
+        venue:
+          sourceId: "nightlife/the-star-gold-coast-bars"
+        url: "https://experiencegoldcoast.com/events/not-so-silent-night-christmas-ball-at-the-star-gold-coast"
+        image: "https://destinationgoldcoast.stylelabs.cloud/api/public/content/30f413e08d20461592dd596c9d484525?v=3e5ed374&t=300x300"
+        price:
+          free: false
+          text: "General Admission: $225pp; General Admission + Beverage Upgrade: $250pp (includes Eventbrite ticketing fee)"
+          min: 225
+          max: 250
+          currency: "AUD"
+        ageRestriction: "18+"
+        tags:
+          - "christmas"
+          - "party"
+          - "live-music"
+          - "dj"
+          - "18-plus"
+        raw: "**Not So Silent Night Christmas Ball at The Star Gold Coast** — 05 Dec 2026
+
+
+          Celebrate the season in style at our Not So Silent Night Christmas Ball! Your night includes a decadent 3-course dinner, 4.5 hour beverage package and live entertainment in our spectacularly themed ballroom. Live entertainment: 42 Band and DJ Libre. WHEN Saturday, 5 December 2026 6.00pm - 11.30pm. PRICE General Admission: $225pp; General Admission + Beverage Upgrade: $250pp. This event is for guests 18 years old and over.
+
+
+          [Book Now](https://www.eventbrite.com.au/e/not-so-silent-night-christmas-ball-at-the-star-gold-coast-tickets-1992792736720?aff=ebdssbdestsearch)"
+        summary: "An 18+ Christmas ball in The Star’s ballroom: three-course dinner, drinks package, RnB and soul covers from 42 Band and a late set from DJ Libre."
+        confidence: "high"
+    notes: "Read pages 1–5 (5 fetches; 58 listings from 5 Dec 2026 to 27 Nov 2027). Kept nightlife only, per the hint: one event. Left out theatre, comedy, family shows, theme-park and film-festival events, Christmas Day lunches and dinners (other categories), an 18+ Christmas cabaret at HOTA (Dangerous Distractions Unwrapped, 9 Dec — theatre/cabaret), \"New Year’s Eve – Last Night\" (an unnamed Esplanade venue, a family dinner), and NYE entries already taken from their own sources (La Luna Beach Club, The Loose Moose, MĀRE) or from Eventbrite (Garden Kitchen & Bar | The Lawn, whose copy still says \"Wednesday, 31 Dec\", a 2025 leftover). The Koi Sundown Sessions and rooftop Sunday sessions named in the hint were not on these pages."
+  - sourceId: "nightlife/urban-list-gold-coast-nye"
+    fetch:
+      ok: true
+      url: "https://www.theurbanlist.com/goldcoast/a-list/best-nye-parties-on-the-gold-coast"
+      status: 200
+    events:
+      - id: "nightlife/urban-list-gold-coast-nye#7f1abe1e07"
+        sourceId: "nightlife/urban-list-gold-coast-nye"
+        title: "House of Indulgence — NYE at Stingray"
+        occurrence:
+          kind: "single"
+          date: "2026-12-31"
+          startTime: "19:00"
+        status: "scheduled"
+        timesText: "Thursday 31 December, from 7pm"
+        venue:
+          sourceId: "nightlife/stingray-lounge"
+        url: "https://tickets.goldcoasttickets.com.au/outlet/event/0c36ad34-3514-42e0-b51e-423fa6e2781b"
+        price:
+          free: false
+          text: "$40 (The Temptation), $89 (The Feast), $179 (The Indulgence)"
+          min: 40
+          max: 179
+          currency: "AUD"
+        tags:
+          - "new-year"
+          - "dj"
+          - "party"
+          - "booking-required"
+        raw: "**Stingray** — 7 Staghorn Ave, Surfers Paradise QLD 4217
+
+
+          Things are getting a little decadent at Stingray Surfers Paradise this New Year's Eve, with the venue transforming into the [House of Indulgence](https://tickets.goldcoasttickets.com.au/outlet/event/0c36ad34-3514-42e0-b51e-423fa6e2781b) for one night only. Think candlelit corners, roving performers, resident DJs keeping the dancefloor alive…
+
+
+          When: Thursday 31 December, from 7pm
+
+          Cost: $40 (The Temptation), $89 (The Feast), $179 (The Indulgence)"
+        summary: "The QT hotel’s lounge bar becomes the candlelit \"House of Indulgence\" for New Year’s Eve, with roving performers and resident DJs; entry-only to full drinks-package tickets."
+        confidence: "high"
+      - id: "nightlife/urban-list-gold-coast-nye#6899ffc2fa"
+        sourceId: "nightlife/urban-list-gold-coast-nye"
+        title: "NYE Booths and Lounges at Atrium Bar"
+        occurrence:
+          kind: "single"
+          date: "2026-12-31"
+          startTime: "20:00"
+        status: "scheduled"
+        timesText: "Thursday 31 December, from 8pm"
+        venue:
+          sourceId: "nightlife/the-star-gold-coast-bars"
+        url: "https://www.star.com.au/goldcoast/whats-on/new-years-eve"
+        price:
+          free: false
+          text: "$399 for a booth with a minimum of 6 guests, $649 for a lounge with a minimum of 14 guests"
+          min: 399
+          max: 649
+          currency: "AUD"
+        tags:
+          - "new-year"
+          - "booking-required"
+          - "dj"
+        raw: "**The Atrium Bar** — The Star Gold Coast, Casino Level, 1 Casino Drive, Broadbeach QLD 4218
+
+
+          Reserve a booth or lounge at Atrium Bar at the Star… book a lounge for you and up to fifteen of your mates in a booth or twenty-five in a lounge, and live it up for the final few hours of 2026. Bookings include a bar tab and one to two bottles of Domaine Chandon to share.
+
+
+          When: Thursday 31 December, from 8pm
+
+          Tickets: $399 for a booth with a minimum of 6 guests, $649 for a lounge with a minimum of 14 guests"
+        summary: "Bookable booths and lounges for groups at the casino’s Atrium Bar on New Year’s Eve, with a bar tab and Chandon included."
+        confidence: "medium"
+      - id: "nightlife/urban-list-gold-coast-nye#973990b403"
+        sourceId: "nightlife/urban-list-gold-coast-nye"
+        title: "Call Me Maybe: 2000s + 2010s New Year's Eve Party"
+        occurrence:
+          kind: "single"
+          date: "2026-12-31"
+          startTime: "21:00"
+        status: "scheduled"
+        timesText: "Thursday 31 December, from 9pm"
+        venue:
+          name: "Burleigh Town Hotel"
+          area: "West Burleigh"
+        url: "https://tickets.oztix.com.au/outlet/event/130d3c21-7286-43de-b4ac-450692e0557e"
+        price:
+          free: false
+          text: "$25.50 (first release), $30 (final release)"
+          min: 25.5
+          max: 30
+          currency: "AUD"
+        tags:
+          - "new-year"
+          - "dj"
+          - "pop"
+          - "party"
+        raw: "**Burleigh Town Hotel** — Tsipura Dr, Burleigh Heads QLD 4219
+
+
+          Dust off your low-rise jeans and revisit your questionable teenage music taste at Burleigh Town Hotel's Call Me Maybe: 2000s + 2010s New Year's Eve Party. Doors open at 9pm, with DJs spinning everything from the pop anthems you once burned onto CDs to the R&B and club classics that soundtracked your formative years.
+
+
+          When: Thursday 31 December, from 9pm
+
+          Cost: $25.50 (first release), $30 (final release)"
+        summary: "A cheap-ticket New Year’s Eve of 2000s and 2010s pop, R&B and club throwbacks spun by DJs at the Burleigh Town Hotel."
+        confidence: "high"
+      - id: "nightlife/urban-list-gold-coast-nye#085173697f"
+        sourceId: "nightlife/urban-list-gold-coast-nye"
+        title: "New Year's Eve at Dracula's"
+        occurrence:
+          kind: "single"
+          date: "2026-12-31"
+          startTime: "19:30"
+        status: "scheduled"
+        timesText: "Thursday 31 December, from 7:30pm"
+        venue:
+          name: "Dracula's Cabaret Restaurant"
+          area: "Broadbeach"
+        url: "https://draculas.com.au/book-your-tickets#fordate-queensland-202-10-31"
+        price:
+          free: false
+          text: "$199 per person"
+          min: 199
+          max: 199
+          currency: "AUD"
+        tags:
+          - "new-year"
+          - "cabaret"
+          - "dj"
+          - "party"
+        raw: "**Dracula's** — Shop 2744, Level 1 Hooker Blvd, Broadbeach QLD 4218
+
+
+          Ring in 2027 with a gloriously over-the-top night at Dracula's… the iconic ghost train before settling in for a seasonal three-course dinner and a three-part variety show spanning aerial acrobatics, comedy and live music. As the clock strikes midnight, you'll toast with bubbles in your own Dracula's souvenir flute before a DJ takes you into the early hours of 2027.
+
+
+          When: Thursday 31 December, from 7:30pm
+
+          Cost: $199 per person"
+        summary: "The horror-themed cabaret restaurant’s New Year’s Eve: ghost train, three-course dinner, variety show, then a DJ past midnight."
+        confidence: "medium"
+    notes: "Read the guide (1 fetch). Recorded the NYE parties whose own venue was not harvested directly or whose listing adds something: Stingray's House of Indulgence, Atrium Bar booths, Burleigh Town Hotel's Call Me Maybe party and Dracula's. Not repeated here because they were taken from the venues' own pages this run: Burleigh Pavilion (guide adds $150 GA / $220 Early Bird Bundle), Kirra Beach House (guide adds DJs from 8pm, $69 / $169 cocktail party), La Luna, Cali Beach, Sueño and The Island. Left out: Three Blue Ducks Byron (out of area), the dinners section (Garden Kitchen & Bar, T'ang Court and Haven all still say \"Wednesday 31 December\", i.e. 2025 copy), and the whole New Year's Day section, which is last year's (Kirra Disco Rodeo, Mondrian Sounds of Summer and Sueño Asado all dated \"Thursday 1 January 2026\"). The Fireworks section named in the contents was not present in the page body. The guide gives Stingray's address as 7 Staghorn Ave, Surfers Paradise QLD 4217 (catalogue has none), and its \"more information\" link for Stingray points at a stale qthotels.com …/newyearseve-2025/ page."
+  - sourceId: "nightlife/gcvip"
+    fetch:
+      ok: true
+      url: "https://www.gcvip.com.au/upcoming-events/"
+      status: 200
+    events:
+      - id: "nightlife/gcvip#8e2f0f9d08"
+        sourceId: "nightlife/gcvip"
+        title: "Gold Coast's First-Ever New Year's Eve Drone Show"
+        occurrence:
+          kind: "single"
+          date: "2026-12-31"
+        status: "scheduled"
+        venue:
+          name: "Sandfire"
+        url: "https://www.gcvip.com.au/event/gold-coasts-first-ever-new-years-eve-drone-show-to-feature-three-exclusive-experiences/"
+        tags:
+          - "new-year"
+          - "outdoor"
+          - "one-night"
+        raw: "**GOLD COAST'S FIRST-EVER NEW YEAR'S EVE DRONE SHOW TO FEATURE THREE EXCLUSIVE EXPERIENCES!** — Thursday, 31st Dec 2026 @ Sandfire"
+        summary: "A New Year’s Eve drone show, billed as the Gold Coast’s first, with three ticketed viewing experiences at Sandfire."
+        confidence: "medium"
+    notes: "curl failed (exit 56); read via WebFetch. Five listings on page 1 (page 2 not followed). Only the NYE drone show is recorded here; the Santa sack workshop (11 Dec, The Strand), French wine dinner (13 Jan, Riverhouse), Chinese New Year dinner (6 Feb, Grand Dynasty) and a gala dinner (13 Mar, The Star) are not nightlife. Listings carry only a title and a date line."
